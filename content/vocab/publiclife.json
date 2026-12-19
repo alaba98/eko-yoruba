@@ -1,0 +1,359 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "publiclife",
+  "title": "Public life and the news",
+  "titleYo": "Ìgbésí ayé gbangba",
+  "level": "B2",
+  "order": 92,
+  "desc": "Launches, fairs and parades, interviews and reports, hosts and participants, supporters and crowds, threats, coups, collapses and migration.",
+  "notes": "Many of these follow the ì- (the act) and olù- / a- (the person) patterns: kópa (take part) → olùkópa (participant); gba àlejò (receive a guest) → olùgbàlejò (host)."
+ },
+ "words": [
+  {
+   "id": "voc-publiclife-ifilole",
+   "yo": "ìfilọ́lẹ̀",
+   "en": "launch, official opening",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gómìnà ṣe ìfilọ́lẹ̀ ilé ìwòsàn tuntun náà.",
+    "en": "The governor officially opened the new hospital."
+   },
+   "register": null,
+   "notes": "ṣe ìfilọ́lẹ̀ = launch, open officially.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-ipate",
+   "yo": "ìpàtẹ",
+   "en": "exhibition, trade fair",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ̀rún méjì èèyàn ló wá síbi ìpàtẹ náà.",
+    "en": "Two thousand people came to the exhibition."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-iyide",
+   "yo": "ìyíde",
+   "en": "procession, parade",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọmọ ilé ìwé ṣe ìyíde káàkiri ìlú.",
+    "en": "The schoolchildren paraded through the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-iforowero",
+   "yo": "ìfọ̀rọ̀wérọ̀",
+   "en": "interview; discussion",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣe ìfọ̀rọ̀wérọ̀ pẹ̀lú ilé iṣẹ́ ìròyìn kan.",
+    "en": "She gave an interview to a news organisation."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-ijabo",
+   "yo": "ìjábọ̀",
+   "en": "report",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gẹ́gẹ́ bí ìjábọ̀ ìròyìn, òjò náà ba ilé ogún jẹ́.",
+    "en": "According to news reports, the rain damaged twenty houses."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-olugbalejo",
+   "yo": "olùgbàlejò",
+   "en": "host",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìbàdàn ni olùgbàlejò ìdíje ọdún yìí.",
+    "en": "Ibadan is hosting this year's competition."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-M-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-olukopa",
+   "yo": "olùkópa",
+   "en": "participant",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olùkópa ọgọ́rùn-ún ló forúkọ sílẹ̀.",
+    "en": "A hundred participants signed up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-ilowosi",
+   "yo": "ìlọ́wọ́sí",
+   "en": "involvement, part played",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá ń ṣe ìwádìí ìlọ́wọ́sí rẹ̀ nínú ọ̀rọ̀ náà.",
+    "en": "The police are investigating his involvement in the affair."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-alatileyin",
+   "yo": "alátìlẹ́yìn",
+   "en": "supporter",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn alátìlẹ́yìn ẹgbẹ́ náà kún pápá ìṣeré.",
+    "en": "The team's supporters filled the stadium."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "alátìlẹyìn"
+   ],
+   "tones": "M-H-L-H-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-fowosowopo",
+   "yo": "fọwọ́sowọ́pọ̀",
+   "en": "cooperate, work together",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo wa gbọ́dọ̀ fọwọ́sowọ́pọ̀ kí iṣẹ́ yìí lè yọrí sí rere.",
+    "en": "We must all work together so this succeeds."
+   },
+   "register": null,
+   "notes": "Literally “join hand to hand”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-ogoro",
+   "yo": "ọ̀gọ̀rọ̀",
+   "en": "crowds, a great many",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀gọ̀rọ̀ èèyàn ló jáde láti wo ọba.",
+    "en": "Crowds came out to see the king."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-ideruba",
+   "yo": "ìdẹ́rùbà",
+   "en": "threat, intimidation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn oníròyìn náà ń dojú kọ ìdẹ́rùbà.",
+    "en": "The journalists are facing intimidation."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-igbogunti",
+   "yo": "ìgbógunti",
+   "en": "the fight against",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìgbógunti ìwà ìbàjẹ́ ń tẹ̀síwájú.",
+    "en": "The fight against corruption continues."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-adite-gbajoba",
+   "yo": "adìtẹ̀ gbàjọba",
+   "en": "coup plotter",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ti mú àwọn adìtẹ̀ gbàjọba náà.",
+    "en": "The coup plotters have been arrested."
+   },
+   "register": null,
+   "notes": "From dìtẹ̀ (conspire) and gba ìjọba (seize the government).",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L L-M-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-abenugan",
+   "yo": "abẹnugan",
+   "en": "Speaker (of a parliament)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Abẹnugan ilé aṣòfin ló darí ìjíròrò náà.",
+    "en": "The Speaker of the House led the debate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-itopinpin",
+   "yo": "ìtọpinpin",
+   "en": "investigation, intelligence work",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìtọpinpin àwọn ọlọ́pàá ló jẹ́ kí wọ́n rí i mú.",
+    "en": "It was the police investigation that led to his arrest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-adawolule",
+   "yo": "àdàwólulẹ̀",
+   "en": "(building) collapse",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹni mẹ́rin kú nínú àdàwólulẹ̀ ilé alájà mẹ́ta náà.",
+    "en": "Four people died when the three-storey building collapsed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M-L",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-isikiri",
+   "yo": "ìṣíkiri",
+   "en": "migration",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìṣíkiri lọ sí òkè òkun ti pọ̀ sí i.",
+    "en": "Migration abroad has increased."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-M",
+   "topic": "publiclife",
+   "audio": null
+  },
+  {
+   "id": "voc-publiclife-alainile",
+   "yo": "aláìnílé",
+   "en": "homeless (person)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkún omi sọ ọ̀pọ̀ èèyàn di aláìnílé.",
+    "en": "The flood made many people homeless."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "publiclife",
+   "audio": null
+  }
+ ]
+}

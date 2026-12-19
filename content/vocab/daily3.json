@@ -1,0 +1,432 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "daily3",
+  "title": "Getting ready, getting by",
+  "titleYo": "Ìmúra àti ìgbésí ayé ojoojúmọ́",
+  "level": "A2",
+  "order": 91,
+  "desc": "Getting ready, holding on, thin and ugly, rest, bitter leaf and water yam; then patients, travellers, drivers, leaders, chats, behaviour, and facing and solving problems.",
+  "notes": "ṣàròyé (complain) is ṣe + àròyé. yanjú (solve, settle) is used for problems and quarrels alike: yanjú ìṣòro, yanjú ọ̀rọ̀."
+ },
+ "words": [
+  {
+   "id": "voc-daily3-gbaradi",
+   "yo": "gbáradì",
+   "en": "get ready, prepare yourself",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ gbáradì, a máa kúrò ní aago méje.",
+    "en": "Get ready, we're leaving at seven."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-dimu",
+   "yo": "dìmú",
+   "en": "hold on to, grip",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dìmú ọwọ́ mi, ilẹ̀ ń yọ̀.",
+    "en": "Hold my hand, the ground is slippery."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-tinrin",
+   "yo": "tínrín",
+   "en": "thin",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Okùn yìí tínrín jù, ó máa já.",
+    "en": "This string is too thin; it'll snap."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-burewa",
+   "yo": "burẹ́wà",
+   "en": "ugly",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ilé náà kò burẹ́wà, ó kàn ti gbó.",
+    "en": "The house isn't ugly, it's just old."
+   },
+   "register": null,
+   "notes": "The opposite of rẹwà, “be beautiful”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-isimi",
+   "yo": "ìsimi",
+   "en": "rest, a break",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Lẹ́yìn iṣẹ́, ó yẹ kí o ní ìsimi.",
+    "en": "After work you should get some rest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "sinmi"
+   ],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ewuro",
+   "yo": "ewúro",
+   "en": "bitter leaf",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá mi máa ń fi ewúro se ọbẹ̀.",
+    "en": "My mother makes soup with bitter leaf."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ewura",
+   "yo": "ewùrà",
+   "en": "water yam",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ra ewùrà méjì lọ́jà.",
+    "en": "I bought two water yams at the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-jagbe",
+   "yo": "jágbe",
+   "en": "shout, yell",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Má jágbe mọ́ ọmọ náà.",
+    "en": "Don't shout at the child."
+   },
+   "register": null,
+   "notes": "jágbe mọ́ = shout at.",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-saroye",
+   "yo": "ṣàròyé",
+   "en": "complain",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń ṣàròyé nípa owó oṣù rẹ̀.",
+    "en": "He's always complaining about his pay."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ojojo",
+   "yo": "òjòjò",
+   "en": "illness, being unwell",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òjòjò kò jẹ́ kí ó wá síbi iṣẹ́ lánàá.",
+    "en": "Illness kept him off work yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-alarun",
+   "yo": "alárùn",
+   "en": "patient, sick person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Dókítà náà rí alárùn ogún lónìí.",
+    "en": "The doctor saw twenty patients today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-arinrinajo",
+   "yo": "arìnrìnàjò",
+   "en": "traveller, passenger",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn arìnrìnàjò ń dúró de ọkọ̀ ojú irin.",
+    "en": "The travellers are waiting for the train."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-L-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-omooba",
+   "yo": "ọmọọba",
+   "en": "prince, princess",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọọba ni, ṣùgbọ́n ó ní ìrẹ̀lẹ̀ gan-an.",
+    "en": "She's a princess, but she's very humble."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ologe",
+   "yo": "ológe",
+   "en": "stylish person, sharp dresser",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ológe ni ẹ̀gbọ́n mi, aṣọ rẹ̀ máa ń dára nígbà gbogbo.",
+    "en": "My older sister is stylish; her clothes always look good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-dereba",
+   "yo": "dẹ́rẹ́bà",
+   "en": "driver, chauffeur",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Dẹ́rẹ́bà ọ̀gá mi ló gbé mi wá.",
+    "en": "My boss's driver brought me."
+   },
+   "register": null,
+   "notes": "From English “driver”; awakọ̀ is the general word.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-takuroso",
+   "yo": "tàkùrọ̀sọ",
+   "en": "chat, conversation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣe tàkùrọ̀sọ díẹ̀ lẹ́yìn ìpàdé.",
+    "en": "We had a little chat after the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ipako",
+   "yo": "ìpàkọ́",
+   "en": "back of the head",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bọ́ọ̀lù bà á ní ìpàkọ́.",
+    "en": "The ball hit him on the back of the head."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-adari",
+   "yo": "adarí",
+   "en": "leader, person in charge",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ta ni adarí ẹgbẹ́ yín?",
+    "en": "Who is the leader of your group?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-alaga",
+   "yo": "alága",
+   "en": "chair, chairperson",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Alága ló ṣí ìpàdé náà.",
+    "en": "The chair opened the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-ihuwasi",
+   "yo": "ìhùwàsí",
+   "en": "behaviour, conduct",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olùkọ́ yìn ìhùwàsí rẹ̀.",
+    "en": "The teacher praised his behaviour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-duro-ti",
+   "yo": "dúró ti",
+   "en": "stand by, support",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá mi dúró tì mí nígbà ìṣòro.",
+    "en": "My mother stood by me in hard times."
+   },
+   "register": null,
+   "notes": "ti becomes tì before a pronoun: dúró tì mí.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-doju-ko",
+   "yo": "dojú kọ",
+   "en": "face, confront",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A gbọ́dọ̀ dojú kọ ìṣòro yìí.",
+    "en": "We must face this problem."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìdojúkọ"
+   ],
+   "verify": false,
+   "tones": "M-H M",
+   "topic": "daily3",
+   "audio": null
+  },
+  {
+   "id": "voc-daily3-yanju",
+   "yo": "yanjú",
+   "en": "solve, settle",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ti yanjú ìjà tó wà láàárín wọn.",
+    "en": "They've settled their quarrel."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "daily3",
+   "audio": null
+  }
+ ]
+}

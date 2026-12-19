@@ -1725,6 +1725,22 @@
        ]
       },
       {
+       "id": "w-daily3-1-1",
+       "kind": "words",
+       "topic": "daily3",
+       "title": "Getting ready",
+       "titleYo": "Ìmúra àti ìgbésí ayé ojoojúmọ́",
+       "words": [
+        "voc-daily3-gbaradi",
+        "voc-daily3-dimu",
+        "voc-daily3-tinrin",
+        "voc-daily3-burewa",
+        "voc-daily3-isimi",
+        "voc-daily3-ewuro",
+        "voc-daily3-ewura"
+       ]
+      },
+      {
        "id": "u-a2-plans-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -3585,6 +3601,16 @@
        ]
       },
       {
+       "id": "w-common4-1-1",
+       "kind": "words",
+       "topic": "common4",
+       "title": "Everyday words",
+       "titleYo": "Ọ̀rọ̀ ojoojúmọ́ tó wúlò",
+       "words": [
+        "voc-common4-gbon"
+       ]
+      },
+      {
        "id": "u-a2-weather-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -4615,6 +4641,56 @@
        ]
       },
       {
+       "id": "w-common4-2-1",
+       "kind": "words",
+       "topic": "common4",
+       "title": "Useful everyday words 1",
+       "titleYo": "Ọ̀rọ̀ ojoojúmọ́ tó wúlò",
+       "words": [
+        "voc-common4-pese",
+        "voc-common4-fihan",
+        "voc-common4-isiri",
+        "voc-common4-ekun",
+        "voc-common4-omije",
+        "voc-common4-itoni",
+        "voc-common4-itosona",
+        "voc-common4-okeere"
+       ]
+      },
+      {
+       "id": "w-common4-2-2",
+       "kind": "words",
+       "topic": "common4",
+       "title": "Useful everyday words 2",
+       "titleYo": "Ọ̀rọ̀ ojoojúmọ́ tó wúlò",
+       "words": [
+        "voc-common4-tokantokan",
+        "voc-common4-gbele",
+        "voc-common4-pajawiri",
+        "voc-common4-apejuwe",
+        "voc-common4-etan",
+        "voc-common4-ikoko",
+        "voc-common4-odi",
+        "voc-common4-agbayanu"
+       ]
+      },
+      {
+       "id": "w-common4-2-3",
+       "kind": "words",
+       "topic": "common4",
+       "title": "Useful everyday words 3",
+       "titleYo": "Ọ̀rọ̀ ojoojúmọ́ tó wúlò",
+       "words": [
+        "voc-common4-fonnu",
+        "voc-common4-irufe",
+        "voc-common4-segboran",
+        "voc-common4-oka",
+        "voc-common4-afesegba",
+        "voc-common4-oluso",
+        "voc-common4-kuku"
+       ]
+      },
+      {
        "id": "u-b1-conditions-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -5456,6 +5532,40 @@
        ]
       },
       {
+       "id": "w-daily3-2-1",
+       "kind": "words",
+       "topic": "daily3",
+       "title": "People and everyday problems 1",
+       "titleYo": "Ìmúra àti ìgbésí ayé ojoojúmọ́",
+       "words": [
+        "voc-daily3-jagbe",
+        "voc-daily3-saroye",
+        "voc-daily3-ojojo",
+        "voc-daily3-alarun",
+        "voc-daily3-arinrinajo",
+        "voc-daily3-omooba",
+        "voc-daily3-ologe",
+        "voc-daily3-dereba"
+       ]
+      },
+      {
+       "id": "w-daily3-2-2",
+       "kind": "words",
+       "topic": "daily3",
+       "title": "People and everyday problems 2",
+       "titleYo": "Ìmúra àti ìgbésí ayé ojoojúmọ́",
+       "words": [
+        "voc-daily3-takuroso",
+        "voc-daily3-ipako",
+        "voc-daily3-adari",
+        "voc-daily3-alaga",
+        "voc-daily3-ihuwasi",
+        "voc-daily3-duro-ti",
+        "voc-daily3-doju-ko",
+        "voc-daily3-yanju"
+       ]
+      },
+      {
        "id": "u-b1-city-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -5684,6 +5794,21 @@
         "voc-culture3-imale",
         "voc-culture3-ase",
         "voc-culture3-igbafe"
+       ]
+      },
+      {
+       "id": "w-faith3-1-1",
+       "kind": "words",
+       "topic": "faith3",
+       "title": "Faith and worship",
+       "titleYo": "Ẹ̀sìn àti ìgbàgbọ́",
+       "words": [
+        "voc-faith3-josin",
+        "voc-faith3-rubo",
+        "voc-faith3-ogo",
+        "voc-faith3-omoleyin",
+        "voc-faith3-ojise",
+        "voc-faith3-onigbagbo"
        ]
       },
       {
@@ -6519,6 +6644,72 @@
        ]
       },
       {
+       "id": "w-health3-1-1",
+       "kind": "words",
+       "topic": "health3",
+       "title": "Health, science and the environment 1",
+       "titleYo": "Ìlera, sáyẹ́ǹsì àti àyíká",
+       "words": [
+        "voc-health3-akoran",
+        "voc-health3-asekupani",
+        "voc-health3-ajesara",
+        "voc-health3-isayewo",
+        "voc-health3-alabode",
+        "voc-health3-muna-doko",
+        "voc-health3-ibaje-ayika"
+       ]
+      },
+      {
+       "id": "w-health3-1-2",
+       "kind": "words",
+       "topic": "health3",
+       "title": "Health, science and the environment 2",
+       "titleYo": "Ìlera, sáyẹ́ǹsì àti àyíká",
+       "words": [
+        "voc-health3-pantiri",
+        "voc-health3-ofurufu",
+        "voc-health3-gboogi",
+        "voc-health3-akosemose",
+        "voc-health3-onlo",
+        "voc-health3-alebu"
+       ]
+      },
+      {
+       "id": "w-society3-1-1",
+       "kind": "words",
+       "topic": "society3",
+       "title": "Society and effort 1",
+       "titleYo": "Àwùjọ, akitiyan àti ìpalára",
+       "words": [
+        "voc-society3-iwifun",
+        "voc-society3-apero",
+        "voc-society3-akitiyan",
+        "voc-society3-atileyin",
+        "voc-society3-atoka",
+        "voc-society3-owo",
+        "voc-society3-opo",
+        "voc-society3-abele",
+        "voc-society3-gbode-kan"
+       ]
+      },
+      {
+       "id": "w-society3-1-2",
+       "kind": "words",
+       "topic": "society3",
+       "title": "Society and effort 2",
+       "titleYo": "Àwùjọ, akitiyan àti ìpalára",
+       "words": [
+        "voc-society3-tewogba",
+        "voc-society3-dajo",
+        "voc-society3-eru",
+        "voc-society3-iyasoto",
+        "voc-society3-jagun",
+        "voc-society3-iparun",
+        "voc-society3-inira",
+        "voc-society3-ipalara"
+       ]
+      },
+      {
        "id": "u-b2-news-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -6721,6 +6912,52 @@
        "title": "Report what happened",
        "titleYo": "Ṣíṣàlàyé ohun tó ṣẹlẹ̀",
        "level": "B2"
+      },
+      {
+       "id": "w-publiclife-1-1",
+       "kind": "words",
+       "topic": "publiclife",
+       "title": "Public life and the news 1",
+       "titleYo": "Ìgbésí ayé gbangba",
+       "words": [
+        "voc-publiclife-ifilole",
+        "voc-publiclife-ipate",
+        "voc-publiclife-iyide",
+        "voc-publiclife-iforowero",
+        "voc-publiclife-ijabo",
+        "voc-publiclife-olugbalejo"
+       ]
+      },
+      {
+       "id": "w-publiclife-1-2",
+       "kind": "words",
+       "topic": "publiclife",
+       "title": "Public life and the news 2",
+       "titleYo": "Ìgbésí ayé gbangba",
+       "words": [
+        "voc-publiclife-olukopa",
+        "voc-publiclife-ilowosi",
+        "voc-publiclife-alatileyin",
+        "voc-publiclife-fowosowopo",
+        "voc-publiclife-ogoro",
+        "voc-publiclife-ideruba",
+        "voc-publiclife-igbogunti"
+       ]
+      },
+      {
+       "id": "w-publiclife-1-3",
+       "kind": "words",
+       "topic": "publiclife",
+       "title": "Public life and the news 3",
+       "titleYo": "Ìgbésí ayé gbangba",
+       "words": [
+        "voc-publiclife-adite-gbajoba",
+        "voc-publiclife-abenugan",
+        "voc-publiclife-itopinpin",
+        "voc-publiclife-adawolule",
+        "voc-publiclife-isikiri",
+        "voc-publiclife-alainile"
+       ]
       },
       {
        "id": "u-b2-state-recap",
@@ -7035,6 +7272,22 @@
        ]
       },
       {
+       "id": "w-verbs9-1-1",
+       "kind": "words",
+       "topic": "verbs9",
+       "title": "Arguing and reporting",
+       "titleYo": "Ọ̀rọ̀-ìṣe fún àríyànjiyàn àti ìròyìn",
+       "words": [
+        "voc-verbs9-kominu",
+        "voc-verbs9-fehonu-han",
+        "voc-verbs9-ko-jale",
+        "voc-verbs9-satako",
+        "voc-verbs9-safikun",
+        "voc-verbs9-jaja",
+        "voc-verbs9-fowo-soya"
+       ]
+      },
+      {
        "id": "u-b2-argue-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -7149,6 +7402,21 @@
        "title": "Real voices 19 — money, people and public life",
        "titleYo": "Ohùn gidi 19",
        "level": "B2"
+      },
+      {
+       "id": "w-ideas2-1-1",
+       "kind": "words",
+       "topic": "ideas2",
+       "title": "Values and character",
+       "titleYo": "Èrò, ìwà àti àṣà",
+       "words": [
+        "voc-ideas2-irele",
+        "voc-ideas2-idurosinsin",
+        "voc-ideas2-iwa-ika",
+        "voc-ideas2-ikunsinu",
+        "voc-ideas2-onimo",
+        "voc-ideas2-idajo"
+       ]
       },
       {
        "id": "u-b2-people-recap",
@@ -7322,6 +7590,20 @@
         "voc-culture3-agbegilere",
         "voc-culture3-iyale",
         "voc-culture3-olorogun"
+       ]
+      },
+      {
+       "id": "w-faith3-2-1",
+       "kind": "words",
+       "topic": "faith3",
+       "title": "Belief and morality",
+       "titleYo": "Ẹ̀sìn àti ìgbàgbọ́",
+       "words": [
+        "voc-faith3-olododo",
+        "voc-faith3-araye",
+        "voc-faith3-adanwo",
+        "voc-faith3-ayeraye",
+        "voc-faith3-asan"
        ]
       },
       {
@@ -7649,6 +7931,16 @@
        "level": "C1"
       },
       {
+       "id": "w-health3-2-1",
+       "kind": "words",
+       "topic": "health3",
+       "title": "Precise terms",
+       "titleYo": "Ìlera, sáyẹ́ǹsì àti àyíká",
+       "words": [
+        "voc-health3-kogboogun"
+       ]
+      },
+      {
        "id": "u-c1-nuance-recap",
        "kind": "recap",
        "title": "Unit recap"
@@ -7833,6 +8125,66 @@
        "title": "Unit recap"
       }
      ]
+    },
+    {
+     "canDo": [
+      "Follow and join a debate about language, culture and society.",
+      "Use formal words for reports, tributes and arguments."
+     ],
+     "id": "u-c1-ideas",
+     "title": "Ideas, culture and public debate",
+     "titleYo": "Èrò, àṣà àti àríyànjiyàn",
+     "lessons": [
+      {
+       "id": "w-verbs9-2-1",
+       "kind": "words",
+       "topic": "verbs9",
+       "title": "Tributes",
+       "titleYo": "Ọ̀rọ̀-ìṣe fún àríyànjiyàn àti ìròyìn",
+       "words": [
+        "voc-verbs9-gbosuba-fun"
+       ]
+      },
+      {
+       "id": "w-ideas2-2-1",
+       "kind": "words",
+       "topic": "ideas2",
+       "title": "Ideas and culture",
+       "titleYo": "Èrò, ìwà àti àṣà",
+       "words": [
+        "voc-ideas2-gbagede",
+        "voc-ideas2-ikapa",
+        "voc-ideas2-oro-ayalo",
+        "voc-ideas2-ajumose",
+        "voc-ideas2-alakale",
+        "voc-ideas2-igbelaruge",
+        "voc-ideas2-iyangan",
+        "voc-ideas2-okan-o-jokan",
+        "voc-ideas2-litireso"
+       ]
+      },
+      {
+       "id": "r-c1-new-words",
+       "ref": "r-c1-new-words",
+       "kind": "reading",
+       "title": "How Yoruba gets new words",
+       "titleYo": "Bí Yorùbá ṣe ń rí ọ̀rọ̀ tuntun",
+       "level": "C1"
+      },
+      {
+       "id": "d-school-yoruba",
+       "ref": "d-school-yoruba",
+       "kind": "dialogue",
+       "title": "Should school be in Yoruba?",
+       "titleYo": "Ṣé kí wọ́n máa kọ́ni ní Yorùbá nílé ìwé?",
+       "level": "C1"
+      },
+      {
+       "id": "u-c1-ideas-recap",
+       "kind": "recap",
+       "title": "Unit recap"
+      }
+     ]
     }
    ],
    "checkpoint": {
@@ -7844,10 +8196,10 @@
  ],
  "stats": {
   "levels": 6,
-  "units": 42,
-  "lessons": 584,
+  "units": 43,
+  "lessons": 608,
   "pending": 0,
-  "words": 2286,
+  "words": 2417,
   "notInCourse": 0
  }
 }

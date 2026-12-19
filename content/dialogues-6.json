@@ -1,0 +1,219 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-school-yoruba",
+   "level": "C1",
+   "title": "Should school be in Yoruba?",
+   "titleYo": "Ṣé kí wọ́n máa kọ́ni ní Yorùbá nílé ìwé?",
+   "scenario": "Àdùnní, a primary-school teacher, tells her friend Tóyìn that her school wants to teach the youngest classes in Yoruba. Tóyìn, an engineer and a parent, has doubts. They argue it through.",
+   "after": [
+    "g-discourse",
+    "g-concessive",
+    "ideas2",
+    "verbs9"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Àdùnní",
+     "role": "a primary-school teacher",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Tóyìn",
+     "role": "an engineer and a mother of two",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ṣé o gbọ́ pé ilé ìwé wa fẹ́ máa kọ́ àwọn ọmọ kékeré ní èdè Yorùbá?",
+     "en": "Did you hear that our school wants to teach the little ones in Yoruba?",
+     "gloss": "Q you hear that house book our want HAB teach PL child small in language Yoruba",
+     "id": "d-school-yoruba-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo gbọ́. Ìgbélárugẹ èdè wa dára, ṣùgbọ́n mo ń kọminú díẹ̀.",
+     "en": "I did. Promoting our language is good, but I have a few doubts.",
+     "gloss": "I hear promotion language our be.good but I PROG doubt little",
+     "key": true,
+     "notes": "kọminú = have doubts. A polite way to start disagreeing: agree with the aim first, then raise the doubt.",
+     "id": "d-school-yoruba-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kí ló ń dà ọ́ láàmú?",
+     "en": "What's bothering you?",
+     "gloss": "what FOC.3SG PROG trouble you in.trouble",
+     "id": "d-school-yoruba-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Èdè Gẹ̀ẹ́sì ni wọ́n fi ń kọ àwọn ìdánwò ńlá. Tí àwọn ọmọ kò bá gbọ́ Gẹ̀ẹ́sì dáadáa, ṣé wọn ò ní kùnà?",
+     "en": "The big exams are all set in English. If the children don't understand English well, won't they fail?",
+     "gloss": "language English FOC they use PROG write PL exam big if PL child NEG COND hear English well Q they NEG FUT fail",
+     "key": true,
+     "grammar": [
+      "g-focus",
+      "g-conditional"
+     ],
+     "id": "d-school-yoruba-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìbéèrè tó dára nìyẹn. Ṣùgbọ́n àwọn onímọ̀ ti fìdí rẹ̀ múlẹ̀ pé ọmọ máa ń tètè lóye ẹ̀kọ́ tí a bá fi èdè abínibí rẹ̀ kọ́ ọ.",
+     "en": "That's a fair question. But experts have established that children understand lessons faster when they're taught in their mother tongue.",
+     "gloss": "question that good be.that but PL expert PERF set.base its establish that child HAB PROG quickly understand lesson that we COND use language native his teach him",
+     "key": true,
+     "grammar": [
+      "g-split-verbs",
+      "g-relative"
+     ],
+     "notes": "fìdí … múlẹ̀ = establish, confirm. èdè abínibí = mother tongue.",
+     "id": "d-school-yoruba-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo gbà bẹ́ẹ̀. Àmọ́ báwo ni wọ́n ṣe máa kọ́ sáyẹ́ǹsì àti ìṣirò ní Yorùbá? Ṣé a ní ọ̀rọ̀ fún gbogbo nǹkan?",
+     "en": "I accept that. But how will they teach science and maths in Yoruba? Do we have words for everything?",
+     "gloss": "I accept so but how FOC they do FUT teach science and maths in Yoruba Q we have word for all thing",
+     "key": true,
+     "grammar": [
+      "g-concessive"
+     ],
+     "id": "d-school-yoruba-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "A ti ní ọ̀pọ̀. Ibi tí a kò bá ti ní, a lè ṣẹ̀dá ọ̀rọ̀ tuntun tàbí ká lo ọ̀rọ̀ àyálò.",
+     "en": "We already have plenty. Where we don't, we can coin new words or use loanwords.",
+     "gloss": "we PERF have many place that we NEG COND PERF have we can create word new or that.we use word borrowed",
+     "id": "d-school-yoruba-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìyẹn kì í ṣe iṣẹ́ olùkọ́ kan ṣoṣo o.",
+     "en": "That's not a job for one teacher on her own.",
+     "gloss": "that NEG HAB do work teacher one only PART",
+     "id": "d-school-yoruba-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Òótọ́ ni. Ó gbọ́dọ̀ jẹ́ iṣẹ́ àjùmọ̀ṣe láàárín ìjọba, àwọn onímọ̀ èdè àti àwọn olùkọ́.",
+     "en": "True. It has to be a joint effort between the government, language experts and teachers.",
+     "gloss": "truth FOC 3SG must be work joint between government PL expert language and PL teacher",
+     "key": true,
+     "id": "d-school-yoruba-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Jẹ́ kí n ṣàfikún nǹkan kan: àwọn òbí náà ní ipa. Tí a kò bá ń sọ Yorùbá nílé, ilé ìwé nìkan kò lè ṣe é.",
+     "en": "Let me add one thing: parents have a part too. If we don't speak Yoruba at home, school alone can't do it.",
+     "gloss": "let that I add thing one PL parent too have role if we NEG COND PROG speak Yoruba at.home house book alone NEG can do it",
+     "key": true,
+     "notes": "Jẹ́ kí n ṣàfikún … = let me add … .",
+     "id": "d-school-yoruba-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "O sọ òótọ́. Ọ̀pọ̀ òbí ló jẹ́ pé Gẹ̀ẹ́sì nìkan ni wọ́n ń bá ọmọ wọn sọ nílé.",
+     "en": "You're right. A lot of parents speak only English to their children at home.",
+     "gloss": "you say truth many parent FOC.3SG be that English only FOC they PROG with child their speak at.home",
+     "id": "d-school-yoruba-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ̀bi tèmi náà nìyẹn o! Láti ọ̀la lọ, Yorùbá ni màá máa bá àwọn ọmọ mi sọ.",
+     "en": "That's my fault too! From tomorrow, it's Yoruba I'll speak with my children.",
+     "gloss": "fault mine too be.that PART from tomorrow go Yoruba FOC I.FUT HAB with PL child my speak",
+     "key": true,
+     "grammar": [
+      "g-focus"
+     ],
+     "id": "d-school-yoruba-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìgbélárugẹ tòótọ́ nìyẹn!",
+     "en": "Now that's real promotion of the language!",
+     "gloss": "promotion true be.that",
+     "id": "d-school-yoruba-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "In the 1970s the Ife Six-Year Primary Project, led by Professor Babs Fafunwa at the University of Ife (now Obafemi Awolowo University), taught every primary subject in Yoruba, with English taught as a separate subject. It is still the best-known test of mother-tongue schooling in Nigeria.",
+    "In a friendly argument, Yoruba speakers often grant the other person's point first (Mo gbà bẹ́ẹ̀, Òótọ́ ni) before adding their own (Àmọ́ …, Jẹ́ kí n ṣàfikún …)."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Àdùnní's school want to do?",
+     "o": [
+      "Teach the youngest children in Yoruba",
+      "Stop teaching English",
+      "Close the primary classes"
+     ],
+     "a": "Teach the youngest children in Yoruba"
+    },
+    {
+     "t": "choice",
+     "q": "What is Tóyìn's first worry?",
+     "o": [
+      "The big exams are in English",
+      "There aren't enough teachers",
+      "The children don't like Yoruba"
+     ],
+     "a": "The big exams are in English"
+    },
+    {
+     "t": "choice",
+     "q": "What does Àdùnní say experts have established?",
+     "o": [
+      "Children learn faster in their mother tongue",
+      "English is easier than Yoruba",
+      "Exams should be in Yoruba"
+     ],
+     "a": "Children learn faster in their mother tongue"
+    },
+    {
+     "t": "choice",
+     "q": "How can Yoruba cover science words it lacks?",
+     "o": [
+      "Coin new words or use loanwords",
+      "Leave those subjects out",
+      "Teach them only in English"
+     ],
+     "a": "Coin new words or use loanwords"
+    },
+    {
+     "t": "choice",
+     "q": "What does Tóyìn decide to do?",
+     "o": [
+      "Speak Yoruba to her children at home",
+      "Move her children to another school",
+      "Write to the government"
+     ],
+     "a": "Speak Yoruba to her children at home"
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

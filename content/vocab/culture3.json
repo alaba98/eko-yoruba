@@ -206,7 +206,10 @@
    "verify": false,
    "tones": "L-H-H",
    "topic": "culture3",
-   "audio": null
+   "audio": null,
+   "alt": [
+    "ìyáálé"
+   ]
   },
   {
    "id": "voc-culture3-olorogun",

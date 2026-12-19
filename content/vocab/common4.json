@@ -1,0 +1,450 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "common4",
+  "title": "Useful everyday words",
+  "titleYo": "Ọ̀rọ̀ ojoojúmọ́ tó wúlò",
+  "level": "B1",
+  "order": 96,
+  "desc": "Show and provide, encouragement, tears, instructions and guidance, far away, wholeheartedly, staying in, emergencies, secrets, wonderful, boasting, obeying, shaking.",
+  "notes": "lòdì sí (be against) is ní + òdì + sí: Ìwà yẹn lòdì sí òfin = that behaviour is against the law."
+ },
+ "words": [
+  {
+   "id": "voc-common4-gbon",
+   "yo": "gbọ̀n",
+   "en": "shake",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbọ̀n ìgò náà kí o tó mu ún.",
+    "en": "Shake the bottle before you drink it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-pese",
+   "yo": "pèsè",
+   "en": "provide, prepare",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé ìwé ń pèsè oúnjẹ ọ̀sán fún àwọn ọmọ.",
+    "en": "The school provides lunch for the children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìpèsè"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-fihan",
+   "yo": "fihàn",
+   "en": "show, reveal",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwádìí fihàn pé ọ̀pọ̀ èèyàn ló fẹ́ràn ètò náà.",
+    "en": "Research shows that many people like the scheme."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-isiri",
+   "yo": "ìṣírí",
+   "en": "encouragement",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rọ̀ rẹ fún mi ní ìṣírí gan-an.",
+    "en": "Your words really encouraged me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-ekun",
+   "yo": "ẹkún",
+   "en": "crying, weeping",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹkún ọmọ náà jí gbogbo ilé.",
+    "en": "The baby's crying woke the whole house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-omije",
+   "yo": "omijé",
+   "en": "tears",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Omijé ayọ̀ ń bọ́ lójú rẹ̀.",
+    "en": "Tears of joy were falling from her eyes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-itoni",
+   "yo": "ìtọ́ni",
+   "en": "instructions",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ka ìtọ́ni náà kí o tó lo ẹ̀rọ yìí.",
+    "en": "Read the instructions before you use this machine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-itosona",
+   "yo": "ìtọ́sọ́nà",
+   "en": "guidance, direction",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A nílò ìtọ́sọ́nà àwọn àgbà.",
+    "en": "We need the elders' guidance."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-okeere",
+   "yo": "òkèèrè",
+   "en": "far away; abroad",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Láti òkèèrè ni ẹ̀gbọ́n mi ti pè mí.",
+    "en": "My older brother called me from abroad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-tokantokan",
+   "yo": "tọkàntọkàn",
+   "en": "wholeheartedly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo dúpẹ́ tọkàntọkàn.",
+    "en": "I thank you with all my heart."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-gbele",
+   "yo": "gbélé",
+   "en": "stay at home",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo máa gbélé lónìí, ara mi kò yá.",
+    "en": "I'll stay home today; I'm not well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-pajawiri",
+   "yo": "pàjáwìrì",
+   "en": "emergency",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Pe nọ́ńbà yìí tí pàjáwìrì bá ṣẹlẹ̀.",
+    "en": "Call this number if there's an emergency."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-apejuwe",
+   "yo": "àpèjúwe",
+   "en": "description; illustration",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àpèjúwe rẹ mú kí n rí ilé náà kíákíá.",
+    "en": "Your description helped me find the house quickly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-etan",
+   "yo": "ẹ̀tàn",
+   "en": "deceit, trickery",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀tàn ni gbogbo ìlérí rẹ̀.",
+    "en": "All his promises were a trick."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-ikoko",
+   "yo": "ìkọ̀kọ̀",
+   "en": "secret; privacy",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n sọ̀rọ̀ ní ìkọ̀kọ̀.",
+    "en": "They talked in private."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-odi",
+   "yo": "òdì",
+   "en": "the opposite, the wrong side; negative",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwà yẹn lòdì sí òfin.",
+    "en": "That behaviour is against the law."
+   },
+   "register": null,
+   "notes": "èrò òdì = a negative thought.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-agbayanu",
+   "yo": "àgbàyanu",
+   "en": "wonderful, amazing",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrìn àjò náà jẹ́ àgbàyanu.",
+    "en": "The trip was amazing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-M",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-fonnu",
+   "yo": "fọ́nnu",
+   "en": "boast, show off",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Kì í fọ́nnu nípa owó rẹ̀.",
+    "en": "He never boasts about his money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-irufe",
+   "yo": "irúfẹ́",
+   "en": "kind of, type of",
+   "pos": "determiner",
+   "level": "B1",
+   "example": {
+    "yo": "Irúfẹ́ orin wo lo fẹ́ràn?",
+    "en": "What kind of music do you like?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "irú"
+   ],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-segboran",
+   "yo": "ṣègbọràn",
+   "en": "obey",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ náà ń ṣègbọràn sí àwọn òbí rẹ̀.",
+    "en": "The child obeys her parents."
+   },
+   "register": null,
+   "notes": "ṣègbọràn sí = obey (someone).",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-oka",
+   "yo": "ọkà",
+   "en": "grain, guinea corn",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn àgbẹ̀ ń gbin ọkà ní àríwá.",
+    "en": "Farmers grow guinea corn in the north."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-afesegba",
+   "yo": "àfẹsẹ̀gbá",
+   "en": "football (formal word)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdíje àfẹsẹ̀gbá náà máa bẹ̀rẹ̀ lọ́la.",
+    "en": "The football tournament starts tomorrow."
+   },
+   "register": null,
+   "notes": "Literally “what is kicked with the foot”; bọ́ọ̀lù is the everyday word.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-oluso",
+   "yo": "olùṣọ́",
+   "en": "guard, watchman",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olùṣọ́ kan wà ní ẹnu ọ̀nà ọjà.",
+    "en": "There's a guard at the market gate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "common4",
+   "audio": null
+  },
+  {
+   "id": "voc-common4-kuku",
+   "yo": "kúkú",
+   "en": "just, might as well",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kúkú jẹ́ ká lọ, ó ti pẹ́.",
+    "en": "Let's just go, it's late."
+   },
+   "register": null,
+   "notes": "Adds “just, after all, might as well”: Kúkú jókòó = just sit down.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "common4",
+   "audio": null
+  }
+ ]
+}

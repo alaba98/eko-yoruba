@@ -1,0 +1,322 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "society3",
+  "title": "Society, effort and harm",
+  "titleYo": "Àwùjọ, akitiyan àti ìpalára",
+  "level": "B2",
+  "order": 98,
+  "desc": "Information and conferences, efforts and support, indicators and series, pillars, civil war, trends, accepting, setting dates, cheating, lockdown, war, destruction, hardship and harm.",
+  "notes": "gbòde kan means “be everywhere, be the trend”: Aṣọ irú èyí ló gbòde kan báyìí = this style is all the rage now."
+ },
+ "words": [
+  {
+   "id": "voc-society3-iwifun",
+   "yo": "ìwífún",
+   "en": "information",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Fún wa ní ìwífún síwájú sí i nípa ètò náà.",
+    "en": "Give us more information about the scheme."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-apero",
+   "yo": "àpérò",
+   "en": "conference",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àpérò náà máa wáyé ní Èkó lóṣù tó ń bọ̀.",
+    "en": "The conference will take place in Lagos next month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-akitiyan",
+   "yo": "akitiyan",
+   "en": "effort, endeavour",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Akitiyan ìjọba láti dín owó epo kù kò tíì so èso.",
+    "en": "The government's efforts to bring fuel prices down haven't borne fruit yet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-atileyin",
+   "yo": "àtìlẹ́yìn",
+   "en": "support, backing",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A dúpẹ́ fún àtìlẹ́yìn yín.",
+    "en": "Thank you for your support."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "alátìlẹ́yìn"
+   ],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-atoka",
+   "yo": "atọ́ka",
+   "en": "indicator; index",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Owó oúnjẹ jẹ́ atọ́ka bí ọrọ̀ ajé ṣe ń lọ.",
+    "en": "Food prices are an indicator of how the economy is doing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-owo",
+   "yo": "ọ̀wọ́",
+   "en": "series, set",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Èyí ni ìkẹta nínú ọ̀wọ́ ẹ̀kọ́ wa.",
+    "en": "This is the third in our series of lessons."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-opo",
+   "yo": "òpó",
+   "en": "pillar, post",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìyá mi ni òpó ìdílé wa.",
+    "en": "My mother is the pillar of our family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-abele",
+   "yo": "abẹ́lé",
+   "en": "domestic, internal",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ogun abẹ́lé ba orílẹ̀-èdè náà jẹ́.",
+    "en": "Civil war ruined the country."
+   },
+   "register": null,
+   "notes": "ogun abẹ́lé = civil war.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-gbode-kan",
+   "yo": "gbòde kan",
+   "en": "be widespread, be the trend",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Aṣọ irú èyí ló gbòde kan báyìí.",
+    "en": "This style of clothing is all the rage now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-tewogba",
+   "yo": "tẹ́wọ́gbà",
+   "en": "accept, welcome",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n tẹ́wọ́gbà àbá wa.",
+    "en": "They accepted our proposal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-dajo",
+   "yo": "dájọ́",
+   "en": "fix a date",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ti dájọ́ ìgbéyàwó wọn.",
+    "en": "They've set the date for their wedding."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-eru",
+   "yo": "èrú",
+   "en": "cheating, foul play",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fi èrú wọlé nínú ìdìbò náà.",
+    "en": "They won the election by cheating."
+   },
+   "register": null,
+   "notes": "wọlé = get in, win (an election).",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-iyasoto",
+   "yo": "ìyàsọ́tọ̀",
+   "en": "separation, isolation; lockdown",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Nígbà ìyàsọ́tọ̀, a kò lè jáde nílé.",
+    "en": "During the lockdown we couldn't leave the house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-jagun",
+   "yo": "jagun",
+   "en": "fight a war",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn orílẹ̀-èdè méjèèjì jagun fún ọdún márùn-ún.",
+    "en": "The two countries fought a war for five years."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-iparun",
+   "yo": "ìparun",
+   "en": "destruction",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjì náà fa ìparun ńlá.",
+    "en": "The storm caused great destruction."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-inira",
+   "yo": "ìnira",
+   "en": "hardship",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìnira ló kọ́ mi ní sùúrù.",
+    "en": "Hardship taught me patience."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "society3",
+   "audio": null
+  },
+  {
+   "id": "voc-society3-ipalara",
+   "yo": "ìpalára",
+   "en": "harm, injury",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjàǹbá náà kò ṣe ìpalára fún ẹnikẹ́ni.",
+    "en": "The accident didn't hurt anyone."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M",
+   "topic": "society3",
+   "audio": null
+  }
+ ]
+}

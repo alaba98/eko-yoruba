@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "faith3",
+  "title": "Faith and belief",
+  "titleYo": "Ẹ̀sìn àti ìgbàgbọ́",
+  "level": "B1",
+  "order": 97,
+  "desc": "Worship and offerings, glory, followers and ministers, believers, the righteous, what people say, trials, eternity and things done in vain.",
+  "notes": "Christians, Muslims and traditional worshippers share much of this vocabulary; you'll hear it in sermons, prayers and everyday blessings."
+ },
+ "words": [
+  {
+   "id": "voc-faith3-josin",
+   "yo": "jọ́sìn",
+   "en": "worship",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdílé wa ń jọ́sìn ní ṣọ́ọ̀ṣì kan náà.",
+    "en": "Our family worships at the same church."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-rubo",
+   "yo": "rúbọ",
+   "en": "make an offering, sacrifice",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n rúbọ kí ọdún tó bẹ̀rẹ̀.",
+    "en": "They made an offering before the festival began."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-ogo",
+   "yo": "ògo",
+   "en": "glory",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ògo ni fún Ọlọ́run!",
+    "en": "Glory be to God!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-omoleyin",
+   "yo": "ọmọlẹ́yìn",
+   "en": "follower, disciple",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ní ọ̀pọ̀ ọmọlẹ́yìn lórí ayélujára.",
+    "en": "She has lots of followers online."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-L",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-ojise",
+   "yo": "òjíṣẹ́",
+   "en": "messenger; minister (of religion)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òjíṣẹ́ Ọlọ́run ni bàbá rẹ̀.",
+    "en": "His father is a minister of religion."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-onigbagbo",
+   "yo": "onígbàgbọ́",
+   "en": "believer; Christian",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Onígbàgbọ́ ni ìdílé bàbá mi.",
+    "en": "My father's family are Christians."
+   },
+   "register": null,
+   "notes": "Literally “one who has faith”; usually means a Christian.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-olododo",
+   "yo": "olódodo",
+   "en": "upright, righteous person",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olódodo ni, kì í purọ́.",
+    "en": "He's upright; he never lies."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-araye",
+   "yo": "aráyé",
+   "en": "people, the world at large",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ohun tí aráyé ń sọ kò yẹ kó dà ọ́ láàmú.",
+    "en": "What people say shouldn't bother you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-adanwo",
+   "yo": "àdánwò",
+   "en": "trial, test (of faith or character)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àìsàn náà jẹ́ àdánwò ńlá fún ìdílé wọn.",
+    "en": "The illness was a great trial for their family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-ayeraye",
+   "yo": "ayérayé",
+   "en": "eternal, for ever",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ìfẹ́ wa máa wà títí ayérayé.",
+    "en": "Our love will last for ever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "faith3",
+   "audio": null
+  },
+  {
+   "id": "voc-faith3-asan",
+   "yo": "asán",
+   "en": "nothing, vain emptiness",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo akitiyan wa já sí asán.",
+    "en": "All our efforts came to nothing."
+   },
+   "register": null,
+   "notes": "já sí asán = come to nothing.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "faith3",
+   "audio": null
+  }
+ ]
+}

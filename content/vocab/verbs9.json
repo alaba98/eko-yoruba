@@ -1,0 +1,160 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs9",
+  "title": "Verbs for argument and reporting",
+  "titleYo": "Ọ̀rọ̀-ìṣe fún àríyànjiyàn àti ìròyìn",
+  "level": "B2",
+  "order": 94,
+  "desc": "Have doubts, protest, refuse outright, oppose, add, finally manage, vouch, pay tribute.",
+  "notes": "kọminú and ṣàtakò both take sí before what you doubt or oppose: kọminú sí ìlérí náà, ṣàtakò sí ètò náà."
+ },
+ "words": [
+  {
+   "id": "voc-verbs9-kominu",
+   "yo": "kọminú",
+   "en": "have doubts, have misgivings",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀pọ̀ èèyàn ń kọminú sí ìlérí ìjọba.",
+    "en": "Many people have doubts about the government's promises."
+   },
+   "register": null,
+   "notes": "kọminú sí = doubt (something).",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-fehonu-han",
+   "yo": "fẹ̀hónú hàn",
+   "en": "protest",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn akẹ́kọ̀ọ́ fẹ̀hónú hàn lórí owó ilé ìwé.",
+    "en": "The students protested about school fees."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìfẹ̀hónúhàn"
+   ],
+   "verify": false,
+   "tones": "L-H-H L",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-ko-jale",
+   "yo": "kọ̀ jálẹ̀",
+   "en": "refuse outright",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó kọ̀ jálẹ̀ láti gba owó náà.",
+    "en": "He flatly refused to take the money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-L",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-satako",
+   "yo": "ṣàtakò",
+   "en": "oppose, object",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn olùgbé ṣàtakò sí ètò náà.",
+    "en": "The residents opposed the plan."
+   },
+   "register": null,
+   "notes": "ṣàtakò sí = oppose (something).",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-safikun",
+   "yo": "ṣàfikún",
+   "en": "add (to what was said)",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣàfikún pé àwọn máa padà wá lọ́la.",
+    "en": "He added that they would come back tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-jaja",
+   "yo": "jàjà",
+   "en": "finally manage to",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Lẹ́yìn wákàtí mẹ́ta, a jàjà rí ọkọ̀.",
+    "en": "After three hours we finally found a vehicle."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-fowo-soya",
+   "yo": "fọwọ́ sọ̀yà",
+   "en": "vouch, declare confidently",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mo lè fọwọ́ sọ̀yà pé olóòótọ́ ni.",
+    "en": "I can vouch that he's honest."
+   },
+   "register": null,
+   "notes": "Literally “strike your chest with your hand”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L",
+   "topic": "verbs9",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs9-gbosuba-fun",
+   "yo": "gbóṣùbà fún",
+   "en": "pay tribute to, salute",
+   "pos": "verb",
+   "level": "C1",
+   "example": {
+    "yo": "Ààrẹ gbóṣùbà fún àwọn olùkọ́ orílẹ̀-èdè náà.",
+    "en": "The president paid tribute to the nation's teachers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L H",
+   "topic": "verbs9",
+   "audio": null
+  }
+ ]
+}

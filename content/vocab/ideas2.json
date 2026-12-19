@@ -1,0 +1,284 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "ideas2",
+  "title": "Ideas, values and culture",
+  "titleYo": "Èrò, ìwà àti àṣà",
+  "level": "C1",
+  "order": 95,
+  "desc": "Humility and loyalty, cruelty, grumbling and boasting, experts and verdicts; arenas, capacity, loanwords, joint effort, provisions, promotion, literature, all sorts.",
+  "notes": "ọ̀rọ̀ àyálò, “borrowed words”, is the term for loanwords such as tábìlì (table) and fóònù (phone)."
+ },
+ "words": [
+  {
+   "id": "voc-ideas2-irele",
+   "yo": "ìrẹ̀lẹ̀",
+   "en": "humility",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìrẹ̀lẹ̀ rẹ̀ ló jẹ́ kí gbogbo èèyàn fẹ́ràn rẹ̀.",
+    "en": "It's her humility that makes everyone like her."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-idurosinsin",
+   "yo": "ìdúróṣinṣin",
+   "en": "loyalty, steadfastness",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A dúpẹ́ fún ìdúróṣinṣin yín nígbà ìṣòro.",
+    "en": "Thank you for your loyalty in hard times."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M-M",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-iwa-ika",
+   "yo": "ìwà ìkà",
+   "en": "cruelty, wickedness",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà ìkà ni láti fi ebi pa ẹranko.",
+    "en": "It's cruel to starve an animal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-ikunsinu",
+   "yo": "ìkùnsínú",
+   "en": "grumbling, discontent",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkùnsínú pọ̀ láàárín àwọn òṣìṣẹ́.",
+    "en": "There's a lot of grumbling among the workers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-onimo",
+   "yo": "onímọ̀",
+   "en": "expert, scholar",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn onímọ̀ nípa èdè kò fohùn ṣọ̀kan lórí ọ̀rọ̀ náà.",
+    "en": "Language experts don't agree on the matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-idajo",
+   "yo": "ìdájọ́",
+   "en": "judgement, verdict",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé ẹjọ́ máa gbé ìdájọ́ kalẹ̀ lọ́sẹ̀ tó ń bọ̀.",
+    "en": "The court will deliver its verdict next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-gbagede",
+   "yo": "gbàgede",
+   "en": "arena; open courtyard",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ó ti pẹ́ tí ó ti wà ní gbàgede òṣèlú.",
+    "en": "He's been in the political arena for a long time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-ikapa",
+   "yo": "ìkápá",
+   "en": "power, capacity (to do something)",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ràn wọ́n lọ́wọ́ tí ó bá wà ní ìkápá rẹ.",
+    "en": "Help them if it's within your power."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-oro-ayalo",
+   "yo": "ọ̀rọ̀ àyálò",
+   "en": "loanword",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ọ̀rọ̀ àyálò láti inú èdè Gẹ̀ẹ́sì ni “tábìlì”.",
+    "en": "“Tábìlì” is a loanword from English."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-H-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-ajumose",
+   "yo": "àjùmọ̀ṣe",
+   "en": "joint, collective",
+   "pos": "adjective",
+   "level": "C1",
+   "example": {
+    "yo": "Àṣeyọrí yìí jẹ́ èrè ìsapá àjùmọ̀ṣe.",
+    "en": "This success is the fruit of a joint effort."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-M",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-alakale",
+   "yo": "àlàkalẹ̀",
+   "en": "provision; set-out plan",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Àlàkalẹ̀ òfin náà kò fàyè gba irú èyí.",
+    "en": "The provisions of the law don't allow this."
+   },
+   "register": null,
+   "notes": "fàyè gbà = allow, make room for.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-igbelaruge",
+   "yo": "ìgbélárugẹ",
+   "en": "promotion (of a cause), boosting",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ẹgbẹ́ wa wà fún ìgbélárugẹ èdè Yorùbá.",
+    "en": "Our association exists to promote the Yoruba language."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M-M",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-iyangan",
+   "yo": "ìyangàn",
+   "en": "boasting, arrogance",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ìyangàn rẹ̀ ti sú àwọn ọ̀rẹ́ rẹ̀.",
+    "en": "His friends are tired of his boasting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-okan-o-jokan",
+   "yo": "ọ̀kan-ò-jọ̀kan",
+   "en": "all sorts of, various",
+   "pos": "adjective",
+   "level": "C1",
+   "example": {
+    "yo": "Ọ̀kan-ò-jọ̀kan ìṣòro ló dojú kọ wá.",
+    "en": "We faced all sorts of problems."
+   },
+   "register": null,
+   "notes": "Literally “one doesn't resemble another”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-L-M",
+   "topic": "ideas2",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas2-litireso",
+   "yo": "lítíréṣọ̀",
+   "en": "literature",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Lítíréṣọ̀ Yorùbá kún fún ewì àti ìtàn.",
+    "en": "Yoruba literature is full of poetry and stories."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-L",
+   "topic": "ideas2",
+   "audio": null
+  }
+ ]
+}

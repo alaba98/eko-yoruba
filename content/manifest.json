@@ -1,5 +1,5 @@
 {
- "version": "2026-12-17",
+ "version": "2026-12-19",
  "files": [
   "content/meta.json",
   "content/foundations.json",
@@ -117,6 +117,16 @@
   "content/grammar-a2y.json",
   "content/listening-3.json",
   "content/readings-d.json",
-  "content/speaking-2.json"
+  "content/speaking-2.json",
+  "content/vocab/daily3.json",
+  "content/vocab/publiclife.json",
+  "content/vocab/health3.json",
+  "content/vocab/verbs9.json",
+  "content/vocab/ideas2.json",
+  "content/vocab/common4.json",
+  "content/vocab/faith3.json",
+  "content/vocab/society3.json",
+  "content/dialogues-6.json",
+  "content/readings-e.json"
  ]
 }

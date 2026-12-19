@@ -1,0 +1,185 @@
+{
+ "kind": "readings",
+ "readings": [
+  {
+   "id": "r-c1-new-words",
+   "level": "C1",
+   "title": "How Yoruba gets new words",
+   "titleYo": "Bí Yorùbá ṣe ń rí ọ̀rọ̀ tuntun",
+   "summary": "A short essay on the two ways Yoruba names new things, borrowing and coining, and the argument about which is better.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-c1-new-words-s1",
+      "yo": "Bí ayé ṣe ń yí padà, àwọn nǹkan tuntun ń dé, gbogbo wọn sì nílò orúkọ.",
+      "en": "As the world changes, new things keep arriving, and they all need names."
+     },
+     {
+      "id": "r-c1-new-words-s2",
+      "yo": "Èdè Yorùbá ní ọ̀nà méjì pàtàkì tí ó fi ń rí ọ̀rọ̀ tuntun: ó lè yá ọ̀rọ̀ lò láti inú èdè mìíràn, tàbí kí ó ṣẹ̀dá ọ̀rọ̀ tuntun láti inú àwọn ọ̀rọ̀ tí ó ti ní.",
+      "en": "Yoruba has two main ways of getting new words: it can borrow a word from another language, or create a new one from words it already has."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-new-words-s3",
+      "yo": "Ọ̀pọ̀ ọ̀rọ̀ àyálò wá láti inú èdè Gẹ̀ẹ́sì, bí tábìlì, fóònù, ṣọ́ọ̀bù àti búrẹ́dì.",
+      "en": "Many loanwords come from English, such as tábìlì (table), fóònù (phone), ṣọ́ọ̀bù (shop) and búrẹ́dì (bread)."
+     },
+     {
+      "id": "r-c1-new-words-s4",
+      "yo": "Nígbà tí Yorùbá bá yá ọ̀rọ̀, ó máa ń fi fáwẹ̀lì sí àárín kọ́ńsónáǹtì, ó sì máa ń fún sílébù kọ̀ọ̀kan ní ohùn tirẹ̀.",
+      "en": "When Yoruba borrows a word, it puts vowels between the consonants and gives every syllable its own tone."
+     },
+     {
+      "id": "r-c1-new-words-s5",
+      "yo": "Àwọn ọ̀rọ̀ mìíràn wá láti inú èdè Lárúbáwá, nípasẹ̀ àwọn Mùsùlùmí àti òwò pẹ̀lú àwọn Haúsá: àlàáfíà àti àlùbáríkà wà lára wọn.",
+      "en": "Others come from Arabic, through Muslims and trade with the Hausa: àlàáfíà (peace, good health) and àlùbáríkà (blessing) are among them.",
+      "verify": true
+     }
+    ],
+    [
+     {
+      "id": "r-c1-new-words-s6",
+      "yo": "Ọ̀nà kejì ni ìṣẹ̀dá ọ̀rọ̀.",
+      "en": "The second way is coining words."
+     },
+     {
+      "id": "r-c1-new-words-s7",
+      "yo": "Ọ̀rọ̀ bí ẹ̀rọ ìbánisọ̀rọ̀, “ẹ̀rọ tí a fi ń bá ènìyàn sọ̀rọ̀”, àti ìgbóhùnsáfẹ́fẹ́, “gbígbé ohùn sí afẹ́fẹ́”, ń ṣàlàyé ohun tí nǹkan náà ń ṣe.",
+      "en": "Words like ẹ̀rọ ìbánisọ̀rọ̀ (telephone), “the machine we talk to people with”, and ìgbóhùnsáfẹ́fẹ́ (broadcasting), “putting a voice into the air”, explain what the thing does."
+     },
+     {
+      "id": "r-c1-new-words-s8",
+      "yo": "Àwọn onímọ̀ èdè kan gbà pé ìṣẹ̀dá ọ̀rọ̀ dára ju àyálò lọ, nítorí pé ó ń jẹ́ kí èdè dúró lórí ẹsẹ̀ ara rẹ̀.",
+      "en": "Some language scholars believe coining is better than borrowing, because it lets a language stand on its own feet."
+     },
+     {
+      "id": "r-c1-new-words-s9",
+      "yo": "Àwọn mìíràn sọ pé àyálò kò burú rárá; gbogbo èdè ló ń yá ọ̀rọ̀ lò, Gẹ̀ẹ́sì pàápàá.",
+      "en": "Others say there's nothing wrong with borrowing; every language borrows, English included."
+     },
+     {
+      "id": "r-c1-new-words-s10",
+      "yo": "Ohun tí ó dájú ni pé èdè tí a kò bá lò fún nǹkan tuntun kò ní pẹ́ di èdè àtijọ́.",
+      "en": "What is certain is that a language not used for new things will soon become a language of the past."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "yá … lò",
+     "en": "borrow and use",
+     "id": "r-c1-new-words-g1"
+    },
+    {
+     "yo": "ṣẹ̀dá",
+     "en": "create, coin",
+     "id": "r-c1-new-words-g2"
+    },
+    {
+     "yo": "ọ̀rọ̀ àyálò",
+     "en": "loanword",
+     "id": "r-c1-new-words-g3"
+    },
+    {
+     "yo": "fáwẹ̀lì",
+     "en": "vowel",
+     "id": "r-c1-new-words-g4"
+    },
+    {
+     "yo": "kọ́ńsónáǹtì",
+     "en": "consonant",
+     "id": "r-c1-new-words-g5"
+    },
+    {
+     "yo": "sílébù",
+     "en": "syllable",
+     "id": "r-c1-new-words-g6"
+    },
+    {
+     "yo": "Lárúbáwá",
+     "en": "Arabic",
+     "id": "r-c1-new-words-g7"
+    },
+    {
+     "yo": "nípasẹ̀",
+     "en": "through, by way of",
+     "id": "r-c1-new-words-g8"
+    },
+    {
+     "yo": "ìṣẹ̀dá ọ̀rọ̀",
+     "en": "word creation, coining",
+     "id": "r-c1-new-words-g9"
+    },
+    {
+     "yo": "onímọ̀ èdè",
+     "en": "language scholar, linguist",
+     "id": "r-c1-new-words-g10"
+    },
+    {
+     "yo": "dúró lórí ẹsẹ̀ ara rẹ̀",
+     "en": "stand on its own feet",
+     "id": "r-c1-new-words-g11"
+    },
+    {
+     "yo": "pàápàá",
+     "en": "even, especially",
+     "id": "r-c1-new-words-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What are the two ways Yoruba gets new words?",
+     "o": [
+      "Borrowing and coining",
+      "Spelling and singing",
+      "Shortening and joining"
+     ],
+     "a": "Borrowing and coining"
+    },
+    {
+     "t": "choice",
+     "q": "What happens to an English word when Yoruba borrows it?",
+     "o": [
+      "It gets vowels between consonants and a tone on every syllable",
+      "It keeps its English spelling",
+      "It loses all its vowels"
+     ],
+     "a": "It gets vowels between consonants and a tone on every syllable"
+    },
+    {
+     "t": "choice",
+     "q": "Where do àlàáfíà and àlùbáríkà come from?",
+     "o": [
+      "Arabic",
+      "English",
+      "Portuguese"
+     ],
+     "a": "Arabic"
+    },
+    {
+     "t": "choice",
+     "q": "What does ẹ̀rọ ìbánisọ̀rọ̀ literally describe?",
+     "o": [
+      "A machine for talking to people",
+      "A machine for printing",
+      "A machine for watching pictures"
+     ],
+     "a": "A machine for talking to people"
+    },
+    {
+     "t": "choice",
+     "q": "What does the writer say is certain?",
+     "o": [
+      "A language not used for new things will fade",
+      "Borrowing should be banned",
+      "English never borrows"
+     ],
+     "a": "A language not used for new things will fade"
+    }
+   ]
+  }
+ ]
+}

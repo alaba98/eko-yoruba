@@ -212,7 +212,10 @@
    "verify": false,
    "tones": "H-M-H-M",
    "topic": "animals2",
-   "audio": null
+   "audio": null,
+   "alt": [
+    "lékèélékèé"
+   ]
   },
   {
    "id": "voc-animals2-inaki",

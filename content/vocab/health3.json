@@ -1,0 +1,269 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "health3",
+  "title": "Health, science and the environment",
+  "titleYo": "Ìlera, sáyẹ́ǹsì àti àyíká",
+  "level": "B2",
+  "order": 93,
+  "desc": "Infection and vaccines, check-ups and primary care, effective treatment, pollution and waste, the sky, standards, professionals, users and flaws.",
+  "notes": "ìbàjẹ́ àyíká, “spoiling of the surroundings”, is the usual phrase for pollution."
+ },
+ "words": [
+  {
+   "id": "voc-health3-akoran",
+   "yo": "àkóràn",
+   "en": "infection, contagion",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Fọ ọwọ́ rẹ déédéé kí o lè dènà àkóràn.",
+    "en": "Wash your hands regularly to prevent infection."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-asekupani",
+   "yo": "aṣekúpani",
+   "en": "deadly; killer",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ibà jẹ́ àrùn aṣekúpani ní ọ̀pọ̀ orílẹ̀-èdè.",
+    "en": "Malaria is a deadly disease in many countries."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M-M",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-ajesara",
+   "yo": "àjẹsára",
+   "en": "vaccination",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo ọmọ ló yẹ kí wọ́n gba abẹ́rẹ́ àjẹsára.",
+    "en": "Every child should be vaccinated."
+   },
+   "register": null,
+   "notes": "abẹ́rẹ́ àjẹsára = a vaccine injection.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-isayewo",
+   "yo": "ìṣàyẹ̀wò",
+   "en": "examination, check-up",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Lọ ṣe ìṣàyẹ̀wò ara lọ́dọọdún.",
+    "en": "Go for a check-up every year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-alabode",
+   "yo": "alábọ́dé",
+   "en": "basic, primary (level)",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé ìwòsàn alábọ́dé kan wà ní àdúgbò wa.",
+    "en": "There's a primary health centre in our area."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-H",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-muna-doko",
+   "yo": "múná dóko",
+   "en": "be effective",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Oògùn tuntun yìí múná dóko gan-an.",
+    "en": "This new medicine is very effective."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H-M",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-ibaje-ayika",
+   "yo": "ìbàjẹ́ àyíká",
+   "en": "pollution",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Èéfín ọkọ̀ ń fa ìbàjẹ́ àyíká.",
+    "en": "Exhaust fumes cause pollution."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H L-H-H",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-pantiri",
+   "yo": "pàǹtírí",
+   "en": "waste, debris",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Má da pàǹtírí sínú odò.",
+    "en": "Don't dump waste in the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-ofurufu",
+   "yo": "òfúrufú",
+   "en": "the sky, the air above",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ojú òfúrufú mọ́ kedere lónìí.",
+    "en": "The sky is perfectly clear today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "òfurufú"
+   ],
+   "tones": "L-H-M-H",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-gboogi",
+   "yo": "gbòógì",
+   "en": "main, standard",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ìlànà gbòógì kan gbọ́dọ̀ wà fún gbogbo ilé ìwé.",
+    "en": "There must be one standard rule for every school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-akosemose",
+   "yo": "akọ́ṣẹ́mọṣẹ́",
+   "en": "professional, trained expert",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A nílò akọ́ṣẹ́mọṣẹ́ fún iṣẹ́ yìí.",
+    "en": "We need a professional for this job."
+   },
+   "register": null,
+   "notes": "Literally “one who learned the trade and knows it”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-M-H",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-onlo",
+   "yo": "òǹlò",
+   "en": "user",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn òǹlò fóònù yìí ń ṣàròyé.",
+    "en": "Users of this phone are complaining."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-alebu",
+   "yo": "àlébù",
+   "en": "flaw, defect",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kò sí ẹni tí kò ní àlébù.",
+    "en": "Nobody is without flaws."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "health3",
+   "audio": null
+  },
+  {
+   "id": "voc-health3-kogboogun",
+   "yo": "kògbóògùn",
+   "en": "incurable",
+   "pos": "adjective",
+   "level": "C1",
+   "example": {
+    "yo": "Àrùn kògbóògùn ni wọ́n pè é tẹ́lẹ̀, ṣùgbọ́n ìtọ́jú wà báyìí.",
+    "en": "It used to be called incurable, but now there's treatment."
+   },
+   "register": null,
+   "notes": "kò gbọ́ oògùn, “doesn't respond to medicine”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "health3",
+   "audio": null
+  }
+ ]
+}
