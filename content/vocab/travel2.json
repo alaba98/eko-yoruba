@@ -1,0 +1,338 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "travel2",
+  "title": "Getting around",
+  "titleYo": "Lílọ àti bíbọ̀",
+  "level": "A2",
+  "order": 52,
+  "desc": "Taxis, bicycles, fares, fuel, tyres, luggage, delays, borders and visas: the words for real journeys in Nigeria and beyond.",
+  "notes": "Commercial buses are ọkọ̀ èrò “passenger vehicles”; ọ̀kadà (motorbike taxi) and kẹ̀kẹ́ (tricycle) are everywhere in towns. Ask the fare before you get on: Èló ni owó ọkọ̀?"
+ },
+ "words": [
+  {
+   "id": "voc-travel2-takisi",
+   "yo": "takisí",
+   "en": "taxi",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká wọ takisí.",
+    "en": "Let's take a taxi."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-oko-ero",
+   "yo": "ọkọ̀ èrò",
+   "en": "commercial bus, public transport",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ èrò ni mo máa ń wọ̀ lọ síbi iṣẹ́.",
+    "en": "I take the public bus to work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-owo-oko",
+   "yo": "owó ọkọ̀",
+   "en": "fare",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èló ni owó ọkọ̀ dé Ìbàdàn?",
+    "en": "How much is the fare to Ibadan?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-eru",
+   "yo": "ẹrù",
+   "en": "luggage, load",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹrù mi pọ̀ jù.",
+    "en": "I have too much luggage."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-gbera",
+   "yo": "gbéra",
+   "en": "set off, get going",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A gbéra ní aago márùn-ún àárọ̀.",
+    "en": "We set off at five in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-pe",
+   "yo": "pẹ́",
+   "en": "be late; take long",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ náà pẹ́ dé.",
+    "en": "The bus arrived late."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-fi-ese-rin",
+   "yo": "fi ẹsẹ̀ rìn",
+   "en": "go on foot",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "A fi ẹsẹ̀ rìn lọ sí ọjà.",
+    "en": "We walked to the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-L L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-ile-epo",
+   "yo": "ilé epo",
+   "en": "filling station",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ dúró ní ilé epo tó kàn.",
+    "en": "Stop at the next filling station."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-M",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-epo-bentiroolu",
+   "yo": "epo bẹntiróòlù",
+   "en": "petrol",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Epo bẹntiróòlù ti wọ́n sí i.",
+    "en": "Petrol has got more expensive."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M-H-L-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-taya",
+   "yo": "táyà",
+   "en": "tyre",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Táyà ọkọ̀ wa bẹ́.",
+    "en": "Our car has a burst tyre."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-ami-ona",
+   "yo": "àmì ọ̀nà",
+   "en": "road sign",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Tẹ̀lé àmì ọ̀nà.",
+    "en": "Follow the road signs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-iwe-ase-iwako",
+   "yo": "ìwé àṣẹ ìwakọ̀",
+   "en": "driving licence",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọlọ́pàá béèrè ìwé àṣẹ ìwakọ̀ mi.",
+    "en": "The police asked for my driving licence."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-M L-M-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-arinrin-ajo",
+   "yo": "arìnrìn-àjò",
+   "en": "traveller",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn arìnrìn-àjò ti ń dúró láti àárọ̀.",
+    "en": "The travellers have been waiting since morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-L-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-idiwo",
+   "yo": "ìdíwọ́",
+   "en": "delay, hold-up, obstacle",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdíwọ́ díẹ̀ wà lójú ọ̀nà.",
+    "en": "There's a bit of a hold-up on the road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-yi-ona-pada",
+   "yo": "yí ọ̀nà padà",
+   "en": "take another route",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "A yí ọ̀nà padà nítorí súnkẹrẹ-fàkẹrẹ.",
+    "en": "We took another route because of the traffic."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L M-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-ibode",
+   "yo": "ibodè",
+   "en": "border",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n yẹ ẹrù wa wò ní ibodè.",
+    "en": "They checked our luggage at the border."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-iwe-iwolu",
+   "yo": "ìwé ìwọ̀lú",
+   "en": "visa",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo nílò ìwé ìwọ̀lú láti lọ síbẹ̀.",
+    "en": "I need a visa to go there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L-H",
+   "topic": "travel2",
+   "audio": null
+  },
+  {
+   "id": "voc-travel2-irin-ajo-afe",
+   "yo": "ìrìn àjò afẹ́",
+   "en": "holiday trip, tourism",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n lọ ìrìn àjò afẹ́ sí Kenya.",
+    "en": "They went on holiday to Kenya."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L M-H",
+   "topic": "travel2",
+   "audio": null
+  }
+ ]
+}

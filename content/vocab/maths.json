@@ -1,0 +1,158 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "maths",
+  "title": "Numbers in use",
+  "titleYo": "Ìṣirò",
+  "level": "B1",
+  "order": 77,
+  "desc": "Total, sum, percent, times, divided by, more than, less than, average and measuring: numbers beyond counting.",
+  "notes": "Yoruba traditional counting works partly by subtraction from twenties (mẹ́ẹ̀ẹ́dógún = 20 − 5 = 15), which is why number words are long; in prices and phone numbers many people simply say the English numbers."
+ },
+ "words": [
+  {
+   "id": "voc-maths-apapo",
+   "yo": "àpapọ̀",
+   "en": "total",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àpapọ̀ owó náà jẹ́ ẹgbẹ̀rún márùn-ún náírà.",
+    "en": "The total is five thousand naira."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-aropo",
+   "yo": "àròpọ̀",
+   "en": "addition, sum",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ni àròpọ̀ méjì àti mẹ́ta?",
+    "en": "What is two plus three?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-iyokuro",
+   "yo": "ìyọkúrò",
+   "en": "subtraction",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyọkúrò rọrùn ju ìpínyà lọ.",
+    "en": "Subtraction is easier than division."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-L",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-ilopo",
+   "yo": "ìlọ́po",
+   "en": "times (multiplication)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Méjì ní ìlọ́po mẹ́ta jẹ́ mẹ́fà.",
+    "en": "Two times three is six."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-ipinya",
+   "yo": "ìpínyà",
+   "en": "division",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ náà ti mọ ìpínyà.",
+    "en": "The child knows how to divide now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-ida-ogorun-un",
+   "yo": "ìdá ọgọ́rùn-ún",
+   "en": "percent",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdá ọgọ́rùn-ún mẹ́wàá ni ẹ̀dínwó náà.",
+    "en": "The discount is ten percent."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-H-L-H",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-won",
+   "yo": "wọn",
+   "en": "measure, weigh",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọn ìrẹsì náà kí o tó tà á.",
+    "en": "Weigh the rice before you sell it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "maths",
+   "audio": null
+  },
+  {
+   "id": "voc-maths-aropin",
+   "yo": "àròpin",
+   "en": "average",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àròpin máàkì wọn jẹ́ àádọ́rin.",
+    "en": "Their average mark is seventy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "maths",
+   "audio": null
+  }
+ ]
+}

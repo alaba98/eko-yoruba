@@ -1,0 +1,590 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "linking",
+  "title": "Linking, time and degree words",
+  "titleYo": "Ọ̀rọ̀ àsopọ̀ àti ìwọ̀n",
+  "level": "B1",
+  "order": 40,
+  "desc": "The small words that make your Yoruba sound connected: instead of, despite, currently, immediately, all over, in detail.",
+  "notes": "Most of these go at the end of a clause (káàkiri, lẹ́sẹ̀kẹsẹ̀, takuntakun) or at the start of one (lọ́wọ́lọ́wọ́, láìka … sí, kàkà kí)."
+ },
+ "words": [
+  {
+   "id": "voc-linking-papo",
+   "yo": "papọ̀",
+   "en": "together",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká ṣe é papọ̀.",
+    "en": "Let's do it together."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-kia",
+   "yo": "kíá",
+   "en": "quickly, at once",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣe é kíá!",
+    "en": "Do it quickly!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-lopolopo",
+   "yo": "lọ́pọ̀lọpọ̀",
+   "en": "a lot, very much",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ ṣé lọ́pọ̀lọpọ̀.",
+    "en": "Thank you very much."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-kaakiri",
+   "yo": "káàkiri",
+   "en": "around, all over",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń rìn káàkiri ìlú.",
+    "en": "He's walking around town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-gbangba",
+   "yo": "gbangba",
+   "en": "openly, in public",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó sọ ọ́ ní gbangba.",
+    "en": "He said it openly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-dandan",
+   "yo": "dandan",
+   "en": "necessarily; compulsory",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Kò pọn dandan.",
+    "en": "It isn't necessary."
+   },
+   "register": null,
+   "notes": "Ó di dandan = it's a must.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-lowolowo",
+   "yo": "lọ́wọ́lọ́wọ́",
+   "en": "at present, currently",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Lọ́wọ́lọ́wọ́, mo ń gbé ní Èkó.",
+    "en": "At the moment, I live in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-repete",
+   "yo": "rẹpẹtẹ",
+   "en": "plenty, loads",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Oúnjẹ wà rẹpẹtẹ.",
+    "en": "There's loads of food."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-orisirisi",
+   "yo": "oríṣiríṣi",
+   "en": "all kinds of, various",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Oríṣiríṣi èso ló wà lọ́jà.",
+    "en": "There are all kinds of fruit at the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-oniruuru",
+   "yo": "onírúurú",
+   "en": "various, all sorts of",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Mo pàdé onírúurú ènìyàn.",
+    "en": "I met all sorts of people."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-M-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-akanse",
+   "yo": "àkànṣe",
+   "en": "special",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Ọjọ́ àkànṣe ni òní.",
+    "en": "Today is a special day."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-igbalode",
+   "yo": "ìgbàlódé",
+   "en": "modern",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fẹ́ràn orin ìgbàlódé.",
+    "en": "She likes modern music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-layo",
+   "yo": "láyọ̀",
+   "en": "happily, joyfully",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n gbé láyọ̀.",
+    "en": "They lived happily."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-niso",
+   "yo": "nìṣó",
+   "en": "on, onward (continuing)",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìpàdé náà ṣì ń lọ nìṣó.",
+    "en": "The meeting is still going on."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-lesekese",
+   "yo": "lẹ́sẹ̀kẹsẹ̀",
+   "en": "immediately",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Wá lẹ́sẹ̀kẹsẹ̀!",
+    "en": "Come immediately!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-deedee",
+   "yo": "déédéé",
+   "en": "regularly; exactly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń ṣe eré ìdárayá déédéé.",
+    "en": "He exercises regularly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-dajudaju",
+   "yo": "dájúdájú",
+   "en": "certainly, definitely",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Dájúdájú, màá wá.",
+    "en": "I'll definitely come."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-dipo",
+   "yo": "dípò",
+   "en": "instead of",
+   "pos": "preposition",
+   "level": "B1",
+   "example": {
+    "yo": "Mu omi dípò ọtí.",
+    "en": "Drink water instead of alcohol."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-yato-si",
+   "yo": "yàtọ̀ sí",
+   "en": "apart from; different from",
+   "pos": "preposition",
+   "level": "B1",
+   "example": {
+    "yo": "Yàtọ̀ sí Adé, gbogbo wa la wá.",
+    "en": "Apart from Adé, we all came."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-titi-lae",
+   "yo": "títí láé",
+   "en": "forever",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Màá rántí rẹ títí láé.",
+    "en": "I'll remember you forever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-takuntakun",
+   "yo": "takuntakun",
+   "en": "hard, diligently",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń ṣiṣẹ́ takuntakun.",
+    "en": "She works really hard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-nipase",
+   "yo": "nípasẹ̀",
+   "en": "through, by means of",
+   "pos": "preposition",
+   "level": "B2",
+   "example": {
+    "yo": "A gbọ́ ìròyìn náà nípasẹ̀ rédíò.",
+    "en": "We heard the news on the radio."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-jakejado",
+   "yo": "jákèjádò",
+   "en": "throughout, all over",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìròyìn náà tàn kálẹ̀ jákèjádò orílẹ̀-èdè.",
+    "en": "The news spread all over the country."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-otooto",
+   "yo": "ọ̀tọ̀ọ̀tọ̀",
+   "en": "separately, one by one",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n dé ọ̀tọ̀ọ̀tọ̀.",
+    "en": "They arrived separately."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-niwon-igba-ti",
+   "yo": "níwọ̀n ìgbà tí",
+   "en": "since, seeing that",
+   "pos": "conjunction",
+   "level": "B2",
+   "example": {
+    "yo": "Níwọ̀n ìgbà tí o ti dé, ẹ jẹ́ ká bẹ̀rẹ̀.",
+    "en": "Since you're here, let's begin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L L-L H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-ni-ibamu-pelu",
+   "yo": "ní ìbámu pẹ̀lú",
+   "en": "in line with, according to",
+   "pos": "preposition",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣe é ní ìbámu pẹ̀lú òfin.",
+    "en": "He did it in line with the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-H-M L-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-laika-si",
+   "yo": "láìka … sí",
+   "en": "despite, regardless of",
+   "pos": "preposition",
+   "level": "B2",
+   "example": {
+    "yo": "Láìka òjò sí, a lọ.",
+    "en": "Despite the rain, we went."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-finnifinni",
+   "yo": "fínnífínní",
+   "en": "in detail, thoroughly",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣàlàyé rẹ̀ fínnífínní.",
+    "en": "She explained it in detail."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-timotimo",
+   "yo": "tímọ́tímọ́",
+   "en": "closely, tightly",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rẹ́ tímọ́tímọ́ ni wá.",
+    "en": "We're close friends."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-kaka-ki",
+   "yo": "kàkà kí",
+   "en": "rather than, instead of",
+   "pos": "conjunction",
+   "level": "C1",
+   "example": {
+    "yo": "Kàkà kí ó tọrọ àforíjì, ó bínú.",
+    "en": "Instead of apologising, he got angry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-ewe",
+   "yo": "ẹ̀wẹ̀",
+   "en": "furthermore, moreover",
+   "pos": "conjunction",
+   "level": "C1",
+   "example": {
+    "yo": "Ẹ̀wẹ̀, ìjọba ti ṣèlérí láti ran àwọn àgbẹ̀ lọ́wọ́.",
+    "en": "Furthermore, the government has promised to help farmers."
+   },
+   "register": null,
+   "notes": "Formal; common in news and speeches.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "linking",
+   "audio": null
+  },
+  {
+   "id": "voc-linking-kiki",
+   "yo": "kìkì",
+   "en": "only, nothing but",
+   "pos": "adverb",
+   "level": "C1",
+   "example": {
+    "yo": "Kìkì omi ló mu.",
+    "en": "He drank nothing but water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "linking",
+   "audio": null
+  }
+ ]
+}

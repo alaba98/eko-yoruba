@@ -1,0 +1,531 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-preverbs",
+   "level": "A2",
+   "title": "Little words before the verb — tún, ṣì, kàn, kọ́kọ́, tètè, jọ, sábà",
+   "titleYo": "Àwọn ọ̀rọ̀ tí ń ṣáájú ọ̀rọ̀-ìṣe",
+   "summary": "“Again”, “still”, “just”, “first”, “early”, “together” and “usually” are small words that go before the verb, not after it.",
+   "after": [
+    "g-aspect-1",
+    "g-habitual"
+   ],
+   "related": [
+    "g-negation-2"
+   ],
+   "blocks": [
+    {
+     "p": "English puts words like “again”, “still” and “first” at the end of a sentence. Yoruba puts them **before the verb**, straight after the subject (and after {ti} if there is one). They never change their form."
+    },
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{tún}",
+        "again; also",
+        "{Ó tún dé.} He's here again."
+       ],
+       [
+        "{ṣì}",
+        "still",
+        "{Mo ṣì ń kẹ́kọ̀ọ́.} I'm still studying."
+       ],
+       [
+        "{kàn}",
+        "just, only",
+        "{Mo kàn fẹ́ béèrè nǹkan kan.} I just want to ask something."
+       ],
+       [
+        "{kọ́kọ́}",
+        "first (before something else)",
+        "{Ẹ kọ́kọ́ jókòó.} Sit down first."
+       ],
+       [
+        "{tètè}",
+        "early; quickly",
+        "{Tètè wá!} Come quickly!"
+       ],
+       [
+        "{jọ}",
+        "together",
+        "{A jọ ń ṣiṣẹ́.} We work together."
+       ],
+       [
+        "{sábà}",
+        "usually (with máa ń)",
+        "{Mo sábà máa ń rìn.} I usually walk."
+       ]
+      ]
+     }
+    },
+    {
+     "note": "**ṣì** and **tún** come before {ń}: {Mo ṣì ń dúró} “I'm still waiting”, {Ó tún ń bọ̀} “He's coming again”. With {ti} they come after it: {Mo ti tún sọ fún un} “I've told him again”."
+    },
+    {
+     "p": "One more useful word goes at the **end**: {rí} “ever”, with {ti} in questions and {kò tíì} in answers — {Ṣé o ti jẹ àmàlà rí?} “Have you ever eaten amala?” {Mi ò tíì jẹ ẹ́ rí.} “I've never eaten it.”"
+    }
+   ],
+   "formula": [
+    "Subject + (ti) + tún / ṣì / kàn / kọ́kọ́ / tètè / jọ + (ń) + Verb …",
+    "Ṣé + Subject + ti + Verb … + rí?  (ever)"
+   ],
+   "examples": [
+    {
+     "yo": "Ó tún dé.",
+     "gloss": "3SG again arrive",
+     "en": "He's here again.",
+     "id": "g-preverbs-ex1"
+    },
+    {
+     "yo": "Mo ṣì ń kẹ́kọ̀ọ́.",
+     "gloss": "I still PROG learn",
+     "en": "I'm still studying.",
+     "id": "g-preverbs-ex2"
+    },
+    {
+     "yo": "Ó ṣì wà níbẹ̀.",
+     "gloss": "3SG still be.at there",
+     "en": "It's still there.",
+     "id": "g-preverbs-ex3"
+    },
+    {
+     "yo": "Ẹ kọ́kọ́ jókòó.",
+     "gloss": "you.HON first sit",
+     "en": "Please sit down first.",
+     "register": "respectful",
+     "id": "g-preverbs-ex4"
+    },
+    {
+     "yo": "Tètè wá!",
+     "gloss": "quickly come",
+     "en": "Come quickly!",
+     "id": "g-preverbs-ex5"
+    },
+    {
+     "yo": "A jọ ń ṣiṣẹ́ ní ọ́fíìsì kan náà.",
+     "gloss": "we together PROG work in office one same",
+     "en": "We work together in the same office.",
+     "id": "g-preverbs-ex6"
+    },
+    {
+     "yo": "Mo kàn fẹ́ béèrè nǹkan kan.",
+     "gloss": "I just want ask thing one",
+     "en": "I just want to ask something.",
+     "id": "g-preverbs-ex7"
+    },
+    {
+     "yo": "Mo sábà máa ń rìn lọ síbi iṣẹ́.",
+     "gloss": "I usually HAB PROG walk go to.place work",
+     "en": "I usually walk to work.",
+     "id": "g-preverbs-ex8"
+    },
+    {
+     "yo": "Ṣé o ti jẹ àmàlà rí?",
+     "gloss": "Q you PERF eat àmàlà ever",
+     "en": "Have you ever eaten amala?",
+     "id": "g-preverbs-ex9"
+    },
+    {
+     "yo": "Mi ò tíì lọ sí Ọ̀yọ́ rí.",
+     "gloss": "I NEG yet go to Ọ̀yọ́ ever",
+     "en": "I've never been to Ọ̀yọ́.",
+     "id": "g-preverbs-ex10"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo wá tún.",
+     "right": "Mo tún wá.",
+     "why": "These words go before the verb, not at the end like English “again”."
+    },
+    {
+     "wrong": "Mo ń ṣì kẹ́kọ̀ọ́.",
+     "right": "Mo ṣì ń kẹ́kọ̀ọ́.",
+     "why": "ṣì comes before ń."
+    },
+    {
+     "wrong": "Mo sábà jẹ ẹ̀wà.",
+     "right": "Mo sábà máa ń jẹ ẹ̀wà.",
+     "why": "sábà (usually) is followed by máa ń."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“I'm still waiting.”",
+     "o": [
+      "Mo ṣì ń dúró.",
+      "Mo ń ṣì dúró.",
+      "Mo dúró ṣì."
+     ],
+     "a": "Mo ṣì ń dúró."
+    },
+    {
+     "t": "cloze",
+     "q": "Ó ___ dé.",
+     "en": "He's here again.",
+     "o": [
+      "tún",
+      "ṣì",
+      "kọ́kọ́"
+     ],
+     "a": "tún"
+    },
+    {
+     "t": "choice",
+     "q": "“Ẹ kọ́kọ́ jẹun” means…",
+     "o": [
+      "Eat first.",
+      "Eat again.",
+      "Eat quickly."
+     ],
+     "a": "Eat first."
+    },
+    {
+     "t": "cloze",
+     "q": "A ___ ń ṣiṣẹ́.",
+     "en": "We work together.",
+     "o": [
+      "jọ",
+      "kàn",
+      "ṣì"
+     ],
+     "a": "jọ"
+    },
+    {
+     "t": "tiles",
+     "en": "Have you ever eaten amala?",
+     "a": "Ṣé o ti jẹ àmàlà rí?",
+     "d": [
+      "tún"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Come quickly!",
+     "a": [
+      "Tètè wá!"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 1
+  },
+  {
+   "id": "g-reflexive",
+   "level": "A2",
+   "title": "Myself, yourself, each other — ara",
+   "titleYo": "Ara mi, ara wa",
+   "summary": "Yoruba says “my body” for “myself” — ara mi, ara rẹ, ara wa — and ara wọn can also mean “each other”. fúnra mi means “by myself, in person”.",
+   "after": [
+    "g-possession",
+    "g-obj-pron"
+   ],
+   "blocks": [
+    {
+     "p": "The word {ara} means “body”. With a possessive after it, it makes the “-self” words: {ara mi} myself, {ara rẹ} yourself, {ara rẹ̀} himself/herself, {ara wa} ourselves, {ara yín} yourselves, {ara wọn} themselves."
+    },
+    {
+     "p": "With plural subjects the same words also mean **each other**: {Wọ́n fẹ́ràn ara wọn} can be “They love themselves” or, much more often, “They love each other”. The situation makes it clear."
+    },
+    {
+     "p": "{fúnra} + possessive means “by oneself, personally”: {Mo ṣe é fúnra mi} “I did it myself”."
+    },
+    {
+     "note": "You already know {ara} from health: {Ara mi kò yá} “I'm not well” (my body isn't fine), {Ara rẹ á yá} “You'll get better”."
+    }
+   ],
+   "formula": [
+    "Verb + ara + mi / rẹ / rẹ̀ / wa / yín / wọn",
+    "… + fúnra + mi / rẹ / rẹ̀ / wa / yín / wọn  (by oneself)"
+   ],
+   "examples": [
+    {
+     "yo": "Mo rí ara mi nínú dígí.",
+     "gloss": "I see body my inside mirror",
+     "en": "I saw myself in the mirror.",
+     "id": "g-reflexive-ex1"
+    },
+    {
+     "yo": "Ó ṣe ara rẹ̀ léṣe.",
+     "gloss": "3SG do body his at.injury",
+     "en": "He hurt himself.",
+     "id": "g-reflexive-ex2"
+    },
+    {
+     "yo": "Ẹ tọ́jú ara yín o.",
+     "gloss": "you.PL care.for body your.PL PART",
+     "en": "Take care of yourselves.",
+     "id": "g-reflexive-ex3"
+    },
+    {
+     "yo": "Wọ́n fẹ́ràn ara wọn.",
+     "gloss": "3PL love body their",
+     "en": "They love each other.",
+     "id": "g-reflexive-ex4"
+    },
+    {
+     "yo": "A ran ara wa lọ́wọ́.",
+     "gloss": "we help body our at.hand",
+     "en": "We helped each other.",
+     "id": "g-reflexive-ex5"
+    },
+    {
+     "yo": "Mo ṣe é fúnra mi.",
+     "gloss": "I do 3SG by.self my",
+     "en": "I did it myself.",
+     "id": "g-reflexive-ex6"
+    },
+    {
+     "yo": "Ó ń bá ara rẹ̀ sọ̀rọ̀.",
+     "gloss": "3SG PROG with body his talk",
+     "en": "She's talking to herself.",
+     "id": "g-reflexive-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo rí ara rẹ.",
+     "right": "Mo rí ara mi.",
+     "why": "The possessive must match the subject: mo … ara mi."
+    },
+    {
+     "wrong": "Ó ṣe òun léṣe.",
+     "right": "Ó ṣe ara rẹ̀ léṣe.",
+     "why": "For “himself/herself” use ara rẹ̀."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“They love each other.”",
+     "o": [
+      "Wọ́n fẹ́ràn ara wọn.",
+      "Wọ́n fẹ́ràn wọn.",
+      "Wọ́n fẹ́ràn ara rẹ̀."
+     ],
+     "a": "Wọ́n fẹ́ràn ara wọn."
+    },
+    {
+     "t": "cloze",
+     "q": "Ẹ tọ́jú ara ___ o.",
+     "en": "Take care of yourselves.",
+     "o": [
+      "yín",
+      "wa",
+      "mi"
+     ],
+     "a": "yín"
+    },
+    {
+     "t": "tiles",
+     "en": "I did it myself.",
+     "a": "Mo ṣe é fúnra mi.",
+     "d": [
+      "ara"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Ó ṣe ara rẹ̀ léṣe” means…",
+     "o": [
+      "He hurt himself.",
+      "He hurt me.",
+      "He helped himself."
+     ],
+     "a": "He hurt himself."
+    },
+    {
+     "t": "type",
+     "q": "Translate: We helped each other.",
+     "a": [
+      "A ran ara wa lọ́wọ́."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 2
+  },
+  {
+   "id": "g-particles",
+   "level": "A2",
+   "title": "Little words of conversation — o, ńkọ́, náà, àbí, ṣebí, rárá",
+   "titleYo": "Ọ̀rọ̀ kéékèèké inú ìjíròrò",
+   "summary": "The small words that make speech sound natural — friendly o, “what about…?” ńkọ́, “too” náà, the tags àbí and ṣebí, and “at all” rárá.",
+   "after": [
+    "g-questions-1",
+    "g-emphatic"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Where it goes",
+       "What it does",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{o}",
+        "end of a greeting, wish or warning",
+        "makes it warmer or stronger",
+        "{Ẹ kú àárọ̀ o!}"
+       ],
+       [
+        "{ńkọ́}",
+        "after a noun or pronoun",
+        "“what about …?”, “where is …?”",
+        "{Ìwọ ńkọ́?}"
+       ],
+       [
+        "{náà}",
+        "after a long pronoun or noun",
+        "“too, also”",
+        "{Èmi náà fẹ́ lọ.}"
+       ],
+       [
+        "{àbí}",
+        "end of a sentence",
+        "“…, right?”, “or what?”",
+        "{O ń bọ̀ lọ́la, àbí?}"
+       ],
+       [
+        "{ṣebí}",
+        "start of a sentence",
+        "“surely…, don't you?”",
+        "{Ṣebí o mọ Túndé?}"
+       ],
+       [
+        "{rárá}",
+        "with a negative",
+        "“at all”; alone it means “No!”",
+        "{Mi ò rí i rárá.}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "{náà} after a noun means “the” ({ilé náà} the house); after a long pronoun it means “too” ({èmi náà} me too). {ńkọ́} after a person often means “where is…?”: {Bàbá rẹ ńkọ́?} “And your father? / Where's your father?”"
+    }
+   ],
+   "formula": [
+    "Pronoun / Noun + ńkọ́?   ·   Èmi / Ìwọ / Òun + náà …",
+    "Sentence + àbí?   ·   Ṣebí + sentence?"
+   ],
+   "examples": [
+    {
+     "yo": "Ẹ kú àárọ̀ o!",
+     "gloss": "you.HON greet morning PART",
+     "en": "Good morning!",
+     "notes": "The o makes the greeting warmer.",
+     "id": "g-particles-ex1"
+    },
+    {
+     "yo": "Ara mi le. Ìwọ ńkọ́?",
+     "gloss": "body my be.strong you what.about",
+     "en": "I'm well. What about you?",
+     "id": "g-particles-ex2"
+    },
+    {
+     "yo": "Èmi náà fẹ́ lọ.",
+     "gloss": "I too want go",
+     "en": "I want to go too.",
+     "id": "g-particles-ex3"
+    },
+    {
+     "yo": "O ń bọ̀ lọ́la, àbí?",
+     "gloss": "you PROG come tomorrow right",
+     "en": "You're coming tomorrow, aren't you?",
+     "id": "g-particles-ex4"
+    },
+    {
+     "yo": "Ṣebí o mọ Túndé?",
+     "gloss": "isn't.it you know Túndé",
+     "en": "You know Túndé, don't you?",
+     "id": "g-particles-ex5"
+    },
+    {
+     "yo": "Mi ò rí i rárá.",
+     "gloss": "I NEG see 3SG at.all",
+     "en": "I didn't see it at all.",
+     "id": "g-particles-ex6"
+    },
+    {
+     "yo": "Ìyá rẹ ńkọ́? Ṣé àlàáfíà ni?",
+     "gloss": "mother your what.about Q peace FOC",
+     "en": "And your mother? Is she well?",
+     "id": "g-particles-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ńkọ́ ìwọ?",
+     "right": "Ìwọ ńkọ́?",
+     "why": "ńkọ́ comes after the person or thing."
+    },
+    {
+     "wrong": "Mo náà fẹ́ lọ.",
+     "right": "Èmi náà fẹ́ lọ.",
+     "why": "Before náà (too) use the long pronoun: èmi, ìwọ, òun, àwa…"
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“What about you?”",
+     "o": [
+      "Ìwọ ńkọ́?",
+      "Ńkọ́ ìwọ?",
+      "Ṣé ìwọ?"
+     ],
+     "a": "Ìwọ ńkọ́?"
+    },
+    {
+     "t": "cloze",
+     "q": "Èmi ___ fẹ́ lọ.",
+     "en": "I want to go too.",
+     "o": [
+      "náà",
+      "ńkọ́",
+      "rárá"
+     ],
+     "a": "náà"
+    },
+    {
+     "t": "choice",
+     "q": "Which word turns a sentence into “…, right?”",
+     "o": [
+      "àbí",
+      "rárá",
+      "náà"
+     ],
+     "a": "àbí"
+    },
+    {
+     "t": "tiles",
+     "en": "I didn't see it at all.",
+     "a": "Mi ò rí i rárá.",
+     "d": [
+      "náà"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: And your mother? (to a friend)",
+     "a": [
+      "Ìyá rẹ ńkọ́?"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 3
+  }
+ ]
+}

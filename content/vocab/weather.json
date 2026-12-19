@@ -1,0 +1,666 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "weather",
+  "title": "Weather and seasons",
+  "titleYo": "Ojú ọjọ́ àti àsìkò",
+  "level": "A2",
+  "order": 9,
+  "desc": "Rain, sun, heat, harmattan, the sky and the compass points.",
+  "notes": "South-west Nigeria has two main seasons: the rainy season (roughly April to October) and the dry season, which includes the dusty harmattan wind (ọyẹ́) from the Sahara around December and January. People greet each other for the weather: Ẹ kú òjò, Ẹ kú ooru, Ẹ kú ọyẹ́."
+ },
+ "words": [
+  {
+   "id": "voc-weather-oju-ojo",
+   "yo": "ojú ọjọ́",
+   "en": "weather",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ojú ọjọ́ dára lónìí.",
+    "en": "The weather is nice today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ojo",
+   "yo": "òjò",
+   "en": "rain",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òjò ń rọ̀.",
+    "en": "It's raining."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ro",
+   "yo": "rọ̀",
+   "en": "fall (of rain)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Òjò rọ̀ gan-an lánàá.",
+    "en": "It rained hard yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-rojo",
+   "yo": "rọ̀jò",
+   "en": "rain (verb)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó fẹ́ rọ̀jò.",
+    "en": "It's about to rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-oorun",
+   "yo": "oòrùn",
+   "en": "sun",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Oòrùn mú lónìí.",
+    "en": "The sun is strong today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "oorun"
+   ],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ooru",
+   "yo": "ooru",
+   "en": "heat, hot weather",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ooru mú gan-an.",
+    "en": "It's very hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-otutu",
+   "yo": "òtútù",
+   "en": "cold",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òtútù mú láàárọ̀ yìí.",
+    "en": "It's cold this morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-afefe",
+   "yo": "afẹ́fẹ́",
+   "en": "wind; air",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Afẹ́fẹ́ ń fẹ́.",
+    "en": "The wind is blowing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-iji",
+   "yo": "ìjì",
+   "en": "storm",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjì líle jà lánàá.",
+    "en": "There was a violent storm yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ara",
+   "yo": "àrá",
+   "en": "thunder",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àrá ń sán.",
+    "en": "It's thundering."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-monamona",
+   "yo": "mọ̀nàmọ́ná",
+   "en": "lightning; electricity",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo rí mọ̀nàmọ́ná lójú ọ̀run.",
+    "en": "I saw lightning in the sky."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ikuukuu",
+   "yo": "ìkùukùu",
+   "en": "cloud",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìkùukùu ti bo ojú ọ̀run.",
+    "en": "Clouds have covered the sky."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-M-L-M",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-oju-orun",
+   "yo": "ojú ọ̀run",
+   "en": "the sky",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ojú ọ̀run mọ́ kedere.",
+    "en": "The sky is perfectly clear."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-oye",
+   "yo": "ọyẹ́",
+   "en": "harmattan (dry, dusty season)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọyẹ́ ti dé, eruku pọ̀.",
+    "en": "Harmattan has arrived; there's dust everywhere."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-eerun",
+   "yo": "ẹ̀ẹ̀rùn",
+   "en": "dry season",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ní ẹ̀ẹ̀rùn, omi máa ń wọ́n.",
+    "en": "In the dry season, water becomes scarce."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-igba-ojo",
+   "yo": "ìgbà òjò",
+   "en": "rainy season",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbà òjò ti bẹ̀rẹ̀.",
+    "en": "The rainy season has begun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-asiko",
+   "yo": "àsìkò",
+   "en": "season, period",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àsìkò wo ló dára jù láti lọ?",
+    "en": "Which season is best for going?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-tutu",
+   "yo": "tutù",
+   "en": "be cool, be cold",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Omi náà tutù.",
+    "en": "The water is cold."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-gbona",
+   "yo": "gbóná",
+   "en": "be hot",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọbẹ̀ náà gbóná.",
+    "en": "The stew is hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-mu",
+   "yo": "mú",
+   "en": "be fierce (sun, heat, cold)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Oòrùn mú!",
+    "en": "The sun is fierce!"
+   },
+   "register": null,
+   "notes": "Also “take, hold”.",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-eruku",
+   "yo": "eruku",
+   "en": "dust",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Eruku bo gbogbo ilé.",
+    "en": "Dust covered the whole house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-iri",
+   "yo": "ìrì",
+   "en": "dew",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrì sẹ̀ lórí koríko.",
+    "en": "Dew fell on the grass."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìrìn"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-osumare",
+   "yo": "òṣùmàrè",
+   "en": "rainbow",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òṣùmàrè yọ lẹ́yìn òjò.",
+    "en": "A rainbow appeared after the rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ikun-omi",
+   "yo": "ìkún omi",
+   "en": "flood",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkún omi ba ọ̀pọ̀ ilé jẹ́.",
+    "en": "The flood damaged many houses."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-M",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-oda",
+   "yo": "ọ̀dá",
+   "en": "drought",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀dá ọdún yìí le.",
+    "en": "This year's drought is severe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-osupa",
+   "yo": "òṣùpá",
+   "en": "moon",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òṣùpá ń tàn lálẹ́ yìí.",
+    "en": "The moon is shining tonight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-irawo",
+   "yo": "ìràwọ̀",
+   "en": "star",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìràwọ̀ pọ̀ lójú ọ̀run.",
+    "en": "There are lots of stars in the sky."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-okunkun",
+   "yo": "òkùnkùn",
+   "en": "darkness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òkùnkùn ti ṣú.",
+    "en": "It has got dark."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ile-ti-su",
+   "yo": "Ilẹ̀ ti ṣú",
+   "en": "it's got dark (night has fallen)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ilẹ̀ ti ṣú, ẹ jẹ́ ká lọ sílé.",
+    "en": "It's dark; let's go home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ile-ti-mo",
+   "yo": "Ilẹ̀ ti mọ́",
+   "en": "it's light (dawn has come)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ilẹ̀ ti mọ́, ẹ dìde.",
+    "en": "It's morning; get up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-e-ku-otutu",
+   "yo": "Ẹ kú òtútù",
+   "en": "greetings in this cold",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú òtútù o!",
+    "en": "Greetings in this cold!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-H-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-e-ku-oye",
+   "yo": "Ẹ kú ọyẹ́",
+   "en": "greetings in the harmattan",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú ọyẹ́ o, ọyẹ́ yìí le.",
+    "en": "Greetings in this harmattan; it's a harsh one."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ila-oorun",
+   "yo": "ìlà oòrùn",
+   "en": "east (sunrise)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oòrùn máa ń yọ ní ìlà oòrùn.",
+    "en": "The sun rises in the east."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-iwo-oorun",
+   "yo": "ìwọ̀ oòrùn",
+   "en": "west (sunset)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìlú náà wà ní ìwọ̀ oòrùn.",
+    "en": "The town is in the west."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L-L",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-ariwa",
+   "yo": "àríwá",
+   "en": "north",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kánò wà ní àríwá Nàìjíríà.",
+    "en": "Kano is in northern Nigeria."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "weather",
+   "audio": null
+  },
+  {
+   "id": "voc-weather-guusu",
+   "yo": "gúúsù",
+   "en": "south",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èkó wà ní gúúsù.",
+    "en": "Lagos is in the south."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "weather",
+   "audio": null
+  }
+ ]
+}

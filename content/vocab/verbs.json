@@ -1,0 +1,728 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs",
+  "title": "Everyday verbs",
+  "titleYo": "Ọ̀rọ̀-ìṣe ojoojúmọ́",
+  "level": "A1",
+  "order": 20,
+  "desc": "The verbs you need from day one.",
+  "notes": "Verbs are listed in their dictionary form. Low-tone verbs (rà, tà, pè, mọ̀, wò, tì, lò) are said with mid tone before a noun object: rà → ra ẹja. Verbs never change for person or tense; see the grammar section."
+ },
+ "words": [
+  {
+   "id": "voc-verbs-lo",
+   "yo": "lọ",
+   "en": "go",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń lọ sílé.",
+    "en": "I'm going home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-wa",
+   "yo": "wá",
+   "en": "come",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Wá síbí.",
+    "en": "Come here."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "wa",
+    "wà"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-wa-2",
+   "yo": "wà",
+   "en": "be (somewhere); exist",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo wà nílé.",
+    "en": "I'm at home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "wá",
+    "wa"
+   ],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-je",
+   "yo": "jẹ",
+   "en": "eat",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó jẹ ìrẹsì.",
+    "en": "He ate rice."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "jẹ́"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-mu",
+   "yo": "mu",
+   "en": "drink",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mu omi.",
+    "en": "Drink some water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ri",
+   "yo": "rí",
+   "en": "see; find",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo rí i.",
+    "en": "I saw it. / I found it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-wo",
+   "yo": "wò",
+   "en": "look at, watch",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Wo àwòrán yìí.",
+    "en": "Look at this picture."
+   },
+   "register": null,
+   "notes": "Becomes wo before a noun.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-gbo",
+   "yo": "gbọ́",
+   "en": "hear; understand",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o gbọ́ mi?",
+    "en": "Can you hear me? / Do you understand?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-so",
+   "yo": "sọ",
+   "en": "say",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ló sọ?",
+    "en": "What did she say?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-soro",
+   "yo": "sọ̀rọ̀",
+   "en": "talk, speak",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká sọ̀rọ̀.",
+    "en": "Let's talk."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-mo",
+   "yo": "mọ̀",
+   "en": "know",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mi ò mọ̀.",
+    "en": "I don't know."
+   },
+   "register": null,
+   "notes": "Becomes mọ before a noun: mọ ọ̀nà.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-fe",
+   "yo": "fẹ́",
+   "en": "want; love",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lo fẹ́?",
+    "en": "What do you want?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ni",
+   "yo": "ní",
+   "en": "have",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ní àbúrò méjì.",
+    "en": "I have two younger siblings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-se",
+   "yo": "ṣe",
+   "en": "do, make",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lo ń ṣe?",
+    "en": "What are you doing?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "se"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-lo-2",
+   "yo": "lò",
+   "en": "use",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Báwo ni mo ṣe lè lò ó?",
+    "en": "How can I use it?"
+   },
+   "register": null,
+   "notes": "Becomes lo before a noun: lo oògùn.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-fun",
+   "yo": "fún",
+   "en": "give; for",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Fún mi ní ìwé náà.",
+    "en": "Give me the book."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-mu-2",
+   "yo": "mú",
+   "en": "take, hold",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mú ìwé rẹ.",
+    "en": "Take your book."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-fi",
+   "yo": "fi",
+   "en": "put; use",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Fi í sílẹ̀.",
+    "en": "Put it down. / Leave it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-jokoo",
+   "yo": "jókòó",
+   "en": "sit",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jókòó.",
+    "en": "Please sit down."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-dide",
+   "yo": "dìde",
+   "en": "stand up, get up",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Dìde!",
+    "en": "Get up!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-sun",
+   "yo": "sùn",
+   "en": "sleep",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo sùn dáadáa.",
+    "en": "I slept well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "sun"
+   ],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ji",
+   "yo": "jí",
+   "en": "wake up",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo jí ní aago mẹ́fà.",
+    "en": "I woke at six."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-rin",
+   "yo": "rìn",
+   "en": "walk",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "A rìn lọ sí ọjà.",
+    "en": "We walked to the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-sare",
+   "yo": "sáré",
+   "en": "run",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó sáré gan-an.",
+    "en": "She ran really fast."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-duro",
+   "yo": "dúró",
+   "en": "stand; wait; stop",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Dúró dè mí.",
+    "en": "Wait for me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ran-lowo",
+   "yo": "ràn … lọ́wọ́",
+   "en": "help",
+   "pos": "split verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ ràn mí lọ́wọ́.",
+    "en": "Please help me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-bere",
+   "yo": "bẹ̀rẹ̀",
+   "en": "begin",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ìpàdé ti bẹ̀rẹ̀.",
+    "en": "The meeting has begun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-pari",
+   "yo": "parí",
+   "en": "finish",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ti parí.",
+    "en": "I've finished."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-si",
+   "yo": "ṣí",
+   "en": "open",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣí ilẹ̀kùn.",
+    "en": "Open the door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ti",
+   "yo": "tì",
+   "en": "close, shut; push",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ti ilẹ̀kùn.",
+    "en": "Close the door."
+   },
+   "register": null,
+   "notes": "Becomes ti before a noun.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-we",
+   "yo": "wẹ̀",
+   "en": "bathe; swim",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ wẹ̀.",
+    "en": "I want to have a bath."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ronu",
+   "yo": "ronú",
+   "en": "think",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ń ronú nípa rẹ̀.",
+    "en": "I'm thinking about it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-gbagbe",
+   "yo": "gbàgbé",
+   "en": "forget",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo gbàgbé orúkọ rẹ̀.",
+    "en": "I forgot her name."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-ranti",
+   "yo": "rántí",
+   "en": "remember",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o rántí mi?",
+    "en": "Do you remember me?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-beere",
+   "yo": "béèrè",
+   "en": "ask",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ béèrè nǹkan kan.",
+    "en": "I want to ask something."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-dahun",
+   "yo": "dáhùn",
+   "en": "answer",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Dáhùn ìbéèrè náà.",
+    "en": "Answer the question."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-pade",
+   "yo": "pàdé",
+   "en": "meet",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Inú mi dùn láti pàdé yín.",
+    "en": "I'm pleased to meet you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-dupe",
+   "yo": "dúpẹ́",
+   "en": "thank, be grateful",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo dúpẹ́ lọ́wọ́ yín.",
+    "en": "I thank you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "verbs",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs-fo",
+   "yo": "fò",
+   "en": "jump; fly",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹyẹ náà ń fò.",
+    "en": "The bird is flying."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs",
+   "audio": null
+  }
+ ]
+}

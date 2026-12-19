@@ -1,0 +1,302 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "family2",
+  "title": "The wider family",
+  "titleYo": "Ìdílé ńlá",
+  "level": "A2",
+  "order": 63,
+  "desc": "Nephews and nieces, in-laws, step-parents, half-siblings, babies, teenagers, orphans and widows.",
+  "notes": "Yoruba family words describe the relationship (older/younger, through the mother or the father) more than English does: ọmọ ìyá is a sibling with the same mother; ọmọ bàbá shares only the father."
+ },
+ "words": [
+  {
+   "id": "voc-family2-egbon-obinrin",
+   "yo": "ẹ̀gbọ́n obìnrin",
+   "en": "older sister",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀gbọ́n obìnrin mi ń gbé ní Àbújá.",
+    "en": "My older sister lives in Abuja."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-L-M",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-aburo-okunrin",
+   "yo": "àbúrò ọkùnrin",
+   "en": "younger brother",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àbúrò ọkùnrin mi ṣì wà nílé-ìwé.",
+    "en": "My younger brother is still at school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L M-L-M",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-owo",
+   "yo": "ọmọ ọwọ́",
+   "en": "baby (in arms)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ ọwọ́ náà ń sùn.",
+    "en": "The baby is sleeping."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-egbon",
+   "yo": "ọmọ ẹ̀gbọ́n",
+   "en": "nephew or niece (older sibling's child)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ẹ̀gbọ́n mi ni Túndé.",
+    "en": "Túndé is my nephew."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-aburo",
+   "yo": "ọmọ àbúrò",
+   "en": "nephew or niece (younger sibling's child)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ àbúrò mi ń kọ́ ìwé.",
+    "en": "My niece is studying."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H-L",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-iya-oko",
+   "yo": "ìyá ọkọ",
+   "en": "mother-in-law (husband's mother)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá ọkọ mi ń bọ̀ láti Ìbàdàn.",
+    "en": "My mother-in-law is coming from Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-M",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-baba-iyawo",
+   "yo": "bàbá ìyàwó",
+   "en": "father-in-law (wife's father)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo kí bàbá ìyàwó mi lánàá.",
+    "en": "I greeted my father-in-law yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-oko-iya",
+   "yo": "ọkọ ìyá",
+   "en": "stepfather",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ ìyá mi jẹ́ ènìyàn rere.",
+    "en": "My stepfather is a good man."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-iya",
+   "yo": "ọmọ ìyá",
+   "en": "sibling (same mother)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ìyá ni wọ́n.",
+    "en": "They have the same mother."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-baba",
+   "yo": "ọmọ bàbá",
+   "en": "half-sibling (same father)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ bàbá ni wá, ìyá wa yàtọ̀.",
+    "en": "We have the same father but different mothers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-ikoko",
+   "yo": "ìkókó",
+   "en": "newborn baby",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkókó náà kéré gan-an.",
+    "en": "The newborn is very small."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-odolangba",
+   "yo": "ọ̀dọ́langba",
+   "en": "teenager",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀dọ́langba ni àwọn ọmọ rẹ̀ báyìí.",
+    "en": "Her children are teenagers now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-M",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-omo-orukan",
+   "yo": "ọmọ òrukàn",
+   "en": "orphan",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ń tọ́jú àwọn ọmọ òrukàn.",
+    "en": "They look after orphans."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M-L",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-opo",
+   "yo": "opó",
+   "en": "widow",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Opó ni láti ọdún márùn-ún sẹ́yìn.",
+    "en": "She has been a widow for five years."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-to",
+   "yo": "tọ́",
+   "en": "raise, bring up",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá àgbà mi ló tọ́ mi dàgbà.",
+    "en": "My grandmother brought me up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "family2",
+   "audio": null
+  },
+  {
+   "id": "voc-family2-saaro",
+   "yo": "ṣàárò",
+   "en": "miss (someone)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ń ṣàárò yín gan-an.",
+    "en": "I miss you all very much."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "family2",
+   "audio": null
+  }
+ ]
+}

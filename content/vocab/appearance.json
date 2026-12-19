@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "appearance",
+  "title": "Looking good",
+  "titleYo": "Ìmúra àti ìrísí",
+  "level": "A2",
+  "order": 75,
+  "desc": "Jewellery, belts, glasses, jackets, cream, perfume, make-up and hairstyles: what you wear and how you look after yourself.",
+  "notes": "Hair is a big topic in Yoruba culture: irun dídì (threaded or braided hair styles) have names of their own. Compliments are common and welcome: Aṣọ rẹ dára o!"
+ },
+ "words": [
+  {
+   "id": "voc-appearance-egba-orun",
+   "yo": "ẹ̀gbà ọrùn",
+   "en": "necklace",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀gbà ọrùn rẹ lẹ́wà.",
+    "en": "Your necklace is beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-yeti",
+   "yo": "yẹtí",
+   "en": "earrings",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó wọ yẹtí wúrà.",
+    "en": "She's wearing gold earrings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-igbanu",
+   "yo": "ìgbànú",
+   "en": "belt",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣòkòtò mi tóbi, mo nílò ìgbànú.",
+    "en": "My trousers are too big; I need a belt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-gilaasi-oju",
+   "yo": "gíláàsì ojú",
+   "en": "glasses, spectacles",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò lè ríran láìsí gíláàsì ojú mi.",
+    "en": "I can't see without my glasses."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L M-H",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-aso-otutu",
+   "yo": "aṣọ òtútù",
+   "en": "jumper, jacket, warm clothes",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mú aṣọ òtútù dání, ilẹ̀ máa tutù lálẹ́.",
+    "en": "Bring a jacket; it'll be cold tonight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H-L",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-ipara",
+   "yo": "ìpara",
+   "en": "body cream, lotion",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi ìpara sí ara rẹ lẹ́yìn ìwẹ̀.",
+    "en": "Put cream on after your bath."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-lofinda",
+   "yo": "lọ́fíńdà",
+   "en": "perfume",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Lọ́fíńdà rẹ ń rùn dáadáa.",
+    "en": "Your perfume smells nice."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-L",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-irun-didi",
+   "yo": "irun dídì",
+   "en": "plaited or braided hair",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Irun dídì rẹ̀ dára gan-an.",
+    "en": "Her braids are lovely."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-L",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-atike",
+   "yo": "àtíkè",
+   "en": "make-up, powder",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò fi àtíkè sójú rárá.",
+    "en": "She doesn't wear any make-up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-egba-owo",
+   "yo": "ẹ̀gbà ọwọ́",
+   "en": "bracelet",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá rẹ̀ fún un ní ẹ̀gbà ọwọ́ wúrà.",
+    "en": "Her mother gave her a gold bracelet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-H",
+   "topic": "appearance",
+   "audio": null
+  },
+  {
+   "id": "voc-appearance-se-imura",
+   "yo": "ṣe ìmúra",
+   "en": "get dressed up",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣe ìmúra dáadáa fún ayẹyẹ náà.",
+    "en": "He dressed up properly for the party."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-H-M",
+   "topic": "appearance",
+   "audio": null
+  }
+ ]
+}

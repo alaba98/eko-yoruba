@@ -1,0 +1,1565 @@
+{
+ "kind": "readings",
+ "readings": [
+  {
+   "id": "r-b1-naming",
+   "level": "B1",
+   "title": "A naming ceremony",
+   "titleYo": "Ìsọmọlórúkọ",
+   "summary": "The writer describes his nephew's naming ceremony: the elders, the symbolic foods, the prayers and the names.",
+   "after": [
+    "g-relative",
+    "g-reported",
+    "ceremonies"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b1-naming-s1",
+      "yo": "Ní ọjọ́ Àbámẹ́ta tó kọjá, a lọ síbi ìsọmọlórúkọ ọmọ ẹ̀gbọ́n mi.",
+      "en": "Last Saturday we went to the naming ceremony of my older brother's baby.",
+      "gloss": "on day Saturday REL.3SG pass we go to.place naming child older.sibling my"
+     },
+     {
+      "id": "r-b1-naming-s2",
+      "yo": "Ìyàwó rẹ̀ bí ọmọkùnrin kan ní ọjọ́ mẹ́jọ sẹ́yìn.",
+      "en": "His wife had a baby boy eight days earlier."
+     },
+     {
+      "id": "r-b1-naming-s3",
+      "yo": "Ní àárọ̀ kùtù, gbogbo ẹbí péjọ sí ilé wọn.",
+      "en": "Early in the morning, the whole family gathered at their house.",
+      "gloss": "in morning early all family gather to house their"
+     }
+    ],
+    [
+     {
+      "id": "r-b1-naming-s4",
+      "yo": "Bàbá àgbà, tí ó jẹ́ olórí ẹbí, ló darí ètò náà.",
+      "en": "Grandfather, who is the head of the family, led the ceremony.",
+      "gloss": "father old REL 3SG be head family FOC.3SG lead programme the"
+     },
+     {
+      "id": "r-b1-naming-s5",
+      "yo": "Ó gbé àwọn nǹkan kan sórí àwo: omi, iyọ̀, oyin, obì, orógbó, atare àti epo pupa.",
+      "en": "He put some things on a tray: water, salt, honey, kola nut, bitter kola, alligator pepper and palm oil."
+     },
+     {
+      "id": "r-b1-naming-s6",
+      "yo": "Nǹkan kọ̀ọ̀kan ní ìtumọ̀ tirẹ̀.",
+      "en": "Each thing has its own meaning.",
+      "gloss": "thing each have meaning its.own"
+     },
+     {
+      "id": "r-b1-naming-s7",
+      "yo": "Ó fi oyin kan ètè ọmọ náà, ó sì gbàdúrà pé: “Ayé rẹ yóò dùn bí oyin.”",
+      "en": "He touched the baby's lips with honey and prayed: “Your life will be sweet like honey.”",
+      "gloss": "3SG use honey touch lip child the 3SG and pray that life your FUT be.sweet like honey"
+     },
+     {
+      "id": "r-b1-naming-s8",
+      "yo": "Ó fi omi kan ọmọ náà lára, ó ní: “Omi kì í ní ọ̀tá; ìwọ náà kò ní ní ọ̀tá.”",
+      "en": "He touched the baby with water and said: “Water has no enemy; you too will have no enemy.”",
+      "verify": true
+     }
+    ],
+    [
+     {
+      "id": "r-b1-naming-s9",
+      "yo": "Lẹ́yìn náà ni ó kéde orúkọ ọmọ náà: Olúwaṣeun Adébáyọ̀.",
+      "en": "Then he announced the baby's names: Olúwaṣeun Adébáyọ̀."
+     },
+     {
+      "id": "r-b1-naming-s10",
+      "yo": "Olúwaṣeun túmọ̀ sí “Olúwa ṣe é”, Adébáyọ̀ sì túmọ̀ sí “adé bá ayọ̀ dé”.",
+      "en": "Olúwaṣeun means “the Lord has done it”, and Adébáyọ̀ means “the crown came with joy”."
+     },
+     {
+      "id": "r-b1-naming-s11",
+      "yo": "Gbogbo èèyàn ní: “Àṣẹ!”",
+      "en": "Everyone said: “Amen!”",
+      "gloss": "all person say amen"
+     },
+     {
+      "id": "r-b1-naming-s12",
+      "yo": "Lẹ́yìn ètò náà, a jẹ, a mu, a sì jó títí di ìrọ̀lẹ́.",
+      "en": "After the ceremony we ate, drank and danced until evening."
+     },
+     {
+      "id": "r-b1-naming-s13",
+      "yo": "Àwọn àlejò fún ọmọ náà ní ẹ̀bùn àti owó.",
+      "en": "The guests gave the baby presents and money."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ìsọmọlórúkọ",
+     "en": "naming ceremony",
+     "id": "r-b1-naming-g1"
+    },
+    {
+     "yo": "ọjọ́ mẹ́jọ sẹ́yìn",
+     "en": "eight days ago",
+     "id": "r-b1-naming-g2"
+    },
+    {
+     "yo": "péjọ",
+     "en": "gather",
+     "id": "r-b1-naming-g3"
+    },
+    {
+     "yo": "olórí ẹbí",
+     "en": "head of the family",
+     "id": "r-b1-naming-g4"
+    },
+    {
+     "yo": "darí",
+     "en": "lead, direct",
+     "id": "r-b1-naming-g5"
+    },
+    {
+     "yo": "obì",
+     "en": "kola nut",
+     "id": "r-b1-naming-g6"
+    },
+    {
+     "yo": "orógbó",
+     "en": "bitter kola",
+     "id": "r-b1-naming-g7"
+    },
+    {
+     "yo": "atare",
+     "en": "alligator pepper",
+     "id": "r-b1-naming-g8"
+    },
+    {
+     "yo": "kọ̀ọ̀kan",
+     "en": "each, one by one",
+     "id": "r-b1-naming-g9"
+    },
+    {
+     "yo": "gbàdúrà",
+     "en": "pray",
+     "id": "r-b1-naming-g10"
+    },
+    {
+     "yo": "ọ̀tá",
+     "en": "enemy",
+     "id": "r-b1-naming-g11"
+    },
+    {
+     "yo": "túmọ̀ sí",
+     "en": "mean",
+     "id": "r-b1-naming-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Whose baby was being named?",
+     "o": [
+      "The writer's",
+      "His older brother's",
+      "His friend's"
+     ],
+     "a": "His older brother's"
+    },
+    {
+     "t": "choice",
+     "q": "Who led the ceremony?",
+     "o": [
+      "The baby's father",
+      "A pastor",
+      "The grandfather, head of the family"
+     ],
+     "a": "The grandfather, head of the family"
+    },
+    {
+     "t": "choice",
+     "q": "Why was honey put on the baby's lips?",
+     "o": [
+      "To stop it crying",
+      "As a prayer for a sweet life",
+      "Because babies like it"
+     ],
+     "a": "As a prayer for a sweet life"
+    },
+    {
+     "t": "choice",
+     "q": "What does Adébáyọ̀ mean?",
+     "o": [
+      "The crown came with joy",
+      "God has done it",
+      "Born on the road"
+     ],
+     "a": "The crown came with joy"
+    },
+    {
+     "t": "choice",
+     "q": "What did the guests do after the ceremony?",
+     "o": [
+      "Went home at once",
+      "Ate, drank and danced",
+      "Went to church"
+     ],
+     "a": "Ate, drank and danced"
+    }
+   ],
+   "culture": [
+    "Each item on the naming tray carries a prayer: honey and sugar for sweetness, salt for flavour in life, water for having no enemies, kola and bitter kola for long life. Families vary in the items and the words.",
+    "Traditionally, naming took place on the seventh day for a girl and the ninth for a boy (eighth for twins), but many families now simply hold it on the eighth day."
+   ]
+  },
+  {
+   "id": "r-b1-lagos",
+   "level": "B1",
+   "title": "Moving to Lagos",
+   "titleYo": "Mo kó lọ sí Èkó",
+   "summary": "A young man from Ogbomoso describes his first year in Lagos: traffic, rent, the way people talk, and missing home.",
+   "after": [
+    "g-comparison",
+    "g-habitual",
+    "city"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b1-lagos-s1",
+      "yo": "Ọdún kan sẹ́yìn ni mo kó láti Ògbómọ̀ṣọ́ wá sí Èkó.",
+      "en": "It was a year ago that I moved from Ogbomoso to Lagos.",
+      "gloss": "year one back FOC I pack from Ògbómọ̀ṣọ́ come to Lagos"
+     },
+     {
+      "id": "r-b1-lagos-s2",
+      "yo": "Mo rí iṣẹ́ ní ilé-iṣẹ́ kan tó ń ṣe oògùn.",
+      "en": "I found work at a company that makes medicines."
+     },
+     {
+      "id": "r-b1-lagos-s3",
+      "yo": "Èkó yàtọ̀ pátápátá sí ìlú tí mo ti dàgbà.",
+      "en": "Lagos is completely different from the town I grew up in.",
+      "gloss": "Lagos differ completely to town REL I PERF grow"
+     },
+     {
+      "id": "r-b1-lagos-s4",
+      "yo": "Èèyàn pọ̀ jù, ọkọ̀ pọ̀ jù, ariwo kò sì dáwọ́ dúró.",
+      "en": "There are too many people, too many cars, and the noise never stops."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-lagos-s5",
+      "yo": "Ní ọjọ́ kìíní, mo lo wákàtí mẹ́ta nínú súnkẹrẹ-fàkẹrẹ ọkọ̀ kí n tó dé ibi iṣẹ́.",
+      "en": "On the first day I spent three hours in traffic before I got to work.",
+      "gloss": "on day first I use hour three inside traffic.jam vehicle before I reach arrive place work"
+     },
+     {
+      "id": "r-b1-lagos-s6",
+      "yo": "Ní báyìí, mo máa ń jí ní aago mẹ́rin ààbọ̀ àárọ̀ kí n lè tètè dé.",
+      "en": "Now I get up at half past four in the morning so I can arrive early."
+     },
+     {
+      "id": "r-b1-lagos-s7",
+      "yo": "Owó ilé wọ́n gan-an ní Èkó.",
+      "en": "Rent is very expensive in Lagos."
+     },
+     {
+      "id": "r-b1-lagos-s8",
+      "yo": "Èmi àti ọ̀rẹ́ mi kan ló jọ ń gbé yàrá kan àti pálọ̀.",
+      "en": "A friend and I share a room and parlour.",
+      "gloss": "I and friend my one FOC.3SG together PROG live room one and parlour"
+     }
+    ],
+    [
+     {
+      "id": "r-b1-lagos-s9",
+      "yo": "Ṣùgbọ́n Èkó ní àwọn nǹkan tó dára náà.",
+      "en": "But Lagos has good things too."
+     },
+     {
+      "id": "r-b1-lagos-s10",
+      "yo": "Iṣẹ́ wà, owó wà, àwọn èèyàn sì ń ṣiṣẹ́ kára.",
+      "en": "There's work, there's money, and people work hard."
+     },
+     {
+      "id": "r-b1-lagos-s11",
+      "yo": "Ní ìparí ọ̀sẹ̀, a máa ń lọ sí etíkun láti sinmi.",
+      "en": "At the weekend we go to the beach to relax."
+     },
+     {
+      "id": "r-b1-lagos-s12",
+      "yo": "Mo ti kọ́ bí wọ́n ṣe ń sọ̀rọ̀ níbí: Yorùbá díẹ̀, Gẹ̀ẹ́sì díẹ̀, àti «Pidgin» díẹ̀!",
+      "en": "I've learnt how people talk here: a bit of Yoruba, a bit of English and a bit of Pidgin!"
+     },
+     {
+      "id": "r-b1-lagos-s13",
+      "yo": "Ìyá mi máa ń pè mí lójoojúmọ́ láti béèrè bóyá mo ń jẹun dáadáa.",
+      "en": "My mother calls me every day to ask whether I'm eating properly.",
+      "gloss": "mother my HAB PROG call me daily to ask whether I PROG eat well"
+     },
+     {
+      "id": "r-b1-lagos-s14",
+      "yo": "Mo nífẹ̀ẹ́ Èkó, ṣùgbọ́n ilé ṣì ni ilé.",
+      "en": "I love Lagos, but home is still home."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "kó",
+     "en": "move (house); pack",
+     "id": "r-b1-lagos-g1"
+    },
+    {
+     "yo": "yàtọ̀ sí",
+     "en": "be different from",
+     "id": "r-b1-lagos-g2"
+    },
+    {
+     "yo": "pátápátá",
+     "en": "completely",
+     "id": "r-b1-lagos-g3"
+    },
+    {
+     "yo": "ariwo",
+     "en": "noise",
+     "id": "r-b1-lagos-g4"
+    },
+    {
+     "yo": "dáwọ́ dúró",
+     "en": "stop",
+     "id": "r-b1-lagos-g5"
+    },
+    {
+     "yo": "súnkẹrẹ-fàkẹrẹ",
+     "en": "traffic jam",
+     "id": "r-b1-lagos-g6"
+    },
+    {
+     "yo": "ṣiṣẹ́ kára",
+     "en": "work hard",
+     "id": "r-b1-lagos-g7"
+    },
+    {
+     "yo": "ìparí ọ̀sẹ̀",
+     "en": "weekend",
+     "id": "r-b1-lagos-g8"
+    },
+    {
+     "yo": "etíkun",
+     "en": "beach, seaside",
+     "id": "r-b1-lagos-g9"
+    },
+    {
+     "yo": "lójoojúmọ́",
+     "en": "every day",
+     "id": "r-b1-lagos-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Where is the writer from?",
+     "o": [
+      "Ibadan",
+      "Ogbomoso",
+      "Lagos"
+     ],
+     "a": "Ogbomoso"
+    },
+    {
+     "t": "choice",
+     "q": "What kind of company does he work for?",
+     "o": [
+      "A bank",
+      "A medicine maker",
+      "A school"
+     ],
+     "a": "A medicine maker"
+    },
+    {
+     "t": "choice",
+     "q": "Why does he get up at 4:30?",
+     "o": [
+      "To go to the gym",
+      "To arrive at work early, because of traffic",
+      "To call his mother"
+     ],
+     "a": "To arrive at work early, because of traffic"
+    },
+    {
+     "t": "choice",
+     "q": "How does he deal with the high rent?",
+     "o": [
+      "He lives with his family",
+      "He shares a flat with a friend",
+      "He lives far outside Lagos"
+     ],
+     "a": "He shares a flat with a friend"
+    },
+    {
+     "t": "choice",
+     "q": "What does “ilé ṣì ni ilé” tell us about his feelings?",
+     "o": [
+      "He hates Lagos",
+      "He still feels his home town is home",
+      "He wants to buy a house"
+     ],
+     "a": "He still feels his home town is home"
+    }
+   ]
+  },
+  {
+   "id": "r-b1-market-woman",
+   "level": "B1",
+   "title": "A market woman's story",
+   "titleYo": "Ìtàn ìyá ọlọ́jà",
+   "summary": "Àlàké has sold beans in the market for twenty years; she tells how the work raised her children and what the market means to her.",
+   "after": [
+    "g-habitual",
+    "g-relative",
+    "money"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b1-market-woman-s1",
+      "yo": "Orúkọ mi ni Àlàké, mo sì ti ń ta ẹ̀wà ní ọjà ìlú wa fún ogún ọdún.",
+      "en": "My name is Àlàké, and I've been selling beans in our town's market for twenty years.",
+      "gloss": "name my FOC Àlàké I and PERF PROG sell beans at market town our for twenty year"
+     },
+     {
+      "id": "r-b1-market-woman-s2",
+      "yo": "Mo máa ń jí ní aago mẹ́rin àárọ̀ láti lọ ra ẹ̀wà lọ́wọ́ àwọn àgbẹ̀.",
+      "en": "I get up at four in the morning to go and buy beans from the farmers."
+     },
+     {
+      "id": "r-b1-market-woman-s3",
+      "yo": "Iṣẹ́ yìí ni mo fi tọ́ ọmọ mẹ́rin.",
+      "en": "It was with this work that I raised four children.",
+      "gloss": "work this FOC I use raise child four"
+     },
+     {
+      "id": "r-b1-market-woman-s4",
+      "yo": "Àkọ́bí mi ti di dókítà báyìí, àbíkẹ́yìn mi sì wà ní yunifásítì.",
+      "en": "My first-born is now a doctor, and my youngest is at university."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-market-woman-s5",
+      "yo": "Ọjà kì í ṣe ibi tí a ti ń ta nǹkan nìkan.",
+      "en": "The market isn't only a place where we sell things.",
+      "gloss": "market NEG HTS be place REL we PERF PROG sell thing only"
+     },
+     {
+      "id": "r-b1-market-woman-s6",
+      "yo": "Ibẹ̀ ni a ti ń gbọ́ ìròyìn, ibẹ̀ ni a ti ń rí ọ̀rẹ́.",
+      "en": "It's where we hear the news, and where we find friends."
+     },
+     {
+      "id": "r-b1-market-woman-s7",
+      "yo": "Tí ọlọ́jà kan bá ṣàìsàn, àwọn yòókù á bá a ta ọjà rẹ̀.",
+      "en": "If one trader falls ill, the others sell her goods for her.",
+      "gloss": "if trader one COND be.ill PL remaining FUT with 3SG sell goods her"
+     },
+     {
+      "id": "r-b1-market-woman-s8",
+      "yo": "Àwọn oníbàárà mi kan ti ń rà lọ́wọ́ mi láti ìgbà tí wọ́n wà ní kékeré.",
+      "en": "Some of my customers have been buying from me since they were small."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-market-woman-s9",
+      "yo": "Ìṣòro tó tóbi jù lónìí ni pé owó ọjà ń gòkè lójoojúmọ́.",
+      "en": "The biggest problem today is that prices go up every day."
+     },
+     {
+      "id": "r-b1-market-woman-s10",
+      "yo": "Àwọn èèyàn kò lówó lọ́wọ́ mọ́, wọ́n sì ń ra díẹ̀ ju ti tẹ́lẹ̀ lọ.",
+      "en": "People don't have money any more, and they buy less than before.",
+      "gloss": "PL person NEG have.money in.hand anymore they and PROG buy little surpass of before go"
+     },
+     {
+      "id": "r-b1-market-woman-s11",
+      "yo": "Ṣùgbọ́n mi ò sọ̀rètí nù.",
+      "en": "But I haven't lost hope."
+     },
+     {
+      "id": "r-b1-market-woman-s12",
+      "yo": "Bí ọjà bá ṣe dáadáa, inú mi á dùn; bí kò bá ṣe dáadáa, ọ̀la ń bọ̀.",
+      "en": "If business is good, I'm happy; if it isn't, there's always tomorrow."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọlọ́jà",
+     "en": "trader, market seller",
+     "id": "r-b1-market-woman-g1"
+    },
+    {
+     "yo": "tọ́",
+     "en": "raise, bring up (a child)",
+     "id": "r-b1-market-woman-g2"
+    },
+    {
+     "yo": "àkọ́bí",
+     "en": "first-born",
+     "id": "r-b1-market-woman-g3"
+    },
+    {
+     "yo": "àbíkẹ́yìn",
+     "en": "last-born",
+     "id": "r-b1-market-woman-g4"
+    },
+    {
+     "yo": "ṣàìsàn",
+     "en": "be ill",
+     "id": "r-b1-market-woman-g5"
+    },
+    {
+     "yo": "yòókù",
+     "en": "the others",
+     "id": "r-b1-market-woman-g6"
+    },
+    {
+     "yo": "oníbàárà",
+     "en": "customer",
+     "id": "r-b1-market-woman-g7"
+    },
+    {
+     "yo": "gòkè",
+     "en": "go up, rise",
+     "id": "r-b1-market-woman-g8"
+    },
+    {
+     "yo": "lówó lọ́wọ́",
+     "en": "have money on you",
+     "id": "r-b1-market-woman-g9"
+    },
+    {
+     "yo": "sọ ìrètí nù",
+     "en": "lose hope",
+     "id": "r-b1-market-woman-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What does Àlàké sell?",
+     "o": [
+      "Yams",
+      "Beans",
+      "Cloth"
+     ],
+     "a": "Beans"
+    },
+    {
+     "t": "choice",
+     "q": "What has her work made possible?",
+     "o": [
+      "Raising four children",
+      "Buying a car",
+      "Travelling abroad"
+     ],
+     "a": "Raising four children"
+    },
+    {
+     "t": "choice",
+     "q": "What happens when a trader falls ill?",
+     "o": [
+      "Her stall is closed",
+      "The others sell her goods for her",
+      "She loses her place"
+     ],
+     "a": "The others sell her goods for her"
+    },
+    {
+     "t": "choice",
+     "q": "What is her biggest problem now?",
+     "o": [
+      "Rising prices",
+      "Bad weather",
+      "Thieves"
+     ],
+     "a": "Rising prices"
+    },
+    {
+     "t": "choice",
+     "q": "What is her attitude at the end?",
+     "o": [
+      "Hopeless",
+      "Hopeful",
+      "Angry"
+     ],
+     "a": "Hopeful"
+    }
+   ]
+  },
+  {
+   "id": "r-b2-talking-drum",
+   "level": "B2",
+   "title": "The drum that talks",
+   "titleYo": "Ìlù tí ń sọ̀rọ̀",
+   "summary": "How the hourglass-shaped gángan and dùndún drums imitate the tones of Yoruba, and what that means for the language.",
+   "after": [
+    "g-impersonal",
+    "g-discourse",
+    "arts"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-talking-drum-s1",
+      "yo": "Ṣé o mọ̀ pé ìlù lè sọ̀rọ̀?",
+      "en": "Did you know that a drum can talk?"
+     },
+     {
+      "id": "r-b2-talking-drum-s2",
+      "yo": "Ní ilẹ̀ Yorùbá, èyí kì í ṣe àwàdà.",
+      "en": "In Yorubaland, that is no joke."
+     },
+     {
+      "id": "r-b2-talking-drum-s3",
+      "yo": "Nítorí pé Yorùbá jẹ́ èdè olóhùn, ìlù tí ó lè yí ohùn rẹ̀ padà lè fara wé ọ̀rọ̀ ẹnu.",
+      "en": "Because Yoruba is a tonal language, a drum that can change its pitch can imitate speech."
+     },
+     {
+      "id": "r-b2-talking-drum-s4",
+      "yo": "Ìlù tí a mọ̀ jùlọ fún èyí ni gángan àti ìyá ìlù dùndún.",
+      "en": "The best-known drums for this are the gángan and the dùndún mother drum."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-talking-drum-s5",
+      "yo": "Àwọn ìlù wọ̀nyí fẹ̀ lókè àti nísàlẹ̀, wọ́n sì tẹ́ẹ́rẹ́ ní àárín.",
+      "en": "These drums are wide at the top and the bottom and narrow in the middle."
+     },
+     {
+      "id": "r-b2-talking-drum-s6",
+      "yo": "Awọ ló wà lójú méjèèjì, okùn púpọ̀ sì so wọ́n pọ̀.",
+      "en": "There is a skin on both ends, and many cords tie them together."
+     },
+     {
+      "id": "r-b2-talking-drum-s7",
+      "yo": "Onílù máa ń fi ìlù náà sí abẹ́ apá rẹ̀, ó sì ń fi ọ̀pá tí ó tẹ̀ lù ú.",
+      "en": "The drummer holds the drum under his arm and beats it with a curved stick."
+     },
+     {
+      "id": "r-b2-talking-drum-s8",
+      "yo": "Tí ó bá fún okùn náà, ohùn ìlù á ròkè; tí ó bá tú u sílẹ̀, ohùn á wálẹ̀.",
+      "en": "When he squeezes the cords, the pitch rises; when he releases them, it falls."
+     },
+     {
+      "id": "r-b2-talking-drum-s9",
+      "yo": "Bẹ́ẹ̀ ni onílù ṣe ń “sọ” orúkọ àti oríkì àwọn èèyàn níbi ayẹyẹ.",
+      "en": "That is how a drummer “says” people's names and praise poetry at celebrations."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-talking-drum-s10",
+      "yo": "Àwọn àgbà tí wọ́n mọ èdè ìlù dáadáa lè gbọ́ ohun tí ìlù ń sọ bí ẹni pé ènìyàn ló ń sọ̀rọ̀.",
+      "en": "Elders who know drum language well can understand what the drum says as if a person were speaking."
+     },
+     {
+      "id": "r-b2-talking-drum-s11",
+      "yo": "Láyé àtijọ́, wọ́n fi ìlù ránṣẹ́ láti abúlé kan sí òmíràn, wọ́n sì fi kí ọba ní ààfin.",
+      "en": "In the past, messages were sent by drum from one village to another, and the king was greeted with it in his palace."
+     },
+     {
+      "id": "r-b2-talking-drum-s12",
+      "yo": "Lónìí, gángan wà nínú orin jùjú, fújì àti àpàlà, ó sì ti dé gbogbo àgbáyé.",
+      "en": "Today the gángan is heard in jùjú, fújì and àpàlà music, and it has travelled all over the world."
+     },
+     {
+      "id": "r-b2-talking-drum-s13",
+      "yo": "Ṣùgbọ́n ọ̀pọ̀ ọ̀dọ́ kò lóye èdè ìlù mọ́.",
+      "en": "But many young people no longer understand drum language."
+     },
+     {
+      "id": "r-b2-talking-drum-s14",
+      "yo": "Ẹ̀kọ́ kan wà nínú èyí fún akẹ́kọ̀ọ́ èdè Yorùbá: ohùn ni ẹ̀mí èdè wa.",
+      "en": "There's a lesson in this for learners of Yoruba: tone is the soul of our language."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "èdè olóhùn",
+     "en": "tonal language",
+     "id": "r-b2-talking-drum-g1"
+    },
+    {
+     "yo": "fara wé",
+     "en": "imitate",
+     "id": "r-b2-talking-drum-g2"
+    },
+    {
+     "yo": "fẹ̀",
+     "en": "be wide",
+     "id": "r-b2-talking-drum-g3"
+    },
+    {
+     "yo": "tẹ́ẹ́rẹ́",
+     "en": "be slim, narrow",
+     "id": "r-b2-talking-drum-g4"
+    },
+    {
+     "yo": "awọ",
+     "en": "skin, hide",
+     "id": "r-b2-talking-drum-g5"
+    },
+    {
+     "yo": "okùn",
+     "en": "cord, rope",
+     "id": "r-b2-talking-drum-g6"
+    },
+    {
+     "yo": "abẹ́ apá",
+     "en": "armpit, under the arm",
+     "id": "r-b2-talking-drum-g7"
+    },
+    {
+     "yo": "ròkè / wálẹ̀",
+     "en": "go up / come down",
+     "id": "r-b2-talking-drum-g8"
+    },
+    {
+     "yo": "oríkì",
+     "en": "praise poetry, praise names",
+     "id": "r-b2-talking-drum-g9"
+    },
+    {
+     "yo": "ààfin",
+     "en": "palace",
+     "id": "r-b2-talking-drum-g10"
+    },
+    {
+     "yo": "àgbáyé",
+     "en": "the whole world",
+     "id": "r-b2-talking-drum-g11"
+    },
+    {
+     "yo": "lóye",
+     "en": "understand",
+     "id": "r-b2-talking-drum-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Why can a Yoruba drum imitate speech?",
+     "o": [
+      "Because Yoruba is a tonal language",
+      "Because drums are loud",
+      "Because drummers sing"
+     ],
+     "a": "Because Yoruba is a tonal language"
+    },
+    {
+     "t": "choice",
+     "q": "How does the drummer raise the pitch?",
+     "o": [
+      "By hitting harder",
+      "By squeezing the cords",
+      "By wetting the skin"
+     ],
+     "a": "By squeezing the cords"
+    },
+    {
+     "t": "choice",
+     "q": "What did drums do in the past, apart from music?",
+     "o": [
+      "Carried messages and greeted the king",
+      "Told the time",
+      "Kept animals away"
+     ],
+     "a": "Carried messages and greeted the king"
+    },
+    {
+     "t": "choice",
+     "q": "What worries the writer?",
+     "o": [
+      "Drums are too expensive",
+      "Many young people no longer understand drum language",
+      "Drummers have stopped playing"
+     ],
+     "a": "Many young people no longer understand drum language"
+    },
+    {
+     "t": "choice",
+     "q": "What is the writer's message to learners?",
+     "o": [
+      "Learn to drum",
+      "Tone is the soul of the language",
+      "Listen to fújì"
+     ],
+     "a": "Tone is the soul of the language"
+    }
+   ]
+  },
+  {
+   "id": "r-b2-names",
+   "level": "B2",
+   "title": "What's in a Yoruba name?",
+   "titleYo": "Orúkọ Yorùbá àti ìtumọ̀ wọn",
+   "summary": "Yoruba names tell stories: names that come with the birth, family names, praise names and what they mean.",
+   "after": [
+    "g-nominal",
+    "c-names"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-names-s1",
+      "yo": "Fún Yorùbá, orúkọ kì í ṣe ohun tí a kàn mú láìnídìí.",
+      "en": "For the Yoruba, a name is not something picked for no reason."
+     },
+     {
+      "id": "r-b2-names-s2",
+      "yo": "Orúkọ máa ń sọ ìtàn ìdílé, ipò tí wọ́n bí ọmọ sí, tàbí ìrètí àwọn òbí.",
+      "en": "A name tells the family's story, the circumstances of the birth, or the parents' hopes."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-names-s3",
+      "yo": "Àwọn orúkọ kan wà tí ọmọ “mú wá láti ọ̀run”: orúkọ àmútọ̀runwá.",
+      "en": "There are names a child “brings from heaven”: àmútọ̀runwá names."
+     },
+     {
+      "id": "r-b2-names-s4",
+      "yo": "Fún àpẹẹrẹ, ìbejì àkọ́kọ́ ni Táíwò, èkejì sì ni Kẹ́hìndé.",
+      "en": "For example, the first twin is Táíwò and the second Kẹ́hìndé."
+     },
+     {
+      "id": "r-b2-names-s5",
+      "yo": "Táíwò túmọ̀ sí “tọ́ ayé wò”, nítorí pé òun ló kọ́kọ́ jáde wá wo ayé.",
+      "en": "Táíwò means “taste the world”, because that twin comes out first to see the world."
+     },
+     {
+      "id": "r-b2-names-s6",
+      "yo": "Ọmọ tí a bí lẹ́yìn ìbejì ni Ìdòwú.",
+      "en": "The child born after twins is Ìdòwú."
+     },
+     {
+      "id": "r-b2-names-s7",
+      "yo": "Ọmọ tí ó bá fi ẹsẹ̀ wáyé ni a ń pè ní Ìgè.",
+      "en": "A child born feet first is called Ìgè."
+     },
+     {
+      "id": "r-b2-names-s8",
+      "yo": "Ọmọ tí ó dì ìwọ́ mọ́ ọrùn ni Òjó tí ó bá jẹ́ ọkùnrin, tàbí Àìná tí ó bá jẹ́ obìnrin.",
+      "en": "A child born with the cord around its neck is Òjó if a boy, or Àìná if a girl.",
+      "verify": true
+     }
+    ],
+    [
+     {
+      "id": "r-b2-names-s9",
+      "yo": "Àwọn orúkọ mìíràn sọ nípa ìdílé: Adé fi hàn pé ìdílé ọba ni, Olú àti Ọlá sì wọ́pọ̀ púpọ̀.",
+      "en": "Other names speak of the family: Adé (crown) shows a royal family, and Olú and Ọlá are very common."
+     },
+     {
+      "id": "r-b2-names-s10",
+      "yo": "Adéwálé túmọ̀ sí “adé wá sílé”, Ọláolúwa sì túmọ̀ sí “ọlá Olúwa”.",
+      "en": "Adéwálé means “the crown has come home”, and Ọláolúwa means “the glory of God”."
+     },
+     {
+      "id": "r-b2-names-s11",
+      "yo": "Yàtọ̀ sí èyí, ọmọ kan lè ní oríkì, ìyẹn orúkọ ìyìn, bí Àkàndé tàbí Àyìnkẹ́.",
+      "en": "Apart from this, a child can have an oríkì, a praise name, such as Àkàndé or Àyìnkẹ́."
+     },
+     {
+      "id": "r-b2-names-s12",
+      "yo": "Lónìí, ọ̀pọ̀ ìdílé ló tún ń fún ọmọ ní orúkọ ẹ̀sìn lẹ́gbẹ̀ẹ́ orúkọ Yorùbá.",
+      "en": "Today many families also give a religious name alongside the Yoruba ones."
+     },
+     {
+      "id": "r-b2-names-s13",
+      "yo": "Bí o bá fẹ́ mọ ìtumọ̀ orúkọ Yorùbá kan, bi ẹni tí ó ń jẹ́ ẹ́: inú rẹ̀ yóò dùn láti sọ ìtàn rẹ̀ fún ọ.",
+      "en": "If you want to know the meaning of a Yoruba name, ask the person who bears it: they'll be glad to tell you its story."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "láìnídìí",
+     "en": "for no reason",
+     "id": "r-b2-names-g1"
+    },
+    {
+     "yo": "ipò",
+     "en": "position, circumstance",
+     "id": "r-b2-names-g2"
+    },
+    {
+     "yo": "orúkọ àmútọ̀runwá",
+     "en": "a name the child brings from heaven",
+     "id": "r-b2-names-g3"
+    },
+    {
+     "yo": "ìbejì",
+     "en": "twins",
+     "id": "r-b2-names-g4"
+    },
+    {
+     "yo": "wáyé",
+     "en": "come into the world; take place",
+     "id": "r-b2-names-g5"
+    },
+    {
+     "yo": "ìwọ́",
+     "en": "umbilical cord",
+     "id": "r-b2-names-g6"
+    },
+    {
+     "yo": "wọ́pọ̀",
+     "en": "be common",
+     "id": "r-b2-names-g7"
+    },
+    {
+     "yo": "ọlá",
+     "en": "wealth, honour, glory",
+     "id": "r-b2-names-g8"
+    },
+    {
+     "yo": "oríkì",
+     "en": "praise name",
+     "id": "r-b2-names-g9"
+    },
+    {
+     "yo": "orúkọ ìyìn",
+     "en": "praise name",
+     "id": "r-b2-names-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "According to the text, what can a name tell?",
+     "o": [
+      "Only the day of the week",
+      "The family's story, the birth or the parents' hopes",
+      "The child's future job"
+     ],
+     "a": "The family's story, the birth or the parents' hopes"
+    },
+    {
+     "t": "choice",
+     "q": "Who is Kẹ́hìndé?",
+     "o": [
+      "The first twin",
+      "The second twin",
+      "The child after twins"
+     ],
+     "a": "The second twin"
+    },
+    {
+     "t": "choice",
+     "q": "What does a name beginning with Adé suggest?",
+     "o": [
+      "A royal family",
+      "A farming family",
+      "A family of drummers"
+     ],
+     "a": "A royal family"
+    },
+    {
+     "t": "choice",
+     "q": "What are Àkàndé and Àyìnkẹ́?",
+     "o": [
+      "Religious names",
+      "Praise names (oríkì)",
+      "Surnames"
+     ],
+     "a": "Praise names (oríkì)"
+    },
+    {
+     "t": "choice",
+     "q": "What does the writer suggest you do to learn a name's meaning?",
+     "o": [
+      "Look it up online",
+      "Ask the person who has it",
+      "Ask a priest"
+     ],
+     "a": "Ask the person who has it"
+    }
+   ]
+  },
+  {
+   "id": "r-b2-japa",
+   "level": "B2",
+   "title": "To go or to stay?",
+   "titleYo": "Ṣé kí n lọ àbí kí n dúró?",
+   "summary": "An opinion piece (by an invented writer) weighing up the wave of young Nigerians emigrating, known as japa.",
+   "after": [
+    "g-discourse",
+    "g-conditional",
+    "ideas"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-japa-s1",
+      "yo": "Lóde òní, ọ̀rọ̀ “japa” ti di ọ̀rọ̀ ẹnu gbogbo èèyàn.",
+      "en": "These days, “japa” is on everyone's lips."
+     },
+     {
+      "id": "r-b2-japa-s2",
+      "yo": "Ọ̀pọ̀ ọ̀dọ́ ló ń kúrò ní Nàìjíríà lọ sí ilẹ̀ Gẹ̀ẹ́sì, Kánádà àti àwọn orílẹ̀-èdè mìíràn láti wá iṣẹ́ àti ẹ̀kọ́.",
+      "en": "Many young people are leaving Nigeria for Britain, Canada and other countries in search of work and education."
+     },
+     {
+      "id": "r-b2-japa-s3",
+      "yo": "Àwọn kan sọ pé èyí dára: àwọn tí ó lọ ń fi owó ránṣẹ́ sílé, wọ́n sì ń kọ́ ìmọ̀ tuntun.",
+      "en": "Some say this is good: those who leave send money home and learn new skills."
+     },
+     {
+      "id": "r-b2-japa-s4",
+      "yo": "Àwọn mìíràn sọ pé ó léwu fún ọjọ́ iwájú orílẹ̀-èdè wa.",
+      "en": "Others say it is dangerous for our country's future."
+     },
+     {
+      "id": "r-b2-japa-s5",
+      "yo": "Tí gbogbo dókítà àti olùkọ́ bá lọ, ta ni yóò tọ́jú àwọn tí ó kù?",
+      "en": "If all the doctors and teachers leave, who will take care of those who are left?"
+     }
+    ],
+    [
+     {
+      "id": "r-b2-japa-s6",
+      "yo": "Ní tèmi, ọ̀rọ̀ náà ní ojú méjì.",
+      "en": "In my view, the issue has two sides."
+     },
+     {
+      "id": "r-b2-japa-s7",
+      "yo": "Kò burú kí èèyàn wá ìgbésí ayé tí ó dára jù; ẹ̀tọ́ gbogbo ènìyàn ni.",
+      "en": "There's nothing wrong with seeking a better life; it is everyone's right."
+     },
+     {
+      "id": "r-b2-japa-s8",
+      "yo": "Ṣùgbọ́n ojúṣe ìjọba ni láti jẹ́ kí ìlú dára débi pé àwọn ọ̀dọ́ yóò fẹ́ dúró.",
+      "en": "But it is the government's duty to make the country good enough that the young will want to stay."
+     },
+     {
+      "id": "r-b2-japa-s9",
+      "yo": "Iná mànàmáná, ààbò, iṣẹ́ àti ilé ìwòsàn tó péye ni àwọn ọ̀dọ́ ń wá.",
+      "en": "Electricity, security, jobs and decent hospitals are what young people are looking for."
+     },
+     {
+      "id": "r-b2-japa-s10",
+      "yo": "Bí ìjọba bá pèsè àwọn nǹkan wọ̀nyí, ọ̀pọ̀ kò ní fẹ́ lọ.",
+      "en": "If the government provides these things, many will not want to go."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-japa-s11",
+      "yo": "Àwọn tí ó ti lọ náà lè ràn wá lọ́wọ́, nípa ìdókòwò àti ìmọ̀ tí wọ́n bá mú padà wá.",
+      "en": "Those who have already gone can also help us, through investment and the knowledge they bring back."
+     },
+     {
+      "id": "r-b2-japa-s12",
+      "yo": "Gẹ́gẹ́ bí àwọn àgbà ti sọ, “Àjò ò lè dà bí ilé.”",
+      "en": "As the elders say, “Abroad can never be like home.”"
+     },
+     {
+      "id": "r-b2-japa-s13",
+      "yo": "Ìbéèrè tí ó yẹ kí a máa bi ara wa ni pé: báwo ni a ṣe lè sọ ilé di ibi tí ẹnikẹ́ni kò ní fẹ́ sá kúrò?",
+      "en": "The question we should be asking ourselves is: how can we make home a place nobody wants to run from?"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọ̀rọ̀ ẹnu",
+     "en": "talk, topic of conversation",
+     "id": "r-b2-japa-g1"
+    },
+    {
+     "yo": "léwu",
+     "en": "be dangerous",
+     "id": "r-b2-japa-g2"
+    },
+    {
+     "yo": "ní tèmi",
+     "en": "in my view",
+     "id": "r-b2-japa-g3"
+    },
+    {
+     "yo": "ojú méjì",
+     "en": "two sides (of an issue)",
+     "id": "r-b2-japa-g4"
+    },
+    {
+     "yo": "ojúṣe",
+     "en": "duty, responsibility",
+     "id": "r-b2-japa-g5"
+    },
+    {
+     "yo": "débi pé",
+     "en": "so much that, to the point that",
+     "id": "r-b2-japa-g6"
+    },
+    {
+     "yo": "péye",
+     "en": "be adequate, proper",
+     "id": "r-b2-japa-g7"
+    },
+    {
+     "yo": "pèsè",
+     "en": "provide",
+     "id": "r-b2-japa-g8"
+    },
+    {
+     "yo": "ìdókòwò",
+     "en": "investment",
+     "id": "r-b2-japa-g9"
+    },
+    {
+     "yo": "sọ … di",
+     "en": "turn … into",
+     "id": "r-b2-japa-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What does the first argument in favour of japa say?",
+     "o": [
+      "Emigrants send money home and learn skills",
+      "Nigeria has too many people",
+      "It's cheaper abroad"
+     ],
+     "a": "Emigrants send money home and learn skills"
+    },
+    {
+     "t": "choice",
+     "q": "What is the main danger mentioned?",
+     "o": [
+      "Losing doctors and teachers",
+      "Losing the language",
+      "Higher taxes"
+     ],
+     "a": "Losing doctors and teachers"
+    },
+    {
+     "t": "choice",
+     "q": "Whose duty does the writer say it is to keep young people?",
+     "o": [
+      "Parents'",
+      "The government's",
+      "Churches'"
+     ],
+     "a": "The government's"
+    },
+    {
+     "t": "choice",
+     "q": "What is the writer's overall position?",
+     "o": [
+      "Everyone should leave",
+      "Nobody should leave",
+      "Leaving is a right, but the country must give people reasons to stay"
+     ],
+     "a": "Leaving is a right, but the country must give people reasons to stay"
+    },
+    {
+     "t": "choice",
+     "q": "Which proverb does the writer quote?",
+     "o": [
+      "Àjò ò lè dà bí ilé",
+      "Ìka ọwọ́ kò dọ́gba",
+      "Ọgbọ́n ju agbára lọ"
+     ],
+     "a": "Àjò ò lè dà bí ilé"
+    }
+   ],
+   "culture": [
+    "“Japa” is Nigerian slang, from Yoruba, for running off — now used across Nigeria for emigrating."
+   ]
+  },
+  {
+   "id": "r-c1-respect",
+   "level": "C1",
+   "title": "Respect and greeting in Yoruba culture",
+   "titleYo": "Ọ̀wọ̀ àti ìkíni nínú àṣà Yorùbá",
+   "summary": "An essay on why greeting and respect are at the heart of Yoruba culture, and what the ideal of the ọmọlúàbí really means.",
+   "after": [
+    "g-rhetoric",
+    "g-concessive",
+    "c-respect"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-c1-respect-s1",
+      "yo": "Bí ẹnìkan bá fẹ́ mọ ọmọ Yorùbá gidi, kí ó wo bí ó ṣe ń kíni.",
+      "en": "If you want to know a true Yoruba person, look at how they greet."
+     },
+     {
+      "id": "r-c1-respect-s2",
+      "yo": "Ìkíni kì í ṣe ọ̀rọ̀ ẹnu lásán nínú àṣà wa; àmì ìwà ni, ó sì jẹ́ ìdánimọ̀.",
+      "en": "In our culture a greeting is not mere words; it is a sign of character, and of identity."
+     },
+     {
+      "id": "r-c1-respect-s3",
+      "yo": "Kò sí àsìkò tàbí iṣẹ́ kan tí Yorùbá kò ní ìkíni fún: a ń kí ẹni tí ń ṣiṣẹ́ pé “Ẹ kú iṣẹ́”, a sì ń kí ẹni tí ó ti ìrìnàjò dé pé “Ẹ kú àbọ̀”.",
+      "en": "There is no time or activity the Yoruba have no greeting for: we greet someone at work with “Ẹ kú iṣẹ́”, and someone back from a journey with “Ẹ kú àbọ̀”."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-respect-s4",
+      "yo": "Ọ̀nà tí a ń gbà kíni ni ó ń fi ọ̀wọ̀ hàn.",
+      "en": "It is the manner of greeting that shows respect."
+     },
+     {
+      "id": "r-c1-respect-s5",
+      "yo": "Ọkùnrin máa ń dọ̀bálẹ̀ fún àgbà, obìnrin sì máa ń kúnlẹ̀.",
+      "en": "Men lie down before elders, and women kneel."
+     },
+     {
+      "id": "r-c1-respect-s6",
+      "yo": "Ọ̀dọ́ kì í pe àgbà lórúkọ; “ẹ” àti “wọ́n” ni a fi ń bá àgbà sọ̀rọ̀ tàbí sọ̀rọ̀ nípa rẹ̀.",
+      "en": "The young never call an elder by name; “ẹ” and “wọ́n” are used to speak to an elder or about one."
+     },
+     {
+      "id": "r-c1-respect-s7",
+      "yo": "Àwọn kan lè rò pé àṣà yìí ti lọ́jọ́ lórí, pé ayé òde òní kò ní àyè fún un mọ́.",
+      "en": "Some may think this custom is outdated, that modern life has no room for it any more."
+     },
+     {
+      "id": "r-c1-respect-s8",
+      "yo": "Ṣùgbọ́n ọ̀wọ̀ kì í ṣe ẹrú; ọ̀nà ni tí a fi ń jẹ́wọ́ pé ìrírí àwọn tí ó ṣáájú wa ṣe pàtàkì.",
+      "en": "But respect is not servitude; it is how we acknowledge that the experience of those who came before us matters."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-respect-s9",
+      "yo": "Àwọn àgbà wa sọ pé: “Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun.”",
+      "en": "Our elders say: “If a child knows how to wash its hands, it will eat with the elders.”"
+     },
+     {
+      "id": "r-c1-respect-s10",
+      "yo": "Ọmọdé tí ó bá mọ bí a ṣe ń bọ̀wọ̀ fún àgbà yóò kọ́ ọgbọ́n lọ́dọ̀ wọn, yóò sì rí ìrànlọ́wọ́ gbà nígbà ìṣòro.",
+      "en": "A child who knows how to honour elders will learn wisdom from them, and will find help in hard times."
+     },
+     {
+      "id": "r-c1-respect-s11",
+      "yo": "Bákan náà, ọ̀wọ̀ ń lọ sí ọ̀nà méjèèjì: àgbà tí kò bọ̀wọ̀ fún ọmọdé kò lè retí ọ̀wọ̀ tòótọ́ láti ọ̀dọ̀ rẹ̀.",
+      "en": "Likewise, respect runs both ways: an elder who does not respect a child cannot expect true respect from them."
+     },
+     {
+      "id": "r-c1-respect-s12",
+      "yo": "Nítorí náà, ọmọlúàbí kì í ṣe ẹni tí ó kàn ń dọ̀bálẹ̀; ẹni tí ìwà rẹ̀, ọ̀rọ̀ rẹ̀ àti ìṣe rẹ̀ bá ara wọn mu ni.",
+      "en": "So an ọmọlúàbí is not just someone who lies down to greet; it is someone whose character, words and deeds are all in keeping with one another."
+     },
+     {
+      "id": "r-c1-respect-s13",
+      "yo": "Bí a ti ń kọ́ èdè Yorùbá, ẹ jẹ́ kí a kọ́ ìkíni rẹ̀ pẹ̀lú, nítorí pé “Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí; tó bá dénú rẹ̀, á di odidi.”",
+      "en": "As we learn Yoruba, let us learn its greetings too, for “Half a word is all one says to an ọmọlúàbí; once it is inside them, it becomes whole.”"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "kíni",
+     "en": "greet (someone)",
+     "id": "r-c1-respect-g1"
+    },
+    {
+     "yo": "àmì",
+     "en": "sign, mark",
+     "id": "r-c1-respect-g2"
+    },
+    {
+     "yo": "ìdánimọ̀",
+     "en": "identity",
+     "id": "r-c1-respect-g3"
+    },
+    {
+     "yo": "lọ́jọ́ lórí",
+     "en": "be old, outdated",
+     "id": "r-c1-respect-g4"
+    },
+    {
+     "yo": "àyè",
+     "en": "room, space, opportunity",
+     "id": "r-c1-respect-g5"
+    },
+    {
+     "yo": "jẹ́wọ́",
+     "en": "acknowledge, confess",
+     "id": "r-c1-respect-g6"
+    },
+    {
+     "yo": "bọ̀wọ̀ fún",
+     "en": "respect, honour",
+     "id": "r-c1-respect-g7"
+    },
+    {
+     "yo": "bá ara wọn mu",
+     "en": "match, be consistent",
+     "id": "r-c1-respect-g8"
+    },
+    {
+     "yo": "ọmọlúàbí",
+     "en": "a person of good character and breeding",
+     "id": "r-c1-respect-g9"
+    },
+    {
+     "yo": "odidi",
+     "en": "whole",
+     "id": "r-c1-respect-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "According to the essay, what is a greeting in Yoruba culture?",
+     "o": [
+      "Just a habit",
+      "A sign of character and identity",
+      "Only for elders"
+     ],
+     "a": "A sign of character and identity"
+    },
+    {
+     "t": "choice",
+     "q": "What objection does the writer anticipate?",
+     "o": [
+      "That greetings are too long",
+      "That the custom is outdated",
+      "That English is easier"
+     ],
+     "a": "That the custom is outdated"
+    },
+    {
+     "t": "choice",
+     "q": "How does the writer answer it?",
+     "o": [
+      "Respect is a way of acknowledging the value of experience",
+      "Elders must be obeyed",
+      "Modern life is bad"
+     ],
+     "a": "Respect is a way of acknowledging the value of experience"
+    },
+    {
+     "t": "choice",
+     "q": "What does “respect runs both ways” imply?",
+     "o": [
+      "Elders must also respect the young",
+      "Children should greet twice",
+      "Respect is optional"
+     ],
+     "a": "Elders must also respect the young"
+    },
+    {
+     "t": "choice",
+     "q": "What is an ọmọlúàbí, according to the essay?",
+     "o": [
+      "Someone who greets loudly",
+      "Someone whose character, words and deeds agree",
+      "Someone from a royal family"
+     ],
+     "a": "Someone whose character, words and deeds agree"
+    }
+   ]
+  },
+  {
+   "id": "r-c1-proverbs",
+   "level": "C1",
+   "title": "Proverbs in today's world",
+   "titleYo": "Òwe nínú ayé òde òní",
+   "summary": "Why proverbs still matter in Yoruba, the etiquette of using them, and how they live on in radio, music and online.",
+   "after": [
+    "g-rhetoric",
+    "c-proverb-use"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-c1-proverbs-s1",
+      "yo": "“Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a.” Báyìí ni àwọn baba ńlá wa ṣe ṣàlàyé ipò òwe nínú èdè Yorùbá.",
+      "en": "“The proverb is the horse of speech; when speech is lost, it is the proverb we ride to find it.” That is how our ancestors explained the place of proverbs in Yoruba."
+     },
+     {
+      "id": "r-c1-proverbs-s2",
+      "yo": "Òwe kì í ṣe ohun ọ̀ṣọ́ lásán; ọ̀nà ni láti sọ ohun tí ó jinlẹ̀ ní ṣókí.",
+      "en": "A proverb is not mere ornament; it is a way of saying something deep in few words."
+     },
+     {
+      "id": "r-c1-proverbs-s3",
+      "yo": "Ẹni tí ó bá lo òwe dáadáa fi hàn pé òun ní ìrírí, òun sì bọ̀wọ̀ fún àwọn tí ń gbọ́.",
+      "en": "Someone who uses proverbs well shows that they have experience and respect for their listeners."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-proverbs-s4",
+      "yo": "Ṣùgbọ́n òwe ní òfin tirẹ̀.",
+      "en": "But proverbs have their own rules."
+     },
+     {
+      "id": "r-c1-proverbs-s5",
+      "yo": "Ọ̀dọ́ kì í pa òwe níwájú àgbà bí ẹni pé òun ni ó ni ín; ìdí nìyí tí ọ̀dọ́ fi máa ń kọ́kọ́ sọ pé “Àwọn àgbà máa ń sọ pé…”.",
+      "en": "A young person doesn't use a proverb in front of elders as if they owned it; that is why the young first say “The elders say…”."
+     },
+     {
+      "id": "r-c1-proverbs-s6",
+      "yo": "Lóde òní, òwe ṣì wà láàyè.",
+      "en": "Today, proverbs are still alive."
+     },
+     {
+      "id": "r-c1-proverbs-s7",
+      "yo": "A ń gbọ́ wọn lórí rédíò, nínú orin fújì àti lẹ́nu àwọn olóṣèlú.",
+      "en": "We hear them on the radio, in fújì songs and from the mouths of politicians."
+     },
+     {
+      "id": "r-c1-proverbs-s8",
+      "yo": "Àwọn ọ̀dọ́ pàápàá ń lò wọ́n lórí ayélujára láti bá ẹnìkan wí láì dárúkọ rẹ̀.",
+      "en": "Even young people use them online to tell someone off without naming them."
+     },
+     {
+      "id": "r-c1-proverbs-s9",
+      "yo": "Èyí fi hàn pé òwe kò tíì kú; aṣọ tuntun ni ó kàn wọ̀.",
+      "en": "This shows that the proverb has not died; it has simply put on new clothes."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-proverbs-s10",
+      "yo": "Fún akẹ́kọ̀ọ́ èdè, òwe ni kọ́kọ́rọ́ ìjìnlẹ̀ èrò Yorùbá.",
+      "en": "For a language learner, proverbs are the key to the depths of Yoruba thought."
+     },
+     {
+      "id": "r-c1-proverbs-s11",
+      "yo": "Kò tó kí a há wọn sórí; a gbọ́dọ̀ mọ ìgbà àti ibi tí a ń lò wọ́n.",
+      "en": "It is not enough to learn them by heart; we must know when and where to use them."
+     },
+     {
+      "id": "r-c1-proverbs-s12",
+      "yo": "Bí a bá lo òwe níbi tí kò yẹ, ó dà bí ìgbà tí èèyàn wọ agbádá lọ sí odò.",
+      "en": "Using a proverb in the wrong place is like wearing an agbada to go to the river."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ẹṣin",
+     "en": "horse",
+     "id": "r-c1-proverbs-g1"
+    },
+    {
+     "yo": "sọnù",
+     "en": "get lost",
+     "id": "r-c1-proverbs-g2"
+    },
+    {
+     "yo": "ohun ọ̀ṣọ́",
+     "en": "ornament, decoration",
+     "id": "r-c1-proverbs-g3"
+    },
+    {
+     "yo": "jinlẹ̀",
+     "en": "be deep",
+     "id": "r-c1-proverbs-g4"
+    },
+    {
+     "yo": "ní ṣókí",
+     "en": "briefly, in short",
+     "id": "r-c1-proverbs-g5"
+    },
+    {
+     "yo": "pa òwe",
+     "en": "use (cite) a proverb",
+     "id": "r-c1-proverbs-g6"
+    },
+    {
+     "yo": "láàyè",
+     "en": "alive",
+     "id": "r-c1-proverbs-g7"
+    },
+    {
+     "yo": "bá … wí",
+     "en": "scold, rebuke",
+     "id": "r-c1-proverbs-g8"
+    },
+    {
+     "yo": "dárúkọ",
+     "en": "mention by name",
+     "id": "r-c1-proverbs-g9"
+    },
+    {
+     "yo": "há … sórí",
+     "en": "learn by heart",
+     "id": "r-c1-proverbs-g10"
+    },
+    {
+     "yo": "ìjìnlẹ̀",
+     "en": "depth",
+     "id": "r-c1-proverbs-g11"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What image does the opening proverb use for proverbs?",
+     "o": [
+      "A horse that carries speech",
+      "A drum",
+      "A river"
+     ],
+     "a": "A horse that carries speech"
+    },
+    {
+     "t": "choice",
+     "q": "What does skilful use of proverbs show, according to the essay?",
+     "o": [
+      "Wealth",
+      "Experience and respect for listeners",
+      "Education abroad"
+     ],
+     "a": "Experience and respect for listeners"
+    },
+    {
+     "t": "choice",
+     "q": "Why do young people say “Àwọn àgbà máa ń sọ pé…” first?",
+     "o": [
+      "To show they don't claim the wisdom as their own",
+      "To ask for money",
+      "To end the conversation"
+     ],
+     "a": "To show they don't claim the wisdom as their own"
+    },
+    {
+     "t": "choice",
+     "q": "What does “aṣọ tuntun ni ó kàn wọ̀” mean here?",
+     "o": [
+      "Proverbs have found new settings, such as the internet",
+      "Proverbs are about clothes",
+      "People wear new clothes to festivals"
+     ],
+     "a": "Proverbs have found new settings, such as the internet"
+    },
+    {
+     "t": "choice",
+     "q": "What is the point of the agbada comparison?",
+     "o": [
+      "Agbadas are expensive",
+      "A proverb out of place is inappropriate",
+      "Rivers are dangerous"
+     ],
+     "a": "A proverb out of place is inappropriate"
+    }
+   ]
+  }
+ ]
+}

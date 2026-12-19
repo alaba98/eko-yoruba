@@ -1,0 +1,806 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "abstract",
+  "title": "Everyday abstract words",
+  "titleYo": "Ọ̀rọ̀-orúkọ àfòyemọ̀",
+  "level": "B1",
+  "order": 41,
+  "desc": "Advice, effort, opportunity, meaning, progress: the abstract nouns you need to talk about life and work.",
+  "notes": "Many abstract nouns start with ì- or à-, made from a verb: ìrònú “thought” (ronú think), ìtúmọ̀ “meaning” (túmọ̀ mean), àtìlẹyìn “support”."
+ },
+ "words": [
+  {
+   "id": "voc-abstract-itumo",
+   "yo": "ìtúmọ̀",
+   "en": "meaning; translation",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ni ìtúmọ̀ ọ̀rọ̀ yìí?",
+    "en": "What does this word mean?"
+   },
+   "register": null,
+   "notes": "Also often written ìtumọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-agbalagba",
+   "yo": "àgbàlagbà",
+   "en": "elder, adult, older person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ bọ̀wọ̀ fún àwọn àgbàlagbà.",
+    "en": "Respect your elders."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iranwo",
+   "yo": "ìrànwọ́",
+   "en": "help, assistance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A nílò ìrànwọ́.",
+    "en": "We need help."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-oran",
+   "yo": "ọ̀ràn",
+   "en": "matter, issue, case",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀ràn yìí kàn wá.",
+    "en": "This matter concerns us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ipa",
+   "yo": "ipa",
+   "en": "role; effect, impact",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó kó ipa pàtàkì.",
+    "en": "She played an important role."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ohun-elo",
+   "yo": "ohun èlò",
+   "en": "equipment, materials",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ohun èlò ìkọ́lé ti wọ́n gan-an.",
+    "en": "Building materials have become very expensive."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-esi",
+   "yo": "èsì",
+   "en": "answer, reply; result",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbà wo ni èsì ìdánwò máa jáde?",
+    "en": "When will the exam results come out?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-agbaye",
+   "yo": "àgbáyé",
+   "en": "the world",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gbajúmọ̀ káàkiri àgbáyé.",
+    "en": "He's famous all over the world."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ibudo",
+   "yo": "ibùdó",
+   "en": "station, base, camp",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ibùdó ọkọ̀ wà níbẹ̀.",
+    "en": "The motor park is over there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-agbegbe",
+   "yo": "àgbègbè",
+   "en": "area, region, neighbourhood",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àgbègbè wo lo ń gbé?",
+    "en": "Which area do you live in?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-irinse",
+   "yo": "irinṣẹ́",
+   "en": "tool",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbé irinṣẹ́ rẹ wá.",
+    "en": "Bring your tools."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-imoran",
+   "yo": "ìmọ̀ràn",
+   "en": "advice",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o lè fún mi ní ìmọ̀ràn?",
+    "en": "Can you give me some advice?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iwon",
+   "yo": "ìwọ̀n",
+   "en": "amount, measure, size",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwọ̀n wo lo fẹ́?",
+    "en": "What size do you want?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iberu",
+   "yo": "ìbẹ̀rù",
+   "en": "fear",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìbẹ̀rù kò jẹ́ kí n sọ̀rọ̀.",
+    "en": "Fear stopped me from speaking."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ironu",
+   "yo": "ìrònú",
+   "en": "thought; worry",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrònú pọ̀ lọ́kàn mi.",
+    "en": "I've got a lot on my mind."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-igbiyanju",
+   "yo": "ìgbìyànjú",
+   "en": "effort, attempt",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbìyànjú rẹ dára.",
+    "en": "You've made a good effort."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-eroja",
+   "yo": "èròjà",
+   "en": "ingredient; component",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni àwọn èròjà ọbẹ̀ yìí?",
+    "en": "What are the ingredients of this stew?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ipin",
+   "yo": "ìpín",
+   "en": "share, portion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èyí ni ìpín tìrẹ.",
+    "en": "This is your share."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-okun",
+   "yo": "okun",
+   "en": "strength, energy",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò ní okun láti dìde.",
+    "en": "He doesn't have the strength to get up."
+   },
+   "register": null,
+   "notes": "Not okùn “rope” (mid–low).",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ijamba",
+   "yo": "ìjàm̀bá",
+   "en": "accident",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjàm̀bá ọkọ̀ ṣẹlẹ̀ lójú ọ̀nà.",
+    "en": "There was a road accident."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-oore",
+   "yo": "oore",
+   "en": "kindness, favour",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mi ò ní gbàgbé oore rẹ.",
+    "en": "I won't forget your kindness."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iyanu",
+   "yo": "ìyanu",
+   "en": "wonder, miracle",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyanu ni!",
+    "en": "It's a miracle!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ajodun",
+   "yo": "àjọ̀dún",
+   "en": "festival; anniversary celebration",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣe àjọ̀dún ọdún mẹ́wàá ìgbéyàwó wa.",
+    "en": "We celebrated our tenth wedding anniversary."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-igbese",
+   "yo": "ìgbésẹ̀",
+   "en": "step, action, measure",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba ti gbé ìgbésẹ̀ lórí ọ̀rọ̀ náà.",
+    "en": "The government has taken action on the matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-eda",
+   "yo": "ẹ̀dá",
+   "en": "creature, being; nature",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ̀dá ènìyàn ni gbogbo wa.",
+    "en": "We are all human beings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iran",
+   "yo": "ìran",
+   "en": "generation; vision, sight",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìran tuntun ń bọ̀.",
+    "en": "A new generation is coming."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-isokan",
+   "yo": "ìṣọ̀kan",
+   "en": "unity",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìṣọ̀kan ni agbára.",
+    "en": "Unity is strength."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-atileyin",
+   "yo": "àtìlẹyìn",
+   "en": "support, backing",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ ṣé fún àtìlẹyìn yín.",
+    "en": "Thank you for your support."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-abala",
+   "yo": "abala",
+   "en": "section, part",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ka abala kejì.",
+    "en": "Read the second section."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-igboro",
+   "yo": "ìgboro",
+   "en": "town centre, the streets",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ariwo pọ̀ ní ìgboro.",
+    "en": "It's noisy in town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-itesiwaju",
+   "yo": "ìtẹ̀síwájú",
+   "en": "progress",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A ti ní ìtẹ̀síwájú.",
+    "en": "We've made progress."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-idanilekoo",
+   "yo": "ìdánilẹ́kọ̀ọ́",
+   "en": "training",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìdánilẹ́kọ̀ọ́ náà gba ọ̀sẹ̀ méjì.",
+    "en": "The training lasts two weeks."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ikoriira",
+   "yo": "ìkórìíra",
+   "en": "hatred",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkórìíra kò dára.",
+    "en": "Hatred is not good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-isofunni",
+   "yo": "ìsọfúnni",
+   "en": "information",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ fún wa ní ìsọfúnni sí i.",
+    "en": "Please give us more information."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ilo",
+   "yo": "ìlò",
+   "en": "use, usage",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ka ìwé ìlò rẹ̀ kí o tó lò ó.",
+    "en": "Read the instructions before you use it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-oloogbe",
+   "yo": "olóògbé",
+   "en": "the deceased, the late",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olóògbé náà jẹ́ ènìyàn rere.",
+    "en": "The deceased was a good person."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-itakuroso",
+   "yo": "ìtàkùrọ̀sọ",
+   "en": "chat, conversation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A ní ìtàkùrọ̀sọ alárinrin.",
+    "en": "We had a lovely chat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L-M",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-idaamu",
+   "yo": "ìdààmú",
+   "en": "distress, worry, trouble",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó wà nínú ìdààmú.",
+    "en": "She's in distress."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-aini",
+   "yo": "àìní",
+   "en": "need, want, poverty",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀pọ̀ ènìyàn ló wà nínú àìní.",
+    "en": "Many people are in need."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iponju",
+   "yo": "ìpọ́njú",
+   "en": "suffering, hardship",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìpọ́njú pọ̀ nígbà ogun.",
+    "en": "There was great suffering during the war."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-abuku",
+   "yo": "àbùkù",
+   "en": "disgrace; flaw",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àbùkù ni fún ìdílé rẹ̀.",
+    "en": "It's a disgrace to his family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iyi",
+   "yo": "iyì",
+   "en": "honour, dignity, worth",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ní iyì láàrin àwọn ènìyàn.",
+    "en": "He is respected among people."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-iwuri",
+   "yo": "ìwúrí",
+   "en": "encouragement, inspiration",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rọ̀ rẹ̀ fún mi ní ìwúrí.",
+    "en": "His words encouraged me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "abstract",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract-ebe",
+   "yo": "ẹ̀bẹ̀",
+   "en": "plea, appeal",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ̀bẹ̀ ni mo ń bẹ̀ yín.",
+    "en": "I'm begging you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract",
+   "audio": null
+  }
+ ]
+}

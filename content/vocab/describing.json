@@ -1,0 +1,626 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "describing",
+  "title": "Describing people and things",
+  "titleYo": "Àpèjúwe",
+  "level": "A1",
+  "order": 21,
+  "desc": "Size, quality, character and appearance.",
+  "notes": "Most English adjectives are verbs in Yoruba: Ó ga “he is tall” (no separate “is”). Before a noun you use a qualifier form instead: ọkùnrin gíga “a tall man”. See the grammar points on “to be” and on qualifiers."
+ },
+ "words": [
+  {
+   "id": "voc-describing-dara",
+   "yo": "dára",
+   "en": "be good; be nice",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ìwé yìí dára.",
+    "en": "This book is good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-buru",
+   "yo": "burú",
+   "en": "be bad",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ìwà rẹ̀ burú.",
+    "en": "His behaviour is bad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-tobi",
+   "yo": "tóbi",
+   "en": "be big",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé wọn tóbi.",
+    "en": "Their house is big."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-kere",
+   "yo": "kéré",
+   "en": "be small",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Yàrá yìí kéré.",
+    "en": "This room is small."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-nla",
+   "yo": "ńlá",
+   "en": "big (before a noun)",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Wọ́n ní ilé ńlá.",
+    "en": "They have a big house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-kekere",
+   "yo": "kékeré",
+   "en": "small (before a noun)",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ kékeré ni.",
+    "en": "She's a little child."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-ga",
+   "yo": "ga",
+   "en": "be tall, be high",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ga ju bàbá rẹ̀ lọ.",
+    "en": "He's taller than his father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-kuru",
+   "yo": "kúrú",
+   "en": "be short",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ó kúrú díẹ̀.",
+    "en": "She's a bit short."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-sanra",
+   "yo": "sanra",
+   "en": "be fat",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ológbò náà sanra.",
+    "en": "The cat is fat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-teere",
+   "yo": "tẹ́ẹ́rẹ́",
+   "en": "be slim",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ó tẹ́ẹ́rẹ́.",
+    "en": "She's slim."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-lewa",
+   "yo": "lẹ́wà",
+   "en": "be beautiful",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ìlú yìí lẹ́wà.",
+    "en": "This town is beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-arewa",
+   "yo": "arẹwà",
+   "en": "beautiful person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Arẹwà obìnrin ni.",
+    "en": "She's a beautiful woman."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-dagba",
+   "yo": "dàgbà",
+   "en": "grow up; get old",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ti dàgbà.",
+    "en": "He's grown up. / He's old now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-tuntun",
+   "yo": "tuntun",
+   "en": "new",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ra fóònù tuntun.",
+    "en": "I bought a new phone."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-atijo",
+   "yo": "àtijọ́",
+   "en": "old, of the past",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ àtijọ́ ni.",
+    "en": "It's an old car."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-wuwo",
+   "yo": "wúwo",
+   "en": "be heavy",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Àpò yìí wúwo.",
+    "en": "This bag is heavy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-fuye",
+   "yo": "fúyẹ́",
+   "en": "be light (weight)",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹrù náà fúyẹ́.",
+    "en": "The load is light."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-mo",
+   "yo": "mọ́",
+   "en": "be clean",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé náà mọ́ tónítóní.",
+    "en": "The house is spotless."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-doti",
+   "yo": "dọ̀tí",
+   "en": "be dirty",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọwọ́ rẹ dọ̀tí.",
+    "en": "Your hands are dirty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-rorun",
+   "yo": "rọrùn",
+   "en": "be easy",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Yorùbá kò rọrùn, ṣùgbọ́n ó dùn.",
+    "en": "Yoruba isn't easy, but it's fun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-le",
+   "yo": "le",
+   "en": "be hard; be strong",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Iṣẹ́ yìí le.",
+    "en": "This work is hard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-gun",
+   "yo": "gùn",
+   "en": "be long; climb",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀nà náà gùn.",
+    "en": "The road is long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-jin",
+   "yo": "jìn",
+   "en": "be deep",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Kànga náà jìn.",
+    "en": "The well is deep."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-lora",
+   "yo": "lọ́ra",
+   "en": "be slow",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ yìí lọ́ra.",
+    "en": "This vehicle is slow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-gbon",
+   "yo": "gbọ́n",
+   "en": "be clever, wise",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ yẹn gbọ́n.",
+    "en": "That child is clever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-ole",
+   "yo": "ọ̀lẹ",
+   "en": "lazy person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀lẹ ni.",
+    "en": "He's lazy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-saanu",
+   "yo": "ṣàánú",
+   "en": "be kind, show mercy",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá yẹn ṣàánú gan-an.",
+    "en": "That woman is very kind."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-oninuure",
+   "yo": "onínúure",
+   "en": "kind person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Onínúure ni ọ̀gá wa.",
+    "en": "Our boss is a kind person."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-M-M",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-oyaya",
+   "yo": "ọ̀yàyà",
+   "en": "warmth, cheerfulness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ní ọ̀yàyà.",
+    "en": "She's warm and cheerful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-ologbon",
+   "yo": "ọlọ́gbọ́n",
+   "en": "wise person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọlọ́gbọ́n ni bàbá àgbà.",
+    "en": "Grandfather is a wise man."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-iwa",
+   "yo": "ìwà",
+   "en": "character, behaviour",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìwà rere ni ẹ̀ṣọ́ ènìyàn.",
+    "en": "Good character is a person's adornment."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-pataki",
+   "yo": "pàtàkì",
+   "en": "important",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀rọ̀ pàtàkì ni.",
+    "en": "It's an important matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-otito",
+   "yo": "òtítọ́",
+   "en": "truth",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òtítọ́ ni.",
+    "en": "It's true."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "describing",
+   "audio": null
+  },
+  {
+   "id": "voc-describing-iro",
+   "yo": "irọ́",
+   "en": "lie",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Irọ́ ni!",
+    "en": "That's a lie!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "describing",
+   "audio": null
+  }
+ ]
+}

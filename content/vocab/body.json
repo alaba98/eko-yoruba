@@ -1,0 +1,650 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "body",
+  "title": "Body and health",
+  "titleYo": "Ara àti ìlera",
+  "level": "A1",
+  "order": 5,
+  "desc": "Parts of the body, aches and pains, and going to the doctor.",
+  "notes": "Pain is something that happens to you: Orí ń fọ́ mi “my head is splitting me” (I have a headache), Ẹsẹ̀ ń dùn mí “my leg hurts me”. Many body words also build place words: orí → lórí (on), inú → nínú (in), ẹ̀yìn → lẹ́yìn (behind)."
+ },
+ "words": [
+  {
+   "id": "voc-body-ara",
+   "yo": "ara",
+   "en": "body",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ara mi kò yá.",
+    "en": "I'm not well."
+   },
+   "register": null,
+   "notes": "Ara yá means “be well, healthy”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ori",
+   "yo": "orí",
+   "en": "head",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Orí ń fọ́ mi.",
+    "en": "I have a headache."
+   },
+   "register": null,
+   "notes": "Orí is also a person's inner head, their destiny, in Yoruba thought.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-oju",
+   "yo": "ojú",
+   "en": "eye; face",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ojú mi ń dùn mí.",
+    "en": "My eye hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-eti",
+   "yo": "etí",
+   "en": "ear",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fi etí mi gbọ́ ọ.",
+    "en": "I heard it with my own ears."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-imu",
+   "yo": "imú",
+   "en": "nose",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Imú mi dí.",
+    "en": "My nose is blocked."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-enu",
+   "yo": "ẹnu",
+   "en": "mouth",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣí ẹnu rẹ.",
+    "en": "Open your mouth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-eyin",
+   "yo": "eyín",
+   "en": "tooth",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń fọ eyín mi lẹ́ẹ̀mejì lóòjọ́.",
+    "en": "I brush my teeth twice a day."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ahon",
+   "yo": "ahọ́n",
+   "en": "tongue",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ahọ́n mi gbẹ.",
+    "en": "My tongue is dry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-orun",
+   "yo": "ọrùn",
+   "en": "neck",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọrùn ń dùn mí.",
+    "en": "My neck hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ejika",
+   "yo": "èjìká",
+   "en": "shoulder",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó gbé àpò sí èjìká rẹ̀.",
+    "en": "She put the bag on her shoulder."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-apa",
+   "yo": "apá",
+   "en": "arm",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Apá rẹ̀ ṣẹ́.",
+    "en": "He broke his arm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-owo",
+   "yo": "ọwọ́",
+   "en": "hand",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ fọ ọwọ́ yín kí ẹ tó jẹun.",
+    "en": "Wash your hands before you eat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "owó"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ika",
+   "yo": "ìka",
+   "en": "finger",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìka ò dọ́gba.",
+    "en": "Fingers are not equal (a saying: people are not all the same)."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ese",
+   "yo": "ẹsẹ̀",
+   "en": "leg; foot",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹsẹ̀ mi ń dùn mí.",
+    "en": "My leg hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-inu",
+   "yo": "inú",
+   "en": "belly; inside",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Inú ń run mí.",
+    "en": "I have a stomach ache."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-eyin-2",
+   "yo": "ẹ̀yìn",
+   "en": "back",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀yìn ń ro mí.",
+    "en": "My back aches."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-aya",
+   "yo": "àyà",
+   "en": "chest",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àyà ń dùn mí.",
+    "en": "My chest hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-okan",
+   "yo": "ọkàn",
+   "en": "heart",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkàn rẹ̀ dára.",
+    "en": "He's kind-hearted."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọ̀kan"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-irun",
+   "yo": "irun",
+   "en": "hair",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Irun rẹ̀ gùn.",
+    "en": "Her hair is long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-awo",
+   "yo": "awọ",
+   "en": "skin",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Awọ ara rẹ̀ ń dán.",
+    "en": "Her skin glows."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "àwọ̀"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-eje",
+   "yo": "ẹ̀jẹ̀",
+   "en": "blood",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀jẹ̀ ń jáde lára rẹ̀.",
+    "en": "He's bleeding."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-aisan",
+   "yo": "àìsàn",
+   "en": "illness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àìsàn kò jẹ́ kí ó wá.",
+    "en": "Illness kept her from coming."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-iba",
+   "yo": "ibà",
+   "en": "fever; malaria",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ibà ń ṣe é.",
+    "en": "He has a fever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-otutu",
+   "yo": "òtútù",
+   "en": "cold (weather, feeling cold)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òtútù ń mú mi.",
+    "en": "I'm cold."
+   },
+   "register": null,
+   "notes": "For the illness “a cold”, say ọ̀fìnkìn.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-iko",
+   "yo": "ikọ́",
+   "en": "cough",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ikọ́ ń dà á láàmú.",
+    "en": "A cough is bothering him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-oogun",
+   "yo": "oògùn",
+   "en": "medicine",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Lo oògùn yìí lẹ́ẹ̀mẹ́ta lóòjọ́.",
+    "en": "Take this medicine three times a day."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-dokita",
+   "yo": "dókítà",
+   "en": "doctor",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ rí dókítà.",
+    "en": "I want to see a doctor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ile-iwosan",
+   "yo": "ilé ìwòsàn",
+   "en": "hospital",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Wọ́n gbé e lọ sí ilé ìwòsàn.",
+    "en": "They took him to hospital."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-noosi",
+   "yo": "nọ́ọ̀sì",
+   "en": "nurse",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Nọ́ọ̀sì náà ṣàánú gan-an.",
+    "en": "The nurse was very kind."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ilera",
+   "yo": "ìlera",
+   "en": "health",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìlera ni ọrọ̀.",
+    "en": "Health is wealth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-dun",
+   "yo": "dùn",
+   "en": "hurt, ache",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo ló ń dùn ọ́?",
+    "en": "Where does it hurt?"
+   },
+   "register": null,
+   "notes": "The same verb as “be sweet”; context decides.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-saisan",
+   "yo": "ṣàìsàn",
+   "en": "be ill",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi ń ṣàìsàn.",
+    "en": "My child is ill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ogbe",
+   "yo": "ọgbẹ́",
+   "en": "wound",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọgbẹ́ ọwọ́ rẹ̀ ti sàn.",
+    "en": "The wound on his hand has healed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-ara-a-ya",
+   "yo": "Ara á yá",
+   "en": "get well soon",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Pẹ̀lẹ́ o, ara á yá.",
+    "en": "Sorry; you'll be well soon."
+   },
+   "register": "neutral",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H H",
+   "topic": "body",
+   "audio": null
+  },
+  {
+   "id": "voc-body-e-ku-aisan",
+   "yo": "Ẹ kú àìsàn",
+   "en": "sympathy greeting (to someone ill)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú àìsàn o, ara á yá.",
+    "en": "Sorry you're unwell; you'll be better soon."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-L-L",
+   "topic": "body",
+   "audio": null
+  }
+ ]
+}

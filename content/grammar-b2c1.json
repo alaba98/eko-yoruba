@@ -1,0 +1,1151 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-nominal",
+   "level": "B2",
+   "title": "Building words — prefixes and reduplication",
+   "titleYo": "Ìṣẹ̀dá ọ̀rọ̀-orúkọ",
+   "summary": "Turn verbs into nouns and people-words with ì-, à-, a-, oní-, olù-, àì- and high-tone reduplication.",
+   "after": [
+    "g-qualifiers",
+    "work"
+   ],
+   "related": [
+    "g-ideophones"
+   ],
+   "blocks": [
+    {
+     "yo": "Ní èdè Yorùbá, a lè ṣẹ̀dá ọ̀rọ̀-orúkọ tuntun láti ara ọ̀rọ̀-ìṣe. A máa ń fi àfòmọ́ ìbẹ̀rẹ̀ sí iwájú ọ̀rọ̀-ìṣe náà.",
+     "en": "In Yoruba you can create new nouns from verbs by putting a prefix in front of the verb."
+    },
+    {
+     "table": {
+      "head": [
+       "Àfòmọ́ (prefix)",
+       "Ìtumọ̀ (meaning)",
+       "Àpẹẹrẹ (examples)"
+      ],
+      "rows": [
+       [
+        "{ì-}",
+        "the state or idea",
+        "{fẹ́} → {ìfẹ́} love · {rìn} → {ìrìn} walk · {gbàgbọ́} → {ìgbàgbọ́} faith"
+       ],
+       [
+        "{à-}",
+        "the act, the result",
+        "{bọ̀} → {àbọ̀} return · {ṣeyọrí} → {àṣeyọrí} success"
+       ],
+       [
+        "{a-}",
+        "the person who does it",
+        "{pẹja} → {apẹja} fisherman · {kọ̀wé} → {akọ̀wé} secretary · {wakọ̀} → {awakọ̀} driver"
+       ],
+       [
+        "{oní-} / {olù-}",
+        "owner, seller, doer",
+        "{onílé} landlord · {oníṣòwò} trader · {olùkọ́} teacher"
+       ],
+       [
+        "{àì-}",
+        "not, lack of",
+        "{àìsàn} illness (not getting well) · {àìlówó} lack of money · {àìmọ̀} ignorance"
+       ],
+       [
+        "CV + {í}",
+        "the doing; a quality",
+        "{rà} → {rírà} buying · {lọ} → {lílọ} going · {jẹ} → {jíjẹ} eating · {dára} → {dídára} goodness"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Àfòmọ́ {oní-} máa ń yí padà gẹ́gẹ́ bí fáwẹ̀lì tí ó tẹ̀lé e: {oní} + {ẹja} → {ẹlẹ́ja}, {oní} + {aṣọ} → {aláṣọ}, {oní} + {ọjà} → {ọlọ́jà}.",
+     "en": "The prefix oní- changes to match the vowel that follows: oní + ẹja → ẹlẹ́ja (fish seller), oní + aṣọ → aláṣọ (cloth seller), oní + ọjà → ọlọ́jà (trader)."
+    },
+    {
+     "yo": "Èyí ló fà á tí ọ̀pọ̀ orúkọ iṣẹ́ àti orúkọ ènìyàn fi bẹ̀rẹ̀ pẹ̀lú {a-}, {o-}, {ẹlẹ́-} tàbí {ọlọ́-}.",
+     "en": "That's why so many job titles and people-words begin with a-, o-, ẹlẹ́- or ọlọ́-.",
+     "verify": true
+    }
+   ],
+   "formula": [
+    "{ì-}/{à-}/{a-}/{oní-}/{àì-} + verb (phrase) → noun",
+    "CV + {í} + verb → the doing of it: {rà} → {rírà}"
+   ],
+   "examples": [
+    {
+     "yo": "Ìfẹ́ rẹ̀ kò lópin.",
+     "gloss": "love his NEG have.end",
+     "en": "His love has no end.",
+     "id": "g-nominal-ex1"
+    },
+    {
+     "yo": "Apẹja náà mú ẹja ńlá kan.",
+     "gloss": "fisherman the catch fish big one",
+     "en": "The fisherman caught a big fish.",
+     "id": "g-nominal-ex2"
+    },
+    {
+     "yo": "Ẹlẹ́ja ni ìyá mi.",
+     "gloss": "fish.seller FOC mother my",
+     "en": "My mother is a fish seller.",
+     "id": "g-nominal-ex3"
+    },
+    {
+     "yo": "Àìsàn ló dá a dúró.",
+     "gloss": "illness FOC.3SG hold 3SG stop",
+     "en": "It was illness that held him back.",
+     "id": "g-nominal-ex4"
+    },
+    {
+     "yo": "Jíjẹ àti mímu wà níbi ayẹyẹ náà.",
+     "gloss": "eating and drinking be.there at.place celebration the",
+     "en": "There was eating and drinking at the party.",
+     "id": "g-nominal-ex5"
+    },
+    {
+     "yo": "Akọ̀wé ọ́fíìsì náà ti dé.",
+     "gloss": "writer office the PERF arrive",
+     "en": "The office secretary has arrived.",
+     "id": "g-nominal-ex6"
+    },
+    {
+     "yo": "Àṣeyọrí rẹ jẹ́ tiwa.",
+     "gloss": "success your be ours",
+     "en": "Your success is ours.",
+     "id": "g-nominal-ex7"
+    },
+    {
+     "yo": "Àìlówó kì í ṣe ọ̀lẹ.",
+     "gloss": "lack.of.money NEG - be laziness",
+     "en": "Being poor is not the same as being lazy.",
+     "id": "g-nominal-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "oníẹja",
+     "right": "ẹlẹ́ja",
+     "why": "oní- takes the shape of the following vowel."
+    },
+    {
+     "wrong": "rà rà (meaning “buying”)",
+     "right": "rírà",
+     "why": "The copied syllable takes the vowel í, with high tone."
+    },
+    {
+     "wrong": "àìowó",
+     "right": "àìlówó",
+     "why": "àì- attaches to a verb phrase: ní owó → lówó → àìlówó."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Someone who sells fish:",
+     "o": [
+      "ẹlẹ́ja",
+      "oníẹja",
+      "apẹja"
+     ],
+     "a": "ẹlẹ́ja",
+     "x": "apẹja is someone who catches fish."
+    },
+    {
+     "t": "choice",
+     "q": "The noun from fẹ́ (love):",
+     "o": [
+      "ìfẹ́",
+      "àfẹ́",
+      "afẹ́"
+     ],
+     "a": "ìfẹ́"
+    },
+    {
+     "t": "cloze",
+     "q": "___ àti mímu wà níbi ayẹyẹ náà.",
+     "en": "There was eating and drinking at the party.",
+     "o": [
+      "Jíjẹ",
+      "Jẹjẹ",
+      "Àjẹ"
+     ],
+     "a": "Jíjẹ"
+    },
+    {
+     "t": "choice",
+     "q": "àìsàn (illness) is literally…",
+     "o": [
+      "not getting well",
+      "much sickness",
+      "a sick person"
+     ],
+     "a": "not getting well"
+    },
+    {
+     "t": "choice",
+     "q": "Someone who sells cloth (oní + aṣọ):",
+     "o": [
+      "aláṣọ",
+      "oníaṣọ",
+      "ọlọ́ṣọ"
+     ],
+     "a": "aláṣọ"
+    },
+    {
+     "t": "type",
+     "q": "Type the word for “driver” (a + wakọ̀).",
+     "a": [
+      "awakọ̀"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 1
+  },
+  {
+   "id": "g-ideophones",
+   "level": "B2",
+   "title": "Ideophones and reduplication",
+   "titleYo": "Ọ̀rọ̀ tí ń ya àwòrán àti àtúnpè",
+   "summary": "Sound-pictures like funfun báláú and dákẹ́ jẹ́ẹ́, and doubling for “every” and “any”.",
+   "after": [
+    "g-nominal",
+    "colours"
+   ],
+   "related": [
+    "g-rhetoric"
+   ],
+   "blocks": [
+    {
+     "yo": "Yorùbá ní ọ̀pọ̀lọpọ̀ ọ̀rọ̀ tí ó máa ń ya àwòrán bí nǹkan ṣe rí tàbí bí ó ṣe dún. Wọn kì í dá dúró; wọ́n máa ń tẹ̀lé ọ̀rọ̀ kan pàtó.",
+     "en": "Yoruba has many words that paint how something looks or sounds (ideophones). They don't stand alone; each goes with particular words."
+    },
+    {
+     "table": {
+      "head": [
+       "Àpẹẹrẹ",
+       "Ìtumọ̀"
+      ],
+      "rows": [
+       [
+        "{funfun báláú}",
+        "dazzling white"
+       ],
+       [
+        "{pupa fòò}",
+        "bright red"
+       ],
+       [
+        "{mọ́ tónítóní}",
+        "spotlessly clean"
+       ],
+       [
+        "{dákẹ́ jẹ́ẹ́}",
+        "perfectly quiet"
+       ],
+       [
+        "{wẹ́rẹ́}",
+        "quickly and easily"
+       ],
+       [
+        "{fìrí}",
+        "in a flash, a glimpse"
+       ],
+       [
+        "{díẹ̀díẹ̀}",
+        "little by little"
+       ],
+       [
+        "{pátápátá}",
+        "completely"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Àtúnpè ọ̀rọ̀ máa ń fi hàn pé nǹkan ń ṣẹlẹ̀ léraléra tàbí ní ọ̀kọ̀ọ̀kan: {ọjọ́} → {ojoojúmọ́} (lójoojúmọ́), {ọdún} → {ọdọọdún}, {ọ̀kan} → {ọ̀kọ̀ọ̀kan}.",
+     "en": "Repeating a word shows that something happens again and again, or one by one: every day, every year, one by one."
+    },
+    {
+     "yo": "Tí a bá fi {-kí-} sáàrin ọ̀rọ̀ méjì, ó túmọ̀ sí “èyíkéyìí”: {ẹnikẹ́ni}, {ohunkóhun}, {ibikíbi}, {ìgbàkígbà}.",
+     "en": "Putting -kí- between two copies of a word gives “any”: ẹnikẹ́ni anyone, ohunkóhun anything, ibikíbi anywhere, ìgbàkígbà any time.",
+     "verify": true
+    }
+   ],
+   "formula": [
+    "Verb/adjective + ideophone: {funfun} + {báláú}",
+    "X + {kí} + X → any X: {ẹni} → {ẹnikẹ́ni}"
+   ],
+   "examples": [
+    {
+     "yo": "Aṣọ rẹ̀ funfun báláú.",
+     "gloss": "cloth his be.white IDEO",
+     "en": "His clothes are dazzling white.",
+     "id": "g-ideophones-ex1"
+    },
+    {
+     "yo": "Ilé náà mọ́ tónítóní.",
+     "gloss": "house the be.clean IDEO",
+     "en": "The house is spotlessly clean.",
+     "id": "g-ideophones-ex2"
+    },
+    {
+     "yo": "Ọmọ náà dákẹ́ jẹ́ẹ́.",
+     "gloss": "child the be.quiet IDEO",
+     "en": "The child was perfectly quiet.",
+     "id": "g-ideophones-ex3"
+    },
+    {
+     "yo": "Mo parí iṣẹ́ náà wẹ́rẹ́.",
+     "gloss": "I finish work the IDEO",
+     "en": "I finished the job in no time.",
+     "id": "g-ideophones-ex4"
+    },
+    {
+     "yo": "Ẹ wọlé ní ọ̀kọ̀ọ̀kan.",
+     "gloss": "you.PL enter at one.by.one",
+     "en": "Come in one at a time.",
+     "id": "g-ideophones-ex5"
+    },
+    {
+     "yo": "Lójoojúmọ́ ni mo máa ń kàwé.",
+     "gloss": "on.every.day FOC I HAB PROG read",
+     "en": "I study every single day.",
+     "id": "g-ideophones-ex6"
+    },
+    {
+     "yo": "Ẹnikẹ́ni lè wá.",
+     "gloss": "anyone can come",
+     "en": "Anyone can come.",
+     "id": "g-ideophones-ex7"
+    },
+    {
+     "yo": "Mo rí i fìrí.",
+     "gloss": "I see 3SG IDEO",
+     "en": "I caught a glimpse of him.",
+     "id": "g-ideophones-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "báláú funfun",
+     "right": "funfun báláú",
+     "why": "The ideophone follows the word it intensifies."
+    },
+    {
+     "wrong": "pupa báláú",
+     "right": "pupa fòò",
+     "why": "Ideophones pair with particular words: báláú is for white, fòò for red."
+    },
+    {
+     "wrong": "Ẹnìkan lè wá. (meaning “anyone”)",
+     "right": "Ẹnikẹ́ni lè wá.",
+     "why": "ẹnìkan is “someone”; ẹnikẹ́ni is “anyone”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“dazzling white”",
+     "o": [
+      "funfun báláú",
+      "funfun fòò",
+      "báláú funfun"
+     ],
+     "a": "funfun báláú"
+    },
+    {
+     "t": "cloze",
+     "q": "Ilé náà mọ́ ___.",
+     "en": "The house is spotlessly clean.",
+     "o": [
+      "tónítóní",
+      "fòò",
+      "jẹ́ẹ́"
+     ],
+     "a": "tónítóní"
+    },
+    {
+     "t": "choice",
+     "q": "“anything”",
+     "o": [
+      "ohunkóhun",
+      "ohun kan",
+      "ohunohun"
+     ],
+     "a": "ohunkóhun"
+    },
+    {
+     "t": "choice",
+     "q": "ọdọọdún means…",
+     "o": [
+      "every year",
+      "two years",
+      "last year"
+     ],
+     "a": "every year"
+    },
+    {
+     "t": "tiles",
+     "en": "Come in one at a time.",
+     "a": "Ẹ wọlé ní ọ̀kọ̀ọ̀kan.",
+     "d": [
+      "méjì"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type the word for “anyone”.",
+     "a": [
+      "ẹnikẹ́ni"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 2
+  },
+  {
+   "id": "g-impersonal",
+   "level": "B2",
+   "title": "No passive — impersonal wọ́n",
+   "titleYo": "“Wọ́n” tí kò tọ́ka sí ẹnikẹ́ni",
+   "summary": "“It was built”, “I was born”, “it was stolen”: Yoruba says “they built it”, “they bore me”, “they stole it”.",
+   "after": [
+    "g-subj-pron",
+    "g-svo"
+   ],
+   "related": [
+    "g-nominal"
+   ],
+   "blocks": [
+    {
+     "yo": "Yorùbá kì í sábà lo gbólóhùn tí olùwà rẹ̀ jẹ́ ohun tí nǹkan ṣẹlẹ̀ sí, bíi “The house was built”. Dípò rẹ̀, a máa ń lo {wọ́n}, tí kò tọ́ka sí ẹnikẹ́ni ní pàtó.",
+     "en": "Yoruba doesn't usually make the affected thing the subject, as in “The house was built”. Instead it uses wọ́n (they), referring to nobody in particular."
+    },
+    {
+     "yo": "Ọ̀nà mìíràn ni láti lo {di} pẹ̀lú ọ̀rọ̀-ìṣe tí a ṣe àtúnpè rẹ̀: {Ilé náà ti di títà} (the house has been sold).",
+     "en": "Another way is di (become) with a reduplicated verb: Ilé náà ti di títà, “the house has become sold”, i.e. has been sold.",
+     "verify": true
+    },
+    {
+     "note": "The classic example: “I was born in Lagos” is {Wọ́n bí mi ní Èkó}, literally “they bore me in Lagos”. Saying {Mo bí ní Èkó} would mean “I gave birth in Lagos”."
+    }
+   ],
+   "formula": [
+    "{Wọ́n} + Verb + Object (= Object was Verbed)",
+    "Object + {ti di} + CV-í-Verb (= has been Verbed)"
+   ],
+   "examples": [
+    {
+     "yo": "Wọ́n kọ́ ilé yìí ní ọdún 1960.",
+     "gloss": "3PL build house this in year 1960",
+     "en": "This house was built in 1960.",
+     "id": "g-impersonal-ex1"
+    },
+    {
+     "yo": "Wọ́n bí mi ní Èkó.",
+     "gloss": "3PL bear me in Lagos",
+     "en": "I was born in Lagos.",
+     "id": "g-impersonal-ex2"
+    },
+    {
+     "yo": "Wọ́n jí fóònù mi.",
+     "gloss": "3PL steal phone my",
+     "en": "My phone was stolen.",
+     "id": "g-impersonal-ex3"
+    },
+    {
+     "yo": "Wọ́n ti fagilé ìpàdé náà.",
+     "gloss": "3PL PERF cancel meeting the",
+     "en": "The meeting has been cancelled.",
+     "id": "g-impersonal-ex4"
+    },
+    {
+     "yo": "Ilé náà ti di títà.",
+     "gloss": "house the PERF become sold",
+     "en": "The house has been sold.",
+     "id": "g-impersonal-ex5"
+    },
+    {
+     "yo": "Wọ́n ń pè é ní Ọba.",
+     "gloss": "3PL PROG call 3SG OBJ king",
+     "en": "He's called “King”.",
+     "id": "g-impersonal-ex6"
+    },
+    {
+     "yo": "A kì í ṣe bẹ́ẹ̀ níbí.",
+     "gloss": "we NEG HAB do so here",
+     "en": "That isn't done here.",
+     "id": "g-impersonal-ex7"
+    },
+    {
+     "yo": "Wọ́n ti dá ẹjọ́ náà.",
+     "gloss": "3PL PERF judge case the",
+     "en": "The case has been decided.",
+     "id": "g-impersonal-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ilé yìí kọ́ ní 1960.",
+     "right": "Wọ́n kọ́ ilé yìí ní 1960.",
+     "why": "The object can't simply become the subject."
+    },
+    {
+     "wrong": "Mo bí ní Èkó.",
+     "right": "Wọ́n bí mi ní Èkó.",
+     "why": "Mo bí means “I gave birth”."
+    },
+    {
+     "wrong": "Fóònù mi jí.",
+     "right": "Wọ́n jí fóònù mi.",
+     "why": "Use impersonal wọ́n."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“I was born in Lagos.”",
+     "o": [
+      "Wọ́n bí mi ní Èkó.",
+      "Mo bí ní Èkó.",
+      "Èkó bí mi."
+     ],
+     "a": "Wọ́n bí mi ní Èkó."
+    },
+    {
+     "t": "choice",
+     "q": "“My phone was stolen.”",
+     "o": [
+      "Wọ́n jí fóònù mi.",
+      "Fóònù mi jí.",
+      "Fóònù mi ti jí."
+     ],
+     "a": "Wọ́n jí fóònù mi."
+    },
+    {
+     "t": "tiles",
+     "en": "The meeting has been cancelled.",
+     "a": "Wọ́n ti fagilé ìpàdé náà.",
+     "d": [
+      "ni"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Ilé náà ti di ___.",
+     "en": "The house has been sold.",
+     "o": [
+      "títà",
+      "tà",
+      "tita"
+     ],
+     "a": "títà"
+    },
+    {
+     "t": "type",
+     "q": "Translate: This house was built in 1960.",
+     "a": [
+      "Wọ́n kọ́ ilé yìí ní ọdún 1960."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "What does impersonal wọ́n refer to?",
+     "o": [
+      "Nobody in particular",
+      "A respected elder",
+      "A group you can see"
+     ],
+     "a": "Nobody in particular"
+    }
+   ],
+   "section": "grammar",
+   "order": 3
+  },
+  {
+   "id": "g-discourse",
+   "level": "B2",
+   "title": "Building an argument — discourse markers",
+   "titleYo": "Ọ̀rọ̀ tí ń so èrò pọ̀",
+   "summary": "Firstly, apart from that, nevertheless, in fact, therefore, in my view — the words for debating and explaining.",
+   "after": [
+    "g-connectors"
+   ],
+   "related": [
+    "d-debate"
+   ],
+   "blocks": [
+    {
+     "yo": "Tí a bá ń jiyàn tàbí tí a bá ń ṣàlàyé nǹkan, a nílò àwọn ọ̀rọ̀ tí yóò so èrò wa pọ̀ tí yóò sì tò wọ́n lẹ́sẹẹsẹ.",
+     "en": "When we argue or explain, we need words that link our ideas and put them in order."
+    },
+    {
+     "table": {
+      "head": [
+       "Ọ̀rọ̀",
+       "Ìtumọ̀"
+      ],
+      "rows": [
+       [
+        "{ní àkọ́kọ́}",
+        "firstly"
+       ],
+       [
+        "{ìkejì}",
+        "secondly"
+       ],
+       [
+        "{yàtọ̀ sí ìyẹn}",
+        "apart from that"
+       ],
+       [
+        "{bákan náà}",
+        "likewise, also"
+       ],
+       [
+        "{síbẹ̀} / {síbẹ̀síbẹ̀}",
+        "nevertheless, still"
+       ],
+       [
+        "{kódà}",
+        "even; in fact"
+       ],
+       [
+        "{ní tòótọ́}",
+        "in truth, actually"
+       ],
+       [
+        "{nítorí náà}",
+        "therefore, so"
+       ],
+       [
+        "{bí ó ti wù kí ó rí}",
+        "be that as it may, anyway"
+       ],
+       [
+        "{èrò mi ni pé}",
+        "my view is that"
+       ],
+       [
+        "{mo fara mọ́ …}",
+        "I agree with …"
+       ],
+       [
+        "{ní ìparí}",
+        "finally, in conclusion"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Kí a tó tako èrò àgbà, ó dára kí a kọ́kọ́ fi ọ̀wọ̀ hàn: {Mo fara mọ́ ọ̀rọ̀ yín, ṣùgbọ́n…}",
+     "en": "Before disagreeing with an elder, it's good to show respect first: “I agree with what you said, but…”",
+     "verify": true
+    }
+   ],
+   "formula": [
+    "{Ní àkọ́kọ́}, … {Ìkejì}, … {Nítorí náà}, …"
+   ],
+   "examples": [
+    {
+     "yo": "Ní àkọ́kọ́, ọ̀nà wa kò dára.",
+     "gloss": "at first road our NEG be.good",
+     "en": "Firstly, our roads are bad.",
+     "id": "g-discourse-ex1"
+    },
+    {
+     "yo": "Yàtọ̀ sí ìyẹn, iná kì í dúró.",
+     "gloss": "apart to that power NEG HAB stay",
+     "en": "Apart from that, the power never stays on.",
+     "id": "g-discourse-ex2"
+    },
+    {
+     "yo": "Síbẹ̀síbẹ̀, mo nífẹ̀ẹ́ ìlú mi.",
+     "gloss": "nevertheless I love town my",
+     "en": "Even so, I love my town.",
+     "id": "g-discourse-ex3"
+    },
+    {
+     "yo": "Kódà, ọ̀pọ̀ ọ̀dọ́ ti kúrò nílùú.",
+     "gloss": "even many youth PERF leave in.town",
+     "en": "In fact, many young people have left town.",
+     "id": "g-discourse-ex4"
+    },
+    {
+     "yo": "Nítorí náà, ìjọba gbọ́dọ̀ ṣe nǹkan kan.",
+     "gloss": "because that government must do thing one",
+     "en": "So the government must do something.",
+     "id": "g-discourse-ex5"
+    },
+    {
+     "yo": "Èrò mi ni pé ẹ̀kọ́ ló ṣe pàtàkì jùlọ.",
+     "gloss": "thought my FOC that education FOC.3SG be important most",
+     "en": "My view is that education matters most.",
+     "id": "g-discourse-ex6"
+    },
+    {
+     "yo": "Mo fara mọ́ ọ̀rọ̀ rẹ, àmọ́ owó ńkọ́?",
+     "gloss": "I body stick.to word your but money what.about",
+     "en": "I agree with you, but what about the money?",
+     "id": "g-discourse-ex7"
+    },
+    {
+     "yo": "Bí ó ti wù kí ó rí, a gbọ́dọ̀ gbìyànjú.",
+     "gloss": "as 3SG PERF please that 3SG look we must try",
+     "en": "Be that as it may, we have to try.",
+     "id": "g-discourse-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Nítorí pé náà…",
+     "right": "Nítorí náà… (therefore) / nítorí pé… (because)",
+     "why": "Don't mix the two."
+    },
+    {
+     "wrong": "Síbẹ̀ ṣùgbọ́n…",
+     "right": "Síbẹ̀… or Ṣùgbọ́n…",
+     "why": "Pick one connector."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“Nevertheless”",
+     "o": [
+      "Síbẹ̀síbẹ̀",
+      "Nítorí náà",
+      "Ní àkọ́kọ́"
+     ],
+     "a": "Síbẹ̀síbẹ̀"
+    },
+    {
+     "t": "choice",
+     "q": "“Therefore”",
+     "o": [
+      "Nítorí náà",
+      "Nítorí pé",
+      "Kódà"
+     ],
+     "a": "Nítorí náà"
+    },
+    {
+     "t": "cloze",
+     "q": "___ sí ìyẹn, iná kì í dúró.",
+     "en": "Apart from that, the power never stays on.",
+     "o": [
+      "Yàtọ̀",
+      "Bákan",
+      "Kódà"
+     ],
+     "a": "Yàtọ̀"
+    },
+    {
+     "t": "tiles",
+     "en": "My view is that education matters most.",
+     "a": "Èrò mi ni pé ẹ̀kọ́ ló ṣe pàtàkì jùlọ.",
+     "d": [
+      "náà"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Politely disagreeing with an elder, you might start…",
+     "o": [
+      "Mo fara mọ́ ọ̀rọ̀ yín, ṣùgbọ́n…",
+      "Irọ́ lẹ ń pa!",
+      "Ẹ dákẹ́!"
+     ],
+     "a": "Mo fara mọ́ ọ̀rọ̀ yín, ṣùgbọ́n…"
+    },
+    {
+     "t": "type",
+     "q": "Type “in fact / even”.",
+     "a": [
+      "Kódà"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 4
+  },
+  {
+   "id": "g-concessive",
+   "level": "C1",
+   "title": "Even if, even though, unless, as if",
+   "titleYo": "Ìbáà, bí … tilẹ̀, àfi, bí ẹni pé",
+   "summary": "The clauses that make an argument subtle: concession, exception, pretence and “no one who doesn't”.",
+   "after": [
+    "g-conditional",
+    "g-relative"
+   ],
+   "related": [
+    "g-rhetoric"
+   ],
+   "blocks": [
+    {
+     "yo": "Ní ìpele yìí, a ó kọ́ bí a ṣe ń sọ èrò tó díjú: {ìbáà} (even if, whether), {bí … tilẹ̀ jẹ́ pé} (even though), {àfi} (except, unless) àti {bí ẹni pé} (as if).",
+     "en": "At this level we learn to express more complex ideas: ìbáà (even if, whether), bí … tilẹ̀ jẹ́ pé (even though), àfi (except, unless) and bí ẹni pé (as if)."
+    },
+    {
+     "table": {
+      "head": [
+       "Ọ̀rọ̀",
+       "Ìtumọ̀",
+       "Àpẹẹrẹ"
+      ],
+      "rows": [
+       [
+        "{ìbáà}",
+        "even if; whether",
+        "{Ìbáà jẹ́ ọba, ó gbọ́dọ̀ tẹ̀lé òfin.}"
+       ],
+       [
+        "{bí … tilẹ̀ jẹ́ pé}",
+        "even though",
+        "{Bí ó tilẹ̀ jẹ́ pé ó rẹ̀ mí, mo lọ.}"
+       ],
+       [
+        "{àfi}",
+        "except; unless",
+        "{Kò sí ẹni tó lè ṣe é àfi ìwọ.}"
+       ],
+       [
+        "{bí ẹni pé}",
+        "as if",
+        "{Ó ń ṣe bí ẹni pé kò gbọ́.}"
+       ],
+       [
+        "{kò sí … tí kò}",
+        "there's no one who doesn't (= everyone)",
+        "{Kò sí ẹni tí kò mọ̀ ọ́.}"
+       ],
+       [
+        "{kì í ṣe pé … ṣùgbọ́n}",
+        "it's not that … but",
+        "{Kì í ṣe pé mi ò fẹ́…}"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Ẹ ṣọ́ra fún {kò sí ẹni tí kò …} (gbogbo ènìyàn) àti {kò sí ẹni tó …} (kò sí ẹnikẹ́ni). Kò kan ṣoṣo ló pààlà sí ìtumọ̀ méjèèjì.",
+     "en": "Watch the difference between kò sí ẹni tí kò … (everyone) and kò sí ẹni tó … (no one). A single kò separates the two meanings.",
+     "verify": true
+    }
+   ],
+   "formula": [
+    "{Ìbáà} + clause, main clause",
+    "{Bí} + Subject + {tilẹ̀ jẹ́ pé} + clause, main clause",
+    "{Kò sí} + Noun + {tí kò} + Verb (= every Noun Verbs)"
+   ],
+   "examples": [
+    {
+     "yo": "Ìbáà jẹ́ ọba, ó gbọ́dọ̀ tẹ̀lé òfin.",
+     "gloss": "whether be king 3SG must follow law",
+     "en": "Even a king must obey the law.",
+     "id": "g-concessive-ex1"
+    },
+    {
+     "yo": "Bí ó tilẹ̀ jẹ́ pé ó rẹ̀ mí, mo lọ síbi iṣẹ́.",
+     "gloss": "if 3SG even be that 3SG tire me I go to.place work",
+     "en": "Even though I was tired, I went to work.",
+     "id": "g-concessive-ex2"
+    },
+    {
+     "yo": "Kò sí ẹni tó lè ṣe é àfi ìwọ.",
+     "gloss": "NEG be.there person REL.3SG can do 3SG except you.EMPH",
+     "en": "No one can do it but you.",
+     "id": "g-concessive-ex3"
+    },
+    {
+     "yo": "Ó ń ṣe bí ẹni pé kò gbọ́.",
+     "gloss": "3SG PROG do like person that NEG hear",
+     "en": "He's acting as if he didn't hear.",
+     "id": "g-concessive-ex4"
+    },
+    {
+     "yo": "Kò sí ẹni tí kò mọ̀ ọ́.",
+     "gloss": "NEG be.there person REL NEG know 3SG",
+     "en": "Everybody knows him.",
+     "id": "g-concessive-ex5"
+    },
+    {
+     "yo": "Kì í ṣe pé mi ò fẹ́ wá, ṣùgbọ́n ọwọ́ mi dí.",
+     "gloss": "NEG - be that I NEG want come but hand my be.blocked",
+     "en": "It's not that I don't want to come; I'm just busy.",
+     "id": "g-concessive-ex6"
+    },
+    {
+     "yo": "Kò sí ohun tí kò ní òpin.",
+     "gloss": "NEG be.there thing REL NEG have end",
+     "en": "Everything comes to an end.",
+     "id": "g-concessive-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bí ó tilẹ̀ ó rẹ̀ mí…",
+     "right": "Bí ó tilẹ̀ jẹ́ pé ó rẹ̀ mí…",
+     "why": "The full frame is bí … tilẹ̀ jẹ́ pé."
+    },
+    {
+     "wrong": "Kò sí ẹni tí mọ̀ ọ́. (meaning “everyone knows him”)",
+     "right": "Kò sí ẹni tí kò mọ̀ ọ́.",
+     "why": "Without the second kò it means nobody knows him (and needs ó: tó mọ̀ ọ́)."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“Everybody knows him.”",
+     "o": [
+      "Kò sí ẹni tí kò mọ̀ ọ́.",
+      "Kò sí ẹni tó mọ̀ ọ́.",
+      "Ẹnìkan mọ̀ ọ́."
+     ],
+     "a": "Kò sí ẹni tí kò mọ̀ ọ́."
+    },
+    {
+     "t": "choice",
+     "q": "“Nobody knows him.”",
+     "o": [
+      "Kò sí ẹni tó mọ̀ ọ́.",
+      "Kò sí ẹni tí kò mọ̀ ọ́.",
+      "Gbogbo ènìyàn mọ̀ ọ́."
+     ],
+     "a": "Kò sí ẹni tó mọ̀ ọ́."
+    },
+    {
+     "t": "cloze",
+     "q": "Ó ń ṣe bí ẹni ___ kò gbọ́.",
+     "en": "He's acting as if he didn't hear.",
+     "o": [
+      "pé",
+      "tí",
+      "kí"
+     ],
+     "a": "pé"
+    },
+    {
+     "t": "cloze",
+     "q": "Kò sí ẹni tó lè ṣe é ___ ìwọ.",
+     "en": "No one can do it except you.",
+     "o": [
+      "àfi",
+      "ìbáà",
+      "bí"
+     ],
+     "a": "àfi"
+    },
+    {
+     "t": "tiles",
+     "en": "Even a king must obey the law.",
+     "a": "Ìbáà jẹ́ ọba, ó gbọ́dọ̀ tẹ̀lé òfin.",
+     "d": [
+      "àfi"
+     ]
+    },
+    {
+     "t": "self",
+     "q": "Say: “It's not that I don't want to come; I'm just busy.”",
+     "model": "Kì í ṣe pé mi ò fẹ́ wá, ṣùgbọ́n ọwọ́ mi dí."
+    }
+   ],
+   "section": "grammar",
+   "order": 5
+  },
+  {
+   "id": "g-rhetoric",
+   "level": "C1",
+   "title": "Speaking well — comparison, parallelism and proverbs",
+   "titleYo": "Ọnà èdè",
+   "summary": "The craft beyond grammar. Similes with bí, balanced two-part sentences, contrastive focus, softening, and weaving in a proverb.",
+   "after": [
+    "g-concessive",
+    "c-proverb-use"
+   ],
+   "related": [
+    "g-ideophones",
+    "g-focus"
+   ],
+   "blocks": [
+    {
+     "yo": "Ọ̀rọ̀ sísọ tó dára ju gírámà lọ. Àwọn àgbà máa ń lo òwe, àfiwé àti àtúnsọ láti mú ọ̀rọ̀ wọn dùn, kí ó sì wọ ọkàn olùgbọ́.",
+     "en": "Good speech goes beyond grammar. Elders use proverbs, comparison and repetition to make their words pleasing and to reach the listener's heart.",
+     "verify": true
+    },
+    {
+     "table": {
+      "head": [
+       "Ọgbọ́n (technique)",
+       "Bí ó ṣe ń ṣiṣẹ́",
+       "Àpẹẹrẹ"
+      ],
+      "rows": [
+       [
+        "{àfiwé} simile",
+        "verb + {bí} + image",
+        "{Ó lágbára bí erin.}"
+       ],
+       [
+        "parallelism",
+        "two balanced halves",
+        "{Bí ọmọdé bá ṣubú, á wo iwájú; bí àgbà bá ṣubú, á wo ẹ̀yìn.}"
+       ],
+       [
+        "contrastive focus",
+        "{kì í ṣe X ni …, Y ni}",
+        "{Kì í ṣe owó ni mo ń wá, ọ̀wọ̀ ni.}"
+       ],
+       [
+        "softening",
+        "apologise before you disagree",
+        "{Ẹ jọ̀ọ́, ẹ má bínú, ṣùgbọ́n…}"
+       ],
+       [
+        "{bí … ti … tó}",
+        "“however …”",
+        "{Bí ìjàpá ti gbọ́n tó, ó ṣubú sínú kòtò.}"
+       ],
+       [
+        "a proverb, credited to the elders",
+        "{Àwọn àgbà máa ń sọ pé…}",
+        "{…ọ̀nà kan ò wọjà.}"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Òwe kan ṣoṣo tó bá ibi tí a wà mu dára ju òwe mẹ́wàá tí kò bá a mu lọ.",
+     "en": "One proverb that fits the moment is better than ten that don't."
+    },
+    {
+     "p": "{Oríkì} (praise poetry) takes these techniques furthest: chains of epithets, parallel lines and allusions to a family's history. Learn to recognise its rhythm in films and at ceremonies (see [[c-names]] and [[c-media]])."
+    }
+   ],
+   "formula": [
+    "Verb + {bí} + image (simile)",
+    "{Kì í ṣe} X {ni} …, Y {ni} (contrast)"
+   ],
+   "examples": [
+    {
+     "yo": "Ó lágbára bí erin.",
+     "gloss": "3SG have.strength like elephant",
+     "en": "He's as strong as an elephant.",
+     "id": "g-rhetoric-ex1"
+    },
+    {
+     "yo": "Ó yára bí àṣá.",
+     "gloss": "3SG be.fast like hawk",
+     "en": "She's as quick as a hawk.",
+     "verify": true,
+     "id": "g-rhetoric-ex2"
+    },
+    {
+     "yo": "Kì í ṣe owó ni mo ń wá, ọ̀wọ̀ ni.",
+     "gloss": "NEG - be money FOC I PROG seek respect FOC",
+     "en": "It's not money I'm after; it's respect.",
+     "id": "g-rhetoric-ex3"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ má bínú, ṣùgbọ́n mo ní ohun kan láti sọ.",
+     "gloss": "you.HON please you.HON don't be.angry but I have thing one to say",
+     "en": "Forgive me, but I have something to say.",
+     "id": "g-rhetoric-ex4"
+    },
+    {
+     "yo": "Bí ìjàpá ti gbọ́n tó, ó ṣubú sínú kòtò.",
+     "gloss": "as tortoise PERF be.clever reach 3SG fall into pit",
+     "en": "Clever as the tortoise is, he fell into the pit.",
+     "id": "g-rhetoric-ex5"
+    },
+    {
+     "yo": "Àwọn àgbà máa ń sọ pé ọ̀nà kan ò wọjà.",
+     "gloss": "PL elder HAB PROG say that road one NEG enter.market",
+     "en": "The elders say there's more than one road into the market.",
+     "id": "g-rhetoric-ex6"
+    },
+    {
+     "yo": "Kì í ṣe ọ̀rọ̀ ẹnu, iṣẹ́ ọwọ́ ni.",
+     "gloss": "NEG - be word mouth work hand FOC",
+     "en": "It's not talk; it's handiwork.",
+     "id": "g-rhetoric-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Adìẹ funfun kò mọ ara rẹ̀ lágbà, sà. (said to your elder)",
+     "right": "Àwọn àgbà máa ń sọ pé sùúrù ni baba ìwà.",
+     "why": "Aiming a sharp proverb at an elder is rude. Choose a gentle one and credit it to the elders."
+    },
+    {
+     "wrong": "(three proverbs in one sentence)",
+     "right": "(one proverb that fits)",
+     "why": "Piling up proverbs sounds like showing off."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which is a simile?",
+     "o": [
+      "Ó lágbára bí erin.",
+      "Erin ló lágbára jùlọ.",
+      "Ó ní erin."
+     ],
+     "a": "Ó lágbára bí erin."
+    },
+    {
+     "t": "choice",
+     "q": "“It's not money I'm after; it's respect.”",
+     "o": [
+      "Kì í ṣe owó ni mo ń wá, ọ̀wọ̀ ni.",
+      "Owó kò ni mo ń wá, ọ̀wọ̀ ni.",
+      "Mi ò wá owó, ọ̀wọ̀."
+     ],
+     "a": "Kì í ṣe owó ni mo ń wá, ọ̀wọ̀ ni."
+    },
+    {
+     "t": "choice",
+     "q": "Disagreeing with your uncle in a family meeting, you begin…",
+     "o": [
+      "Ẹ jọ̀ọ́, ẹ má bínú, ṣùgbọ́n…",
+      "Irọ́ ni!",
+      "Ẹ dákẹ́ ná!"
+     ],
+     "a": "Ẹ jọ̀ọ́, ẹ má bínú, ṣùgbọ́n…"
+    },
+    {
+     "t": "choice",
+     "q": "Which proverb is safest to use gently in front of an elder?",
+     "o": [
+      "Sùúrù ni baba ìwà.",
+      "Adìẹ funfun kò mọ ara rẹ̀ lágbà.",
+      "Ajá tó máa sọnù kì í gbọ́ fèrè ọdẹ."
+     ],
+     "a": "Sùúrù ni baba ìwà."
+    },
+    {
+     "t": "tiles",
+     "en": "Clever as the tortoise is, he fell into the pit.",
+     "a": "Bí ìjàpá ti gbọ́n tó, ó ṣubú sínú kòtò.",
+     "d": [
+      "ni"
+     ]
+    },
+    {
+     "t": "self",
+     "q": "Introduce the proverb “Ọ̀nà kan ò wọjà” the way an elder would.",
+     "model": "Àwọn àgbà máa ń sọ pé ọ̀nà kan ò wọjà."
+    }
+   ],
+   "section": "grammar",
+   "order": 6
+  }
+ ]
+}

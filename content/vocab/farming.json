@@ -1,0 +1,554 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "farming",
+  "title": "Farming and village life",
+  "titleYo": "Iṣẹ́ àgbẹ̀ àti ìgbésí ayé abúlé",
+  "level": "B1",
+  "order": 37,
+  "desc": "Farm tools, crops, planting and harvest, the village and the seasons. Farming was the traditional work of most Yoruba families and its language runs through proverbs and folktales.",
+  "notes": "Three words to keep apart: ọkọ́ (hoe), ọkọ̀ (vehicle), ọkọ (husband). oko (farm) and the farmer (àgbẹ̀) are in the Nature and Work topics."
+ },
+ "words": [
+  {
+   "id": "voc-farming-abule",
+   "yo": "abúlé",
+   "en": "village",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá àgbà mi ń gbé ní abúlé.",
+    "en": "My grandfather lives in the village."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ileto",
+   "yo": "ìletò",
+   "en": "village, settlement",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìletò kékeré ni, ṣùgbọ́n ó lẹ́wà.",
+    "en": "It's a small village, but it's beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-igberiko",
+   "yo": "ìgbèríko",
+   "en": "countryside, rural area",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀pọ̀ èèyàn ń kúrò ní ìgbèríko lọ sí ìlú ńlá.",
+    "en": "Many people are leaving the countryside for the city."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ahere",
+   "yo": "ahéré",
+   "en": "farm hut",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n sinmi nínú ahéré nígbà tí òjò ń rọ̀.",
+    "en": "They rested in the farm hut while it rained."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-oko",
+   "yo": "ọkọ́",
+   "en": "hoe",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi ọkọ́ ro oko.",
+    "en": "He weeded the farm with a hoe."
+   },
+   "register": null,
+   "notes": "Not ọkọ̀ (vehicle) or ọkọ (husband).",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ada",
+   "yo": "àdá",
+   "en": "cutlass, machete",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mú àdá wá kí a lè gé igi yìí.",
+    "en": "Bring the cutlass so we can cut this tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ro-oko",
+   "yo": "ro oko",
+   "en": "weed / work the farm",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀sẹ̀ yìí la máa ro oko.",
+    "en": "We'll weed the farm this week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-M",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-epo",
+   "yo": "èpò",
+   "en": "weeds",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èpò pọ̀ nínú oko lẹ́yìn òjò.",
+    "en": "There are lots of weeds on the farm after the rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-tule",
+   "yo": "túlẹ̀",
+   "en": "till, plough",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fi ẹ̀rọ túlẹ̀.",
+    "en": "They ploughed with a machine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-gbin",
+   "yo": "gbìn",
+   "en": "plant, sow",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A gbìn àgbàdo ní oṣù Igbe.",
+    "en": "We planted maize in April."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-irugbin",
+   "yo": "irúgbìn",
+   "en": "seed; crop",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àgbẹ̀ náà ra irúgbìn tuntun.",
+    "en": "The farmer bought new seed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ebe",
+   "yo": "ebè",
+   "en": "(yam) heap, ridge",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n gbin iṣu sí orí ebè.",
+    "en": "They planted yams on the heaps."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ajile",
+   "yo": "ajílẹ̀",
+   "en": "fertiliser, manure",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ajílẹ̀ máa ń jẹ́ kí irúgbìn dàgbà dáadáa.",
+    "en": "Fertiliser makes crops grow well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ikore",
+   "yo": "ìkórè",
+   "en": "harvest",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkórè ọdún yìí dára gan-an.",
+    "en": "This year's harvest is very good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-kore",
+   "yo": "kórè",
+   "en": "harvest, reap",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A máa kórè iṣu ní oṣù kẹjọ.",
+    "en": "We'll harvest the yams in August."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ege",
+   "yo": "ẹ̀gẹ́",
+   "en": "cassava",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fi ẹ̀gẹ́ ṣe gàárì.",
+    "en": "Garri is made from cassava."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-koko",
+   "yo": "kòkó",
+   "en": "cocoa",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ń gbin kòkó ní Oǹdó.",
+    "en": "They grow cocoa in Ondo."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ope",
+   "yo": "ọ̀pẹ",
+   "en": "palm tree",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Epo pupa ń wá láti ara èso ọ̀pẹ.",
+    "en": "Palm oil comes from the fruit of the palm tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ogede-agbagba",
+   "yo": "ọ̀gẹ̀dẹ̀ àgbagbà",
+   "en": "plantain",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀gẹ̀dẹ̀ àgbagbà ló ń hù nínú oko wa.",
+    "en": "It's plantain that grows on our farm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-L L-M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-hu",
+   "yo": "hù",
+   "en": "grow, sprout",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Irúgbìn náà ti hù.",
+    "en": "The seeds have sprouted."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-dagba",
+   "yo": "dàgbà",
+   "en": "grow (up)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Igi náà ti dàgbà gan-an.",
+    "en": "The tree has grown a lot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-pon",
+   "yo": "pọ́n",
+   "en": "ripen; be ripe",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀gẹ̀dẹ̀ yìí ti pọ́n.",
+    "en": "This banana is ripe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-eran-osin",
+   "yo": "ẹran ọ̀sìn",
+   "en": "livestock",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹran ọ̀sìn rẹ̀ pọ̀: ewúrẹ́, àgùntàn àti adìẹ.",
+    "en": "He has a lot of livestock: goats, sheep and chickens."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-asiko",
+   "yo": "àsìkò",
+   "en": "season, period, time",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àsìkò òjò ni àsìkò gbingbin.",
+    "en": "The rainy season is planting time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ile",
+   "yo": "ilẹ̀",
+   "en": "land, ground, soil",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ilẹ̀ ibí dára fún iṣu.",
+    "en": "The soil here is good for yams."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-iyan",
+   "yo": "ìyàn",
+   "en": "famine",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìyàn mú ní ọdún náà.",
+    "en": "There was famine that year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ogbele",
+   "yo": "ọ̀gbẹlẹ̀",
+   "en": "drought",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀gbẹlẹ̀ ba irúgbìn jẹ́.",
+    "en": "The drought ruined the crops."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-ojo-oja",
+   "yo": "ọjọ́ ọjà",
+   "en": "market day",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọjọ́ ọjà ni ọ̀la ní abúlé wa.",
+    "en": "Tomorrow is market day in our village."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-alaroobo",
+   "yo": "aláròóbọ̀",
+   "en": "middleman, retailer",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Aláròóbọ̀ ra gbogbo iṣu lọ́wọ́ àgbẹ̀.",
+    "en": "The middleman bought all the yams from the farmer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "farming",
+   "audio": null
+  },
+  {
+   "id": "voc-farming-iso",
+   "yo": "ìsọ̀",
+   "en": "(market) stall",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìsọ̀ ìyá mi wà ní àárín ọjà.",
+    "en": "My mother's stall is in the middle of the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "farming",
+   "audio": null
+  }
+ ]
+}

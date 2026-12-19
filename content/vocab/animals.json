@@ -1,0 +1,698 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "animals",
+  "title": "Animals",
+  "titleYo": "Àwọn ẹranko",
+  "level": "A1",
+  "order": 27,
+  "desc": "Farm animals, wild animals, birds and insects, and words for parts of animals. The commonest animals (dog, cat, goat, chicken, snake, tortoise…) are in the Nature topic.",
+  "notes": "Watch the pairs that differ only in tone: ẹ̀fọn mosquito / ẹfọ̀n buffalo, ọ̀pọ̀lọ́ toad / ọpọlọ brain, eku rat / ẹkú (in Ẹ kú …). Animal names are also the heroes of folktales: Ìjàpá the tortoise is the trickster."
+ },
+ "words": [
+  {
+   "id": "voc-animals-elede",
+   "yo": "ẹlẹ́dẹ̀",
+   "en": "pig",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àgbẹ̀ náà ní ẹlẹ́dẹ̀ mẹ́ta.",
+    "en": "The farmer has three pigs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-pepeye",
+   "yo": "pẹ́pẹ́yẹ",
+   "en": "duck",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Pẹ́pẹ́yẹ ń lúwẹ̀ẹ́ nínú omi.",
+    "en": "The duck is swimming in the water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-tolotolo",
+   "yo": "tòlótòló",
+   "en": "turkey",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A pa tòlótòló kan fún Kérésìmesì.",
+    "en": "We killed a turkey for Christmas."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-eyele",
+   "yo": "ẹyẹlé",
+   "en": "pigeon, dove",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹyẹlé funfun bà lé òrùlé.",
+    "en": "A white pigeon landed on the roof."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ketekete",
+   "yo": "kẹ́tẹ́kẹ́tẹ́",
+   "en": "donkey",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kẹ́tẹ́kẹ́tẹ́ náà ru ẹrù wúwo.",
+    "en": "The donkey carried a heavy load."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-rakunmi",
+   "yo": "ràkúnmí",
+   "en": "camel",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ràkúnmí lè rìn fún ọjọ́ púpọ̀ láì mu omi.",
+    "en": "A camel can walk for many days without drinking water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-omo-eran",
+   "yo": "ọmọ ẹran",
+   "en": "young animal (kid, lamb, calf…)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ewúrẹ́ wa bí ọmọ méjì.",
+    "en": "Our goat gave birth to two young."
+   },
+   "register": null,
+   "notes": "ẹran also means meat. A puppy is ọmọ ajá, a kitten ọmọ ológbò.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-oni",
+   "yo": "ọ̀nì",
+   "en": "crocodile",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀nì ń gbé inú odò.",
+    "en": "Crocodiles live in rivers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-erinmi",
+   "yo": "erinmi",
+   "en": "hippopotamus",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Erinmi tóbi ju màlúù lọ.",
+    "en": "A hippo is bigger than a cow."
+   },
+   "register": null,
+   "notes": "Literally “water elephant” (erin + omi).",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-efon",
+   "yo": "ẹfọ̀n",
+   "en": "buffalo",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹfọ̀n lágbára gan-an.",
+    "en": "Buffaloes are very strong."
+   },
+   "register": null,
+   "notes": "Not ẹ̀fọn (mosquito)!",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-agbonrin",
+   "yo": "àgbọ̀nrín",
+   "en": "antelope, deer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àgbọ̀nrín sá wọ inú igbó.",
+    "en": "The antelope ran into the forest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-igala",
+   "yo": "ìgalà",
+   "en": "antelope (bushbuck)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọdẹ náà rí ìgalà kan.",
+    "en": "The hunter saw a bushbuck."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-M-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ehoro",
+   "yo": "ehoro",
+   "en": "rabbit, hare",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ehoro ní etí gígùn.",
+    "en": "A rabbit has long ears."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-eku",
+   "yo": "eku",
+   "en": "rat",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Eku kan wà nínú ilé ìdáná!",
+    "en": "There's a rat in the kitchen!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ekute",
+   "yo": "èkúté",
+   "en": "mouse",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ológbò mú èkúté kan.",
+    "en": "The cat caught a mouse."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ikooko",
+   "yo": "ìkookò",
+   "en": "hyena, wolf",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkookò máa ń jẹ ẹran tó ti kú.",
+    "en": "Hyenas eat dead animals."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-kolokolo",
+   "yo": "kọ̀lọ̀kọ̀lọ̀",
+   "en": "fox, jackal",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kọ̀lọ̀kọ̀lọ̀ wọ inú ọgbà adìẹ.",
+    "en": "A fox got into the chicken pen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-alangba",
+   "yo": "aláǹgbá",
+   "en": "lizard",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Aláǹgbá ń sá kiri lórí ògiri.",
+    "en": "A lizard is running around on the wall."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-opolo",
+   "yo": "ọ̀pọ̀lọ́",
+   "en": "toad, frog",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀pọ̀lọ́ ń fò nínú koríko.",
+    "en": "A toad is hopping in the grass."
+   },
+   "register": null,
+   "notes": "Not ọpọlọ (brain).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-awodi",
+   "yo": "àwòdì",
+   "en": "hawk, kite",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwòdì gbé ọmọ adìẹ lọ.",
+    "en": "The hawk carried off a chick."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-igun",
+   "yo": "igún",
+   "en": "vulture",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Igún ń fò lókè ọjà.",
+    "en": "Vultures are flying above the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-owiwi",
+   "yo": "òwìwí",
+   "en": "owl",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òwìwí máa ń ké ní òru.",
+    "en": "Owls hoot at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-oyin",
+   "yo": "oyin",
+   "en": "bee; honey",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Oyin ta mí!",
+    "en": "A bee stung me!"
+   },
+   "register": null,
+   "notes": "The same word means honey: Mo fẹ́ràn oyin.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-eera",
+   "yo": "èèrà",
+   "en": "ant",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èèrà pọ̀ lórí ṣúgà náà.",
+    "en": "There are lots of ants on the sugar."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-labalaba",
+   "yo": "labalábá",
+   "en": "butterfly",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Labalábá kan bà lé òdòdó.",
+    "en": "A butterfly landed on the flower."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-aayan",
+   "yo": "aáyán",
+   "en": "cockroach",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo kórìíra aáyán!",
+    "en": "I hate cockroaches!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-esinsin",
+   "yo": "eṣinṣin",
+   "en": "fly (insect)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Eṣinṣin pọ̀ lórí oúnjẹ náà.",
+    "en": "There are lots of flies on the food."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-akekee",
+   "yo": "àkekèé",
+   "en": "scorpion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àkekèé ta á ní ẹsẹ̀.",
+    "en": "A scorpion stung him on the foot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-iru",
+   "yo": "ìrù",
+   "en": "tail",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ajá náà ní ìrù gígùn.",
+    "en": "The dog has a long tail."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-iwo",
+   "yo": "ìwo",
+   "en": "horn",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àgbò náà ní ìwo ńlá.",
+    "en": "The ram has big horns."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-iye",
+   "yo": "ìyẹ́",
+   "en": "feather; wing",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹyẹ náà ní ìyẹ́ aláwọ̀ búlúù.",
+    "en": "The bird has blue feathers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ite",
+   "yo": "ìtẹ́",
+   "en": "nest",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹyẹ kọ́ ìtẹ́ sórí igi.",
+    "en": "A bird built a nest in the tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-eyin",
+   "yo": "ẹyin",
+   "en": "egg",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Adìẹ yìí yé ẹyin mẹ́ta.",
+    "en": "This hen laid three eggs."
+   },
+   "register": null,
+   "notes": "yé = lay (an egg). Not ẹ̀yin (you plural) or ẹ̀yìn (back).",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-gbo",
+   "yo": "gbó",
+   "en": "bark",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ajá ń gbó ní òru.",
+    "en": "The dog is barking at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ko",
+   "yo": "kọ",
+   "en": "crow (of a cockerel)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Àkùkọ kọ ní àárọ̀ kùtù.",
+    "en": "The cockerel crowed early in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-bo",
+   "yo": "bọ́",
+   "en": "feed (an animal or person)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo máa ń bọ́ àwọn adìẹ ní àárọ̀.",
+    "en": "I feed the chickens in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-sin",
+   "yo": "sin",
+   "en": "rear, keep (animals)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá mi ń sin ewúrẹ́ àti àgùntàn.",
+    "en": "My father keeps goats and sheep."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "animals",
+   "audio": null
+  },
+  {
+   "id": "voc-animals-ode",
+   "yo": "ọdẹ",
+   "en": "hunter",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọdẹ náà lọ sínú igbó pẹ̀lú ìbọn rẹ̀.",
+    "en": "The hunter went into the forest with his gun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals",
+   "audio": null
+  }
+ ]
+}

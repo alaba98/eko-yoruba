@@ -1,0 +1,1555 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-focus",
+   "title": "Focus with ni",
+   "titleYo": "Ìtẹnumọ́ pẹ̀lú “ni”",
+   "summary": "Move a word to the front and add ni to say “it was X who/that…”. Questions work the same way.",
+   "after": [
+    "g-to-be",
+    "g-emphatic"
+   ],
+   "related": [
+    "g-relative",
+    "g-questions-2"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "A máa ń lo {ni} láti tẹnu mọ́ apá kan nínú gbólóhùn. A máa gbé apá náà síwájú, a sì máa fi {ni} tẹ̀lé e.",
+      "en": "We use {ni} to emphasise one part of a sentence. We move that part to the front and put {ni} after it."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Focus on",
+       "Yoruba",
+       "English"
+      ],
+      "rows": [
+       [
+        "(plain)",
+        "{Adé ra ìwé.}",
+        "Adé bought a book."
+       ],
+       [
+        "the subject",
+        "{Adé ni ó ra ìwé.} → {Adé ló ra ìwé.}",
+        "It was Adé who bought a book."
+       ],
+       [
+        "the object",
+        "{Ìwé ni Adé rà.}",
+        "It was a book that Adé bought."
+       ],
+       [
+        "the verb",
+        "{Rírà ni Adé ra ìwé.}",
+        "Adé *bought* the book (he didn't borrow it)."
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "**Subject focus** leaves a pronoun behind: {ó} for he/she ({Adé ló wá}), and for other persons the matching pronoun ({Èmi ni mo wá}, {Àwọn ni wọ́n wá}).",
+      "**Object focus** leaves a gap. A low-tone verb at the end keeps its low tone: {Ìwé ni Adé rà}.",
+      "**Verb focus** repeats the verb as a noun with a high-tone prefix (rírà, lílọ) and keeps the whole sentence after ni."
+     ]
+    },
+    {
+     "bi": {
+      "yo": "Àwọn ọ̀rọ̀ ìbéèrè bíi {kí ni} àti {ta ni} jẹ́ àpẹẹrẹ ìtẹnumọ́.",
+      "en": "Question words like {kí ni} and {ta ni} are examples of focus: that's why they are always followed by {ni}."
+     }
+    }
+   ],
+   "formula": [
+    "Focused phrase + {ni} + rest of the sentence",
+    "Subject focus: Noun + {ni ó} (→ {ló}) + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Adé ló ra ìwé náà.",
+     "gloss": "Adé FOC.3SG buy book the",
+     "en": "It was Adé who bought the book.",
+     "id": "g-focus-ex1"
+    },
+    {
+     "yo": "Ìwé ni Adé rà.",
+     "gloss": "book FOC Adé buy",
+     "en": "It was a book that Adé bought.",
+     "id": "g-focus-ex2"
+    },
+    {
+     "yo": "Èmi ni mo pè ọ́.",
+     "gloss": "me FOC I call you",
+     "en": "I'm the one who called you.",
+     "id": "g-focus-ex3"
+    },
+    {
+     "yo": "Ọ̀la ni ìgbéyàwó.",
+     "gloss": "tomorrow FOC wedding",
+     "en": "The wedding is tomorrow.",
+     "id": "g-focus-ex4"
+    },
+    {
+     "yo": "Èkó ni mo ti rí i.",
+     "gloss": "Lagos FOC I there see 3SG",
+     "en": "It was in Lagos that I saw him.",
+     "id": "g-focus-ex5"
+    },
+    {
+     "yo": "Rírà ni mo ra aṣọ yìí; n kò jí i.",
+     "gloss": "buying FOC I buy cloth this I NEG steal 3SG",
+     "en": "I *bought* this outfit; I didn't steal it.",
+     "id": "g-focus-ex6"
+    },
+    {
+     "yo": "Òun ni mo rí.",
+     "gloss": "3SG.EMPH FOC I see",
+     "en": "It's him I saw.",
+     "id": "g-focus-ex7"
+    },
+    {
+     "yo": "Kí ni o fẹ́ jẹ?",
+     "gloss": "what FOC you want eat",
+     "en": "What do you want to eat?",
+     "id": "g-focus-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Adé ni ra ìwé.",
+     "right": "Adé ni ó ra ìwé. / Adé ló ra ìwé.",
+     "why": "Subject focus needs the pronoun ó after ni."
+    },
+    {
+     "wrong": "Ìwé ni Adé ra.",
+     "right": "Ìwé ni Adé rà.",
+     "why": "At the end of the sentence, rà keeps its low tone."
+    },
+    {
+     "wrong": "Mo ni mo ṣe é.",
+     "right": "Èmi ni mo ṣe é.",
+     "why": "Only the emphatic pronoun can be focused."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“It was Adé who came.”",
+     "o": [
+      "Adé ló wá.",
+      "Adé ni wá.",
+      "Adé wá ni."
+     ],
+     "a": "Adé ló wá."
+    },
+    {
+     "t": "cloze",
+     "q": "Ìwé ni Adé ___.",
+     "en": "It was a book that Adé bought.",
+     "o": [
+      "rà",
+      "ra",
+      "rá"
+     ],
+     "a": "rà"
+    },
+    {
+     "t": "choice",
+     "q": "“I *bought* it (I didn't borrow it).”",
+     "o": [
+      "Rírà ni mo rà á.",
+      "Èmi ni mo rà á.",
+      "Mo rà á ni."
+     ],
+     "a": "Rírà ni mo rà á."
+    },
+    {
+     "t": "tiles",
+     "en": "It was in Lagos that I saw him.",
+     "a": "Èkó ni mo ti rí i.",
+     "d": [
+      "ló"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "___ ni mo pè ọ́.",
+     "en": "I'm the one who called you.",
+     "o": [
+      "Èmi",
+      "Mo",
+      "Mi"
+     ],
+     "a": "Èmi"
+    },
+    {
+     "t": "type",
+     "q": "Translate: The wedding is tomorrow. (focus on tomorrow)",
+     "a": [
+      "Ọ̀la ni ìgbéyàwó."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 1
+  },
+  {
+   "id": "g-relative",
+   "title": "Relative clauses with tí",
+   "titleYo": "Gbólóhùn asàpèjúwe pẹ̀lú “tí”",
+   "summary": "The man (that) I saw, the woman who sells fish, the place where I live — all with tí.",
+   "after": [
+    "g-focus"
+   ],
+   "related": [
+    "g-connectors"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "A máa ń lo {tí} láti so gbólóhùn kan mọ́ ọ̀rọ̀-orúkọ.",
+      "en": "We use {tí} to attach a clause to a noun."
+     }
+    },
+    {
+     "list": [
+      "Noun + {tí} + clause: {ọkùnrin tí mo rí} “the man (that) I saw”.",
+      "When the noun is the **subject** of the clause, add {ó}: {ọkùnrin tí ó wá} → {ọkùnrin tó wá} “the man who came”.",
+      "{náà} (the) goes after the whole clause: {ìwé tí mo rà náà} “the book that I bought”.",
+      "Place, time and manner: {ibi tí} (where), {ìgbà tí} / {nígbà tí} (when), {bí … ṣe} (how).",
+      "With {fi} (use) the instrument can be relativised: {ọ̀bẹ tí mo fi gé e} “the knife I cut it with”."
+     ]
+    },
+    {
+     "bi": {
+      "yo": "Ọ̀rọ̀-ìṣe ohùn ìsàlẹ̀ tí ó wà ní òpin gbólóhùn máa ń dúró ní ohùn ìsàlẹ̀: {ìwé tí mo rà}.",
+      "en": "A low-tone verb at the end of the clause keeps its low tone: {ìwé tí mo rà}."
+     }
+    }
+   ],
+   "formula": [
+    "Noun + {tí} + Subject + Verb",
+    "Noun + {tí ó} (→ {tó}) + Verb (subject relative)"
+   ],
+   "examples": [
+    {
+     "yo": "Ọkùnrin tí mo rí lánàá nìyẹn.",
+     "gloss": "man REL I see yesterday that.is",
+     "en": "That's the man I saw yesterday.",
+     "id": "g-relative-ex1"
+    },
+    {
+     "yo": "Obìnrin tó ń ta ẹja ni ìyá mi.",
+     "gloss": "woman REL.3SG PROG sell fish FOC mother my",
+     "en": "The woman selling fish is my mother.",
+     "id": "g-relative-ex2"
+    },
+    {
+     "yo": "Ìwé tí mo rà náà dára.",
+     "gloss": "book REL I buy the be.good",
+     "en": "The book I bought is good.",
+     "id": "g-relative-ex3"
+    },
+    {
+     "yo": "Ibi tí mo ń gbé kò jìnnà.",
+     "gloss": "place REL I PROG live NEG be.far",
+     "en": "Where I live isn't far.",
+     "id": "g-relative-ex4"
+    },
+    {
+     "yo": "Nígbà tí mo dé, wọ́n ti lọ.",
+     "gloss": "time REL I arrive 3PL PERF go",
+     "en": "When I arrived, they had gone.",
+     "id": "g-relative-ex5"
+    },
+    {
+     "yo": "Ọ̀bẹ tí mo fi gé e nìyí.",
+     "gloss": "knife REL I use cut 3SG here.is",
+     "en": "Here's the knife I cut it with.",
+     "id": "g-relative-ex6"
+    },
+    {
+     "yo": "Ṣé o mọ ẹni tó kọ ìwé yìí?",
+     "gloss": "Q you know person REL.3SG write book this",
+     "en": "Do you know who wrote this book?",
+     "id": "g-relative-ex7"
+    },
+    {
+     "yo": "Gbogbo ohun tí o sọ ló jẹ́ òótọ́.",
+     "gloss": "all thing REL you say FOC.3SG be truth",
+     "en": "Everything you said is true.",
+     "id": "g-relative-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "ọkùnrin tí wá",
+     "right": "ọkùnrin tí ó wá / ọkùnrin tó wá",
+     "why": "When the noun is the subject, keep ó after tí."
+    },
+    {
+     "wrong": "ìwé tí mo rà á",
+     "right": "ìwé tí mo rà",
+     "why": "Don't repeat the object as a pronoun."
+    },
+    {
+     "wrong": "ọkùnrin mo rí",
+     "right": "ọkùnrin tí mo rí",
+     "why": "Yoruba can't drop tí the way English drops “that”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Ìwé ___ mo rà dára.",
+     "en": "The book I bought is good.",
+     "o": [
+      "tí",
+      "ni",
+      "pé"
+     ],
+     "a": "tí"
+    },
+    {
+     "t": "choice",
+     "q": "“the man who came”",
+     "o": [
+      "ọkùnrin tó wá",
+      "ọkùnrin tí wá",
+      "ọkùnrin wá"
+     ],
+     "a": "ọkùnrin tó wá"
+    },
+    {
+     "t": "tiles",
+     "en": "Where I live isn't far.",
+     "a": "Ibi tí mo ń gbé kò jìnnà.",
+     "d": [
+      "ni"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Ọ̀bẹ tí mo ___ gé e nìyí.",
+     "en": "Here's the knife I cut it with.",
+     "o": [
+      "fi",
+      "ti",
+      "ń"
+     ],
+     "a": "fi"
+    },
+    {
+     "t": "type",
+     "q": "Translate: When I arrived, they had gone.",
+     "a": [
+      "Nígbà tí mo dé, wọ́n ti lọ.",
+      "Ìgbà tí mo dé, wọ́n ti lọ."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Do you know who wrote this book?”",
+     "o": [
+      "Ṣé o mọ ẹni tó kọ ìwé yìí?",
+      "Ṣé o mọ ta ni kọ ìwé yìí?",
+      "Ṣé o mọ ẹni kọ ìwé yìí?"
+     ],
+     "a": "Ṣé o mọ ẹni tó kọ ìwé yìí?"
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 2
+  },
+  {
+   "id": "g-conditional",
+   "title": "Conditions — bí … bá, tí … bá, and “would”",
+   "titleYo": "Gbólóhùn “bí … bá”",
+   "summary": "Real conditions with bí/tí … bá; unreal ones with ìbá ṣe pé … ì bá; and “otherwise”.",
+   "after": [
+    "g-future",
+    "g-relative"
+   ],
+   "related": [
+    "g-concessive"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Bí a bá fẹ́ sọ pé nǹkan kan lè ṣẹlẹ̀, a máa ń lo {bí … bá} tàbí {tí … bá}.",
+      "en": "To say something might happen, we use {bí … bá} or {tí … bá} (if, when)."
+     }
+    },
+    {
+     "list": [
+      "If-clause: {Bí} / {Tí} + subject + {bá} + verb. The result usually has a future marker: {Bí o bá wá, a ó lọ.}",
+      "Negative if-clause: {kò} goes before {bá}: {Bí o kò bá kàwé…}",
+      "{tí … bá} can also mean “when(ever)”: {Tí mo bá dé ilé, màá pè ọ́.}",
+      "{bí bẹ́ẹ̀ kọ́} means “otherwise”."
+     ]
+    },
+    {
+     "h": "Unreal conditions"
+    },
+    {
+     "bi": {
+      "yo": "Tí nǹkan kò bá rí bẹ́ẹ̀ lóòótọ́, a máa ń lo {ìbá ṣe pé} àti {ì bá}.",
+      "en": "When the condition isn't true, use {ìbá ṣe pé} (if only it were that…) and {ì bá} (would)."
+     }
+    },
+    {
+     "p": "{Ìbá ṣe pé mo lówó, ǹ bá ra ọkọ̀} “If I had money, I would buy a car.” With “I”, {mo} + {ì bá} becomes {ǹ bá}."
+    }
+   ],
+   "formula": [
+    "{Bí}/{Tí} + Subject + {bá} + Verb, Subject + FUT + Verb",
+    "{Ìbá ṣe pé} + clause, Subject + {ì bá} + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Bí o bá wá, a ó jọ lọ.",
+     "gloss": "if you COND come we FUT together go",
+     "en": "If you come, we'll go together.",
+     "id": "g-conditional-ex1"
+    },
+    {
+     "yo": "Tí òjò bá rọ̀, a ò ní jáde.",
+     "gloss": "if rain COND fall we NEG FUT go.out",
+     "en": "If it rains, we won't go out.",
+     "id": "g-conditional-ex2"
+    },
+    {
+     "yo": "Bí ẹ bá ní ìbéèrè, ẹ pè mí.",
+     "gloss": "if you.HON COND have question you.HON call me",
+     "en": "If you have any questions, call me.",
+     "id": "g-conditional-ex3"
+    },
+    {
+     "yo": "Tí mo bá dé ilé, màá pè ọ́.",
+     "gloss": "when I COND reach home I.FUT call you",
+     "en": "When I get home, I'll call you.",
+     "id": "g-conditional-ex4"
+    },
+    {
+     "yo": "Bí o kò bá kàwé, o kò ní yege.",
+     "gloss": "if you NEG COND study you NEG FUT pass",
+     "en": "If you don't study, you won't pass.",
+     "id": "g-conditional-ex5"
+    },
+    {
+     "yo": "Ìbá ṣe pé mo lówó, ǹ bá ra ọkọ̀.",
+     "gloss": "if.it be that I have.money I would buy vehicle",
+     "en": "If I had money, I'd buy a car.",
+     "id": "g-conditional-ex6"
+    },
+    {
+     "yo": "Ẹ yára, bí bẹ́ẹ̀ kọ́ ẹ ó pẹ́.",
+     "gloss": "you.PL hurry if so NEG you.PL FUT be.late",
+     "en": "Hurry up, otherwise you'll be late.",
+     "id": "g-conditional-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Bí o wá, a ó lọ.",
+     "right": "Bí o bá wá, a ó lọ.",
+     "why": "The if-clause needs bá."
+    },
+    {
+     "wrong": "Bí o bá kò wá…",
+     "right": "Bí o kò bá wá…",
+     "why": "kò goes before bá."
+    },
+    {
+     "wrong": "Bí o bá wá, a lọ.",
+     "right": "Bí o bá wá, a ó lọ.",
+     "why": "The result normally takes a future marker."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Bí o ___ wá, a ó jọ lọ.",
+     "en": "If you come, we'll go together.",
+     "o": [
+      "bá",
+      "ti",
+      "ń"
+     ],
+     "a": "bá"
+    },
+    {
+     "t": "choice",
+     "q": "“If you don't study, you won't pass.”",
+     "o": [
+      "Bí o kò bá kàwé, o kò ní yege.",
+      "Bí o bá kò kàwé, o kò ní yege.",
+      "Bí o kàwé kò, o kò yege."
+     ],
+     "a": "Bí o kò bá kàwé, o kò ní yege."
+    },
+    {
+     "t": "choice",
+     "q": "“If I had money, I'd buy a car.”",
+     "o": [
+      "Ìbá ṣe pé mo lówó, ǹ bá ra ọkọ̀.",
+      "Bí mo bá lówó, mo ra ọkọ̀.",
+      "Mo lówó, ǹ bá ra ọkọ̀."
+     ],
+     "a": "Ìbá ṣe pé mo lówó, ǹ bá ra ọkọ̀."
+    },
+    {
+     "t": "tiles",
+     "en": "If it rains, we won't go out.",
+     "a": "Tí òjò bá rọ̀, a ò ní jáde.",
+     "d": [
+      "máa"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Ẹ yára, bí bẹ́ẹ̀ ___ ẹ ó pẹ́.",
+     "en": "Hurry, otherwise you'll be late.",
+     "o": [
+      "kọ́",
+      "ni",
+      "kò"
+     ],
+     "a": "kọ́"
+    },
+    {
+     "t": "type",
+     "q": "Translate: When I get home, I'll call you. (to a friend)",
+     "a": [
+      "Tí mo bá dé ilé, màá pè ọ́.",
+      "Bí mo bá dé ilé, màá pè ọ́.",
+      "Tí mo bá dé ilé, mo máa pè ọ́."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 3
+  },
+  {
+   "id": "g-reported",
+   "title": "Reported speech — pé, kí, and the “self” pronoun òun",
+   "titleYo": "Ọ̀rọ̀ àsọtúnsọ",
+   "summary": "Saying what someone said, asked or told someone to do — and Yoruba's special pronoun for the original speaker.",
+   "after": [
+    "g-emphatic",
+    "g-connectors"
+   ],
+   "related": [
+    "g-focus"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Tí a bá ń sọ ọ̀rọ̀ tí ẹlòmíràn sọ, a máa ń lo {pé}.",
+      "en": "When we report what someone else said, we use {pé} (that)."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Report",
+       "Pattern",
+       "Example"
+      ],
+      "rows": [
+       [
+        "a statement",
+        "{sọ pé} / {ní}",
+        "{Ó sọ pé ó ti rẹ̀ òun.}"
+       ],
+       [
+        "a thought",
+        "{rò pé}, {mọ̀ pé}, {gbọ́ pé}",
+        "{Mo rò pé òjò máa rọ̀.}"
+       ],
+       [
+        "a command or request",
+        "{ní kí}, {sọ pé kí}",
+        "{Ìyá ní kí o lọ sùn.}"
+       ],
+       [
+        "a yes/no question",
+        "{béèrè bóyá}",
+        "{Ó béèrè bóyá mo ti jẹun.}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "The “self” pronoun òun"
+    },
+    {
+     "bi": {
+      "yo": "Nínú ọ̀rọ̀ àsọtúnsọ, {òun} máa ń tọ́ka sí ẹni tí ó sọ̀rọ̀ náà; {ó} máa ń tọ́ka sí ẹlòmíràn.",
+      "en": "In reported speech, {òun} refers back to the person who said it; {ó} refers to someone else."
+     }
+    },
+    {
+     "p": "{Adé sọ pé òun máa wá} means Adé will come. {Adé sọ pé ó máa wá} means someone else will. English “he said he would come” is ambiguous; Yoruba isn't. The plural is {àwọn}: {Wọ́n ní àwọn kò rí i} “They said they hadn't seen it.” Linguists call this a *logophoric* pronoun."
+    }
+   ],
+   "formula": [
+    "Subject + {sọ pé} / {ní} + clause",
+    "Reported command: {ní kí} + Subject + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Adé sọ pé òun máa wá.",
+     "gloss": "Adé say that LOG FUT come",
+     "en": "Adé said that he (Adé) would come.",
+     "id": "g-reported-ex1"
+    },
+    {
+     "yo": "Adé sọ pé ó máa wá.",
+     "gloss": "Adé say that 3SG FUT come",
+     "en": "Adé said that he (someone else) would come.",
+     "id": "g-reported-ex2"
+    },
+    {
+     "yo": "Mo gbọ́ pé o ti ṣègbéyàwó.",
+     "gloss": "I hear that you PERF marry",
+     "en": "I heard you've got married.",
+     "id": "g-reported-ex3"
+    },
+    {
+     "yo": "Ìyá ní kí o lọ sùn.",
+     "gloss": "mother say that you go sleep",
+     "en": "Mum says you should go to bed.",
+     "id": "g-reported-ex4"
+    },
+    {
+     "yo": "Ó béèrè bóyá mo ti jẹun.",
+     "gloss": "3SG ask whether I PERF eat",
+     "en": "She asked whether I had eaten.",
+     "id": "g-reported-ex5"
+    },
+    {
+     "yo": "Mo rò pé òjò máa rọ̀.",
+     "gloss": "I think that rain FUT fall",
+     "en": "I think it's going to rain.",
+     "id": "g-reported-ex6"
+    },
+    {
+     "yo": "Wọ́n ní àwọn kò rí i.",
+     "gloss": "3PL say LOG.PL NEG see 3SG",
+     "en": "They said they hadn't seen it.",
+     "id": "g-reported-ex7"
+    },
+    {
+     "yo": "Ṣé o mọ̀ pé ọ̀la ni ìdánwò?",
+     "gloss": "Q you know that tomorrow FOC exam",
+     "en": "Do you know the exam is tomorrow?",
+     "id": "g-reported-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Adé sọ pé ó máa wá. (meaning Adé himself)",
+     "right": "Adé sọ pé òun máa wá.",
+     "why": "Refer back to the speaker with òun."
+    },
+    {
+     "wrong": "Ó ní pé o lọ. (reporting an order)",
+     "right": "Ó ní kí o lọ.",
+     "why": "Reported commands use kí."
+    },
+    {
+     "wrong": "Mo rò ó máa rọ̀.",
+     "right": "Mo rò pé ó máa rọ̀.",
+     "why": "Don't drop pé."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Bọ́lá said that she (Bọ́lá herself) was tired.",
+     "o": [
+      "Bọ́lá sọ pé ó ti rẹ̀ òun.",
+      "Bọ́lá sọ pé ó ti rẹ̀ ẹ́.",
+      "Bọ́lá sọ pé ó rẹ̀ mí."
+     ],
+     "a": "Bọ́lá sọ pé ó ti rẹ̀ òun.",
+     "x": "òun points back to Bọ́lá, the one who said it."
+    },
+    {
+     "t": "cloze",
+     "q": "Ìyá ní ___ o lọ sùn.",
+     "en": "Mum says you should go to bed.",
+     "o": [
+      "kí",
+      "pé",
+      "tí"
+     ],
+     "a": "kí"
+    },
+    {
+     "t": "cloze",
+     "q": "Ó béèrè ___ mo ti jẹun.",
+     "en": "She asked whether I had eaten.",
+     "o": [
+      "bóyá",
+      "pé",
+      "kí"
+     ],
+     "a": "bóyá"
+    },
+    {
+     "t": "choice",
+     "q": "“Adé sọ pé ó máa wá” means…",
+     "o": [
+      "Adé said someone else would come.",
+      "Adé said he himself would come.",
+      "Adé came."
+     ],
+     "a": "Adé said someone else would come."
+    },
+    {
+     "t": "tiles",
+     "en": "I think it's going to rain.",
+     "a": "Mo rò pé òjò máa rọ̀.",
+     "d": [
+      "kí"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: I heard you've got married.",
+     "a": [
+      "Mo gbọ́ pé o ti ṣègbéyàwó."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 4
+  },
+  {
+   "id": "g-comparison",
+   "title": "Comparing — ju … lọ, jùlọ, tó, bí",
+   "titleYo": "Àfiwé",
+   "summary": "Bigger than, the biggest, as big as, like.",
+   "after": [
+    "g-qualifiers"
+   ],
+   "related": [
+    "g-focus"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "A máa ń lo {ju … lọ} láti fi nǹkan méjì wé ara wọn.",
+      "en": "We use {ju … lọ} to compare two things: the verb, then {ju} (exceed), the standard, then {lọ}."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Pattern",
+       "Example"
+      ],
+      "rows": [
+       [
+        "more … than",
+        "verb + {ju} X {lọ}",
+        "{Adé ga ju Olú lọ.}"
+       ],
+       [
+        "the most",
+        "verb + {jùlọ} (often with focus)",
+        "{Òun ló ga jùlọ.}"
+       ],
+       [
+        "as … as",
+        "verb + {tó} X",
+        "{Ó ga tó mi.}"
+       ],
+       [
+        "like",
+        "verb + {bí} X",
+        "{Ó gbọ́n bí bàbá rẹ̀.}"
+       ],
+       [
+        "too (much)",
+        "verb + {jù}",
+        "{Ó pọ̀ jù.}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The same pattern compares actions: {Mo fẹ́ràn ìrẹsì ju ẹ̀bà lọ} “I like rice more than eba”, and amounts: {Ó ní owó ju mí lọ} “He has more money than me.”"
+    }
+   ],
+   "formula": [
+    "Subject + Verb + {ju} + standard + {lọ}",
+    "Subject + Verb + {jùlọ}"
+   ],
+   "examples": [
+    {
+     "yo": "Adé ga ju Olú lọ.",
+     "gloss": "Adé be.tall exceed Olú go",
+     "en": "Adé is taller than Olú.",
+     "id": "g-comparison-ex1"
+    },
+    {
+     "yo": "Èkó tóbi ju Ìbàdàn lọ.",
+     "gloss": "Lagos be.big exceed Ìbàdàn go",
+     "en": "Lagos is bigger than Ibadan.",
+     "id": "g-comparison-ex2"
+    },
+    {
+     "yo": "Ìwé yìí ló dára jùlọ.",
+     "gloss": "book this FOC.3SG be.good most",
+     "en": "This book is the best.",
+     "id": "g-comparison-ex3"
+    },
+    {
+     "yo": "Ó ga tó mi.",
+     "gloss": "3SG be.tall reach me",
+     "en": "He's as tall as me.",
+     "id": "g-comparison-ex4"
+    },
+    {
+     "yo": "Ọmọ náà gbọ́n bí bàbá rẹ̀.",
+     "gloss": "child the be.clever like father his",
+     "en": "The child is as clever as his father.",
+     "id": "g-comparison-ex5"
+    },
+    {
+     "yo": "Mo fẹ́ràn ìrẹsì ju ẹ̀bà lọ.",
+     "gloss": "I like rice exceed eba go",
+     "en": "I prefer rice to eba.",
+     "id": "g-comparison-ex6"
+    },
+    {
+     "yo": "Ẹ̀gbọ́n mi lówó ju mí lọ.",
+     "gloss": "older.sibling my have.money exceed me go",
+     "en": "My older sibling has more money than me.",
+     "id": "g-comparison-ex7"
+    },
+    {
+     "yo": "Ọbẹ̀ yìí ta jù.",
+     "gloss": "stew this be.spicy too.much",
+     "en": "This stew is too spicy.",
+     "id": "g-comparison-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Adé ga ju Olú.",
+     "right": "Adé ga ju Olú lọ.",
+     "why": "lọ closes the comparison."
+    },
+    {
+     "wrong": "Adé ju ga Olú lọ.",
+     "right": "Adé ga ju Olú lọ.",
+     "why": "The describing verb comes first, then ju."
+    },
+    {
+     "wrong": "Ó ga tó ju mí lọ.",
+     "right": "Ó ga ju mí lọ. / Ó ga tó mi.",
+     "why": "Choose one: ju … lọ (more than) or tó (as … as)."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Adé ga ju Olú ___.",
+     "en": "Adé is taller than Olú.",
+     "o": [
+      "lọ",
+      "wá",
+      "tó"
+     ],
+     "a": "lọ"
+    },
+    {
+     "t": "choice",
+     "q": "“This book is the best.”",
+     "o": [
+      "Ìwé yìí ló dára jùlọ.",
+      "Ìwé yìí dára ju lọ.",
+      "Ìwé yìí jùlọ dára."
+     ],
+     "a": "Ìwé yìí ló dára jùlọ."
+    },
+    {
+     "t": "choice",
+     "q": "“He's as tall as me.”",
+     "o": [
+      "Ó ga tó mi.",
+      "Ó ga ju mí lọ.",
+      "Ó ga bí jù mí."
+     ],
+     "a": "Ó ga tó mi."
+    },
+    {
+     "t": "tiles",
+     "en": "I prefer rice to eba.",
+     "a": "Mo fẹ́ràn ìrẹsì ju ẹ̀bà lọ.",
+     "d": [
+      "tó"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Lagos is bigger than Ibadan.",
+     "a": [
+      "Èkó tóbi ju Ìbàdàn lọ."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Ó pọ̀ jù” means…",
+     "o": [
+      "It's too much.",
+      "It's the most.",
+      "It's as much."
+     ],
+     "a": "It's too much."
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 5
+  },
+  {
+   "id": "g-modals",
+   "title": "Can, must, should, have to",
+   "titleYo": "Lè, gbọ́dọ̀, yẹ kí",
+   "summary": "lè, gbọ́dọ̀, yẹ kí, ní láti — and their negatives.",
+   "after": [
+    "g-negation-2"
+   ],
+   "related": [
+    "g-connectors"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Àwọn ọ̀rọ̀ bíi {lè}, {gbọ́dọ̀} àti {ní láti} máa ń wá ṣáájú ọ̀rọ̀-ìṣe.",
+      "en": "Words like {lè}, {gbọ́dọ̀} and {ní láti} come before the main verb."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Positive",
+       "Negative"
+      ],
+      "rows": [
+       [
+        "can, may",
+        "{Mo lè lọ.}",
+        "{Mi ò lè lọ.}"
+       ],
+       [
+        "must",
+        "{O gbọ́dọ̀ lọ.}",
+        "{O kò gbọ́dọ̀ lọ.} (mustn't)"
+       ],
+       [
+        "have to",
+        "{Mo ní láti lọ.}",
+        "{Mi ò ní láti lọ.} (don't have to)"
+       ],
+       [
+        "should",
+        "{Ó yẹ kí o lọ.}",
+        "{Kò yẹ kí o lọ.}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{yẹ} (be fitting) works impersonally: “it is fitting that you go”, so it takes {ó} and {kí}: {Ó yẹ kí o bẹ ìyá rẹ wò} “You should visit your mother.”"
+    }
+   ],
+   "formula": [
+    "Subject + {lè}/{gbọ́dọ̀}/{ní láti} + Verb",
+    "{Ó yẹ kí} + Subject + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Mo lè wẹ̀.",
+     "gloss": "I can swim",
+     "en": "I can swim.",
+     "id": "g-modals-ex1"
+    },
+    {
+     "yo": "Ṣé mo lè wọlé?",
+     "gloss": "Q I can enter",
+     "en": "May I come in?",
+     "id": "g-modals-ex2"
+    },
+    {
+     "yo": "O gbọ́dọ̀ dé ní aago mẹ́jọ.",
+     "gloss": "you must arrive at clock eight",
+     "en": "You must be here by eight.",
+     "id": "g-modals-ex3"
+    },
+    {
+     "yo": "A kò gbọ́dọ̀ pẹ́.",
+     "gloss": "we NEG must be.late",
+     "en": "We mustn't be late.",
+     "id": "g-modals-ex4"
+    },
+    {
+     "yo": "Ó yẹ kí o bẹ ìyá rẹ wò.",
+     "gloss": "it be.fitting that you visit mother your look",
+     "en": "You should visit your mother.",
+     "id": "g-modals-ex5"
+    },
+    {
+     "yo": "Mo ní láti lọ báyìí.",
+     "gloss": "I have to go now",
+     "en": "I have to go now.",
+     "id": "g-modals-ex6"
+    },
+    {
+     "yo": "Kò yẹ kí ẹ sọ bẹ́ẹ̀.",
+     "gloss": "NEG be.fitting that you.PL say so",
+     "en": "You shouldn't say that.",
+     "id": "g-modals-ex7"
+    },
+    {
+     "yo": "Mi ò lè wá lónìí.",
+     "gloss": "I NEG can come today",
+     "en": "I can't come today.",
+     "id": "g-modals-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo lè ń wá.",
+     "right": "Mo lè wá.",
+     "why": "No ń after lè here."
+    },
+    {
+     "wrong": "O yẹ lọ.",
+     "right": "Ó yẹ kí o lọ.",
+     "why": "yẹ takes impersonal ó and kí."
+    },
+    {
+     "wrong": "Mo gbọ́dọ̀ ní lọ.",
+     "right": "Mo gbọ́dọ̀ lọ. / Mo ní láti lọ.",
+     "why": "Use one: gbọ́dọ̀ (must) or ní láti (have to)."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Ṣé mo ___ wọlé?",
+     "en": "May I come in?",
+     "o": [
+      "lè",
+      "gbọ́dọ̀",
+      "yẹ"
+     ],
+     "a": "lè"
+    },
+    {
+     "t": "choice",
+     "q": "“You should visit your mother.”",
+     "o": [
+      "Ó yẹ kí o bẹ ìyá rẹ wò.",
+      "O yẹ bẹ ìyá rẹ wò.",
+      "O gbọ́dọ̀ yẹ bẹ ìyá rẹ wò."
+     ],
+     "a": "Ó yẹ kí o bẹ ìyá rẹ wò."
+    },
+    {
+     "t": "choice",
+     "q": "“We mustn't be late.”",
+     "o": [
+      "A kò gbọ́dọ̀ pẹ́.",
+      "A gbọ́dọ̀ kò pẹ́.",
+      "A kò lè pẹ́."
+     ],
+     "a": "A kò gbọ́dọ̀ pẹ́."
+    },
+    {
+     "t": "tiles",
+     "en": "I have to go now.",
+     "a": "Mo ní láti lọ báyìí.",
+     "d": [
+      "lè"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: I can't come today.",
+     "a": [
+      "Mi ò lè wá lónìí.",
+      "N kò lè wá lónìí."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Mi ò ní láti lọ” means…",
+     "o": [
+      "I don't have to go.",
+      "I mustn't go.",
+      "I won't go."
+     ],
+     "a": "I don't have to go."
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 6
+  },
+  {
+   "id": "g-split-verbs",
+   "title": "Split verbs — ba … jẹ́ and friends",
+   "titleYo": "Ọ̀rọ̀-ìṣe tí ó máa ń pín sí méjì",
+   "summary": "Some verbs split in two around their object. bàjẹ́ “be spoiled” becomes ba … jẹ́ “spoil something”.",
+   "after": [
+    "g-serial"
+   ],
+   "related": [
+    "g-obj-pron"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Àwọn ọ̀rọ̀-ìṣe kan máa ń pín sí méjì, àbọ̀ á sì wà láàrin wọn.",
+      "en": "Some verbs split in two, and the object goes in between."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Whole verb",
+       "Split",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{bàjẹ́}",
+        "{ba … jẹ́}",
+        "spoil, damage",
+        "{Ó ba fóònù mi jẹ́.}"
+       ],
+       [
+        "{tànjẹ}",
+        "{tàn … jẹ}",
+        "deceive",
+        "{Ó tàn mí jẹ.}"
+       ],
+       [
+        "{gbàgbọ́}",
+        "{gbà … gbọ́}",
+        "believe",
+        "{Mo gbà ọ́ gbọ́.}"
+       ],
+       [
+        "{bẹ̀wò}",
+        "{bẹ … wò}",
+        "visit",
+        "{Mo bẹ ìyá mi wò.}"
+       ],
+       [
+        "—",
+        "{rán … létí}",
+        "remind",
+        "{Rán mi létí.}"
+       ],
+       [
+        "—",
+        "{fi … sílẹ̀}",
+        "leave, let go",
+        "{Fi mí sílẹ̀.}"
+       ],
+       [
+        "—",
+        "{kọ … sílẹ̀}",
+        "write down",
+        "{Kọ ọ́ sílẹ̀.}"
+       ],
+       [
+        "—",
+        "{ràn … lọ́wọ́}",
+        "help",
+        "{Ràn mí lọ́wọ́.}"
+       ],
+       [
+        "—",
+        "{bá … wí}",
+        "scold",
+        "{Ìyá bá mi wí.}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "With no object the verb stays whole: {Fóònù mi ti bàjẹ́} “My phone is broken”, but {Ó ba fóònù mi jẹ́} “He broke my phone.”"
+    }
+   ],
+   "formula": [
+    "Subject + Verb-part-1 + Object + Verb-part-2"
+   ],
+   "examples": [
+    {
+     "yo": "Ọmọ náà ba ìwé mi jẹ́.",
+     "gloss": "child the spoil book my ruin",
+     "en": "The child ruined my book.",
+     "id": "g-split-verbs-ex1"
+    },
+    {
+     "yo": "Fóònù mi ti bàjẹ́.",
+     "gloss": "phone my PERF be.spoiled",
+     "en": "My phone is broken.",
+     "id": "g-split-verbs-ex2"
+    },
+    {
+     "yo": "Ó tàn mí jẹ.",
+     "gloss": "3SG deceive me eat",
+     "en": "He deceived me.",
+     "id": "g-split-verbs-ex3"
+    },
+    {
+     "yo": "Ṣé o gbà mí gbọ́?",
+     "gloss": "Q you take me hear",
+     "en": "Do you believe me?",
+     "id": "g-split-verbs-ex4"
+    },
+    {
+     "yo": "Mo bẹ ìyá àgbà wò lánàá.",
+     "gloss": "I visit mother old look yesterday",
+     "en": "I visited Grandma yesterday.",
+     "id": "g-split-verbs-ex5"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ rán mi létí.",
+     "gloss": "you.HON please you.HON send me at.ear",
+     "en": "Please remind me.",
+     "id": "g-split-verbs-ex6"
+    },
+    {
+     "yo": "Má fi mí sílẹ̀.",
+     "gloss": "don't put me down",
+     "en": "Don't leave me.",
+     "id": "g-split-verbs-ex7"
+    },
+    {
+     "yo": "Kọ nọ́ńbà mi sílẹ̀.",
+     "gloss": "write number my down",
+     "en": "Write down my number.",
+     "id": "g-split-verbs-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ó bàjẹ́ fóònù mi.",
+     "right": "Ó ba fóònù mi jẹ́.",
+     "why": "With an object, the verb splits around it."
+    },
+    {
+     "wrong": "Mo gbàgbọ́ ọ.",
+     "right": "Mo gbà ọ́ gbọ́.",
+     "why": "The object goes inside: gbà … gbọ́."
+    },
+    {
+     "wrong": "Rán létí mi.",
+     "right": "Rán mi létí.",
+     "why": "The object goes between rán and létí."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“He broke my phone.”",
+     "o": [
+      "Ó ba fóònù mi jẹ́.",
+      "Ó bàjẹ́ fóònù mi.",
+      "Fóònù mi ba ó jẹ́."
+     ],
+     "a": "Ó ba fóònù mi jẹ́."
+    },
+    {
+     "t": "choice",
+     "q": "“My phone is broken.”",
+     "o": [
+      "Fóònù mi ti bàjẹ́.",
+      "Fóònù mi ti ba jẹ́.",
+      "Ó ba fóònù mi."
+     ],
+     "a": "Fóònù mi ti bàjẹ́."
+    },
+    {
+     "t": "tiles",
+     "en": "Please remind me.",
+     "a": "Ẹ jọ̀ọ́, ẹ rán mi létí.",
+     "d": [
+      "wò"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Mo bẹ ìyá mi ___ lánàá.",
+     "en": "I visited my mother yesterday.",
+     "o": [
+      "wò",
+      "jẹ́",
+      "gbọ́"
+     ],
+     "a": "wò"
+    },
+    {
+     "t": "type",
+     "q": "Translate: Do you believe me?",
+     "a": [
+      "Ṣé o gbà mí gbọ́?"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Write down my number.”",
+     "o": [
+      "Kọ nọ́ńbà mi sílẹ̀.",
+      "Kọ sílẹ̀ nọ́ńbà mi.",
+      "Sílẹ̀ kọ nọ́ńbà mi."
+     ],
+     "a": "Kọ nọ́ńbà mi sílẹ̀."
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 7
+  },
+  {
+   "id": "g-connectors",
+   "title": "Joining ideas — àti, sì, ṣùgbọ́n, nítorí, kí, kí … tó",
+   "titleYo": "Ọ̀rọ̀ àsopọ̀",
+   "summary": "“And” has two words, “so that” and “before” use kí, and why “because” is nítorí pé.",
+   "after": [
+    "g-relative"
+   ],
+   "related": [
+    "g-discourse",
+    "g-reported"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "{Àti} máa ń so ọ̀rọ̀-orúkọ pọ̀; {sì} máa ń so gbólóhùn pọ̀.",
+      "en": "{Àti} joins nouns; {sì} joins clauses (it goes after the second subject)."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Word",
+       "Example"
+      ],
+      "rows": [
+       [
+        "and (nouns)",
+        "{àti}",
+        "{Adé àti Bọ́lá}"
+       ],
+       [
+        "and, also (clauses)",
+        "{sì}",
+        "{Ó jẹun, ó sì lọ.}"
+       ],
+       [
+        "but",
+        "{ṣùgbọ́n}, {àmọ́}",
+        "{Mo fẹ́ lọ, ṣùgbọ́n…}"
+       ],
+       [
+        "or",
+        "{tàbí} (also {àbí})",
+        "{tíì tàbí kọfí}"
+       ],
+       [
+        "because",
+        "{nítorí pé} / {torí pé}",
+        "{…nítorí pé ara mi kò yá}"
+       ],
+       [
+        "so, therefore",
+        "{nítorí náà}",
+        "{Nítorí náà, a dúró.}"
+       ],
+       [
+        "so that; that (after want, tell)",
+        "{kí}",
+        "{Mo fẹ́ kí o wá.}"
+       ],
+       [
+        "before",
+        "{kí … tó}",
+        "{kí o tó jẹun}"
+       ],
+       [
+        "when, after, until",
+        "{nígbà tí}, {lẹ́yìn tí}, {títí}",
+        "{Lẹ́yìn tí a jẹun…}"
+       ],
+       [
+        "to, in order to",
+        "{láti}",
+        "{Mo wá láti kí yín.}"
+       ]
+      ]
+     }
+    }
+   ],
+   "formula": [
+    "Clause, Subject + {sì} + Verb",
+    "{Mo fẹ́ kí} + Subject + Verb",
+    "… {kí} + Subject + {tó} + Verb (before)"
+   ],
+   "examples": [
+    {
+     "yo": "Adé àti Bọ́lá ti dé.",
+     "gloss": "Adé and Bọ́lá PERF arrive",
+     "en": "Adé and Bọ́lá have arrived.",
+     "id": "g-connectors-ex1"
+    },
+    {
+     "yo": "Ó jẹun, ó sì lọ sùn.",
+     "gloss": "3SG eat 3SG and go sleep",
+     "en": "She ate and went to bed.",
+     "id": "g-connectors-ex2"
+    },
+    {
+     "yo": "Mo fẹ́ lọ, ṣùgbọ́n owó kò tó.",
+     "gloss": "I want go but money NEG be.enough",
+     "en": "I want to go, but there isn't enough money.",
+     "id": "g-connectors-ex3"
+    },
+    {
+     "yo": "Mi ò wá nítorí pé ara mi kò yá.",
+     "gloss": "I NEG come because that body my NEG be.well",
+     "en": "I didn't come because I wasn't well.",
+     "id": "g-connectors-ex4"
+    },
+    {
+     "yo": "Mo fẹ́ kí o wá síbi ayẹyẹ náà.",
+     "gloss": "I want that you come to.place celebration the",
+     "en": "I want you to come to the party.",
+     "id": "g-connectors-ex5"
+    },
+    {
+     "yo": "Fọ ọwọ́ rẹ kí o tó jẹun.",
+     "gloss": "wash hand your that you reach eat",
+     "en": "Wash your hands before you eat.",
+     "id": "g-connectors-ex6"
+    },
+    {
+     "yo": "Nígbà tí mo dé, gbogbo wọn ti sùn.",
+     "gloss": "time REL I arrive all them PERF sleep",
+     "en": "When I arrived, they had all gone to sleep.",
+     "id": "g-connectors-ex7"
+    },
+    {
+     "yo": "Mo wá láti kí yín.",
+     "gloss": "I come to greet you.HON",
+     "en": "I've come to greet you.",
+     "id": "g-connectors-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ó jẹun àti ó lọ.",
+     "right": "Ó jẹun, ó sì lọ.",
+     "why": "àti joins nouns, not clauses."
+    },
+    {
+     "wrong": "Mo fẹ́ o wá.",
+     "right": "Mo fẹ́ kí o wá.",
+     "why": "“want someone to” needs kí."
+    },
+    {
+     "wrong": "Fọ ọwọ́ rẹ kí o jẹun tó.",
+     "right": "Fọ ọwọ́ rẹ kí o tó jẹun.",
+     "why": "tó comes right before the verb."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Ó jẹun, ó ___ lọ sùn.",
+     "en": "She ate and went to bed.",
+     "o": [
+      "sì",
+      "àti",
+      "tàbí"
+     ],
+     "a": "sì"
+    },
+    {
+     "t": "cloze",
+     "q": "Mo fẹ́ ___ o wá.",
+     "en": "I want you to come.",
+     "o": [
+      "kí",
+      "pé",
+      "tí"
+     ],
+     "a": "kí"
+    },
+    {
+     "t": "choice",
+     "q": "“Wash your hands before you eat.”",
+     "o": [
+      "Fọ ọwọ́ rẹ kí o tó jẹun.",
+      "Fọ ọwọ́ rẹ tó kí o jẹun.",
+      "Fọ ọwọ́ rẹ nígbà tí o jẹun."
+     ],
+     "a": "Fọ ọwọ́ rẹ kí o tó jẹun."
+    },
+    {
+     "t": "tiles",
+     "en": "I didn't come because I wasn't well.",
+     "a": "Mi ò wá nítorí pé ara mi kò yá.",
+     "d": [
+      "náà"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Which joins two nouns?",
+     "o": [
+      "àti",
+      "sì",
+      "kí"
+     ],
+     "a": "àti"
+    },
+    {
+     "t": "type",
+     "q": "Translate: I've come to greet you. (respectful)",
+     "a": [
+      "Mo wá láti kí yín."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "B1",
+   "order": 8
+  }
+ ]
+}

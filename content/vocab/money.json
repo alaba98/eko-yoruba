@@ -1,0 +1,556 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "money",
+  "title": "Money, banking and business",
+  "titleYo": "Owó àti òwò",
+  "level": "B1",
+  "order": 33,
+  "desc": "Paying, saving and borrowing, the bank, salaries and debts, and the language of trade and business.",
+  "notes": "owó (money) and òwò (trade) differ only in tone, and neither is ọwọ́ (hand). Traditional savings clubs (èsúsú, àjọ) are still very common: members pay in regularly and take the pot in turn."
+ },
+ "words": [
+  {
+   "id": "voc-money-nawo",
+   "yo": "náwó",
+   "en": "spend money",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń náwó jù.",
+    "en": "He spends too much money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-inawo",
+   "yo": "ìnáwó",
+   "en": "expenses, spending",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìnáwó wa pọ̀ lóṣù yìí.",
+    "en": "Our expenses are high this month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-banki",
+   "yo": "báńkì",
+   "en": "bank",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fẹ́ lọ sí báńkì.",
+    "en": "I want to go to the bank."
+   },
+   "register": null,
+   "notes": "The Yoruba word is ilé ìfowópamọ́ (house for keeping money).",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-akanti",
+   "yo": "àkáǹtì",
+   "en": "(bank) account",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fi owó sínú àkáǹtì mi.",
+    "en": "I put money into my account."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "L-H-L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-fi-pamo",
+   "yo": "fi … pamọ́",
+   "en": "save, put away",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ń fi owó pamọ́ fún ìgbéyàwó mi.",
+    "en": "I'm saving money for my wedding."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-ya",
+   "yo": "yá",
+   "en": "borrow; lend",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o lè yá mi ní ẹgbẹ̀rún márùn-ún?",
+    "en": "Can you lend me five thousand?"
+   },
+   "register": null,
+   "notes": "yá is both “borrow” and “lend”: Mo yá owó (I borrowed money), Ó yá mi lówó (he lent me money).",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-je-gbese",
+   "yo": "jẹ gbèsè",
+   "en": "be in debt, owe",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Mo jẹ ẹ́ ní gbèsè ẹgbẹ̀rún méjì.",
+    "en": "I owe him two thousand."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-san-gbese",
+   "yo": "san gbèsè",
+   "en": "pay off a debt",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Màá san gbèsè náà ní oṣù tó ń bọ̀.",
+    "en": "I'll pay off the debt next month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-esusu",
+   "yo": "èsúsú",
+   "en": "rotating savings club",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwa mẹ́wàá ń dá èsúsú.",
+    "en": "Ten of us run a savings club."
+   },
+   "register": null,
+   "notes": "dá èsúsú = contribute to a savings club.",
+   "related": [],
+   "verify": true,
+   "tones": "L-H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-ajo",
+   "yo": "àjọ",
+   "en": "savings club; association",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Màá gba owó àjọ mi lọ́sẹ̀ tó ń bọ̀.",
+    "en": "I'll collect my savings-club payout next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-owo",
+   "yo": "òwò",
+   "en": "trade, business",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òwò aṣọ ni ìyá mi ń ṣe.",
+    "en": "My mother trades in cloth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-ere",
+   "yo": "èrè",
+   "en": "profit, gain",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo jẹ èrè púpọ̀ lọ́dún yìí.",
+    "en": "I made a lot of profit this year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-jere",
+   "yo": "jèrè",
+   "en": "make a profit, benefit",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé-iṣẹ́ náà jèrè lọ́dún tó kọjá.",
+    "en": "The company made a profit last year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-adanu",
+   "yo": "àdánù",
+   "en": "loss",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àdánù ńlá ni fún wa.",
+    "en": "It's a big loss for us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-padanu",
+   "yo": "pàdánù",
+   "en": "lose (money, something)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo pàdánù owó púpọ̀.",
+    "en": "I lost a lot of money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-osi",
+   "yo": "òṣì",
+   "en": "poverty",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òṣì kò dára.",
+    "en": "Poverty is bad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-oro",
+   "yo": "ọrọ̀",
+   "en": "wealth, riches",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìlera ju ọrọ̀ lọ.",
+    "en": "Health is better than wealth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-ile-ise",
+   "yo": "ilé-iṣẹ́",
+   "en": "company, firm",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé-iṣẹ́ wa ń gba òṣìṣẹ́ tuntun.",
+    "en": "Our company is hiring new staff."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-idokowo",
+   "yo": "ìdókòwò",
+   "en": "investment",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilẹ̀ jẹ́ ìdókòwò tó dára.",
+    "en": "Land is a good investment."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-isuna",
+   "yo": "ìṣúná",
+   "en": "finance",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rẹ́ mi ń ṣiṣẹ́ ní ẹ̀ka ìṣúná.",
+    "en": "My friend works in the finance department."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-owo-ori",
+   "yo": "owó-orí",
+   "en": "tax",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo wa ló yẹ kí a san owó-orí.",
+    "en": "We should all pay tax."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-idiyele",
+   "yo": "ìdíyelé",
+   "en": "price, valuation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kí ni ìdíyelé ilé yìí?",
+    "en": "What is the price of this house?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-iwe-owo",
+   "yo": "ìwé owó",
+   "en": "banknote",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwé owó ẹgbẹ̀rún kan ni mo ní.",
+    "en": "I've got a thousand-naira note."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-fi-owo-ranse",
+   "yo": "fi owó ránṣẹ́",
+   "en": "send money, transfer",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Màá fi owó ránṣẹ́ sí ọ lálẹ́ yìí.",
+    "en": "I'll send you the money tonight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-yawo",
+   "yo": "yáwó",
+   "en": "borrow money",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó lọ yáwó ní báńkì.",
+    "en": "He went to borrow money from the bank."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-won",
+   "yo": "wọ́n",
+   "en": "be expensive",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrẹsì wọ́n gan-an lọ́dún yìí.",
+    "en": "Rice is very expensive this year."
+   },
+   "register": null,
+   "notes": "Ó wọ́n jù! = It's too expensive!",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-owo-oya",
+   "yo": "owó ọ̀yà",
+   "en": "wages (daily pay)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n san owó ọ̀yà fún àwọn òṣìṣẹ́.",
+    "en": "They paid the workers their wages."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-inawo-apoju",
+   "yo": "ìnáwó àpọ̀jù",
+   "en": "overspending",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìnáwó àpọ̀jù ló kó o sí gbèsè.",
+    "en": "Overspending got him into debt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H L-L-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-oja-tita",
+   "yo": "ọjà títà",
+   "en": "sales, selling goods",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọjà títà ò lọ dáadáa lónìí.",
+    "en": "Sales didn't go well today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L H-L",
+   "topic": "money",
+   "audio": null
+  },
+  {
+   "id": "voc-money-awin",
+   "yo": "àwìn",
+   "en": "credit (buying now, paying later)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ra ọjà náà láwìn.",
+    "en": "I bought the goods on credit."
+   },
+   "register": null,
+   "notes": "láwìn = ní àwìn, on credit.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "money",
+   "audio": null
+  }
+ ]
+}

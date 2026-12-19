@@ -1,0 +1,815 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "school",
+  "title": "School and studying",
+  "titleYo": "Ilé ìwé àti ẹ̀kọ́ kíkọ́",
+  "level": "A1",
+  "order": 26,
+  "desc": "Types of school, the classroom, questions and answers, subjects, homework, exams and results.",
+  "notes": "Nigerian schooling runs from primary school (ilé ìwé alákọ̀ọ́bẹ̀rẹ̀) to secondary school (ilé ìwé girama) and university. The school year has three terms (sáà). Classroom Yoruba is full of English words (tíṣà, máàkì, sáyẹ́ǹsì); that's normal. Basic school words (olùkọ́, akẹ́kọ̀ọ́, ilé ìwé, ìwé, bírò, kíláàsì, ìdánwò, kàwé, kọ̀wé) are in the Work and school topic."
+ },
+ "words": [
+  {
+   "id": "voc-school-ile-iwe-alakoobere",
+   "yo": "ilé ìwé alákọ̀ọ́bẹ̀rẹ̀",
+   "en": "primary school",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi wà ní ilé ìwé alákọ̀ọ́bẹ̀rẹ̀.",
+    "en": "My child is at primary school."
+   },
+   "register": null,
+   "notes": "Literally \"school of first learning\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H M-H-L-H-L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ile-iwe-girama",
+   "yo": "ilé ìwé girama",
+   "en": "secondary school",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo parí ilé ìwé girama ní Ìbàdàn.",
+    "en": "I finished secondary school in Ibadan."
+   },
+   "register": null,
+   "notes": "girama comes from English \"grammar (school)\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H M-M-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-omo-ile-iwe",
+   "yo": "ọmọ ilé ìwé",
+   "en": "pupil, schoolchild",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọ ilé ìwé ń kọrin.",
+    "en": "The pupils are singing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-aso-ile-iwe",
+   "yo": "aṣọ ilé ìwé",
+   "en": "school uniform",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aṣọ ilé ìwé wa jẹ́ búlúù àti funfun.",
+    "en": "Our school uniform is blue and white."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-tisa",
+   "yo": "tíṣà",
+   "en": "teacher (everyday word)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Tíṣà, mo ti parí!",
+    "en": "Teacher, I've finished!"
+   },
+   "register": null,
+   "notes": "From English \"teacher\"; pupils call their teacher Tíṣà. The Yoruba word is olùkọ́.",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-oga-ile-iwe",
+   "yo": "ọ̀gá ilé ìwé",
+   "en": "head teacher, principal",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀gá ilé ìwé pè mí sí ọ́fíìsì rẹ̀.",
+    "en": "The head teacher called me to his office."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-H L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ojogbon",
+   "yo": "ọ̀jọ̀gbọ́n",
+   "en": "professor",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀jọ̀gbọ́n nínú ìmọ̀ èdè ni.",
+    "en": "She's a professor of linguistics."
+   },
+   "register": null,
+   "notes": "Also a respectful title: Ọ̀jọ̀gbọ́n Adébáyọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-saa",
+   "yo": "sáà",
+   "en": "term (of the school year); period",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Sáà kejì máa bẹ̀rẹ̀ lóṣù kìíní.",
+    "en": "The second term starts in January."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ibeere",
+   "yo": "ìbéèrè",
+   "en": "question",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹnikẹ́ni ní ìbéèrè?",
+    "en": "Does anyone have a question?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "béèrè"
+   ],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-idahun",
+   "yo": "ìdáhùn",
+   "en": "answer",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ni ìdáhùn sí ìbéèrè kẹta?",
+    "en": "What's the answer to the third question?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "dáhùn"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-oro",
+   "yo": "ọ̀rọ̀",
+   "en": "word; speech; matter",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo kọ́ ọ̀rọ̀ tuntun mẹ́wàá lónìí.",
+    "en": "I learnt ten new words today."
+   },
+   "register": null,
+   "notes": "Careful with the tones: ọrọ̀ is \"wealth\".",
+   "related": [
+    "ọrọ̀"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-gbolohun",
+   "yo": "gbólóhùn",
+   "en": "sentence",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ka gbólóhùn yìí sókè.",
+    "en": "Read this sentence aloud."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-abidi",
+   "yo": "ábídí",
+   "en": "alphabet",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà ti mọ ábídí Yorùbá.",
+    "en": "The child knows the Yoruba alphabet."
+   },
+   "register": null,
+   "notes": "Named after its first letters, a, b, d: Yoruba has no c.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-isiro",
+   "yo": "ìṣirò",
+   "en": "mathematics; sums",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìṣirò ni ẹ̀kọ́ tí mo fẹ́ràn jù.",
+    "en": "Maths is my favourite subject."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-sayensi",
+   "yo": "sáyẹ́ǹsì",
+   "en": "science",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó fẹ́ kọ́ sáyẹ́ǹsì ní yunifásítì.",
+    "en": "She wants to study science at university."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ko",
+   "yo": "kọ",
+   "en": "write (something)",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kọ orúkọ rẹ síbí.",
+    "en": "Write your name here."
+   },
+   "register": null,
+   "notes": "kọ̀wé is \"write\" with no object; kọ takes an object.",
+   "related": [
+    "kọ̀wé",
+    "kọ́"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ko-sile",
+   "yo": "kọ … sílẹ̀",
+   "en": "write down",
+   "pos": "split verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ kọ àwọn ọ̀rọ̀ tuntun yìí sílẹ̀.",
+    "en": "Write these new words down."
+   },
+   "register": null,
+   "notes": "The object goes in the middle.",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-kika-ati-kiko",
+   "yo": "kíkà àti kíkọ",
+   "en": "reading and writing",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi ti mọ kíkà àti kíkọ.",
+    "en": "My child can now read and write."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L L-M H-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-akosile",
+   "yo": "àkọsílẹ̀",
+   "en": "notes; written record",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ wo àkọsílẹ̀ yín kí ẹ tó dáhùn.",
+    "en": "Look at your notes before you answer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-patako-ikowe",
+   "yo": "pátákó ìkọ̀wé",
+   "en": "blackboard, whiteboard",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olùkọ́ kọ ọ̀rọ̀ náà sí pátákó ìkọ̀wé.",
+    "en": "The teacher wrote the word on the board."
+   },
+   "register": null,
+   "notes": "pátákó alone is a board or plank.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H L-L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-efun",
+   "yo": "ẹfun",
+   "en": "chalk",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹfun ni olùkọ́ fi ń kọ̀wé sí pátákó.",
+    "en": "The teacher writes on the board with chalk."
+   },
+   "register": null,
+   "notes": "Also the white clay used in traditional ceremonies.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-feti-sile",
+   "yo": "fetí sílẹ̀",
+   "en": "listen",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ fetí sílẹ̀, ẹ̀yin ọmọ!",
+    "en": "Listen, children!"
+   },
+   "register": null,
+   "notes": "Literally \"put the ear down\".",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "fetísílẹ̀"
+   ],
+   "tones": "M-H H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-na-owo-soke",
+   "yo": "Na ọwọ́ sókè",
+   "en": "put your hand up",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Na ọwọ́ sókè tí o bá mọ ìdáhùn.",
+    "en": "Put your hand up if you know the answer."
+   },
+   "register": "familiar",
+   "notes": "To the whole class: Ẹ na ọwọ́ sókè.",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H H-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-salaye",
+   "yo": "ṣàlàyé",
+   "en": "explain",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ ṣàlàyé rẹ̀ fún mi.",
+    "en": "Please explain it to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "àlàyé"
+   ],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-alaye",
+   "yo": "àlàyé",
+   "en": "explanation",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àlàyé olùkọ́ yé mi dáadáa.",
+    "en": "I understood the teacher's explanation well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ṣàlàyé"
+   ],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-apeere",
+   "yo": "àpẹẹrẹ",
+   "en": "example",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ fún wa ní àpẹẹrẹ kan.",
+    "en": "Give us an example."
+   },
+   "register": null,
+   "notes": "Bí àpẹẹrẹ = for example.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-asise",
+   "yo": "àṣìṣe",
+   "en": "mistake",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àṣìṣe mẹ́ta ló wà nínú iṣẹ́ rẹ.",
+    "en": "There are three mistakes in your work."
+   },
+   "register": null,
+   "notes": "ṣe àṣìṣe = make a mistake.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-oye",
+   "yo": "òye",
+   "en": "understanding, insight",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà ní òye gan-an.",
+    "en": "The child is very bright."
+   },
+   "register": null,
+   "notes": "Careful: oyè is a title or degree.",
+   "related": [
+    "oyè"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-imo",
+   "yo": "ìmọ̀",
+   "en": "knowledge",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀kọ́ ń fún wa ní ìmọ̀.",
+    "en": "Education gives us knowledge."
+   },
+   "register": null,
+   "notes": "ìmọ̀ èdè = linguistics; ìmọ̀ ẹ̀rọ = technology.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-kekoo",
+   "yo": "kẹ́kọ̀ọ́",
+   "en": "study, learn",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń kẹ́kọ̀ọ́ nípa ìṣègùn.",
+    "en": "He's studying medicine."
+   },
+   "register": null,
+   "notes": "From kọ́ ẹ̀kọ́ (learn a lesson).",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ise-asetilewa",
+   "yo": "iṣẹ́ àṣetiléwá",
+   "en": "homework",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o ti ṣe iṣẹ́ àṣetiléwá rẹ?",
+    "en": "Have you done your homework?"
+   },
+   "register": null,
+   "notes": "Literally \"work done at home and brought\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-M-H-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-aroko",
+   "yo": "àròkọ",
+   "en": "essay, composition",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kọ àròkọ nípa ìdílé rẹ.",
+    "en": "Write an essay about your family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-iwe-atumo-ede",
+   "yo": "ìwé atúmọ̀ èdè",
+   "en": "dictionary",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wo ọ̀rọ̀ náà nínú ìwé atúmọ̀ èdè.",
+    "en": "Look the word up in the dictionary."
+   },
+   "register": null,
+   "notes": "Literally \"book that interprets language\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-H-L L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-atunyewo",
+   "yo": "àtúnyẹ̀wò",
+   "en": "revision, review",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ń ṣe àtúnyẹ̀wò fún ìdánwò.",
+    "en": "We're revising for the exam."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-yege",
+   "yo": "yege",
+   "en": "pass (an exam)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbogbo wa la yege!",
+    "en": "We all passed!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "kùnà"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-kuna",
+   "yo": "kùnà",
+   "en": "fail",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó kùnà nínú ìṣirò, ṣùgbọ́n ó yege nínú Yorùbá.",
+    "en": "She failed maths but passed Yoruba."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "yege"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-maaki",
+   "yo": "máàkì",
+   "en": "marks, score",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Máàkì mélòó lo gbà?",
+    "en": "What mark did you get?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-ebun",
+   "yo": "ẹ̀bùn",
+   "en": "prize; gift",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó gba ẹ̀bùn akẹ́kọ̀ọ́ tó dára jù.",
+    "en": "She won the prize for the best student."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-apejo",
+   "yo": "àpéjọ",
+   "en": "assembly, gathering",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àpéjọ máa ń wáyé láràárọ̀ ní ilé ìwé wa.",
+    "en": "There's an assembly every morning at our school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-kekoo-gboye",
+   "yo": "kẹ́kọ̀ọ́ gboyè",
+   "en": "graduate",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó kẹ́kọ̀ọ́ gboyè ní Yunifásítì Èkó.",
+    "en": "She graduated from the University of Lagos."
+   },
+   "register": null,
+   "notes": "Literally \"learn and take a title\".",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H M-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-oye-2",
+   "yo": "oyè",
+   "en": "degree; title",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ní oyè méjì láti yunifásítì.",
+    "en": "He has two university degrees."
+   },
+   "register": null,
+   "notes": "Also a chieftaincy title.",
+   "related": [
+    "òye"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-iwe-eri",
+   "yo": "ìwé ẹ̀rí",
+   "en": "certificate",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ti gba ìwé ẹ̀rí mi.",
+    "en": "I've received my certificate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H",
+   "topic": "school",
+   "audio": null
+  },
+  {
+   "id": "voc-school-eko-ofe",
+   "yo": "ẹ̀kọ́ ọ̀fẹ́",
+   "en": "free education",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀kọ́ ọ̀fẹ́ ran ọ̀pọ̀ ọmọ lọ́wọ́.",
+    "en": "Free education helped many children."
+   },
+   "register": null,
+   "notes": "The Western Region government of Ọbáfẹ́mi Awólọ́wọ̀ introduced free primary education in 1955, and the Yoruba south-west still takes great pride in schooling.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H",
+   "topic": "school",
+   "audio": null
+  }
+ ]
+}

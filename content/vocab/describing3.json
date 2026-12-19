@@ -1,0 +1,248 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "describing3",
+  "title": "Fake or genuine, safe or useless",
+  "titleYo": "Ojúlówó tàbí ayédèrú",
+  "level": "B2",
+  "order": 86,
+  "desc": "Genuine and fake, suitable, harmless, useless, empty, compulsory, annual, worldwide, secret: describing things in more detail.",
+  "notes": "Words with aláì- mean “without”: aláìléwu “without danger” (safe), aláìwúlò “without use” (useless)."
+ },
+ "words": [
+  {
+   "id": "voc-describing3-beebee-lo",
+   "yo": "bẹ́ẹ̀bẹ́ẹ̀ lọ",
+   "en": "and so on, etc.",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "A ra ìrẹsì, ẹ̀wà, epo, bẹ́ẹ̀bẹ́ẹ̀ lọ.",
+    "en": "We bought rice, beans, oil and so on."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L M",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-alaiwulo",
+   "yo": "aláìwúlò",
+   "en": "useless",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀rọ aláìwúlò ni èyí.",
+    "en": "This is a useless machine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-ayederu",
+   "yo": "ayédèrú",
+   "en": "fake, counterfeit",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Oògùn ayédèrú pọ̀ lọ́jà, ẹ ṣọ́ra.",
+    "en": "There are lots of fake medicines on the market; be careful."
+   },
+   "register": null,
+   "notes": "Comes after the noun: ìròyìn ayédèrú = fake news.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-ojulowo",
+   "yo": "ojúlówó",
+   "en": "genuine, real",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ṣé ojúlówó wúrà nìyí?",
+    "en": "Is this real gold?"
+   },
+   "register": null,
+   "notes": "Comes before the noun: ojúlówó ìfẹ́ = true love.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-bojumu",
+   "yo": "bójúmu",
+   "en": "be appropriate, be fitting",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà yẹn kò bójúmu.",
+    "en": "That behaviour isn't appropriate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-M",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-alailewu",
+   "yo": "aláìléwu",
+   "en": "harmless, safe",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Oògùn yìí jẹ́ aláìléwu fún àwọn ọmọdé.",
+    "en": "This medicine is safe for children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-M",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-korofo",
+   "yo": "kòròfo",
+   "en": "empty container; hollow",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kó àwọn kòròfo ìgò wọ̀nyí lọ.",
+    "en": "Take these empty bottles away."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-letoleto",
+   "yo": "létòlétò",
+   "en": "in an orderly way, in turn",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ tò létòlétò, ẹ má ṣe tì ara yín.",
+    "en": "Line up in order; don't push each other."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-kannpa",
+   "yo": "kànńpá",
+   "en": "compulsory, unavoidable",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó di kànńpá fún wa láti kó kúrò.",
+    "en": "We had no choice but to move out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-olodoodun",
+   "yo": "ọlọ́dọọdún",
+   "en": "annual, yearly",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ayẹyẹ ọlọ́dọọdún ni Ọdún Ọ̀ṣun.",
+    "en": "The Ọ̀ṣun festival is an annual celebration."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-ayajo",
+   "yo": "àyájọ́",
+   "en": "anniversary",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Lónìí ni àyájọ́ ìgbéyàwó wọn.",
+    "en": "Today is their wedding anniversary."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-kariaye",
+   "yo": "káríayé",
+   "en": "worldwide",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Orin rẹ̀ ti di olókìkí káríayé.",
+    "en": "Her music has become famous worldwide."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-M-H",
+   "topic": "describing3",
+   "audio": null
+  },
+  {
+   "id": "voc-describing3-bonkele",
+   "yo": "bòńkẹ́lẹ́",
+   "en": "secrecy; behind closed doors",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ṣe ìpàdé bòńkẹ́lẹ́ lóru.",
+    "en": "They held a secret meeting at night."
+   },
+   "register": null,
+   "notes": "ní bòńkẹ́lẹ́ = in secret.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "describing3",
+   "audio": null
+  }
+ ]
+}

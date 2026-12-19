@@ -1,0 +1,721 @@
+{
+ "kind": "speaking",
+ "tasks": [
+  {
+   "id": "sp-a1-1",
+   "level": "A1",
+   "title": "Introduce yourself",
+   "titleYo": "Sọ nípa ara rẹ",
+   "task": "Greet an older person politely, say your name, where your family is from, where you grew up, and that you are learning Yoruba.",
+   "tip": "Use ẹ (respectful) with anyone older than you. “Ọmọ X ni mí” is the natural way to say which town your family comes from.",
+   "phrases": [
+    {
+     "id": "sp-a1-1-p1",
+     "yo": "Ẹ káàsán.",
+     "en": "Good afternoon. (respectful)"
+    },
+    {
+     "id": "sp-a1-1-p2",
+     "yo": "Orúkọ mi ni Dàpọ̀.",
+     "en": "My name is Dàpọ̀."
+    },
+    {
+     "id": "sp-a1-1-p3",
+     "yo": "Ọmọ Ọ̀yọ́ ni mí.",
+     "en": "I'm from Ọ̀yọ́ (my family is from Ọ̀yọ́)."
+    },
+    {
+     "id": "sp-a1-1-p4",
+     "yo": "Mo ń kọ́ Yorùbá.",
+     "en": "I'm learning Yoruba."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a1-1-m1",
+     "yo": "Ẹ káàsán.",
+     "en": "Good afternoon."
+    },
+    {
+     "id": "sp-a1-1-m2",
+     "yo": "Orúkọ mi ni Dàpọ̀.",
+     "en": "My name is Dàpọ̀."
+    },
+    {
+     "id": "sp-a1-1-m3",
+     "yo": "Ọmọ Ọ̀yọ́ ni àwọn òbí mi.",
+     "en": "My parents are from Ọ̀yọ́."
+    },
+    {
+     "id": "sp-a1-1-m4",
+     "yo": "Ṣùgbọ́n ìlú Òyìnbó ni mo ti dàgbà.",
+     "en": "But I grew up abroad."
+    },
+    {
+     "id": "sp-a1-1-m5",
+     "yo": "Mo ń kọ́ Yorùbá.",
+     "en": "I'm learning Yoruba."
+    },
+    {
+     "id": "sp-a1-1-m6",
+     "yo": "Inú mi dùn láti mọ̀ yín.",
+     "en": "I'm pleased to meet you."
+    }
+   ]
+  },
+  {
+   "id": "sp-a1-2",
+   "level": "A1",
+   "title": "Talk about your family",
+   "titleYo": "Ìdílé mi",
+   "task": "Say how big your family is, who your brothers and sisters are, what your parents do, and how you feel about them.",
+   "tip": "Yoruba doesn't say “brother” or “sister” first; it says older (ẹ̀gbọ́n) or younger (àbúrò), then adds ọkùnrin or obìnrin if needed.",
+   "phrases": [
+    {
+     "id": "sp-a1-2-p1",
+     "yo": "Mo ní àbúrò kan.",
+     "en": "I have one younger sibling."
+    },
+    {
+     "id": "sp-a1-2-p2",
+     "yo": "ẹ̀gbọ́n obìnrin",
+     "en": "older sister"
+    },
+    {
+     "id": "sp-a1-2-p3",
+     "yo": "Bàbá mi jẹ́ olùkọ́.",
+     "en": "My father is a teacher."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a1-2-m1",
+     "yo": "Ìdílé mi kò tóbi.",
+     "en": "My family isn't big."
+    },
+    {
+     "id": "sp-a1-2-m2",
+     "yo": "Mo ní àbúrò ọkùnrin kan àti ẹ̀gbọ́n obìnrin kan.",
+     "en": "I have a younger brother and an older sister."
+    },
+    {
+     "id": "sp-a1-2-m3",
+     "yo": "Bàbá mi jẹ́ olùkọ́.",
+     "en": "My father is a teacher."
+    },
+    {
+     "id": "sp-a1-2-m4",
+     "yo": "Ìyá mi ń ṣiṣẹ́ ní ilé ìwòsàn.",
+     "en": "My mother works at a hospital."
+    },
+    {
+     "id": "sp-a1-2-m5",
+     "yo": "Mo fẹ́ràn ìdílé mi gan-an.",
+     "en": "I love my family very much."
+    }
+   ]
+  },
+  {
+   "id": "sp-a1-3",
+   "level": "A1",
+   "title": "Order food at a bùkà",
+   "titleYo": "Ní búkà",
+   "task": "Greet the seller, ask what there is today, order a meal, ask for extra meat, ask the total price and say thank you.",
+   "tip": "Sellers are usually addressed with ẹ. Adding o at the end (Ẹ ṣé o) makes it warmer.",
+   "phrases": [
+    {
+     "id": "sp-a1-3-p1",
+     "yo": "Kí ló wà lónìí?",
+     "en": "What is there today?"
+    },
+    {
+     "id": "sp-a1-3-p2",
+     "yo": "Ẹ fún mi ní…",
+     "en": "Please give me…"
+    },
+    {
+     "id": "sp-a1-3-p3",
+     "yo": "Èló ni gbogbo rẹ̀?",
+     "en": "How much is it all?"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a1-3-m1",
+     "yo": "Ẹ káàsán o.",
+     "en": "Good afternoon."
+    },
+    {
+     "id": "sp-a1-3-m2",
+     "yo": "Kí ló wà lónìí?",
+     "en": "What is there today?"
+    },
+    {
+     "id": "sp-a1-3-m3",
+     "yo": "Ẹ fún mi ní àmàlà àti ewédú.",
+     "en": "Please give me àmàlà and ewédú."
+    },
+    {
+     "id": "sp-a1-3-m4",
+     "yo": "Ẹ fi ẹran kan sí i.",
+     "en": "Add one piece of meat, please."
+    },
+    {
+     "id": "sp-a1-3-m5",
+     "yo": "Èló ni gbogbo rẹ̀?",
+     "en": "How much is it all?"
+    },
+    {
+     "id": "sp-a1-3-m6",
+     "yo": "Ẹ ṣé o.",
+     "en": "Thank you."
+    }
+   ]
+  },
+  {
+   "id": "sp-a2-1",
+   "level": "A2",
+   "title": "Your daily routine",
+   "titleYo": "Ohun tí mo máa ń ṣe lójoojúmọ́",
+   "task": "Describe a normal weekday from waking up to going to sleep, with times.",
+   "tip": "For habits use máa ń before the verb. Times are aago + number, then àárọ̀, ọ̀sán, ìrọ̀lẹ́ or alẹ́.",
+   "phrases": [
+    {
+     "id": "sp-a2-1-p1",
+     "yo": "Mo máa ń jí ní aago mẹ́fà.",
+     "en": "I usually wake up at six."
+    },
+    {
+     "id": "sp-a2-1-p2",
+     "yo": "Mo máa ń wọ ọkọ̀ ojú irin.",
+     "en": "I usually take the train."
+    },
+    {
+     "id": "sp-a2-1-p3",
+     "yo": "Mo máa ń sùn ní aago mọ́kànlá alẹ́.",
+     "en": "I usually go to sleep at eleven at night."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a2-1-m1",
+     "yo": "Mo máa ń jí ní aago mẹ́fà àárọ̀.",
+     "en": "I usually wake up at six in the morning."
+    },
+    {
+     "id": "sp-a2-1-m2",
+     "yo": "Mo máa ń wẹ̀, mo sì máa ń jẹun àárọ̀.",
+     "en": "I wash and have breakfast."
+    },
+    {
+     "id": "sp-a2-1-m3",
+     "yo": "Mo máa ń wọ ọkọ̀ ojú irin lọ síbi iṣẹ́.",
+     "en": "I take the train to work."
+    },
+    {
+     "id": "sp-a2-1-m4",
+     "yo": "Lórí ọkọ̀, mo máa ń kọ́ Yorùbá lórí fóònù mi.",
+     "en": "On the train, I learn Yoruba on my phone."
+    },
+    {
+     "id": "sp-a2-1-m5",
+     "yo": "Mo máa ń dé ilé ní aago mẹ́fà ìrọ̀lẹ́.",
+     "en": "I get home at six in the evening."
+    },
+    {
+     "id": "sp-a2-1-m6",
+     "yo": "Mo máa ń sùn ní aago mọ́kànlá alẹ́.",
+     "en": "I go to sleep at eleven at night."
+    }
+   ]
+  },
+  {
+   "id": "sp-a2-2",
+   "level": "A2",
+   "title": "Last weekend",
+   "titleYo": "Òpin ọ̀sẹ̀ tó kọjá",
+   "task": "Say what you did last weekend, who you were with, what you ate, and whether you enjoyed it.",
+   "tip": "Yoruba has no past tense ending. The plain verb is enough for finished actions; the time word tells the listener it was last weekend.",
+   "phrases": [
+    {
+     "id": "sp-a2-2-p1",
+     "yo": "Ní òpin ọ̀sẹ̀ tó kọjá…",
+     "en": "Last weekend…"
+    },
+    {
+     "id": "sp-a2-2-p2",
+     "yo": "A jọ jẹun.",
+     "en": "We ate together."
+    },
+    {
+     "id": "sp-a2-2-p3",
+     "yo": "Ó dùn mọ́ mi gan-an.",
+     "en": "I really enjoyed it."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a2-2-m1",
+     "yo": "Ní òpin ọ̀sẹ̀ tó kọjá, mo lọ kí àwọn òbí mi.",
+     "en": "Last weekend, I went to visit my parents."
+    },
+    {
+     "id": "sp-a2-2-m2",
+     "yo": "Ìyá mi se ọbẹ̀ ẹ̀gúsí.",
+     "en": "My mother made ẹ̀gúsí soup."
+    },
+    {
+     "id": "sp-a2-2-m3",
+     "yo": "A jọ jẹun, a sì wo fíìmù Yorùbá kan.",
+     "en": "We ate together and watched a Yoruba film."
+    },
+    {
+     "id": "sp-a2-2-m4",
+     "yo": "Ní ọjọ́ Àìkú, mo sinmi nílé.",
+     "en": "On Sunday, I rested at home."
+    },
+    {
+     "id": "sp-a2-2-m5",
+     "yo": "Ó dùn mọ́ mi gan-an.",
+     "en": "I really enjoyed it."
+    }
+   ]
+  },
+  {
+   "id": "sp-a2-3",
+   "level": "A2",
+   "title": "Ask for directions",
+   "titleYo": "Bíbéèrè ọ̀nà",
+   "task": "Stop a stranger politely, ask where the motor park is, whether it's far, and which way to turn. Ask them to slow down.",
+   "tip": "Ẹ jọ̀ọ́ (please, excuse me) opens almost any request to a stranger. If you can't follow, ask them to speak slowly; people are usually happy to.",
+   "phrases": [
+    {
+     "id": "sp-a2-3-p1",
+     "yo": "Ẹ jọ̀ọ́, ibo ni … wà?",
+     "en": "Excuse me, where is …?"
+    },
+    {
+     "id": "sp-a2-3-p2",
+     "yo": "Ṣé ó jìnnà sí ibí?",
+     "en": "Is it far from here?"
+    },
+    {
+     "id": "sp-a2-3-p3",
+     "yo": "Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀.",
+     "en": "Please speak slowly."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a2-3-m1",
+     "yo": "Ẹ jọ̀ọ́, ibo ni ibùdó ọkọ̀ wà?",
+     "en": "Excuse me, where is the motor park?"
+    },
+    {
+     "id": "sp-a2-3-m2",
+     "yo": "Ṣé ó jìnnà sí ibí?",
+     "en": "Is it far from here?"
+    },
+    {
+     "id": "sp-a2-3-m3",
+     "yo": "Ṣé mo lè rìn débẹ̀?",
+     "en": "Can I walk there?"
+    },
+    {
+     "id": "sp-a2-3-m4",
+     "yo": "Kí n yí sí ọ̀tún àbí sí òsì?",
+     "en": "Should I turn right or left?"
+    },
+    {
+     "id": "sp-a2-3-m5",
+     "yo": "Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀; mo ṣì ń kọ́ Yorùbá.",
+     "en": "Please speak slowly; I'm still learning Yoruba."
+    },
+    {
+     "id": "sp-a2-3-m6",
+     "yo": "Ẹ ṣé gan-an o.",
+     "en": "Thank you very much."
+    }
+   ]
+  },
+  {
+   "id": "sp-b1-1",
+   "level": "B1",
+   "title": "Someone you admire",
+   "titleYo": "Ẹni tí mo bọ̀wọ̀ fún",
+   "task": "Describe a person you respect: who they are, what they are like, something they did for you, and why you admire them.",
+   "tip": "Relative clauses with tí and the “that's why” pattern (Ìdí nìyẹn tí … fi …) make a description flow.",
+   "phrases": [
+    {
+     "id": "sp-b1-1-p1",
+     "yo": "Ẹni tí mo bọ̀wọ̀ fún jùlọ ni…",
+     "en": "The person I respect most is…"
+    },
+    {
+     "id": "sp-b1-1-p2",
+     "yo": "Nígbà tí mo wà lọ́mọdé…",
+     "en": "When I was a child…"
+    },
+    {
+     "id": "sp-b1-1-p3",
+     "yo": "Ìdí nìyẹn tí mo fi…",
+     "en": "That's why I…"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b1-1-m1",
+     "yo": "Ẹni tí mo bọ̀wọ̀ fún jùlọ ni olùkọ́ mi àkọ́kọ́.",
+     "en": "The person I respect most is my first teacher."
+    },
+    {
+     "id": "sp-b1-1-m2",
+     "yo": "Ó jẹ́ obìnrin onínúure tí kì í bínú.",
+     "en": "She was a kind woman who never got angry."
+    },
+    {
+     "id": "sp-b1-1-m3",
+     "yo": "Nígbà tí mo wà lọ́mọdé, ó máa ń ràn mí lọ́wọ́ pẹ̀lú iṣẹ́ ilé-ìwé.",
+     "en": "When I was a child, she used to help me with my schoolwork."
+    },
+    {
+     "id": "sp-b1-1-m4",
+     "yo": "Ó kọ́ mi pé sùúrù ṣe pàtàkì.",
+     "en": "She taught me that patience is important."
+    },
+    {
+     "id": "sp-b1-1-m5",
+     "yo": "Ìdí nìyẹn tí mo fi bọ̀wọ̀ fún un.",
+     "en": "That's why I respect her."
+    }
+   ]
+  },
+  {
+   "id": "sp-b1-2",
+   "level": "B1",
+   "title": "Your plans",
+   "titleYo": "Ètò mi",
+   "task": "Talk about a trip you are planning, what you will do when you get there, and what depends on money or time.",
+   "tip": "Tí … bá is “when” or “if” for the future. Màá is the everyday way to say “I will”.",
+   "phrases": [
+    {
+     "id": "sp-b1-2-p1",
+     "yo": "Ní ọdún tó ń bọ̀…",
+     "en": "Next year…"
+    },
+    {
+     "id": "sp-b1-2-p2",
+     "yo": "Tí mo bá dé ibẹ̀…",
+     "en": "When I get there…"
+    },
+    {
+     "id": "sp-b1-2-p3",
+     "yo": "Tí owó bá tó…",
+     "en": "If there's enough money…"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b1-2-m1",
+     "yo": "Ní ọdún tó ń bọ̀, mo fẹ́ lọ sí Nàìjíríà.",
+     "en": "Next year, I want to go to Nigeria."
+    },
+    {
+     "id": "sp-b1-2-m2",
+     "yo": "Tí mo bá dé ibẹ̀, màá lọ kí àwọn ẹbí mi.",
+     "en": "When I get there, I'll go and visit my relatives."
+    },
+    {
+     "id": "sp-b1-2-m3",
+     "yo": "Mo fẹ́ bá wọn sọ̀rọ̀ ní Yorùbá nìkan.",
+     "en": "I want to speak to them only in Yoruba."
+    },
+    {
+     "id": "sp-b1-2-m4",
+     "yo": "Ìdí nìyí tí mo fi ń kẹ́kọ̀ọ́ lójoojúmọ́.",
+     "en": "That's why I'm studying every day."
+    },
+    {
+     "id": "sp-b1-2-m5",
+     "yo": "Tí owó bá tó, màá dúró fún oṣù kan.",
+     "en": "If there's enough money, I'll stay for a month."
+    }
+   ]
+  },
+  {
+   "id": "sp-b1-3",
+   "level": "B1",
+   "title": "Agree and disagree politely",
+   "titleYo": "Gbígbà àti àìgbà",
+   "task": "Someone says children in the diaspora don't need Yoruba. Agree with part of it, disagree politely, give your view and a reason, and ask what they think.",
+   "tip": "Lójú tèmi (in my eyes) is a polite way to give an opinion. Ending with Kí lẹ rò? keeps the conversation going.",
+   "phrases": [
+    {
+     "id": "sp-b1-3-p1",
+     "yo": "Mo gbà pẹ̀lú yín.",
+     "en": "I agree with you."
+    },
+    {
+     "id": "sp-b1-3-p2",
+     "yo": "Mi ò rò pé…",
+     "en": "I don't think that…"
+    },
+    {
+     "id": "sp-b1-3-p3",
+     "yo": "Lójú tèmi…",
+     "en": "In my view…"
+    },
+    {
+     "id": "sp-b1-3-p4",
+     "yo": "Kí lẹ rò?",
+     "en": "What do you think?"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b1-3-m1",
+     "yo": "Mo gbà pẹ̀lú yín lórí ọ̀rọ̀ yẹn.",
+     "en": "I agree with you on that point."
+    },
+    {
+     "id": "sp-b1-3-m2",
+     "yo": "Ṣùgbọ́n mi ò rò pé ó rọrùn bẹ́ẹ̀.",
+     "en": "But I don't think it's that simple."
+    },
+    {
+     "id": "sp-b1-3-m3",
+     "yo": "Lójú tèmi, ó yẹ kí àwọn òbí máa bá ọmọ wọn sọ Yorùbá nílé.",
+     "en": "In my view, parents should speak Yoruba with their children at home."
+    },
+    {
+     "id": "sp-b1-3-m4",
+     "yo": "Tí wọn kò bá ṣe bẹ́ẹ̀, àwọn ọmọ kò ní gbọ́ èdè náà.",
+     "en": "If they don't, the children won't understand the language."
+    },
+    {
+     "id": "sp-b1-3-m5",
+     "yo": "Kí lẹ rò?",
+     "en": "What do you think?"
+    }
+   ]
+  },
+  {
+   "id": "sp-b2-1",
+   "level": "B2",
+   "title": "Retell a news story",
+   "titleYo": "Sísọ ìròyìn",
+   "task": "Retell a news story you read: what happened, what the authorities said caused it, and what you think should be done.",
+   "tip": "News Yoruba uses impersonal wọ́n (“they say”) and ló fà á (“is what caused it”). Finish with your own view.",
+   "phrases": [
+    {
+     "id": "sp-b2-1-p1",
+     "yo": "Mo ka ìròyìn kan nípa…",
+     "en": "I read a news story about…"
+    },
+    {
+     "id": "sp-b2-1-p2",
+     "yo": "… ló fà á.",
+     "en": "… is what caused it."
+    },
+    {
+     "id": "sp-b2-1-p3",
+     "yo": "gbọ́dọ̀ fọwọ́sowọ́pọ̀",
+     "en": "must work together"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b2-1-m1",
+     "yo": "Mo ka ìròyìn kan lánàá nípa omíyalé ní Èkó.",
+     "en": "Yesterday I read a news story about flooding in Lagos."
+    },
+    {
+     "id": "sp-b2-1-m2",
+     "yo": "Ọ̀pọ̀ ilé ló bàjẹ́, àwọn ènìyàn kò sì rí ibi tí wọ́n máa gbé.",
+     "en": "Many houses were destroyed, and people had nowhere to live."
+    },
+    {
+     "id": "sp-b2-1-m3",
+     "yo": "Àwọn aláṣẹ sọ pé ìdọ̀tí tó dí àwọn ọ̀nà omi ló fà á.",
+     "en": "The authorities said rubbish blocking the drains caused it."
+    },
+    {
+     "id": "sp-b2-1-m4",
+     "yo": "Lójú tèmi, ìjọba àti aráàlú gbọ́dọ̀ fọwọ́sowọ́pọ̀ láti yanjú ìṣòro yìí.",
+     "en": "In my view, the government and citizens must work together to solve this problem."
+    }
+   ]
+  },
+  {
+   "id": "sp-b2-2",
+   "level": "B2",
+   "title": "Make a case",
+   "titleYo": "Ìjiyàn",
+   "task": "Argue that Yoruba should be taught in every school. Give two reasons, answer the obvious objection, and conclude.",
+   "tip": "Àkọ́kọ́ … Èkejì … (first … second …) and Nítorí náà (so) give an argument shape. Answer the other side before you conclude.",
+   "phrases": [
+    {
+     "id": "sp-b2-2-p1",
+     "yo": "Èrò mi ni pé…",
+     "en": "My view is that…"
+    },
+    {
+     "id": "sp-b2-2-p2",
+     "yo": "Àkọ́kọ́… Èkejì…",
+     "en": "First… Second…"
+    },
+    {
+     "id": "sp-b2-2-p3",
+     "yo": "Òótọ́ ni, ṣùgbọ́n…",
+     "en": "That's true, but…"
+    },
+    {
+     "id": "sp-b2-2-p4",
+     "yo": "Nítorí náà…",
+     "en": "So, therefore…"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b2-2-m1",
+     "yo": "Èrò mi ni pé ó yẹ kí wọ́n máa kọ́ Yorùbá ní gbogbo ilé-ìwé.",
+     "en": "My view is that Yoruba should be taught in every school."
+    },
+    {
+     "id": "sp-b2-2-m2",
+     "yo": "Àkọ́kọ́, èdè ló gbé àṣà wa ró.",
+     "en": "First, it's our language that holds up our culture."
+    },
+    {
+     "id": "sp-b2-2-m3",
+     "yo": "Èkejì, ọmọ tó gbọ́ èdè méjì ní àǹfààní púpọ̀.",
+     "en": "Second, a child who understands two languages has many advantages."
+    },
+    {
+     "id": "sp-b2-2-m4",
+     "yo": "Àwọn kan lè sọ pé Gẹ̀ẹ́sì ló ṣe pàtàkì jù fún iṣẹ́.",
+     "en": "Some may say English matters more for work."
+    },
+    {
+     "id": "sp-b2-2-m5",
+     "yo": "Òótọ́ ni, ṣùgbọ́n kò sí ìdí tí a kò fi lè kọ́ méjèèjì.",
+     "en": "That's true, but there's no reason we can't learn both."
+    },
+    {
+     "id": "sp-b2-2-m6",
+     "yo": "Nítorí náà, mo gbà pé ó yẹ kí gbogbo ilé-ìwé máa kọ́ ọ.",
+     "en": "So I believe every school should teach it."
+    }
+   ]
+  },
+  {
+   "id": "sp-c1-1",
+   "level": "C1",
+   "title": "A short speech of thanks",
+   "titleYo": "Ọ̀rọ̀ ìdúpẹ́",
+   "task": "You are hosting a family celebration. Welcome the guests, starting with the elders, thank them for coming, say what the day means, and invite everyone to eat and celebrate.",
+   "tip": "Address the elders first, then everyone else. A blessing near the end (Ọlọ́run á san án fún yín) is customary at family events; leave it out if it doesn't suit the audience.",
+   "phrases": [
+    {
+     "id": "sp-c1-1-p1",
+     "yo": "Ẹ̀yin àgbà",
+     "en": "Elders (respectful address)"
+    },
+    {
+     "id": "sp-c1-1-p2",
+     "yo": "Mo dúpẹ́ lọ́wọ́ gbogbo yín.",
+     "en": "I thank you all."
+    },
+    {
+     "id": "sp-c1-1-p3",
+     "yo": "Ẹ jẹ́ ká…",
+     "en": "Let us…"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-c1-1-m1",
+     "yo": "Ẹ̀yin àgbà, ẹ̀yin ẹ̀gbọ́n àti àbúrò, ẹ káàbọ̀.",
+     "en": "Elders, brothers and sisters, welcome."
+    },
+    {
+     "id": "sp-c1-1-m2",
+     "yo": "Mo dúpẹ́ lọ́wọ́ gbogbo yín fún bí ẹ ṣe wá láti bá wa yọ̀.",
+     "en": "I thank you all for coming to rejoice with us."
+    },
+    {
+     "id": "sp-c1-1-m3",
+     "yo": "Ọjọ́ ńlá lèyí jẹ́ fún ìdílé wa.",
+     "en": "This is a great day for our family."
+    },
+    {
+     "id": "sp-c1-1-m4",
+     "yo": "Ọlọ́run á san án fún yín.",
+     "en": "May God reward you."
+    },
+    {
+     "id": "sp-c1-1-m5",
+     "yo": "Ẹ jẹ́ ká jẹ, ká mu, ká sì jọ yọ̀.",
+     "en": "Let's eat, drink and celebrate together."
+    }
+   ]
+  },
+  {
+   "id": "sp-c1-2",
+   "level": "C1",
+   "title": "Tell a short story",
+   "titleYo": "Sísọ ìtàn kúkúrú",
+   "task": "Tell a short true-to-life story with a setting, a surprise, and an ending, using time clauses to move it along.",
+   "tip": "Ní ọjọ́ kan (one day) opens a story; bí … ṣe … ni (the moment that) gives it a surprise; títí … fi moves time forward.",
+   "phrases": [
+    {
+     "id": "sp-c1-2-p1",
+     "yo": "Ní ọjọ́ kan…",
+     "en": "One day…"
+    },
+    {
+     "id": "sp-c1-2-p2",
+     "yo": "Bí mo ṣe … ni…",
+     "en": "The moment I … …"
+    },
+    {
+     "id": "sp-c1-2-p3",
+     "yo": "títí … fi…",
+     "en": "until…"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-c1-2-m1",
+     "yo": "Ní ọjọ́ kan, mo ń padà bọ̀ láti ibi iṣẹ́ nígbà tí òjò bẹ̀rẹ̀ sí í rọ̀.",
+     "en": "One day, I was coming back from work when it started to rain."
+    },
+    {
+     "id": "sp-c1-2-m2",
+     "yo": "Kò sí agbòjò lọ́wọ́ mi, nítorí náà mo sáré wọ ṣọ́ọ̀bù kan.",
+     "en": "I didn't have an umbrella, so I ran into a shop."
+    },
+    {
+     "id": "sp-c1-2-m3",
+     "yo": "Bí mo ṣe wọlé ni mo rí ọ̀rẹ́ mi àtijọ́ tí mi ò tíì rí fún ọdún mẹ́wàá.",
+     "en": "The moment I went in, I saw an old friend I hadn't seen for ten years."
+    },
+    {
+     "id": "sp-c1-2-m4",
+     "yo": "A dì mọ́ ara wa, a sì ń rẹ́rìn-ín.",
+     "en": "We hugged each other, laughing."
+    },
+    {
+     "id": "sp-c1-2-m5",
+     "yo": "A sọ̀rọ̀ títí òjò fi dá.",
+     "en": "We talked until the rain stopped."
+    },
+    {
+     "id": "sp-c1-2-m6",
+     "yo": "Nígbà mìíràn, òjò lè mú ire wá.",
+     "en": "Sometimes rain can bring good things."
+    }
+   ]
+  }
+ ]
+}

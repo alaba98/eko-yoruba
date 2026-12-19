@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs7",
+  "title": "Starting, stopping and carrying on",
+  "titleYo": "Ìbẹ̀rẹ̀ àti ìparí",
+  "level": "A2",
+  "order": 73,
+  "desc": "Start to, finish off, run out, be left over, give up, wait for, meet up with, suffer, be interested in, think that.",
+  "notes": "bẹ̀rẹ̀ sí + a verb copies the first consonant with í: bẹ̀rẹ̀ sí í jẹun “start eating”, bẹ̀rẹ̀ sí í sọ̀rọ̀ “start talking”. tán after a verb means it's completely done: Ó jẹ ẹ́ tán “He ate it all up.”"
+ },
+ "words": [
+  {
+   "id": "voc-verbs7-bere-si",
+   "yo": "bẹ̀rẹ̀ sí",
+   "en": "start (doing)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Òjò bẹ̀rẹ̀ sí í rọ̀.",
+    "en": "It started to rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-tan",
+   "yo": "tán",
+   "en": "finish, be used up; completely",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Owó mi ti tán.",
+    "en": "My money has run out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-ku",
+   "yo": "kù",
+   "en": "be left, remain",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ló kù?",
+    "en": "What's left?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-duro-de",
+   "yo": "dúró de",
+   "en": "wait for",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dúró dè mí níbẹ̀.",
+    "en": "Wait for me there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H M",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-ba",
+   "yo": "bá",
+   "en": "meet, find (someone somewhere)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo bá a nílé.",
+    "en": "I found him at home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-mo-ro-pe",
+   "yo": "Mo rò pé…",
+   "en": "I think that…",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Mo rò pé òjò máa rọ̀.",
+    "en": "I think it's going to rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-nifee-si",
+   "yo": "nífẹ̀ẹ́ sí",
+   "en": "be interested in, be keen on",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo nífẹ̀ẹ́ sí ìtàn Yorùbá.",
+    "en": "I'm interested in Yoruba history."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-jawo-ninu",
+   "yo": "jáwọ́ nínú",
+   "en": "give up, quit (a habit)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ti jáwọ́ nínú sìgá mímu.",
+    "en": "He has given up smoking."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H-H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-dawo-duro",
+   "yo": "dáwọ́ dúró",
+   "en": "stop, halt",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ dáwọ́ ariwo dúró!",
+    "en": "Stop the noise!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H-H",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-jiya",
+   "yo": "jìyà",
+   "en": "suffer, be punished",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn aráàlú ń jìyà.",
+    "en": "The people are suffering."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs7",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs7-da-wa",
+   "yo": "dá wà",
+   "en": "be alone, be by oneself",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń wù ú láti dá wà.",
+    "en": "He likes being by himself."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L",
+   "topic": "verbs7",
+   "audio": null
+  }
+ ]
+}

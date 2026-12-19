@@ -1,0 +1,595 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "market",
+  "title": "Market, money and bargaining",
+  "titleYo": "Ọjà, owó àti ìdúnàádúrà",
+  "level": "A2",
+  "order": 4,
+  "desc": "Prices, paying, change and the language of bargaining.",
+  "notes": "Greet the trader before you ask a price (Ẹ kú ọjà). Bargaining is expected for market goods but done with good humour. Regular customers get better prices and a little extra on top."
+ },
+ "words": [
+  {
+   "id": "voc-market-oja",
+   "yo": "ọjà",
+   "en": "market; goods",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń lọ sọ́jà.",
+    "en": "I'm going to the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-owo",
+   "yo": "owó",
+   "en": "money",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mi ò ní owó lọ́wọ́.",
+    "en": "I don't have any money on me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọwọ́"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-ra",
+   "yo": "rà",
+   "en": "buy",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lo fẹ́ rà?",
+    "en": "What do you want to buy?"
+   },
+   "register": null,
+   "notes": "Becomes ra before a noun: ra ẹja.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-ta",
+   "yo": "tà",
+   "en": "sell",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lẹ ń tà?",
+    "en": "What are you selling?"
+   },
+   "register": null,
+   "notes": "Becomes ta before a noun: ta ọjà.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-elo-ni",
+   "yo": "Èló ni?",
+   "en": "how much is it?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Èló ni ẹ̀wà yìí?",
+    "en": "How much are these beans?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-won",
+   "yo": "wọ́n",
+   "en": "be expensive",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹja wọ́n lónìí.",
+    "en": "Fish is expensive today."
+   },
+   "register": null,
+   "notes": "Same spelling as wọ́n “they”.",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-owo-po-ju",
+   "yo": "owó pọ̀ jù",
+   "en": "it's too expensive",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Háà, owó yẹn pọ̀ jù!",
+    "en": "Ah, that's too much!"
+   },
+   "register": null,
+   "notes": "Literally “the money is too much”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-din-ku",
+   "yo": "dín … kù",
+   "en": "reduce (a price)",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ dín in kù díẹ̀.",
+    "en": "Please bring the price down a little."
+   },
+   "register": null,
+   "notes": "A split verb (dínkù): the object goes in the middle.",
+   "related": [],
+   "verify": false,
+   "tones": "H L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-idunaadura",
+   "yo": "ìdúnàádúrà",
+   "en": "bargaining",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdúnàádúrà jẹ́ ara ọjà rírà.",
+    "en": "Bargaining is part of shopping at the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H-H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-ikeyin",
+   "yo": "ìkẹyìn",
+   "en": "last (price)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èló ni ìkẹyìn rẹ̀?",
+    "en": "What's your final price?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-edinwo",
+   "yo": "ẹ̀dínwó",
+   "en": "discount",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé ẹ máa fún mi ní ẹ̀dínwó?",
+    "en": "Will you give me a discount?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-onibaara",
+   "yo": "oníbàárà",
+   "en": "customer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Oníbàárà mi ni; ó máa ń rà lọ́dọ̀ mi.",
+    "en": "She's my regular customer; she buys from me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-onisowo",
+   "yo": "oníṣòwò",
+   "en": "trader, businessperson",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Oníṣòwò ni ìyá mi.",
+    "en": "My mother is a trader."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "òwò"
+   ],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-san",
+   "yo": "san",
+   "en": "pay",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ti san owó náà.",
+    "en": "I've paid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-senji",
+   "yo": "ṣéńjì",
+   "en": "change (money)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ fún mi ní ṣéńjì mi.",
+    "en": "Give me my change."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-se",
+   "yo": "ṣẹ́",
+   "en": "break (a note), change; break",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé ẹ lè ṣẹ́ ẹgbẹ̀rún kan?",
+    "en": "Can you change a thousand?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-naira",
+   "yo": "náírà",
+   "en": "naira",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Náírà márùn-ún ni.",
+    "en": "It's five naira."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-kobo",
+   "yo": "kọ́bọ̀",
+   "en": "kobo",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kò sí kọ́bọ̀ kankan lọ́wọ́ mi.",
+    "en": "I haven't got a kobo on me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-olowo",
+   "yo": "olówó",
+   "en": "rich person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olówó ni, ṣùgbọ́n kò ní ìwà.",
+    "en": "He's rich, but he has no manners."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-talaka",
+   "yo": "tálákà",
+   "en": "poor person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kò sí ẹni tí ó fẹ́ di tálákà.",
+    "en": "Nobody wants to be poor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-die",
+   "yo": "díẹ̀",
+   "en": "a little, a few",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Fún mi ní díẹ̀.",
+    "en": "Give me a little."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-pupo",
+   "yo": "púpọ̀",
+   "en": "a lot, many",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ ṣé púpọ̀.",
+    "en": "Thank you very much."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-gbogbo",
+   "yo": "gbogbo",
+   "en": "all, every",
+   "pos": "determiner",
+   "level": "A1",
+   "example": {
+    "yo": "Èló ni gbogbo rẹ̀?",
+    "en": "How much is all of it?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-po",
+   "yo": "pọ̀",
+   "en": "be plenty, be many",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Èèyàn pọ̀ lọ́jà lónìí.",
+    "en": "The market is crowded today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-ko-to",
+   "yo": "kò tó",
+   "en": "it isn't enough",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Owó yìí kò tó.",
+    "en": "This money isn't enough."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-gaari",
+   "yo": "gààrí",
+   "en": "garri (cassava granules)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gààrí wọ́n báyìí.",
+    "en": "Garri is expensive now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-apo",
+   "yo": "àpò",
+   "en": "bag",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹ ní àpò?",
+    "en": "Do you have a bag?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-iso",
+   "yo": "ìsọ̀",
+   "en": "stall (in a market)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìsọ̀ rẹ̀ wà lẹ́gbẹ̀ẹ́ ẹnu ọ̀nà ọjà.",
+    "en": "Her stall is beside the market entrance."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-soobu",
+   "yo": "ṣọ́ọ̀bù",
+   "en": "shop",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ní ṣọ́ọ̀bù kékeré kan.",
+    "en": "I have a small shop."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-gbese",
+   "yo": "gbèsè",
+   "en": "debt",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mi ò fẹ́ jẹ gbèsè.",
+    "en": "I don't want to get into debt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-owon",
+   "yo": "ọ̀wọ́n",
+   "en": "scarce, dear",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrẹsì ti di ọ̀wọ́n.",
+    "en": "Rice has become scarce and dear."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "market",
+   "audio": null
+  },
+  {
+   "id": "voc-market-oja-a-ta",
+   "yo": "Ọjà á tà",
+   "en": "may your goods sell (blessing to a trader)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ ṣé o. Ọjà á tà o!",
+    "en": "Thank you. May your goods sell!"
+   },
+   "register": null,
+   "notes": "The trader answers Àṣẹ.",
+   "related": [],
+   "verify": true,
+   "tones": "M-L H L",
+   "topic": "market",
+   "audio": null
+  }
+ ]
+}

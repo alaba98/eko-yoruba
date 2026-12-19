@@ -1,0 +1,1061 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "numbers",
+  "title": "Numbers and counting",
+  "titleYo": "Òǹkà",
+  "level": "A1",
+  "order": 23,
+  "desc": "Numbers from one to a million, counting aloud, \"how many?\", first and second, once and twice, half, and prices in naira.",
+  "notes": "Yoruba numbers come in sets. (1) Counting aloud, in order: ení (or ọ̀kan), èjì, ẹ̀ta, ẹ̀rin, àrún, ẹ̀fà, èje, ẹ̀jọ, ẹ̀sán, ẹ̀wá. Use these to recite numbers, count down, or count steps in a dance. (2) After a noun, to say how many: kan, méjì, mẹ́ta, mẹ́rin, márùn-ún, mẹ́fà, méje, mẹ́jọ, mẹ́sàn-án, mẹ́wàá (ọmọ méjì, two children; aago mẹ́ta, three o'clock). These m- forms are also the usual short answer to Mélòó? (how many?): Mẹ́ta. (3) A third set, oókan, eéjì, ẹẹ́ta, ẹẹ́rin… comes from counting cowrie shells (owó) and is used when counting things or money one by one; you will hear it in markets. The system counts in twenties: 15–19 are \"less than twenty\" (dín), 21–24 are \"added to twenty\" (lé). Round numbers from twenty up (ogún, ọgbọ̀n, ọgọ́rùn-ún, ẹgbẹ̀rún) usually come before the noun: ogún ọdún (twenty years), ẹgbẹ̀rún náírà (a thousand naira). Money: the náírà (₦) has 100 kọ́bọ̀. In shops and markets many people say big prices in English, or mix: \"two thousand\" ni."
+ },
+ "words": [
+  {
+   "id": "voc-numbers-okan",
+   "yo": "ọ̀kan",
+   "en": "one",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀kan péré ló kù.",
+    "en": "There's only one left."
+   },
+   "register": null,
+   "notes": "Standing alone, \"one\" is ọ̀kan. After a noun it is kan: ìwé kan (one book, a book). Counting aloud starts ení, èjì, ẹ̀ta…",
+   "related": [
+    "kan",
+    "ọkàn"
+   ],
+   "verify": false,
+   "alt": [
+    "ení",
+    "oókan"
+   ],
+   "tones": "L-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meji",
+   "yo": "méjì",
+   "en": "two",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ní ọmọ méjì.",
+    "en": "I have two children."
+   },
+   "register": null,
+   "notes": "After a noun or as an answer: méjì. Counting aloud: èjì. Counting things one by one: eéjì.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "èjì",
+    "eéjì"
+   ],
+   "tones": "H-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meta",
+   "yo": "mẹ́ta",
+   "en": "three",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ fún mi ní ọsàn mẹ́ta.",
+    "en": "Give me three oranges, please."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀ta.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀ta",
+    "ẹẹ́ta"
+   ],
+   "tones": "H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-merin",
+   "yo": "mẹ́rin",
+   "en": "four",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé wa ní yàrá mẹ́rin.",
+    "en": "Our house has four rooms."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀rin.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀rin",
+    "ẹẹ́rin"
+   ],
+   "tones": "H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-marun-un",
+   "yo": "márùn-ún",
+   "en": "five",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ márùn-ún ni mo lò níbẹ̀.",
+    "en": "I spent five days there."
+   },
+   "register": null,
+   "notes": "Counting aloud: àrún. The -ún at the end is a nasal echo of the last vowel.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "àrún",
+    "aárùn-ún"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mefa",
+   "yo": "mẹ́fà",
+   "en": "six",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹyin mẹ́fà ló kù.",
+    "en": "There are six eggs left."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀fà.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀fà",
+    "ẹẹ́fà"
+   ],
+   "tones": "H-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meje",
+   "yo": "méje",
+   "en": "seven",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ méje ló wà nínú ọ̀sẹ̀ kan.",
+    "en": "There are seven days in a week."
+   },
+   "register": null,
+   "notes": "Counting aloud: èje.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "èje",
+    "eéje"
+   ],
+   "tones": "H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mejo",
+   "yo": "mẹ́jọ",
+   "en": "eight",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń dé ibi iṣẹ́ ní aago mẹ́jọ.",
+    "en": "I get to work at eight o'clock."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀jọ.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀jọ",
+    "ẹẹ́jọ"
+   ],
+   "tones": "H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mesan-an",
+   "yo": "mẹ́sàn-án",
+   "en": "nine",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ ọdún mẹ́sàn-án ni àbúrò mi.",
+    "en": "My younger sibling is nine."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀sán.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀sán",
+    "ẹẹ́sàn-án"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mewaa",
+   "yo": "mẹ́wàá",
+   "en": "ten",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ dúró fún ìṣẹ́jú mẹ́wàá.",
+    "en": "Wait ten minutes."
+   },
+   "register": null,
+   "notes": "Counting aloud: ẹ̀wá.",
+   "related": [
+    "ẹ̀wà",
+    "ẹwà"
+   ],
+   "verify": false,
+   "alt": [
+    "ẹ̀wá",
+    "ẹẹ́wàá"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-eni-eji-eta",
+   "yo": "ení, èjì, ẹ̀ta",
+   "en": "one, two, three (counting aloud)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká kà á: ení, èjì, ẹ̀ta, ẹ̀rin, àrún!",
+    "en": "Let's count: one, two, three, four, five!"
+   },
+   "register": null,
+   "notes": "The full series: ení (or ọ̀kan), èjì, ẹ̀ta, ẹ̀rin, àrún, ẹ̀fà, èje, ẹ̀jọ, ẹ̀sán, ẹ̀wá. Only for reciting numbers in order: after a noun say ọmọ méjì, never ọmọ èjì.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L L-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mokanla",
+   "yo": "mọ́kànlá",
+   "en": "eleven",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ ọdún mọ́kànlá ni.",
+    "en": "She's eleven years old."
+   },
+   "register": null,
+   "notes": "\"One added to ten\" (-lá). Counting aloud: ọ̀kanlá.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ọ̀kanlá",
+    "oókànlá"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mejila",
+   "yo": "méjìlá",
+   "en": "twelve",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Oṣù méjìlá ló wà nínú ọdún kan.",
+    "en": "There are twelve months in a year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "èjìlá",
+    "eéjìlá"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-metala",
+   "yo": "mẹ́tàlá",
+   "en": "thirteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Akẹ́kọ̀ọ́ mẹ́tàlá ló wá sí kíláàsì lónìí.",
+    "en": "Thirteen students came to class today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀tàlá"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-merinla",
+   "yo": "mẹ́rìnlá",
+   "en": "fourteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀sẹ̀ méjì jẹ́ ọjọ́ mẹ́rìnlá.",
+    "en": "Two weeks is fourteen days."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀rìnlá"
+   ],
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meeedogun",
+   "yo": "mẹ́ẹ̀ẹ́dógún",
+   "en": "fifteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrìnàjò náà gba ìṣẹ́jú mẹ́ẹ̀ẹ́dógún.",
+    "en": "The trip took fifteen minutes."
+   },
+   "register": null,
+   "notes": "\"Five less than twenty\". From 15 to 19 Yoruba counts down from twenty. Counting aloud: ẹ̀ẹ́dógún.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀ẹ́dógún"
+   ],
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-merindinlogun",
+   "yo": "mẹ́rìndínlógún",
+   "en": "sixteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ọdún mẹ́rìndínlógún ni Bísí.",
+    "en": "Bísí is sixteen."
+   },
+   "register": null,
+   "notes": "mẹ́rin (four) + dín (less) + ní ogún (than twenty). Ẹ̀rìndínlógún is also the name of the sixteen-cowrie divination system.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀rìndínlógún"
+   ],
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-metadinlogun",
+   "yo": "mẹ́tàdínlógún",
+   "en": "seventeen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ilé mẹ́tàdínlógún ló wà lójú pópó wa.",
+    "en": "There are seventeen houses on our street."
+   },
+   "register": null,
+   "notes": "\"Three less than twenty\".",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹ̀tàdínlógún"
+   ],
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mejidinlogun",
+   "yo": "méjìdínlógún",
+   "en": "eighteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ọdún méjìdínlógún lè dìbò.",
+    "en": "Eighteen-year-olds can vote."
+   },
+   "register": null,
+   "notes": "\"Two less than twenty\".",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "èjìdínlógún"
+   ],
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mokandinlogun",
+   "yo": "mọ́kàndínlógún",
+   "en": "nineteen",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Akẹ́kọ̀ọ́ mọ́kàndínlógún ló yege.",
+    "en": "Nineteen students passed."
+   },
+   "register": null,
+   "notes": "\"One less than twenty\".",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ọ̀kàndínlógún"
+   ],
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogun",
+   "yo": "ogún",
+   "en": "twenty",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ ogún ọdún ni mí.",
+    "en": "I'm twenty years old."
+   },
+   "register": null,
+   "notes": "Round numbers like ogún usually come before the noun: ogún ọdún (twenty years). When counting objects, older people also say okòó. Careful: ogun is \"war\".",
+   "related": [
+    "ogun"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mokanlelogun",
+   "yo": "mọ́kànlélógún",
+   "en": "twenty-one",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ọdún mọ́kànlélógún ni ẹ̀gbọ́n mi.",
+    "en": "My older sibling is twenty-one."
+   },
+   "register": null,
+   "notes": "\"One added (lé) to twenty\". 22 is méjìlélógún, 23 mẹ́tàlélógún, 24 mẹ́rìnlélógún.",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meeedogbon",
+   "yo": "mẹ́ẹ̀ẹ́dọ́gbọ̀n",
+   "en": "twenty-five",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ìwé yìí ní ojú ìwé mẹ́ẹ̀ẹ́dọ́gbọ̀n.",
+    "en": "This book has twenty-five pages."
+   },
+   "register": null,
+   "notes": "\"Five less than thirty\". 26 is mẹ́rìndínlọ́gbọ̀n (four less than thirty).",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-H-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogbon",
+   "yo": "ọgbọ̀n",
+   "en": "thirty",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọgbọ̀n ọjọ́ ni mo lò ní Èkó.",
+    "en": "I spent thirty days in Lagos."
+   },
+   "register": null,
+   "notes": "Careful with the tones: ọgbọ́n is \"wisdom\".",
+   "related": [
+    "ọgbọ́n"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogoji",
+   "yo": "ogójì",
+   "en": "forty",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ogójì ọdún ni bàbá mi lò lẹ́nu iṣẹ́.",
+    "en": "My father worked for forty years."
+   },
+   "register": null,
+   "notes": "\"Twenty times two\" (ogún + èjì).",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-aadota",
+   "yo": "àádọ́ta",
+   "en": "fifty",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Àádọ́ta náírà ni ìgò omi kan.",
+    "en": "A bottle of water is fifty naira."
+   },
+   "register": null,
+   "notes": "\"Ten less than sixty\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogota",
+   "yo": "ọgọ́ta",
+   "en": "sixty",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọgọ́ta ìṣẹ́jú ló wà nínú wákàtí kan.",
+    "en": "There are sixty minutes in an hour."
+   },
+   "register": null,
+   "notes": "\"Twenty times three\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-aadorin",
+   "yo": "àádọ́rin",
+   "en": "seventy",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Àádọ́rin ọdún ni ìyá àgbà mi.",
+    "en": "My grandmother is seventy."
+   },
+   "register": null,
+   "notes": "\"Ten less than eighty\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogorin",
+   "yo": "ọgọ́rin",
+   "en": "eighty",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Ọgọ́rin èèyàn ló wá síbi ìpàdé.",
+    "en": "Eighty people came to the meeting."
+   },
+   "register": null,
+   "notes": "\"Twenty times four\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-aadorun-un",
+   "yo": "àádọ́rùn-ún",
+   "en": "ninety",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá àgbà ti lé ní àádọ́rùn-ún ọdún.",
+    "en": "Grandfather is over ninety."
+   },
+   "register": null,
+   "notes": "\"Ten less than a hundred\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ogorun-un",
+   "yo": "ọgọ́rùn-ún",
+   "en": "a hundred",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọgọ́rùn-ún náírà ni búrẹ́dì yìí.",
+    "en": "This bread is a hundred naira."
+   },
+   "register": null,
+   "notes": "\"Twenty times five\". Hundreds of: ọgọ́rọ̀ọ̀rún.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-igba",
+   "yo": "igba",
+   "en": "two hundred",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Igba náírà ni mo san fún ọkọ̀.",
+    "en": "I paid two hundred naira for the ride."
+   },
+   "register": null,
+   "notes": "Careful: igbá is a calabash and ìgbà is \"time\".",
+   "related": [
+    "igbá",
+    "ìgbà"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-irinwo",
+   "yo": "irínwó",
+   "en": "four hundred",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Irínwó akẹ́kọ̀ọ́ ló wà ní ilé ìwé wa.",
+    "en": "There are four hundred pupils in our school."
+   },
+   "register": null,
+   "notes": "Three hundred is ọ̀ọ́dúnrún.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-egberun",
+   "yo": "ẹgbẹ̀rún",
+   "en": "a thousand",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹgbẹ̀rún kan náírà ni.",
+    "en": "It's a thousand naira."
+   },
+   "register": null,
+   "notes": "Thousands are now usually counted like this: ẹgbẹ̀rún méjì (2,000), ẹgbẹ̀rún mẹ́wàá (10,000). Older speakers also use ẹgbàá for 2,000. ₦1,500 is ẹgbẹ̀rún kan ààbọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-egbeegberun",
+   "yo": "ẹgbẹẹgbẹ̀rún",
+   "en": "thousands (of)",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹgbẹẹgbẹ̀rún èèyàn ló ń wọ ọkọ̀ ojú irin lójoojúmọ́.",
+    "en": "Thousands of people take the train every day."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-milionu",
+   "yo": "mílíọ̀nù",
+   "en": "million",
+   "pos": "number",
+   "level": "B1",
+   "example": {
+    "yo": "Èèyàn tó ju mílíọ̀nù mẹ́wàá lọ ló ń gbé ní Èkó.",
+    "en": "More than ten million people live in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-odo",
+   "yo": "òdo",
+   "en": "zero, nought",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Nọ́ńbà fóònù mi bẹ̀rẹ̀ pẹ̀lú òdo.",
+    "en": "My phone number starts with zero."
+   },
+   "register": null,
+   "notes": "For phone numbers most people use English digits.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-meloo",
+   "yo": "mélòó",
+   "en": "how many?",
+   "pos": "question word",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ mélòó lẹ ní?",
+    "en": "How many children do you have?"
+   },
+   "register": null,
+   "notes": "It goes after the noun, like a number. For a price, ask Èló ni? (how much?)",
+   "related": [
+    "Èló ni?"
+   ],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-onka",
+   "yo": "òǹkà",
+   "en": "number; counting",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi ti mọ òǹkà dé ogún.",
+    "en": "My child can count to twenty."
+   },
+   "register": null,
+   "notes": "nọ́ńbà (from English) is used for phone and house numbers.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ka",
+   "yo": "kà",
+   "en": "count; read",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kà á kí o rí i bóyá ó pé.",
+    "en": "Count it and see if it's all there."
+   },
+   "register": null,
+   "notes": "The same verb means \"read\". kà becomes ka before a noun: ka owó (count money).",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-ikini",
+   "yo": "ìkíní",
+   "en": "the first (one)",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ìkíní ni Adé, ìkejì ni Bọ́lá.",
+    "en": "Adé came first, Bọ́lá second."
+   },
+   "register": null,
+   "notes": "After a noun drop the ì-: ọjọ́ kìíní (the first day). Ordinals: kìíní, kejì, kẹta, kẹrin, karùn-ún, kẹfà, keje, kẹjọ, kẹsàn-án, kẹwàá.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-keji",
+   "yo": "kejì",
+   "en": "second (after a noun)",
+   "pos": "number",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé kejì lápá ọ̀tún ni.",
+    "en": "It's the second house on the right."
+   },
+   "register": null,
+   "notes": "Standing alone: ìkejì (the second one). Ọjọ́ kejì can also mean \"the next day\".",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ìkejì"
+   ],
+   "tones": "M-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-keta",
+   "yo": "kẹta",
+   "en": "third (after a noun)",
+   "pos": "number",
+   "level": "A2",
+   "example": {
+    "yo": "Ọjọ́ kẹta oṣù kẹrin ni ọjọ́ ìbí mi.",
+    "en": "My birthday is the third of April."
+   },
+   "register": null,
+   "notes": "Dates use ordinals: the third day of the fourth month.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ìkẹta"
+   ],
+   "tones": "M-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-akoko",
+   "yo": "àkọ́kọ́",
+   "en": "first",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Èyí ni ìgbà àkọ́kọ́ tí mo dé Èkó.",
+    "en": "This is my first time in Lagos."
+   },
+   "register": null,
+   "notes": "Also \"at first, firstly\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-eekan",
+   "yo": "ẹ̀ẹ̀kan",
+   "en": "once",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀ẹ̀kan péré ni mo rí i.",
+    "en": "I only saw him once."
+   },
+   "register": null,
+   "notes": "ẹ̀ẹ̀mejì (twice), ẹ̀ẹ̀mẹta (three times). With ní: lẹ́ẹ̀mejì lóòjọ́ (twice a day).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-eemeji",
+   "yo": "ẹ̀ẹ̀mejì",
+   "en": "twice",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀ẹ̀mejì ni mo pè é, kò gbé e.",
+    "en": "I called her twice; she didn't pick up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-mejeeji",
+   "yo": "méjèèjì",
+   "en": "both",
+   "pos": "determiner",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ méjèèjì ló wá.",
+    "en": "Both children came."
+   },
+   "register": null,
+   "notes": "In the same way: mẹ́tẹ̀ẹ̀ta (all three), mẹ́rẹ̀ẹ̀rin (all four).",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-okookan",
+   "yo": "ọ̀kọ̀ọ̀kan",
+   "en": "one each; one by one",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó fún wa ní ọsàn ọ̀kọ̀ọ̀kan.",
+    "en": "She gave us one orange each."
+   },
+   "register": null,
+   "notes": "Doubling a number shares it out: méjìméjì (two each, in twos).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-M",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-idaji",
+   "yo": "ìdajì",
+   "en": "half",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fún mi ní ìdajì búrẹ́dì náà.",
+    "en": "Give me half of the bread."
+   },
+   "register": null,
+   "notes": "A third is ìdámẹ́ta.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-aabo",
+   "yo": "ààbọ̀",
+   "en": "and a half",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹgbẹ̀rún kan ààbọ̀ ni.",
+    "en": "It's one thousand five hundred."
+   },
+   "register": null,
+   "notes": "Goes after a number: aago méjì ààbọ̀ (half past two), ẹgbẹ̀rún kan ààbọ̀ (1,500). Careful: ààbò is \"protection\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-le",
+   "yo": "lé",
+   "en": "be more than; add",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó lé ní ogún èèyàn tó wá.",
+    "en": "More than twenty people came."
+   },
+   "register": null,
+   "notes": "It builds numbers: mọ́kànlélógún is \"one added to twenty\".",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-din",
+   "yo": "dín",
+   "en": "be less; take away",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Owó tí mo ní kò dín ní ẹgbẹ̀rún kan.",
+    "en": "The money I have is no less than a thousand."
+   },
+   "register": null,
+   "notes": "It builds numbers: mẹ́rìndínlógún is \"four less than twenty\".",
+   "related": [
+    "dín … kù"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "numbers",
+   "audio": null
+  },
+  {
+   "id": "voc-numbers-aimoye",
+   "yo": "àìmọye",
+   "en": "countless",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àìmọye èèyàn ló wá síbi ayẹyẹ náà.",
+    "en": "Countless people came to the celebration."
+   },
+   "register": null,
+   "notes": "Literally \"not knowing the number\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-M",
+   "topic": "numbers",
+   "audio": null
+  }
+ ]
+}

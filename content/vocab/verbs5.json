@@ -1,0 +1,302 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs5",
+  "title": "Verbs for thinking and arguing",
+  "titleYo": "Ọ̀rọ̀-ìṣe fún èrò àti àlàyé",
+  "level": "B2",
+  "order": 61,
+  "desc": "Emphasise, ensure, analyse, summarise, suggest, promote, pay attention, put an end to: the verbs of discussion, writing and debate.",
+  "notes": "These are common in news, meetings and essays. Many begin with ṣà- (from ṣe “do” + a noun): ṣàtúpalẹ̀ “analyse”, ṣàkópọ̀ “summarise”."
+ },
+ "words": [
+  {
+   "id": "voc-verbs5-jiyan",
+   "yo": "jiyàn",
+   "en": "argue, debate",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ń jiyàn lórí ọ̀rọ̀ òṣèlú.",
+    "en": "They're arguing about politics."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-dabaa",
+   "yo": "dábàá",
+   "en": "suggest, propose",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo dábàá pé kí a pàdé lọ́la.",
+    "en": "I suggest we meet tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-bowo-fun",
+   "yo": "bọ̀wọ̀ fún",
+   "en": "respect",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Bọ̀wọ̀ fún àwọn òbí rẹ.",
+    "en": "Respect your parents."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-ri-i-daju",
+   "yo": "rí i dájú",
+   "en": "make sure, ensure",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Rí i dájú pé o ti ilẹ̀kùn.",
+    "en": "Make sure you've locked the door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M H-H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-kobiara-si",
+   "yo": "kọbiara sí",
+   "en": "pay attention to, heed",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Kò kọbiara sí ìkìlọ̀ wa.",
+    "en": "He paid no attention to our warning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-tenu-mo",
+   "yo": "tẹnu mọ́",
+   "en": "emphasise, insist on",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Olùkọ́ tẹnu mọ́ ọn pé ohùn ṣe pàtàkì.",
+    "en": "The teacher stressed that tones are important."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-gbe-yewo",
+   "yo": "gbé … yẹ̀wò",
+   "en": "examine, consider",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká gbé ọ̀rọ̀ yìí yẹ̀wò.",
+    "en": "Let's consider this matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-satupale",
+   "yo": "ṣàtúpalẹ̀",
+   "en": "analyse",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣàtúpalẹ̀ àbájáde ìdìbò náà.",
+    "en": "He analysed the election results."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-sakopo",
+   "yo": "ṣàkópọ̀",
+   "en": "summarise",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ṣàkópọ̀ ìtàn náà ní gbólóhùn mẹ́ta.",
+    "en": "Summarise the story in three sentences."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-fopin-si",
+   "yo": "fòpin sí",
+   "en": "put an end to",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba fẹ́ fòpin sí ìwà ìbàjẹ́.",
+    "en": "The government wants to put an end to corruption."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M H",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-gbe-laruge",
+   "yo": "gbé … lárugẹ",
+   "en": "promote, advance",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àjọ náà ń gbé èdè Yorùbá lárugẹ.",
+    "en": "The organisation promotes the Yoruba language."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M-M",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-mu-se",
+   "yo": "mú … ṣẹ",
+   "en": "fulfil, carry out",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó mú ìlérí rẹ̀ ṣẹ.",
+    "en": "He kept his promise."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-samulo",
+   "yo": "ṣàmúlò",
+   "en": "make use of",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ ṣàmúlò àǹfààní yìí.",
+    "en": "Make good use of this opportunity."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-foju-sun",
+   "yo": "fojú sùn",
+   "en": "focus on, target",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "A ó fojú sùn ìlera àwọn ọmọdé.",
+    "en": "We will focus on children's health."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-sagbekale",
+   "yo": "ṣàgbékalẹ̀",
+   "en": "present, set out",
+   "pos": "verb",
+   "level": "C1",
+   "example": {
+    "yo": "Ó ṣàgbékalẹ̀ èrò rẹ̀ dáadáa.",
+    "en": "She set out her ideas well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "verbs5",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs5-sagbeyewo",
+   "yo": "ṣàgbéyẹ̀wò",
+   "en": "evaluate, review",
+   "pos": "verb",
+   "level": "C1",
+   "example": {
+    "yo": "Wọ́n ṣàgbéyẹ̀wò iṣẹ́ àkànṣe náà.",
+    "en": "They evaluated the project."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "verbs5",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,744 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "food",
+  "title": "Food and cooking",
+  "titleYo": "Oúnjẹ àti ìdáná",
+  "level": "A1",
+  "order": 3,
+  "desc": "Staples, soups, “swallows”, snacks and kitchen verbs.",
+  "notes": "A “swallow” (iyán, àmàlà, ẹ̀bà) is a soft dough eaten with the fingers and dipped in soup. Offering food is a sign of care: Ṣé o ti jẹun? is as much an invitation as a question."
+ },
+ "words": [
+  {
+   "id": "voc-food-ounje",
+   "yo": "oúnjẹ",
+   "en": "food",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Oúnjẹ ti jinná, ẹ wá jẹun.",
+    "en": "The food is ready; come and eat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-jeun",
+   "yo": "jẹun",
+   "en": "eat (a meal)",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o ti jẹun?",
+    "en": "Have you eaten?"
+   },
+   "register": null,
+   "notes": "Contracted from jẹ oúnjẹ.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-omi",
+   "yo": "omi",
+   "en": "water",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ fún mi ní omi.",
+    "en": "Please give me some water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-iresi",
+   "yo": "ìrẹsì",
+   "en": "rice",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "A jẹ ìrẹsì àti ẹ̀wà lánàá.",
+    "en": "We ate rice and beans yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ewa",
+   "yo": "ẹ̀wà",
+   "en": "beans",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀wà àti dòdò ni mo fẹ́.",
+    "en": "I want beans and fried plantain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ẹwà"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-isu",
+   "yo": "iṣu",
+   "en": "yam",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Iṣu yìí tóbi gan-an.",
+    "en": "This yam is huge."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-iyan",
+   "yo": "iyán",
+   "en": "pounded yam",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Iyán àti ẹ̀fọ́ rírò ni oúnjẹ tí mo fẹ́ràn jù.",
+    "en": "Pounded yam with efo riro is my favourite food."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-amala",
+   "yo": "àmàlà",
+   "en": "amala (yam-flour swallow)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àmàlà àti ewédú dùn gan-an.",
+    "en": "Amala with ewedu is delicious."
+   },
+   "register": null,
+   "notes": "A dark, soft swallow, associated with Ọ̀yọ́ and Ìbàdàn.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eba",
+   "yo": "ẹ̀bà",
+   "en": "eba (cassava-flake swallow)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹ̀bà ni tàbí iyán?",
+    "en": "Is it eba or pounded yam?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-obe",
+   "yo": "ọbẹ̀",
+   "en": "soup, stew",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọbẹ̀ ẹja ni mo fẹ́.",
+    "en": "I'd like fish stew."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọ̀bẹ"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-efo",
+   "yo": "ẹ̀fọ́",
+   "en": "leafy vegetables",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyá mi ń ra ẹ̀fọ́ lọ́jà.",
+    "en": "My mother is buying vegetables at the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ewedu",
+   "yo": "ewédú",
+   "en": "ewedu (jute-leaf soup)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àmàlà kò dùn láìsí ewédú.",
+    "en": "Amala isn't the same without ewedu."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-egusi",
+   "yo": "ẹ̀gúsí",
+   "en": "egusi (melon-seed soup)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọbẹ̀ ẹ̀gúsí ni a jẹ lánàá.",
+    "en": "We had egusi soup yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eran",
+   "yo": "ẹran",
+   "en": "meat",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Èmi kì í jẹ ẹran.",
+    "en": "I don't eat meat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eja",
+   "yo": "ẹja",
+   "en": "fish",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹja díndín ni mo fẹ́.",
+    "en": "I want fried fish."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-adie",
+   "yo": "adìẹ",
+   "en": "chicken",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Wọ́n se adìẹ fún àwọn àlejò.",
+    "en": "They cooked chicken for the guests."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eyin",
+   "yo": "ẹyin",
+   "en": "egg",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ ẹyin méjì.",
+    "en": "I want two eggs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-buredi",
+   "yo": "búrẹ́dì",
+   "en": "bread",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ra búrẹ́dì àti ẹyin.",
+    "en": "I bought bread and eggs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-dodo",
+   "yo": "dòdò",
+   "en": "fried plantain",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ mi fẹ́ràn dòdò.",
+    "en": "My child loves dodo."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ogede",
+   "yo": "ọ̀gẹ̀dẹ̀",
+   "en": "plantain; banana",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀gẹ̀dẹ̀ yìí ti pọ́n.",
+    "en": "This plantain is ripe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ata",
+   "yo": "ata",
+   "en": "pepper",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ata pọ̀ jù nínú ọbẹ̀ yìí.",
+    "en": "There's too much pepper in this stew."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-iyo",
+   "yo": "iyọ̀",
+   "en": "salt",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fi iyọ̀ díẹ̀ sí i.",
+    "en": "Add a little salt to it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-epo-pupa",
+   "yo": "epo pupa",
+   "en": "palm oil",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Epo pupa ni wọ́n fi se é.",
+    "en": "They cooked it with palm oil."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-tomati",
+   "yo": "tòmátì",
+   "en": "tomato",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ ra tòmátì àti àlùbọ́sà.",
+    "en": "I want to buy tomatoes and onions."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-alubosa",
+   "yo": "àlùbọ́sà",
+   "en": "onion",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gé àlùbọ́sà náà.",
+    "en": "Cut the onion."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-osan",
+   "yo": "ọsàn",
+   "en": "orange",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọsàn yìí dùn.",
+    "en": "This orange is sweet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eso",
+   "yo": "èso",
+   "en": "fruit",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó yẹ ká máa jẹ èso.",
+    "en": "We should eat fruit."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-eko",
+   "yo": "ẹ̀kọ",
+   "en": "pap; corn-starch meal",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀kọ àti àkàrà ni oúnjẹ àárọ̀ wa.",
+    "en": "Pap and akara are our breakfast."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ẹ̀kọ́"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-akara",
+   "yo": "àkàrà",
+   "en": "bean fritters",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n ń dín àkàrà lẹ́gbẹ̀ẹ́ ọ̀nà.",
+    "en": "They're frying akara by the roadside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-moinmoin",
+   "yo": "mọ́inmọ́in",
+   "en": "moin-moin (steamed bean pudding)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mọ́inmọ́in yìí dùn gan-an.",
+    "en": "This moin-moin is really tasty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "alt": [
+    "ọ̀lẹ̀lẹ̀"
+   ],
+   "tones": "H-M-H-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-oti",
+   "yo": "ọtí",
+   "en": "alcoholic drink",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èmi kì í mu ọtí.",
+    "en": "I don't drink alcohol."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-emu",
+   "yo": "ẹmu",
+   "en": "palm wine",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá àgbà fẹ́ràn ẹmu.",
+    "en": "Grandfather likes palm wine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-se",
+   "yo": "se",
+   "en": "cook",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ta ló se oúnjẹ yìí?",
+    "en": "Who cooked this food?"
+   },
+   "register": null,
+   "notes": "se (cook) is a different word from ṣe (do).",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-din",
+   "yo": "dín",
+   "en": "fry",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dín ẹyin fún mi.",
+    "en": "Fry an egg for me."
+   },
+   "register": null,
+   "notes": "Fried: díndín, as in ẹja díndín.",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-jinna",
+   "yo": "jinná",
+   "en": "be cooked, be done",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹran náà ti jinná.",
+    "en": "The meat is done."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-dun",
+   "yo": "dùn",
+   "en": "be tasty, be sweet",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Oúnjẹ yìí dùn gan-an!",
+    "en": "This food is delicious!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ebi",
+   "yo": "ebi",
+   "en": "hunger",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ebi ń pa mí.",
+    "en": "I'm hungry."
+   },
+   "register": null,
+   "notes": "Literally “hunger is killing me”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-oungbe",
+   "yo": "òùngbẹ",
+   "en": "thirst",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òùngbẹ ń gbẹ mí.",
+    "en": "I'm thirsty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-ile-ounje",
+   "yo": "ilé oúnjẹ",
+   "en": "restaurant",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká lọ sí ilé oúnjẹ.",
+    "en": "Let's go to a restaurant."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H-M",
+   "topic": "food",
+   "audio": null
+  },
+  {
+   "id": "voc-food-buka",
+   "yo": "búkà",
+   "en": "buka (local eatery)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A jẹun ní búkà lọ́sàn-án.",
+    "en": "We ate at a buka at lunchtime."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "food",
+   "audio": null
+  }
+ ]
+}

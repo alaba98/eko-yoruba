@@ -1,0 +1,610 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "emotions",
+  "title": "Feelings and emotions",
+  "titleYo": "Ìmọ̀lára",
+  "level": "A2",
+  "order": 12,
+  "desc": "Happiness, anger, fear, love and worry: how Yoruba describes what goes on inside.",
+  "notes": "Many feelings are located in the “inside” (inú) or the heart (ọkàn): Inú mi dùn “my inside is sweet” (I'm happy), Inú bí i “the inside angered him” (he got angry), Ọkàn mi balẹ̀ “my heart has landed” (I'm at peace)."
+ },
+ "words": [
+  {
+   "id": "voc-emotions-inu-mi-dun",
+   "yo": "Inú mi dùn",
+   "en": "I'm happy",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Inú mi dùn láti rí ọ.",
+    "en": "I'm happy to see you."
+   },
+   "register": null,
+   "notes": "Literally “my inside is sweet”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-inu-bi",
+   "yo": "inú bí",
+   "en": "(someone) gets angry",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Inú bí i gan-an.",
+    "en": "He was really angry."
+   },
+   "register": null,
+   "notes": "Literally “the inside angered him”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-binu",
+   "yo": "bínú",
+   "en": "get angry",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Má bínú sí mi.",
+    "en": "Don't be angry with me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ibinu",
+   "yo": "ìbínú",
+   "en": "anger",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbínú kò dára.",
+    "en": "Anger does no good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ayo",
+   "yo": "ayọ̀",
+   "en": "joy",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ayọ̀ kún ọkàn mi.",
+    "en": "Joy filled my heart."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-idunnu",
+   "yo": "ìdùnnú",
+   "en": "happiness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìdùnnú ni fún wa láti rí yín.",
+    "en": "It's a joy for us to see you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ibanuje",
+   "yo": "ìbànújẹ́",
+   "en": "sadness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbànújẹ́ dé bá wọn.",
+    "en": "Sadness came upon them."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-banuje",
+   "yo": "banújẹ́",
+   "en": "be sad",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó banújẹ́ nígbà tí ó gbọ́.",
+    "en": "She was sad when she heard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-eru",
+   "yo": "ẹ̀rù",
+   "en": "fear",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀rù ń bà mí.",
+    "en": "I'm afraid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ẹrù"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ife",
+   "yo": "ìfẹ́",
+   "en": "love",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìfẹ́ rẹ̀ kò ní ààlà.",
+    "en": "His love knows no limit."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-nifee",
+   "yo": "nífẹ̀ẹ́",
+   "en": "love",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo nífẹ̀ẹ́ rẹ.",
+    "en": "I love you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-feran",
+   "yo": "fẹ́ràn",
+   "en": "like, love",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ràn orin Yorùbá.",
+    "en": "I like Yoruba music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-koriira",
+   "yo": "kórìíra",
+   "en": "hate",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó kórìíra irọ́.",
+    "en": "He hates lies."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-M",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-tiju",
+   "yo": "tijú",
+   "en": "be shy, be ashamed",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà tijú.",
+    "en": "The child is shy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-itiju",
+   "yo": "ìtìjú",
+   "en": "shyness; shame",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìtìjú mú un.",
+    "en": "She was embarrassed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-aniyan",
+   "yo": "àníyàn",
+   "en": "worry",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má ṣe àníyàn.",
+    "en": "Don't worry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-daamu",
+   "yo": "dààmú",
+   "en": "trouble, bother; be worried",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rọ̀ náà ń dà mí láàmú.",
+    "en": "The matter is worrying me."
+   },
+   "register": null,
+   "notes": "A split verb in use: dà … láàmú.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-okan-mi-bale",
+   "yo": "Ọkàn mi balẹ̀",
+   "en": "I'm at peace, relieved",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkàn mi balẹ̀ báyìí.",
+    "en": "I'm relieved now."
+   },
+   "register": null,
+   "notes": "Literally “my heart has landed”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M M-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-iyalenu",
+   "yo": "ìyàlẹ́nu",
+   "en": "surprise",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyàlẹ́nu ló jẹ́ fún mi.",
+    "en": "It came as a surprise to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-enu-ya-mi",
+   "yo": "Ẹnu yà mí",
+   "en": "I'm amazed",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹnu yà mí nígbà tí mo rí i!",
+    "en": "I was amazed when I saw it!"
+   },
+   "register": null,
+   "notes": "Literally “my mouth opened”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ilara",
+   "yo": "ìlara",
+   "en": "envy",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìlara kò jẹ́ kí ènìyàn ní ìtẹ́lọ́rùn.",
+    "en": "Envy keeps people from being content."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-owu",
+   "yo": "owú",
+   "en": "jealousy (romantic)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Owú ń jẹ ẹ́.",
+    "en": "He's jealous."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-itelorun",
+   "yo": "ìtẹ́lọ́rùn",
+   "en": "contentment",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìtẹ́lọ́rùn ni ọrọ̀ tòótọ́.",
+    "en": "Contentment is true wealth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-ireti",
+   "yo": "ìrètí",
+   "en": "hope",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ní ìrètí pé á dára.",
+    "en": "I hope it'll be all right."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-suuru",
+   "yo": "sùúrù",
+   "en": "patience",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ní sùúrù.",
+    "en": "Be patient."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-o-re-mi",
+   "yo": "Ó rẹ̀ mí",
+   "en": "I'm tired",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó rẹ̀ mí gan-an lónìí.",
+    "en": "I'm really tired today."
+   },
+   "register": null,
+   "notes": "Literally “it tires me”.",
+   "related": [],
+   "verify": false,
+   "tones": "H L H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-aare",
+   "yo": "àárẹ̀",
+   "en": "tiredness, fatigue",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àárẹ̀ mú mi.",
+    "en": "I'm worn out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-erin",
+   "yo": "ẹ̀rín",
+   "en": "laughter",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀rín pa mí!",
+    "en": "I laughed so hard!"
+   },
+   "register": null,
+   "notes": "Literally “laughter killed me”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-rerin-in",
+   "yo": "rẹ́rìn-ín",
+   "en": "laugh",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ló ń pa ọ́ lẹ́rìn-ín?",
+    "en": "What's making you laugh?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-sunkun",
+   "yo": "sunkún",
+   "en": "cry",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà ń sunkún.",
+    "en": "The baby is crying."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-idariji",
+   "yo": "ìdáríjì",
+   "en": "forgiveness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo tọrọ ìdáríjì.",
+    "en": "I ask for forgiveness."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-igberaga",
+   "yo": "ìgbéraga",
+   "en": "pride, arrogance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbéraga kò dára.",
+    "en": "Arrogance is bad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-M",
+   "topic": "emotions",
+   "audio": null
+  },
+  {
+   "id": "voc-emotions-imolara",
+   "yo": "ìmọ̀lára",
+   "en": "feeling",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣòro láti sọ ìmọ̀lára mi.",
+    "en": "It's hard to put my feelings into words."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "emotions",
+   "audio": null
+  }
+ ]
+}

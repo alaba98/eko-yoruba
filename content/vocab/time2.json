@@ -1,0 +1,374 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "time2",
+  "title": "How often and when",
+  "titleYo": "Ìgbà wo àti lẹ́ẹ̀mélòó",
+  "level": "A2",
+  "order": 57,
+  "desc": "Always, sometimes, never, once, twice; birthdays, weekends, decades and centuries; early morning and last week.",
+  "notes": "Frequency words usually go at the end of the sentence: Mo máa ń lọ síbẹ̀ lẹ́ẹ̀kọ̀ọ̀kan “I go there sometimes”. With máa ń for habits they are very natural."
+ },
+ "words": [
+  {
+   "id": "voc-time2-ojo-ibi",
+   "yo": "ọjọ́ ìbí",
+   "en": "birthday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ ìbí mi ni òní!",
+    "en": "It's my birthday today!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-opin-ose",
+   "yo": "òpin ọ̀sẹ̀",
+   "en": "weekend",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lo ṣe ní òpin ọ̀sẹ̀?",
+    "en": "What did you do at the weekend?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-odun-tuntun",
+   "yo": "ọdún tuntun",
+   "en": "new year",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ kú ọdún tuntun!",
+    "en": "Happy New Year!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-M",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-idaji-wakati",
+   "yo": "ìdajì wákàtí",
+   "en": "half an hour",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Dúró dè mí fún ìdajì wákàtí.",
+    "en": "Wait for me for half an hour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L H-L-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-nigba-gbogbo",
+   "yo": "nígbà gbogbo",
+   "en": "always, all the time",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó máa ń rẹ́rìn-ín nígbà gbogbo.",
+    "en": "She's always smiling."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L M-M",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-leekookan",
+   "yo": "lẹ́ẹ̀kọ̀ọ̀kan",
+   "en": "sometimes, now and then",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo máa ń jẹ àmàlà lẹ́ẹ̀kọ̀ọ̀kan.",
+    "en": "I eat amala now and then."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L-L-M",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-leekan",
+   "yo": "lẹ́ẹ̀kan",
+   "en": "once",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ti lọ síbẹ̀ lẹ́ẹ̀kan.",
+    "en": "I've been there once."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-leemeji",
+   "yo": "lẹ́ẹ̀mejì",
+   "en": "twice",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó pè mí lẹ́ẹ̀mejì lánàá.",
+    "en": "He called me twice yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M-L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-laelae",
+   "yo": "láéláé",
+   "en": "never (ever); for ever",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò ní gbàgbé rẹ láéláé.",
+    "en": "I'll never forget you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-kutukutu",
+   "yo": "kùtùkùtù",
+   "en": "early in the morning",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "A jí ní kùtùkùtù.",
+    "en": "We woke up very early."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-ose-to-koja",
+   "yo": "ọ̀sẹ̀ tó kọjá",
+   "en": "last week",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Mo rí i ní ọ̀sẹ̀ tó kọjá.",
+    "en": "I saw him last week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H M-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-odun-to-n-bo",
+   "yo": "ọdún tó ń bọ̀",
+   "en": "next year",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Màá lọ sí Nàìjíríà ní ọdún tó ń bọ̀.",
+    "en": "I'll go to Nigeria next year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H H L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-ni-asiko-yii",
+   "yo": "ní àsìkò yìí",
+   "en": "at this time, these days",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ní àsìkò yìí, mo ń ṣiṣẹ́ gan-an.",
+    "en": "These days I'm working really hard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L-L L-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-lojiji",
+   "yo": "lójijì",
+   "en": "suddenly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Lójijì, iná mànàmáná lọ.",
+    "en": "Suddenly, the power went off."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-nigba-kan-ri",
+   "yo": "nígbà kan rí",
+   "en": "once upon a time, at one time",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Nígbà kan rí, ọba kan wà tí ó lówó gan-an.",
+    "en": "Once upon a time there was a very rich king."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L M H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-ewadun",
+   "yo": "ẹ̀wádún",
+   "en": "decade",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìlú náà ti yí padà láàrin ẹ̀wádún kan.",
+    "en": "The town has changed within a decade."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-orundun",
+   "yo": "ọ̀rúndún",
+   "en": "century",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé yìí ti wà fún ọ̀rúndún kan.",
+    "en": "This house has stood for a century."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-lati-igba-de-igba",
+   "yo": "láti ìgbà dé ìgbà",
+   "en": "from time to time",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń bẹ̀ wá wò láti ìgbà dé ìgbà.",
+    "en": "He visits us from time to time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M L-L H L-L",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-ni-ojo-iwaju",
+   "yo": "ní ọjọ́ iwájú",
+   "en": "in the future",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ní ọjọ́ iwájú, mo fẹ́ ní ilé tèmi.",
+    "en": "In the future, I want my own house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-H M-H-H",
+   "topic": "time2",
+   "audio": null
+  },
+  {
+   "id": "voc-time2-ni-aye-atijo",
+   "yo": "ní ayé àtijọ́",
+   "en": "in the old days",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ní ayé àtijọ́, kò sí fóònù.",
+    "en": "In the old days, there were no phones."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-H L-M-H",
+   "topic": "time2",
+   "audio": null
+  }
+ ]
+}

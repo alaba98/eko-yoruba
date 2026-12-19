@@ -1,0 +1,701 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "greetings",
+  "title": "Greetings and time of day",
+  "titleYo": "Ìkíni",
+  "level": "A1",
+  "order": 1,
+  "desc": "Greetings change with the time of day, the situation and the age of the person you greet. Getting them right is the first test of good manners.",
+  "notes": "The younger person always greets first. Use ẹ to anyone older, o to friends and children. Most greetings are built on ẹ kú … (“greetings for …”), contracted in speech: ẹ kú àárọ̀ → ẹ káàárọ̀. Yoruba greets people for whatever they are doing or going through: work, rain, a journey, a loss."
+ },
+ "words": [
+  {
+   "id": "voc-greetings-e-kaaaro",
+   "yo": "Ẹ káàárọ̀",
+   "en": "good morning (to an elder, or several people)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàárọ̀ mà, ṣé ẹ jí dáadáa?",
+    "en": "Good morning, ma'am; did you sleep well?"
+   },
+   "register": "respectful",
+   "notes": "From ẹ kú àárọ̀. Said until about noon.",
+   "related": [
+    "Káàárọ̀",
+    "àárọ̀"
+   ],
+   "verify": false,
+   "tones": "M H-L-H-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-kaaaro",
+   "yo": "Káàárọ̀",
+   "en": "good morning (to a friend or someone younger)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Káàárọ̀, Túndé!",
+    "en": "Good morning, Túndé!"
+   },
+   "register": "familiar",
+   "notes": "",
+   "related": [
+    "Ẹ káàárọ̀"
+   ],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-kaasan",
+   "yo": "Ẹ káàsán",
+   "en": "good afternoon",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàsán sà.",
+    "en": "Good afternoon, sir."
+   },
+   "register": "respectful",
+   "notes": "From ẹ kú ọ̀sán; roughly noon to four. Familiar: Káàsán.",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-kuurole",
+   "yo": "Ẹ kúùrọ̀lẹ́",
+   "en": "good evening (early evening)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ kúùrọ̀lẹ́ o, ìyá.",
+    "en": "Good evening, mother."
+   },
+   "register": "respectful",
+   "notes": "From ẹ kú ìrọ̀lẹ́; roughly four to seven.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "Ẹ kú ìrọ̀lẹ́"
+   ],
+   "tones": "M H-L-L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-kaale",
+   "yo": "Ẹ káalẹ́",
+   "en": "good evening (after dark)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káalẹ́ o, bàbá.",
+    "en": "Good evening, sir."
+   },
+   "register": "respectful",
+   "notes": "From ẹ kú alẹ́; used from about seven at night. Familiar: Káalẹ́.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "Ẹ kú alẹ́"
+   ],
+   "tones": "M H-M-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-o-daaro",
+   "yo": "Ó dàárọ̀",
+   "en": "good night",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dàárọ̀, ẹ sùn dáadáa.",
+    "en": "Good night, sleep well."
+   },
+   "register": "neutral",
+   "notes": "Literally “until morning”.",
+   "related": [],
+   "verify": false,
+   "tones": "H L-H-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-bawo-ni",
+   "yo": "Báwo ni?",
+   "en": "how's it going? hi",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Báwo ni, Ṣọlá?",
+    "en": "Hi Ṣọlá, how's it going?"
+   },
+   "register": "familiar",
+   "notes": "The everyday greeting between friends. Answer: Dáadáa ni. Never open with it to an elder.",
+   "related": [],
+   "verify": false,
+   "tones": "H-M M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-daadaa-ni",
+   "yo": "Dáadáa ni",
+   "en": "fine, I'm well",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Dáadáa ni, o ṣé.",
+    "en": "I'm fine, thanks."
+   },
+   "register": "neutral",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H-M M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-se-alaafia-ni",
+   "yo": "Ṣé àlàáfíà ni?",
+   "en": "are you well? (is it peace?)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàárọ̀ sà, ṣé àlàáfíà ni?",
+    "en": "Good morning, sir, are you well?"
+   },
+   "register": "neutral",
+   "notes": "Answer: Àlàáfíà ni.",
+   "related": [
+    "àlàáfíà"
+   ],
+   "verify": false,
+   "tones": "H L-L-H-H-L M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-se-e-wa-daadaa",
+   "yo": "Ṣé ẹ wà dáadáa?",
+   "en": "are you well? (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹ wà dáadáa, bàbá?",
+    "en": "Are you well, sir?"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M L H-M-H-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-se",
+   "yo": "Ẹ ṣé",
+   "en": "thank you (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ ṣé gan-an.",
+    "en": "Thank you very much."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [
+    "O ṣé",
+    "ọpẹ́"
+   ],
+   "verify": false,
+   "tones": "M H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-o-se",
+   "yo": "O ṣé",
+   "en": "thank you (to a friend)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "O ṣé, ọ̀rẹ́ mi.",
+    "en": "Thanks, my friend."
+   },
+   "register": "familiar",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-joo",
+   "yo": "Ẹ jọ̀ọ́",
+   "en": "please (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ ràn mí lọ́wọ́.",
+    "en": "Please help me."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [
+    "Jọ̀ọ́"
+   ],
+   "verify": false,
+   "tones": "M L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-joo",
+   "yo": "Jọ̀ọ́",
+   "en": "please (to a friend)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Jọ̀ọ́, dúró dè mí.",
+    "en": "Please wait for me."
+   },
+   "register": "familiar",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ma-binu",
+   "yo": "Ẹ má bínú",
+   "en": "sorry (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ má bínú, mo pẹ́.",
+    "en": "Sorry I'm late."
+   },
+   "register": "respectful",
+   "notes": "Literally “don't be angry”. Familiar: Má bínú.",
+   "related": [],
+   "verify": false,
+   "tones": "M H H-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-pele",
+   "yo": "Ẹ pẹ̀lẹ́",
+   "en": "sorry (sympathy); gentle greeting",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ pẹ̀lẹ́ o, ṣé ara yín ti yá?",
+    "en": "Sorry to hear it; are you feeling better?"
+   },
+   "register": "respectful",
+   "notes": "Sympathy, not apology: said when someone is ill, tired or has had a fall. Familiar: Pẹ̀lẹ́.",
+   "related": [],
+   "verify": false,
+   "tones": "M L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-pele",
+   "yo": "Pẹ̀lẹ́",
+   "en": "sorry! (sympathy, to a friend)",
+   "pos": "interjection",
+   "level": "A1",
+   "example": {
+    "yo": "Pẹ̀lẹ́, ṣé o ṣe ara rẹ léṣe?",
+    "en": "Oh sorry, did you hurt yourself?"
+   },
+   "register": "familiar",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-o-dabo",
+   "yo": "Ó dàbọ̀",
+   "en": "goodbye",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dàbọ̀, ẹ ṣé o!",
+    "en": "Goodbye, thank you!"
+   },
+   "register": "neutral",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-o-digba",
+   "yo": "Ó dìgbà",
+   "en": "see you later",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dìgbà, a ó rí ara wa lọ́la.",
+    "en": "See you; we'll see each other tomorrow."
+   },
+   "register": "neutral",
+   "notes": "Literally “until a time”.",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-o-dola",
+   "yo": "Ó dọ̀la",
+   "en": "see you tomorrow",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dọ̀la o!",
+    "en": "See you tomorrow!"
+   },
+   "register": "neutral",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ise",
+   "yo": "Ẹ kú iṣẹ́",
+   "en": "well done (to someone working)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ kú iṣẹ́ o, ìyá!",
+    "en": "Well done, ma'am!"
+   },
+   "register": "respectful",
+   "notes": "Said to anyone you find working, from a trader to a colleague. Contracted: ẹ kúuṣẹ́. Familiar: O kú iṣẹ́.",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-kuule",
+   "yo": "Ẹ kúulé",
+   "en": "hello (to the people of a house)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ kúulé o! Ṣé ẹnikẹ́ni wà nílé?",
+    "en": "Hello the house! Is anyone home?"
+   },
+   "register": "respectful",
+   "notes": "From ẹ kú ilé. Called out as you arrive at someone's home; also the reply when people welcome you home with Ẹ káàbọ̀.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "Ẹ kú ilé"
+   ],
+   "tones": "M H-M-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-kaabo",
+   "yo": "Ẹ káàbọ̀",
+   "en": "welcome",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàbọ̀, ẹ wọlé.",
+    "en": "Welcome, come in."
+   },
+   "register": "respectful",
+   "notes": "Familiar: Káàbọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-oja",
+   "yo": "Ẹ kú ọjà",
+   "en": "greetings at your trading (to a trader)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọjà o, ìyá.",
+    "en": "Greetings, ma'am (to a market trader)."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ijokoo",
+   "yo": "Ẹ kú ìjókòó",
+   "en": "greetings (to people sitting together)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ìjókòó o, ẹ̀yin àgbà.",
+    "en": "Greetings, elders (sitting here)."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-H-L-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ojo-meta",
+   "yo": "Ẹ kú ọjọ́ mẹ́ta",
+   "en": "long time no see",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọjọ́ mẹ́ta o! Ibo lẹ ti wà?",
+    "en": "Long time no see! Where have you been?"
+   },
+   "register": "respectful",
+   "notes": "Literally “greetings for three days”.",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H H-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-aseyori",
+   "yo": "Ẹ kú àṣeyọrí",
+   "en": "congratulations (on success)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú àṣeyọrí o, ẹ ti parí ẹ̀kọ́ yín!",
+    "en": "Congratulations, you've finished your studies!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-M-M-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-oriire",
+   "yo": "Ẹ kú oríire",
+   "en": "congratulations (on good fortune)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Mo gbọ́ pé ẹ ti ṣègbéyàwó. Ẹ kú oríire o!",
+    "en": "I heard you got married. Congratulations!"
+   },
+   "register": "respectful",
+   "notes": "For any piece of good news: a wedding, a new job, passing an exam.",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H-M-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ofo",
+   "yo": "Ẹ kú ọ̀fọ̀",
+   "en": "my condolences",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọ̀fọ̀ o. Ọlọ́run á tù yín nínú.",
+    "en": "My condolences. God will comfort you."
+   },
+   "register": "respectful",
+   "notes": "Said to a bereaved family.",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-odun",
+   "yo": "Ẹ kú ọdún",
+   "en": "season's greetings (festivals, New Year)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọdún o!",
+    "en": "Happy holidays!"
+   },
+   "register": "respectful",
+   "notes": "Said at festivals such as Christmas, New Year and Ileya, and on birthdays.",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ojo",
+   "yo": "Ẹ kú òjò",
+   "en": "greetings in this rain",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú òjò o, ẹ wọlé wá.",
+    "en": "Greetings in this rain; come inside."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-ooru",
+   "yo": "Ẹ kú ooru",
+   "en": "greetings in this heat",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ooru o, ooru mú gan-an lónìí.",
+    "en": "Greetings in this heat; it's really hot today."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-M-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-e-ku-inawo",
+   "yo": "Ẹ kú ìnáwó",
+   "en": "well done (to the hosts of a celebration)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú ìnáwó o, ayẹyẹ náà dùn gan-an.",
+    "en": "Well done on the party; it was lovely."
+   },
+   "register": "respectful",
+   "notes": "Literally “greetings for the spending”.",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-H-H",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-ase",
+   "yo": "Àṣẹ",
+   "en": "amen; so be it",
+   "pos": "interjection",
+   "level": "A2",
+   "example": {
+    "yo": "Ọlọ́run á bù kún ọ. — Àṣẹ!",
+    "en": "God will bless you. — Amen!"
+   },
+   "register": "neutral",
+   "notes": "The reply to a blessing or prayer (àdúrà). Also: power, authority.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-ma",
+   "yo": "mà",
+   "en": "ma'am",
+   "pos": "interjection",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàsán mà.",
+    "en": "Good afternoon, ma'am."
+   },
+   "register": "respectful",
+   "notes": "From English “ma'am”; used to women older than you.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-sa",
+   "yo": "sà",
+   "en": "sir",
+   "pos": "interjection",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ ṣé sà.",
+    "en": "Thank you, sir."
+   },
+   "register": "respectful",
+   "notes": "From English “sir”.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "greetings",
+   "audio": null
+  },
+  {
+   "id": "voc-greetings-ko-tope",
+   "yo": "Kò tọ́pẹ́",
+   "en": "you're welcome",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ ṣé o. — Kò tọ́pẹ́.",
+    "en": "Thank you. — You're welcome."
+   },
+   "register": "neutral",
+   "notes": "Literally “it isn't worth thanks”.",
+   "related": [],
+   "verify": false,
+   "tones": "L H-H",
+   "topic": "greetings",
+   "audio": null
+  }
+ ]
+}

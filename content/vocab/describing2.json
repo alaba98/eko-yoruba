@@ -1,0 +1,410 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "describing2",
+  "title": "More describing words",
+  "titleYo": "Ọ̀rọ̀ àpèjúwe sí i",
+  "level": "B1",
+  "order": 48,
+  "desc": "Wide and narrow, thick and thin, bitter, rare, common, strange, precious, natural and artificial.",
+  "notes": "Most English adjectives are verbs in Yoruba (stative verbs): Ọ̀nà yìí gbòòrò “this road is wide”, with no separate word for “is”. A few, like àtijọ́ and kúkúrú, follow the noun: ọ̀rẹ́ àtijọ́ “an old friend”."
+ },
+ "words": [
+  {
+   "id": "voc-describing2-kukuru",
+   "yo": "kúkúrú",
+   "en": "short (after a noun)",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ó wọ ṣòkòtò kúkúrú.",
+    "en": "He's wearing shorts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-gbooro",
+   "yo": "gbòòrò",
+   "en": "be wide, broad",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀nà yìí gbòòrò.",
+    "en": "This road is wide."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-tooro",
+   "yo": "tóóró",
+   "en": "be narrow",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀nà náà tóóró gan-an.",
+    "en": "The path is very narrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-nipon",
+   "yo": "nípọn",
+   "en": "be thick",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ìwé yìí nípọn.",
+    "en": "This book is thick."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-gbe",
+   "yo": "gbẹ",
+   "en": "be dry; dry up",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Aṣọ ti gbẹ.",
+    "en": "The clothes are dry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-koro",
+   "yo": "korò",
+   "en": "be bitter",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Oògùn yìí korò.",
+    "en": "This medicine is bitter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-se-pataki",
+   "yo": "ṣe pàtàkì",
+   "en": "be important",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀kọ́ ṣe pàtàkì.",
+    "en": "Education is important."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L-L",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-buruku",
+   "yo": "burúkú",
+   "en": "bad, evil (after a noun)",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ìròyìn burúkú ni.",
+    "en": "It's bad news."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-fele",
+   "yo": "fẹ́lẹ́",
+   "en": "be thin (of flat things)",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Aṣọ yìí fẹ́lẹ́ jù.",
+    "en": "This cloth is too thin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-lagbara",
+   "yo": "lágbára",
+   "en": "be strong, powerful",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjì náà lágbára gan-an.",
+    "en": "The storm was very powerful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-alailera",
+   "yo": "aláìlera",
+   "en": "weak, frail (person)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣì jẹ́ aláìlera lẹ́yìn àìsàn náà.",
+    "en": "She's still weak after the illness."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-se-kedere",
+   "yo": "ṣe kedere",
+   "en": "be clear",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Àlàyé rẹ ṣe kedere.",
+    "en": "Your explanation is clear."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-M-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-iyebiye",
+   "yo": "iyebíye",
+   "en": "precious, valuable",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Òrùka iyebíye ni.",
+    "en": "It's a precious ring."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-sajeji",
+   "yo": "ṣàjèjì",
+   "en": "be strange, unusual",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwà rẹ̀ ṣàjèjì sí mi.",
+    "en": "His behaviour seems strange to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-wopo",
+   "yo": "wọ́pọ̀",
+   "en": "be common",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Orúkọ yìí wọ́pọ̀ ní Èkó.",
+    "en": "This name is common in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-sowon",
+   "yo": "ṣọ̀wọ́n",
+   "en": "be rare, scarce",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Omi ṣọ̀wọ́n níbí nígbà ẹ̀rùn.",
+    "en": "Water is scarce here in the dry season."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-dangajia",
+   "yo": "dáńgájíá",
+   "en": "excellent, first-rate",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Iṣẹ́ dáńgájíá lo ṣe.",
+    "en": "You've done an excellent job."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-alaapon",
+   "yo": "aláápọn",
+   "en": "hard-working person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Aláápọn ni ìyá mi.",
+    "en": "My mother is very hard-working."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-daradara",
+   "yo": "dáradára",
+   "en": "well, properly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣe é dáradára.",
+    "en": "She did it properly."
+   },
+   "register": null,
+   "notes": "A fuller form of dáadáa.",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-peye",
+   "yo": "péye",
+   "en": "be complete, accurate",
+   "pos": "stative verb (describes a quality)",
+   "level": "B2",
+   "example": {
+    "yo": "Ìròyìn náà kò péye.",
+    "en": "The report isn't accurate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-adayeba",
+   "yo": "àdáyébá",
+   "en": "natural, traditional, native",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ó fẹ́ràn oògùn àdáyébá.",
+    "en": "He likes traditional (herbal) medicine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "describing2",
+   "audio": null
+  },
+  {
+   "id": "voc-describing2-atowoda",
+   "yo": "àtọwọ́dá",
+   "en": "artificial, man-made",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Irun àtọwọ́dá ni.",
+    "en": "It's artificial hair."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "describing2",
+   "audio": null
+  }
+ ]
+}

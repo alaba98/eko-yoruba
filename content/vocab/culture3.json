@@ -1,0 +1,230 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "culture3",
+  "title": "Things from Yoruba tradition",
+  "titleYo": "Ohun àjogúnbá Yorùbá",
+  "level": "B1",
+  "order": 87,
+  "desc": "Iroko and bitter kola, coral beads and handwoven cloth, carvers and herbalists, the senior wife, feasts and leisure.",
+  "notes": "Bitter kola (orógbó) and kola nut (obì) are offered to guests and used in prayers and ceremonies."
+ },
+ "words": [
+  {
+   "id": "voc-culture3-iroko",
+   "yo": "ìrókò",
+   "en": "iroko tree",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Igi ìrókò ńlá kan wà níwájú ààfin.",
+    "en": "There's a huge iroko tree in front of the palace."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-orogbo",
+   "yo": "orógbó",
+   "en": "bitter kola",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fún àwọn àlejò ní obì àti orógbó.",
+    "en": "They gave the guests kola nut and bitter kola."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-iyun",
+   "yo": "iyùn",
+   "en": "coral (beads)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyàwó wọ ìlẹ̀kẹ̀ iyùn sí ọrùn.",
+    "en": "The bride wore coral beads around her neck."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-oloogun",
+   "yo": "olóògùn",
+   "en": "herbalist, medicine maker",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n lọ rí olóògùn kan ní abúlé.",
+    "en": "They went to see a herbalist in the village."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-imale",
+   "yo": "ìmàle",
+   "en": "Muslim; Islam",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmàle ni ìdílé ìyá mi.",
+    "en": "My mother's family are Muslim."
+   },
+   "register": null,
+   "notes": "An older Yoruba word; Mùsùlùmí is also common. rel: Mùsùlùmí",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-ase",
+   "yo": "àsè",
+   "en": "feast, banquet",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ṣe àsè ńlá fún ọjọ́ ìbí rẹ̀.",
+    "en": "They held a big feast for her birthday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-igbafe",
+   "yo": "ìgbafẹ́",
+   "en": "leisure, recreation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A lọ sí ibi ìgbafẹ́ lọ́jọ́ Àbámẹ́ta.",
+    "en": "We went to a leisure park on Saturday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-kijipa",
+   "yo": "kíjìpá",
+   "en": "thick handwoven cloth",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìyá àgbà mi ní aṣọ kíjìpá àtijọ́ kan.",
+    "en": "My grandmother has an old kíjìpá cloth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-mariwo",
+   "yo": "màrìwò",
+   "en": "young palm fronds",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n so màrìwò mọ́ ẹnu ọ̀nà.",
+    "en": "They tied young palm fronds over the entrance."
+   },
+   "register": null,
+   "notes": "Hung up to mark a shrine or a festival.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-agbegilere",
+   "yo": "agbẹ́gilére",
+   "en": "woodcarver",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Agbẹ́gilére ni bàbá bàbá mi.",
+    "en": "My father's father was a woodcarver."
+   },
+   "register": null,
+   "notes": "Literally “one who carves wood into images”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H-M",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-iyale",
+   "yo": "ìyálé",
+   "en": "senior wife (of a household)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìyálé ilé náà ló ń ṣètò oúnjẹ.",
+    "en": "The senior wife organises the meals in that house."
+   },
+   "register": null,
+   "notes": "The wife who married into the house first.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "culture3",
+   "audio": null
+  },
+  {
+   "id": "voc-culture3-olorogun",
+   "yo": "olórogún",
+   "en": "woman with co-wives",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé olórogún ni wọ́n bí i sí.",
+    "en": "He was born into a polygamous household."
+   },
+   "register": null,
+   "notes": "ilé olórogún = a household with several wives.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "culture3",
+   "audio": null
+  }
+ ]
+}

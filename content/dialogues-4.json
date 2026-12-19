@@ -1,0 +1,1783 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-interview",
+   "level": "B1",
+   "title": "A job interview",
+   "titleYo": "Ìfọ̀rọ̀wánilẹ́nuwò fún iṣẹ́",
+   "scenario": "Bùkọ́lá, a young accountant, is interviewed by Mr Àjàyí, a manager at a company in Ibadan.",
+   "after": [
+    "g-relative",
+    "g-modals",
+    "work"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ọ̀gbẹ́ni Àjàyí",
+     "role": "the manager",
+     "in his fifties": null,
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Bùkọ́lá",
+     "role": "the candidate",
+     "twenty-six": null,
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàbọ̀. Ẹ jókòó.",
+     "en": "Welcome. Have a seat.",
+     "gloss": "you.HON welcome you.HON sit",
+     "key": true,
+     "notes": "In a formal setting even an older person uses ẹ to an adult stranger.",
+     "id": "d-interview-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé sà.",
+     "en": "Thank you, sir.",
+     "gloss": "you.HON thank sir",
+     "id": "d-interview-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ sọ díẹ̀ nípa ara yín fún wa.",
+     "en": "Tell us a little about yourself.",
+     "gloss": "you.HON say little about body your.HON for us",
+     "key": true,
+     "grammar": [
+      "g-reflexive"
+     ],
+     "id": "d-interview-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Orúkọ mi ni Bùkọ́lá Adéyẹmí. Mo kàwé gboyè ní Yunifásítì Ìbàdàn.",
+     "en": "My name is Bùkọ́lá Adéyẹmí. I graduated from the University of Ibadan.",
+     "gloss": "name my FOC Bùkọ́lá Adéyẹmí I read.book take.degree at University Ìbàdàn",
+     "notes": "kàwé gboyè “read and take a title” = graduate.",
+     "id": "d-interview-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo ti ṣiṣẹ́ fún ọdún mẹ́ta ní báńkì kan ní Èkó.",
+     "en": "I've worked for three years at a bank in Lagos.",
+     "gloss": "I PERF work for year three at bank one in Lagos",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-interview-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kí ló dé tí ẹ fẹ́ fi iṣẹ́ yẹn sílẹ̀?",
+     "en": "Why do you want to leave that job?",
+     "gloss": "what FOC.3SG arrive that you.HON want put work that down",
+     "key": true,
+     "notes": "fi … sílẹ̀ “put down” = leave, quit.",
+     "grammar": [
+      "g-questions-2",
+      "g-split-verbs"
+     ],
+     "id": "d-interview-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo fẹ́ kọ́ nǹkan tuntun, mo sì fẹ́ ṣiṣẹ́ nítòsí ìdílé mi ní Ìbàdàn.",
+     "en": "I want to learn new things, and I want to work near my family in Ibadan.",
+     "gloss": "I want learn thing new I and want work near family my in Ìbàdàn",
+     "grammar": [
+      "g-connectors"
+     ],
+     "id": "d-interview-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kí ni ẹ rò pé ó jẹ́ agbára yín jùlọ?",
+     "en": "What do you think is your greatest strength?",
+     "gloss": "what FOC you.HON think that 3SG be strength your.HON most",
+     "key": true,
+     "grammar": [
+      "g-comparison"
+     ],
+     "id": "d-interview-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo ní sùúrù, mo sì máa ń parí iṣẹ́ ní àkókò.",
+     "en": "I'm patient, and I always finish work on time.",
+     "gloss": "I have patience I and HAB PROG finish work at time",
+     "grammar": [
+      "g-habitual"
+     ],
+     "id": "d-interview-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Èló lẹ ń retí gẹ́gẹ́ bí owó oṣù?",
+     "en": "Good. How much are you expecting as a salary?",
+     "gloss": "3SG good how.much FOC.you.HON PROG expect as like money month",
+     "key": true,
+     "id": "d-interview-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo ń retí «four hundred thousand» lóṣù, ṣùgbọ́n a lè jọ sọ ọ́.",
+     "en": "I'm expecting four hundred thousand a month, but we can discuss it.",
+     "gloss": "I PROG expect four.hundred.thousand per.month but we can together discuss 3SG",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "Big sums are usually said in English. a lè jọ sọ ọ́ “we can talk it over”.",
+     "id": "d-interview-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìgbà wo lẹ lè bẹ̀rẹ̀ iṣẹ́ tí a bá gbà yín?",
+     "en": "When could you start if we take you on?",
+     "gloss": "time which FOC.you.HON can begin work if we COND take you.HON",
+     "grammar": [
+      "g-conditional"
+     ],
+     "id": "d-interview-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo lè bẹ̀rẹ̀ ní oṣù tó ń bọ̀.",
+     "en": "I can start next month.",
+     "gloss": "I can begin in month REL.3SG PROG come",
+     "id": "d-interview-l13",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. A máa pè yín láàárín ọ̀sẹ̀ kan.",
+     "en": "Good. We'll call you within a week.",
+     "gloss": "3SG good we FUT call you.HON within week one",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-interview-l14",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé gan-an sà. Ọlọ́run á jẹ́ kó dáa.",
+     "en": "Thank you very much, sir. God willing, it will go well.",
+     "gloss": "you.HON thank very.much sir God FUT let that.3SG good",
+     "key": true,
+     "notes": "Ọlọ́run á jẹ́ kó dáa is a very common hopeful wish.",
+     "id": "d-interview-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Address an interviewer as {sà} (sir) or {mà} (ma'am) and with {ẹ}. Greeting properly as you enter matters as much as your answers.",
+    "Graduates are often asked about their degree class and their NYSC (national youth service) year; many interviews in companies are conducted in English, but small talk and greetings are often in Yoruba."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Where did Bùkọ́lá study?",
+     "o": [
+      "University of Lagos",
+      "University of Ibadan",
+      "Abroad"
+     ],
+     "a": "University of Ibadan"
+    },
+    {
+     "t": "choice",
+     "q": "Where has she been working?",
+     "o": [
+      "At a bank in Lagos",
+      "At a school in Ibadan",
+      "At a hospital"
+     ],
+     "a": "At a bank in Lagos"
+    },
+    {
+     "t": "choice",
+     "q": "Why does she want to change jobs?",
+     "o": [
+      "The pay is bad",
+      "To learn new things and be near her family",
+      "Her boss is unkind"
+     ],
+     "a": "To learn new things and be near her family"
+    },
+    {
+     "t": "choice",
+     "q": "What does she say is her strength?",
+     "o": [
+      "She's patient and finishes on time",
+      "She speaks three languages",
+      "She's good with computers"
+     ],
+     "a": "She's patient and finishes on time"
+    },
+    {
+     "t": "choice",
+     "q": "When will the company contact her?",
+     "o": [
+      "Tomorrow",
+      "Within a week",
+      "Next month"
+     ],
+     "a": "Within a week"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-landlord",
+   "level": "B1",
+   "title": "Renting a flat",
+   "titleYo": "Ilé gbígbà",
+   "scenario": "Túnjí is looking at a two-bedroom flat in Ibadan. The landlord, Bàbá Àlàbí, shows him round and they agree the rent.",
+   "after": [
+    "g-modals",
+    "g-conditional",
+    "home"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Túnjí",
+     "role": "a young man looking for a flat",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Bàbá Àlàbí",
+     "role": "the landlord",
+     "in his sixties": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán sà. Túnjí ni mí; mo pè yín lánàá nípa ilé yín.",
+     "en": "Good afternoon, sir. I'm Túnjí; I called you yesterday about your flat.",
+     "gloss": "you.HON greet.afternoon sir Túnjí FOC me I call you.HON yesterday about house your.HON",
+     "key": true,
+     "id": "d-landlord-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Áà, Túnjí! Káàbọ̀. Wọlé, kí n fi ilé náà hàn ọ́.",
+     "en": "Ah, Túnjí! Welcome. Come in and I'll show you the flat.",
+     "gloss": "ah Túnjí welcome enter that I use house the show you",
+     "notes": "fi … hàn “use … show” = show something to someone.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-landlord-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Yàrá mélòó ló wà níbẹ̀?",
+     "en": "How many rooms are there?",
+     "gloss": "room how.many FOC.3SG be.at there",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-landlord-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Yàrá méjì àti pálọ̀ kan, ilé ìdáná, ilé ìwẹ̀ àti ilé ìgbọ̀nsẹ̀.",
+     "en": "Two bedrooms and a sitting room, a kitchen, a bathroom and a toilet.",
+     "gloss": "room two and parlour one house cooking house bath and house toilet",
+     "id": "d-landlord-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Èló ni owó ilé lọ́dún?",
+     "en": "Good. How much is the rent a year?",
+     "gloss": "3SG good how.much FOC money house per.year",
+     "key": true,
+     "notes": "Rent is usually quoted per year.",
+     "id": "d-landlord-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "«Three hundred thousand» lọ́dún. Ṣùgbọ́n o máa san tọdún méjì lẹ́ẹ̀kan náà.",
+     "en": "Three hundred thousand a year. But you'll pay two years at once.",
+     "gloss": "three.hundred.thousand per.year but you FUT pay of.year two once same",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "tọdún = ti ọdún “that of the year(s)”.",
+     "id": "d-landlord-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọdún méjì? Ó pọ̀ jù o, Bàbá. Ṣé ẹ lè gba ti ọdún kan?",
+     "en": "Two years? That's too much, sir. Could you accept one year's?",
+     "gloss": "year two 3SG be.many too.much PART father Q you.HON can take of year one",
+     "key": true,
+     "notes": "Bàbá is a respectful way to address an older man.",
+     "id": "d-landlord-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa, màá gba ti ọdún kan, ṣùgbọ́n o gbọ́dọ̀ san án lóṣù yìí.",
+     "en": "All right, I'll take one year's, but you must pay it this month.",
+     "gloss": "3SG good I.FUT take of year one but you must pay 3SG in.month this",
+     "grammar": [
+      "g-modals"
+     ],
+     "id": "d-landlord-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé. Ṣé iná mànàmáná máa ń wà dáadáa?",
+     "en": "Thank you. Is the electricity reliable?",
+     "gloss": "you.HON thank Q fire lightning HAB PROG be.at well",
+     "notes": "iná mànàmáná “lightning fire” = mains electricity.",
+     "id": "d-landlord-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó máa ń lọ nígbà míì, ṣùgbọ́n ẹ̀rọ amúnáwá wà fún gbogbo ilé.",
+     "en": "It goes off sometimes, but there's a generator for the whole building.",
+     "gloss": "3SG HAB PROG go at.time other but machine generator be.at for all house",
+     "id": "d-landlord-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Omi ńkọ́?",
+     "en": "What about water?",
+     "gloss": "water what.about",
+     "grammar": [
+      "g-particles"
+     ],
+     "id": "d-landlord-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kànga wà lẹ́yìn ilé, omi ẹ̀rọ náà sì wà.",
+     "en": "There's a well behind the house, and there's tap water too.",
+     "gloss": "well be.at behind house water machine too and be.at",
+     "id": "d-landlord-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ilẹ̀kùn ilé ìwẹ̀ ti bàjẹ́. Ṣé ẹ máa tún un ṣe kí n tó kó wọlé?",
+     "en": "The bathroom door is broken. Will you repair it before I move in?",
+     "gloss": "door house bath PERF spoil Q you.HON FUT repair 3SG do before I reach pack enter.house",
+     "notes": "kó wọlé “pack and enter” = move in. kí … tó = before.",
+     "grammar": [
+      "g-connectors"
+     ],
+     "id": "d-landlord-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí wàhálà. Màá ní kí gbẹ́nàgbẹ́nà wá tún un ṣe lọ́la.",
+     "en": "No problem. I'll have a carpenter come and fix it tomorrow.",
+     "gloss": "NEG exist trouble I.FUT say that carpenter come repair 3SG do tomorrow",
+     "real": [
+      "filler"
+     ],
+     "notes": "Kò sí wàhálà “there's no trouble” = no problem.",
+     "id": "d-landlord-l14",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa sà. Màá mú owó wá lọ́jọ́ Ẹtì.",
+     "en": "Good, sir. I'll bring the money on Friday.",
+     "gloss": "3SG good sir I.FUT take money come on.day Friday",
+     "id": "d-landlord-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "In many Nigerian cities landlords ask for one or two years' rent in advance, often with an agent's fee on top. Negotiating politely is normal.",
+    "Power cuts are common, so many buildings share a generator ({ẹ̀rọ amúnáwá}) and keep a well or borehole for water."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "How many bedrooms does the flat have?",
+     "o": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": "Two"
+    },
+    {
+     "t": "choice",
+     "q": "What did the landlord first ask for?",
+     "o": [
+      "One year's rent",
+      "Two years' rent at once",
+      "Monthly rent"
+     ],
+     "a": "Two years' rent at once"
+    },
+    {
+     "t": "choice",
+     "q": "What did they agree?",
+     "o": [
+      "One year's rent, paid this month",
+      "Two years, paid in parts",
+      "No rent until the door is fixed"
+     ],
+     "a": "One year's rent, paid this month"
+    },
+    {
+     "t": "choice",
+     "q": "What is broken?",
+     "o": [
+      "The generator",
+      "The well",
+      "The bathroom door"
+     ],
+     "a": "The bathroom door"
+    },
+    {
+     "t": "choice",
+     "q": "When will Túnjí bring the money?",
+     "o": [
+      "Tomorrow",
+      "On Friday",
+      "Next month"
+     ],
+     "a": "On Friday"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-owambe",
+   "level": "B1",
+   "title": "At a wedding party",
+   "titleYo": "Níbi àríyá ìgbéyàwó",
+   "scenario": "Two friends, Ṣadé and Fúnkẹ́, arrive at a lavish wedding party (an owambe) in matching outfits and greet the bride's mother.",
+   "after": [
+    "g-imperative",
+    "ceremonies"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ṣadé",
+     "role": "a guest in her thirties",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Fúnkẹ́",
+     "role": "her friend",
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Màmá Ìyàwó",
+     "role": "the bride's mother",
+     "in her sixties": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Fúnkẹ́! Aṣọ ẹbí yìí dára lára rẹ o!",
+     "en": "Fúnkẹ́! This aso ebi looks great on you!",
+     "gloss": "Fúnkẹ́ cloth family this good on.body your PART",
+     "key": true,
+     "notes": "aṣọ ẹbí: the matching cloth that family and friends buy for a celebration.",
+     "id": "d-owambe-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìwọ náà rẹwà gan-an! Gèlè rẹ ga o.",
+     "en": "You look beautiful too! Your headtie is so tall.",
+     "gloss": "you too be.beautiful very.much headtie your be.tall PART",
+     "grammar": [
+      "g-particles"
+     ],
+     "id": "d-owambe-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé ìyàwó àti ọkọ ìyàwó ti dé?",
+     "en": "Have the bride and groom arrived?",
+     "gloss": "Q wife and husband wife PERF arrive",
+     "notes": "ìyàwó = wife or bride; ọkọ ìyàwó “husband of the bride” = groom.",
+     "id": "d-owambe-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wọ́n ń bọ̀. Ẹ jẹ́ ká kọ́kọ́ lọ kí màmá ìyàwó.",
+     "en": "They're on their way. Let's go and greet the bride's mother first.",
+     "gloss": "they PROG come you.PL let that.we first go greet mother wife",
+     "grammar": [
+      "g-preverbs"
+     ],
+     "id": "d-owambe-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ kú ìnáwó o, mà! Ẹ kú orí ire!",
+     "en": "Well done for this celebration, ma'am! Congratulations!",
+     "gloss": "you.HON greet spending PART ma'am you.HON greet head good",
+     "key": true,
+     "notes": "Said kneeling or with a slight bow. Ẹ kú ìnáwó thanks the hosts for the expense; Ẹ kú orí ire congratulates them on their good fortune.",
+     "id": "d-owambe-l5",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ ṣé o, ọmọ mi. Ẹ̀yin náà á ṣe tiyín.",
+     "en": "Thank you, my dears. You too will celebrate your own.",
+     "gloss": "you.PL thank PART child my you.PL too FUT do yours",
+     "key": true,
+     "notes": "A blessing: may you too have your own wedding to celebrate.",
+     "id": "d-owambe-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àmín o!",
+     "en": "Amen!",
+     "gloss": "amen PART",
+     "id": "d-owambe-l7",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ lọ jókòó, kí ẹ jẹun dáadáa. Oúnjẹ pọ̀.",
+     "en": "Go and sit down and eat well. There's plenty of food.",
+     "gloss": "you.PL go sit that you.PL eat well food be.plenty",
+     "id": "d-owambe-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wò ó! Wọ́n ti dé. Àwọn onílù ti bẹ̀rẹ̀ sí lù.",
+     "en": "Look! They've arrived. The drummers have started playing.",
+     "gloss": "look 3SG they PERF arrive PL drummer PERF begin to beat",
+     "id": "d-owambe-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Jẹ́ ká lọ jó, ká sì fún wọn lówó.",
+     "en": "Let's go and dance and spray them with money.",
+     "gloss": "let that.we go dance that.we and give them money",
+     "key": true,
+     "notes": "Guests dance up to the couple and press or shower notes on them: “spraying”.",
+     "id": "d-owambe-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé o ní owó kékeré? Owó ńlá nìkan ló wà lọ́wọ́ mi.",
+     "en": "Have you got small notes? I've only got big ones.",
+     "gloss": "Q you have money small money big only FOC.3SG be.at in.hand my",
+     "id": "d-owambe-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo ti pààrọ̀ owó tẹ́lẹ̀. Gba ẹgbẹ̀rún méjì yìí.",
+     "en": "I changed some money earlier. Take this two thousand.",
+     "gloss": "I PERF change money before take thousand two this",
+     "id": "d-owambe-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "O ṣé gan-an! Màá dá a padà fún ọ.",
+     "en": "Thanks so much! I'll pay you back.",
+     "gloss": "you thank very.much I.FUT return 3SG back for you",
+     "grammar": [
+      "g-split-verbs"
+     ],
+     "id": "d-owambe-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí wàhálà. Jẹ́ ká lọ!",
+     "en": "No problem. Let's go!",
+     "gloss": "NEG exist trouble let that.we go",
+     "id": "d-owambe-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "An {owambe} (from Yoruba “ó wà ńbẹ̀”, “it's happening there”) is a big Yoruba party: live music, mountains of food, matching aṣọ ẹbí and money sprayed on the celebrants.",
+    "Before enjoying yourself, greet the hosts — especially the parents — and congratulate them.",
+    "Small new notes are changed in advance just for spraying."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What are the two friends wearing?",
+     "o": [
+      "Matching aso ebi",
+      "Jeans",
+      "Church clothes"
+     ],
+     "a": "Matching aso ebi"
+    },
+    {
+     "t": "choice",
+     "q": "Who do they greet first?",
+     "o": [
+      "The groom",
+      "The bride's mother",
+      "The drummers"
+     ],
+     "a": "The bride's mother"
+    },
+    {
+     "t": "choice",
+     "q": "What does Ẹ kú ìnáwó do?",
+     "o": [
+      "Thanks the hosts for spending on the party",
+      "Asks for food",
+      "Says goodbye"
+     ],
+     "a": "Thanks the hosts for spending on the party"
+    },
+    {
+     "t": "choice",
+     "q": "What blessing does the mother give them?",
+     "o": [
+      "That they'll be rich",
+      "That they'll celebrate their own weddings",
+      "That they'll travel"
+     ],
+     "a": "That they'll celebrate their own weddings"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Ṣadé need Fúnkẹ́'s money?",
+     "o": [
+      "She only has big notes",
+      "She forgot her bag",
+      "She wants food"
+     ],
+     "a": "She only has big notes"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-hospital",
+   "level": "B1",
+   "title": "Visiting a sick uncle",
+   "titleYo": "Ìbẹ̀wò sí ilé ìwòsàn",
+   "scenario": "Kúnlé visits his uncle, Mr Àdìó, in hospital, with food from his mother.",
+   "after": [
+    "g-reported",
+    "g-future",
+    "health"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Kúnlé",
+     "role": "a young man",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Bàbá Àdìó",
+     "role": "his uncle",
+     "in his sixties": null,
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Nọ́ọ̀sì",
+     "role": "a nurse",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "C",
+     "yo": "Ẹ káàárọ̀. Ta lẹ fẹ́ rí?",
+     "en": "Good morning. Who would you like to see?",
+     "gloss": "you.HON greet.morning who FOC.you.HON want see",
+     "id": "d-hospital-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ káàárọ̀ mà. Mo fẹ́ rí Ọ̀gbẹ́ni Àdìó; wọ́n gbé e wá lánàá.",
+     "en": "Good morning, ma'am. I'd like to see Mr Àdìó; he was brought in yesterday.",
+     "gloss": "you.HON greet.morning ma'am I want see Mr Àdìó they carry 3SG come yesterday",
+     "grammar": [
+      "g-impersonal"
+     ],
+     "id": "d-hospital-l2",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ó wà ní yàrá kẹta. Ẹ má pẹ́ jù o, ó nílò ìsinmi.",
+     "en": "He's in the third ward. Don't stay too long; he needs rest.",
+     "gloss": "3SG be.at in room third you.HON NEG be.long too.much PART 3SG need rest",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-hospital-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bàbá, ẹ pẹ̀lẹ́ o! Báwo lara yín?",
+     "en": "Uncle, I'm so sorry! How are you feeling?",
+     "gloss": "father you.HON gentle PART how FOC.body your.HON",
+     "key": true,
+     "notes": "Ẹ pẹ̀lẹ́ shows sympathy. lara = ni ara: “how is the body?”",
+     "id": "d-hospital-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Áà, Kúnlé! Ara mi ti ń yá díẹ̀díẹ̀.",
+     "en": "Ah, Kúnlé! I'm slowly getting better.",
+     "gloss": "ah Kúnlé body my PERF PROG be.well little.by.little",
+     "key": true,
+     "id": "d-hospital-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kí ni dókítà sọ?",
+     "en": "What did the doctor say?",
+     "gloss": "what FOC doctor say",
+     "id": "d-hospital-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wọ́n ní ẹ̀jẹ̀ ríru ni, ṣùgbọ́n wọ́n ti fún mi ní oògùn.",
+     "en": "They said it's high blood pressure, but they've given me medicine.",
+     "gloss": "they say blood rising FOC but they PERF give me in medicine",
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-hospital-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọlọ́run á ṣe é. Ara yín á tètè yá.",
+     "en": "God will see you through. You'll be well soon.",
+     "gloss": "God FUT do 3SG body your.HON FUT quickly be.well",
+     "key": true,
+     "notes": "Two standard wishes for the sick.",
+     "id": "d-hospital-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àmín. O ṣé o. Báwo ni màmá rẹ?",
+     "en": "Amen. Thank you. How's your mother?",
+     "gloss": "amen you thank PART how FOC mother your",
+     "id": "d-hospital-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó wà dáadáa. Ó kí yín, ó sì rán oúnjẹ yìí wá.",
+     "en": "She's fine. She sends her greetings, and she sent this food.",
+     "gloss": "3SG be.at well 3SG greet you.HON 3SG and send food this come",
+     "id": "d-hospital-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Áà, ẹ ṣé gan-an! Oúnjẹ ilé dára ju ti ilé ìwòsàn lọ.",
+     "en": "Ah, thank you both so much! Home food beats hospital food.",
+     "gloss": "ah you.PL thank very.much food house good surpass of house healing go",
+     "grammar": [
+      "g-comparison"
+     ],
+     "id": "d-hospital-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ jẹ ẹ́ díẹ̀díẹ̀. Màá padà wá lọ́la.",
+     "en": "Eat it slowly. I'll come back tomorrow.",
+     "gloss": "you.HON eat 3SG little.by.little I.FUT return come tomorrow",
+     "id": "d-hospital-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa, ọmọ mi. Kí Ọlọ́run bù kún ọ.",
+     "en": "All right, my son. God bless you.",
+     "gloss": "3SG good child my that God bless PART you",
+     "id": "d-hospital-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Visiting the sick is a duty; relatives often bring home-cooked food, and someone from the family may stay with the patient.",
+    "Prayers and wishes ({Ọlọ́run á ṣe é}, {Ara rẹ á yá}) are answered with {Àmín} or {Àṣẹ}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Why must Kúnlé not stay long?",
+     "o": [
+      "Visiting time is over",
+      "His uncle needs rest",
+      "The nurse is busy"
+     ],
+     "a": "His uncle needs rest"
+    },
+    {
+     "t": "choice",
+     "q": "What is wrong with his uncle?",
+     "o": [
+      "Malaria",
+      "High blood pressure",
+      "A broken leg"
+     ],
+     "a": "High blood pressure"
+    },
+    {
+     "t": "choice",
+     "q": "What did Kúnlé's mother send?",
+     "o": [
+      "Money",
+      "Medicine",
+      "Food"
+     ],
+     "a": "Food"
+    },
+    {
+     "t": "choice",
+     "q": "“Ẹ pẹ̀lẹ́ o” here expresses…",
+     "o": [
+      "Sympathy",
+      "Anger",
+      "Surprise"
+     ],
+     "a": "Sympathy"
+    },
+    {
+     "t": "choice",
+     "q": "When will Kúnlé come back?",
+     "o": [
+      "Tomorrow",
+      "Next week",
+      "In the evening"
+     ],
+     "a": "Tomorrow"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-complaint",
+   "level": "B1",
+   "title": "Complaining to the phone company",
+   "titleYo": "Ẹ̀sùn sí ilé-iṣẹ́ fóònù",
+   "scenario": "Débọ̀'s mobile data has vanished again. He calls customer care in Lagos, and they speak the everyday Yoruba-English mix of the city.",
+   "after": [
+    "g-reported",
+    "g-concessive",
+    "tech"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Débọ̀",
+     "role": "a customer",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ẹ̀ṣọ́",
+     "role": "a customer-care agent",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "«Good afternoon», ẹ káàbọ̀ sí ilé-iṣẹ́ wa. Kí ni mo lè ṣe fún yín?",
+     "en": "Good afternoon, welcome to our company. How can I help you?",
+     "gloss": "good.afternoon you.HON welcome to company our what FOC I can do for you.HON",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-complaint-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán. Ìṣòro wà pẹ̀lú «data» mi.",
+     "en": "Good afternoon. There's a problem with my data.",
+     "gloss": "you.HON greet.afternoon problem be.at with data my",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "Tech words like data are usually English.",
+     "id": "d-complaint-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo ra «data» lánàá, ṣùgbọ́n ó ti tán lónìí láì lò ó.",
+     "en": "I bought data yesterday, but it's gone today and I haven't used it.",
+     "gloss": "I buy data yesterday but 3SG PERF finish today without use 3SG",
+     "key": true,
+     "notes": "láì + verb = without …ing.",
+     "id": "d-complaint-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ má bínú o. Ẹ fún mi ní nọ́ńbà fóònù yín.",
+     "en": "Sorry about that. Please give me your phone number.",
+     "gloss": "you.HON NEG be.angry PART you.HON give me in number phone your.HON",
+     "key": true,
+     "id": "d-complaint-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "«Zero-eight-zero, three-four-five, six-seven-eight-nine» ni.",
+     "en": "It's 080 345 6789.",
+     "gloss": "080-345-6789 FOC",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "Phone numbers are almost always read out in English.",
+     "id": "d-complaint-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ jọ̀ọ́, ẹ dúró díẹ̀. Mo ti rí i. «Subscription» yín ti «renew» fúnra rẹ̀.",
+     "en": "Please hold on. I've found it. Your subscription renewed itself.",
+     "gloss": "you.HON please you.HON wait little I PERF see 3SG subscription your.HON PERF renew by.self its",
+     "real": [
+      "code-switch"
+     ],
+     "grammar": [
+      "g-reflexive"
+     ],
+     "id": "d-complaint-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣùgbọ́n mi ò ní kí ẹ ṣe bẹ́ẹ̀! Ẹ dá owó mi padà.",
+     "en": "But I never asked you to do that! Give me my money back.",
+     "gloss": "but I NEG say that you.PL do thus you.PL return money my back",
+     "key": true,
+     "notes": "ní here is “say”: Mi ò ní kí … “I didn't say that …”.",
+     "id": "d-complaint-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ fara balẹ̀, sà. Màá dá a padà sí àkáǹtì yín láàárín wákàtí mẹ́rìnlélógún.",
+     "en": "Please calm down, sir. I'll refund it to your account within twenty-four hours.",
+     "gloss": "you.HON put.body down sir I.FUT return 3SG back to account your.HON within hour twenty.four",
+     "key": true,
+     "notes": "Ẹ fara balẹ̀ “put your body down” = calm down.",
+     "id": "d-complaint-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé ó dá yín lójú? Èyí ni ìgbà kẹta tí èyí ń ṣẹlẹ̀.",
+     "en": "Are you sure? This is the third time this has happened.",
+     "gloss": "Q 3SG be.sure you.HON in.eye this FOC time third that this PROG happen",
+     "id": "d-complaint-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dá mi lójú, sà. Màá tún pa «auto-renewal» rẹ̀ fún yín.",
+     "en": "I'm sure, sir. I'll also switch off the auto-renewal for you.",
+     "gloss": "3SG be.sure me in.eye sir I.FUT also kill auto-renewal its for you.HON",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "pa “kill” also means switch off: pa iná “turn off the light”.",
+     "id": "d-complaint-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Ẹ ṣé.",
+     "en": "OK. Thank you.",
+     "gloss": "3SG good you.HON thank",
+     "id": "d-complaint-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé fún sùúrù yín. Ẹ ní ọjọ́ àlàáfíà o!",
+     "en": "Thank you for your patience. Have a good day!",
+     "gloss": "you.HON thank for patience your.HON you.HON have day peace PART",
+     "notes": "A customer-service phrase modelled on English “have a nice day”.",
+     "id": "d-complaint-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "In Lagos, Yoruba speakers move in and out of English mid-sentence; switching is normal, not a sign of poor Yoruba. Technical terms, prices and numbers are usually English.",
+    "Even in a complaint, politeness formulas ({Ẹ má bínú}, {Ẹ fara balẹ̀}) keep the conversation calm."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is Débọ̀'s problem?",
+     "o": [
+      "His phone is broken",
+      "His data disappeared",
+      "He was charged twice for calls"
+     ],
+     "a": "His data disappeared"
+    },
+    {
+     "t": "choice",
+     "q": "Why did it happen?",
+     "o": [
+      "His subscription renewed itself",
+      "He used it all",
+      "Someone stole his SIM"
+     ],
+     "a": "His subscription renewed itself"
+    },
+    {
+     "t": "choice",
+     "q": "What does the agent promise?",
+     "o": [
+      "A new phone",
+      "A refund within 24 hours",
+      "Free calls"
+     ],
+     "a": "A refund within 24 hours"
+    },
+    {
+     "t": "choice",
+     "q": "“Ẹ fara balẹ̀” means…",
+     "o": [
+      "Calm down",
+      "Sit down",
+      "Hurry up"
+     ],
+     "a": "Calm down"
+    },
+    {
+     "t": "choice",
+     "q": "How many times has this happened?",
+     "o": [
+      "Once",
+      "Twice",
+      "Three times"
+     ],
+     "a": "Three times"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-news",
+   "level": "B2",
+   "title": "Talking about the news",
+   "titleYo": "Ìjíròrò lórí ìròyìn",
+   "scenario": "Two colleagues at work discuss a (made-up) rise in the price of fuel, hedging and disagreeing politely.",
+   "after": [
+    "g-discourse",
+    "g-conditional",
+    "media"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ìbùkún",
+     "role": "an office worker",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Ṣèyí",
+     "role": "her colleague",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ṣé o gbọ́ ìròyìn àárọ̀ yìí? Owó epo ti tún gòkè.",
+     "en": "Did you hear this morning's news? The price of fuel has gone up again.",
+     "gloss": "Q you hear news morning this money oil PERF again climb",
+     "key": true,
+     "grammar": [
+      "g-preverbs"
+     ],
+     "id": "d-news-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo gbọ́. Lítà kan ti di ẹgbẹ̀rún kan ààbọ̀ náírà báyìí.",
+     "en": "I heard. A litre is now one and a half thousand naira.",
+     "gloss": "I hear litre one PERF become thousand one half naira now",
+     "id": "d-news-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó ṣòro fún aráàlú o. Owó ọkọ̀ náà máa lọ sókè.",
+     "en": "It's hard on ordinary people. Fares will go up too.",
+     "gloss": "3SG be.hard for citizens PART money vehicle too FUT go to.top",
+     "id": "d-news-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Lóòótọ́. Ṣùgbọ́n ìjọba sọ pé àǹfààní rẹ̀ máa hàn lọ́jọ́ iwájú.",
+     "en": "True. But the government says the benefits will show in the future.",
+     "gloss": "truly but government say that benefit its FUT appear in.day front",
+     "key": true,
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-news-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọdún mẹ́wàá ni wọ́n ti ń sọ bẹ́ẹ̀. Mi ò gbà wọ́n gbọ́ mọ́.",
+     "en": "They've been saying that for ten years. I don't believe them any more.",
+     "gloss": "year ten FOC they PERF PROG say thus I NEG believe them PART anymore",
+     "key": true,
+     "notes": "gbà … gbọ́ = believe (a split verb). mọ́ = any more.",
+     "grammar": [
+      "g-focus",
+      "g-split-verbs"
+     ],
+     "id": "d-news-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo gbọ́ ọ. Àmọ́ ní tèmi, kò sí ọ̀nà mìíràn; owó ìrànlọ́wọ́ orí epo ń gbé owó ìlú mì.",
+     "en": "I hear you. But in my view there was no other way; the fuel subsidy was swallowing the country's money.",
+     "gloss": "I hear you but in mine NEG exist way other money help head oil PROG carry money town swallow",
+     "key": true,
+     "verify": true,
+     "notes": "Mo gbọ́ ọ … àmọ́ … : acknowledge, then disagree. ní tèmi = in my view.",
+     "id": "d-news-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bóyá. Ṣùgbọ́n ìjọba gbọ́dọ̀ ṣe nǹkan nípa owó oṣù òṣìṣẹ́.",
+     "en": "Maybe. But the government must do something about workers' pay.",
+     "gloss": "maybe but government must do thing about money month worker",
+     "grammar": [
+      "g-modals"
+     ],
+     "id": "d-news-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìyẹn ni òótọ́. Ẹgbẹ́ òṣìṣẹ́ ti ń halẹ̀ pé àwọn máa dá iṣẹ́ sílẹ̀.",
+     "en": "That's true. The labour union is threatening to go on strike.",
+     "gloss": "that FOC truth group worker PERF PROG threaten that they FUT stop work down",
+     "notes": "dá iṣẹ́ sílẹ̀ “put work down” = strike.",
+     "id": "d-news-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Tí wọ́n bá dá iṣẹ́ sílẹ̀, kò sí ọkọ̀, kò sí ilé ìwé.",
+     "en": "If they strike, there'll be no transport and no schools.",
+     "gloss": "if they COND stop work down NEG exist vehicle NEG exist house book",
+     "grammar": [
+      "g-conditional"
+     ],
+     "id": "d-news-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Jẹ́ ká máa wò ó. Ọ̀rọ̀ yìí ṣì máa gùn.",
+     "en": "Let's wait and see. This will drag on.",
+     "gloss": "let that.we HAB watch 3SG matter this still FUT be.long",
+     "id": "d-news-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Òótọ́ ni. Ẹni tó bá wà láyé ló máa rí i.",
+     "en": "True. Whoever lives will see it.",
+     "gloss": "truth FOC person REL.3SG COND be.at in.world FOC.3SG FUT see 3SG",
+     "id": "d-news-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Jẹ́ ká padà sẹ́nu iṣẹ́ kí ọ̀gá tó dé!",
+     "en": "Right. Let's get back to work before the boss turns up!",
+     "gloss": "3SG good let that.we return to.mouth work before boss reach arrive",
+     "real": [
+      "filler"
+     ],
+     "id": "d-news-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "This conversation is invented, not a report of real events. It models how Yoruba speakers acknowledge a point ({Mo gbọ́ ọ}), give their own view ({ní tèmi}) and agree to differ ({Jẹ́ ká máa wò ó}).",
+    "{aráàlú} (the townspeople) is the everyday way to say “ordinary people, the public”."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What has happened in the news?",
+     "o": [
+      "Fuel prices went up",
+      "Schools closed",
+      "A new president"
+     ],
+     "a": "Fuel prices went up"
+    },
+    {
+     "t": "choice",
+     "q": "What is Ìbùkún's attitude to the government's promise?",
+     "o": [
+      "She believes it",
+      "She no longer believes it",
+      "She hasn't heard it"
+     ],
+     "a": "She no longer believes it"
+    },
+    {
+     "t": "choice",
+     "q": "What is Ṣèyí's view?",
+     "o": [
+      "There was no other way",
+      "The price should fall",
+      "The union is wrong"
+     ],
+     "a": "There was no other way"
+    },
+    {
+     "t": "choice",
+     "q": "What is the labour union threatening?",
+     "o": [
+      "A strike",
+      "A court case",
+      "To leave the country"
+     ],
+     "a": "A strike"
+    },
+    {
+     "t": "choice",
+     "q": "Why do they stop talking?",
+     "o": [
+      "The boss might arrive",
+      "It's lunchtime",
+      "They disagree too much"
+     ],
+     "a": "The boss might arrive"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-business",
+   "level": "B2",
+   "title": "Striking a deal",
+   "titleYo": "Ìdúnàádúrà òwò",
+   "scenario": "Àlàbí, who runs a provisions shop, negotiates fifty bags of rice and payment terms with his long-time supplier, Màmá Rísí.",
+   "after": [
+    "g-conditional",
+    "g-discourse",
+    "money"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Àlàbí",
+     "role": "a shopkeeper",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Màmá Rísí",
+     "role": "a rice supplier in her fifties",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàárọ̀, Màmá. Mo wá nípa ìrẹsì tí mo fẹ́ rà fún ṣọ́ọ̀bù mi.",
+     "en": "Good morning, Mama. I've come about the rice I want to buy for my shop.",
+     "gloss": "you.HON greet.morning Mama I come about rice REL I want buy for shop my",
+     "grammar": [
+      "g-relative"
+     ],
+     "id": "d-business-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàbọ̀, ọmọ mi. Àpò mélòó lo fẹ́?",
+     "en": "Welcome, my son. How many bags do you want?",
+     "gloss": "welcome child my bag how.many FOC.you want",
+     "id": "d-business-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àpò àádọ́ta. Èló lẹ máa ta àpò kan?",
+     "en": "Fifty bags. How much will you sell one bag for?",
+     "gloss": "bag fifty how.much FOC.you.HON FUT sell bag one",
+     "key": true,
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-business-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "«Seventy-five thousand» ni àpò kan.",
+     "en": "It's seventy-five thousand a bag.",
+     "gloss": "seventy-five.thousand FOC bag one",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-business-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà! Ẹ jọ̀ọ́, ẹ ṣe é fún mi ní «seventy». Èmi ni oníbàárà yín tipẹ́tipẹ́.",
+     "en": "Ah! Please, do it for seventy for me. I'm your customer of long standing.",
+     "gloss": "ah you.HON please you.HON do 3SG for me at seventy I FOC customer your.HON long.ago",
+     "key": true,
+     "notes": "Appealing to a long relationship is a normal bargaining move.",
+     "id": "d-business-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Òótọ́ ni. Ṣùgbọ́n o mọ̀ pé owó ọkọ̀ ti gòkè. Màá gba «seventy-two».",
+     "en": "That's true. But you know transport costs have gone up. I'll take seventy-two.",
+     "gloss": "truth FOC but you know that money vehicle PERF climb I.FUT take seventy-two",
+     "id": "d-business-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Ṣùgbọ́n ṣé mo lè san ìdajì báyìí, kí n san ìyókù lẹ́yìn oṣù kan?",
+     "en": "All right. But can I pay half now and the rest after a month?",
+     "gloss": "3SG good but Q I can pay half now that I pay remainder after month one",
+     "key": true,
+     "id": "d-business-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Hmm. Iṣẹ́ àjùmọ̀ṣe ni òwò. Àgbájọ ọwọ́ la fi ń sọ̀yà.",
+     "en": "Hmm. Trade is a joint effort. It's with a closed fist that we beat our chest.",
+     "gloss": "hmm work cooperation FOC trade gathered hand FOC.we use PROG hit.chest",
+     "key": true,
+     "real": [
+      "proverb"
+     ],
+     "notes": "The proverb says that strength comes from working together — she agrees to trust him.",
+     "id": "d-business-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo gbẹ́kẹ̀lé ọ. Ṣùgbọ́n a máa kọ ọ́ sílẹ̀, kí ẹnikẹ́ni má baà gbàgbé.",
+     "en": "I trust you. But we'll write it down, so that nobody forgets.",
+     "gloss": "I trust you but we FUT write 3SG down that anyone NEG lest forget",
+     "grammar": [
+      "g-connectors"
+     ],
+     "id": "d-business-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé gan-an. Ìgbà wo ni ìrẹsì náà máa dé?",
+     "en": "Thank you so much. When will the rice arrive?",
+     "gloss": "you.HON thank very.much time which FOC rice the FUT arrive",
+     "id": "d-business-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ọkọ̀ ẹrù máa kó o wá ní ọjọ́ Ìṣẹ́gun.",
+     "en": "The lorry will bring it on Tuesday.",
+     "gloss": "vehicle load FUT pack 3SG come on day Tuesday",
+     "id": "d-business-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yá, a ti ṣàdéhùn. Ọlọ́run á fi èrè sí i.",
+     "en": "Right, it's a deal. God will put profit in it.",
+     "gloss": "3SG be.ready we PERF make.agreement God FUT put profit into 3SG",
+     "id": "d-business-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àṣẹ! Èrè á wọlé fún àwa méjèèjì.",
+     "en": "Amen! Profit will come in for both of us.",
+     "gloss": "amen profit FUT enter for us both",
+     "id": "d-business-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Trade relationships are personal: long-standing customers (oníbàárà) expect better prices and credit, and suppliers expect loyalty.",
+    "A well-placed proverb softens a decision. Here {Àgbájọ ọwọ́ la fi ń sọ̀yà} turns a business favour into a statement about cooperation."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "How many bags does Àlàbí want?",
+     "o": [
+      "Twenty",
+      "Fifty",
+      "Seventy"
+     ],
+     "a": "Fifty"
+    },
+    {
+     "t": "choice",
+     "q": "What price do they agree on per bag?",
+     "o": [
+      "75,000",
+      "70,000",
+      "72,000"
+     ],
+     "a": "72,000"
+    },
+    {
+     "t": "choice",
+     "q": "What payment arrangement does Àlàbí ask for?",
+     "o": [
+      "Half now, the rest in a month",
+      "All next week",
+      "Pay in rice"
+     ],
+     "a": "Half now, the rest in a month"
+    },
+    {
+     "t": "choice",
+     "q": "What does the proverb express?",
+     "o": [
+      "Strength through cooperation",
+      "Don't trust anyone",
+      "Time is money"
+     ],
+     "a": "Strength through cooperation"
+    },
+    {
+     "t": "choice",
+     "q": "When will the rice arrive?",
+     "o": [
+      "Monday",
+      "Tuesday",
+      "Friday"
+     ],
+     "a": "Tuesday"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-radio",
+   "level": "C1",
+   "title": "A radio phone-in on emigration",
+   "titleYo": "Ètò orí rédíò lórí ìrìnàjò àwọn ọ̀dọ́",
+   "scenario": "On a Yoruba radio phone-in, the presenter takes calls about young people leaving Nigeria to live abroad (“japa”): a mother in Osogbo and a young man in Lagos.",
+   "after": [
+    "g-rhetoric",
+    "g-concessive",
+    "g-discourse"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ọ̀gbẹ́ni Àyìnlá",
+     "role": "the presenter",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Màmá Àdùkẹ́",
+     "role": "a caller from Osogbo",
+     "in her sixties": null,
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Fẹ́mi",
+     "role": "a caller from Lagos",
+     "twenty-eight": null,
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kú àbọ̀ sí ètò Ojú Ọ̀rọ̀. Ọ̀rọ̀ tí a ń jíròrò lónìí ni ìrìnàjò àwọn ọ̀dọ́ lọ sí òkè òkun.",
+     "en": "Welcome back to “Ojú Ọ̀rọ̀”. Today we're discussing young people moving abroad.",
+     "gloss": "you.PL greet return to programme eye word word REL we PROG discuss today FOC journey PL youth go to top sea",
+     "key": true,
+     "notes": "Ẹ kú àbọ̀ = welcome back. òkè òkun “beyond the sea” = abroad.",
+     "id": "d-radio-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àwọn kan ń pè é ní «japa». Ìyá kan wà lórí fóònù láti Òṣogbo. Ẹ kú àárọ̀ mà!",
+     "en": "Some people call it “japa”. We have a mother on the line from Osogbo. Good morning, ma'am!",
+     "gloss": "PL some PROG call 3SG at japa mother one be.at on phone from Òṣogbo you.HON greet morning ma'am",
+     "real": [
+      "code-switch"
+     ],
+     "notes": "japa, Nigerian slang for emigrating, comes from Yoruba for “run off, escape”.",
+     "id": "d-radio-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ kú àárọ̀, ọmọ mi. Ẹ̀mí yín á gùn fún ètò rere yìí.",
+     "en": "Good morning, my son. Long life to you for this good programme.",
+     "gloss": "you.HON greet morning child my life your.HON FUT be.long for programme good this",
+     "notes": "Elders often open with a blessing.",
+     "id": "d-radio-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ọmọ mẹ́ta ni mo bí, méjì ti kúrò nílẹ̀ yìí. Ilé ti dákẹ́ jẹ́ẹ́.",
+     "en": "I have three children, and two have left this country. The house has gone utterly quiet.",
+     "gloss": "child three FOC I bear two PERF leave in.land this house PERF be.quiet IDEO",
+     "key": true,
+     "notes": "jẹ́ẹ́ is an ideophone that intensifies the stillness.",
+     "grammar": [
+      "g-ideophones",
+      "g-focus"
+     ],
+     "id": "d-radio-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mi ò dá wọn lẹ́bi o; ọ̀rọ̀ ajé ló lé wọn lọ. Ṣùgbọ́n ilé la ti ń kẹ́ṣọ̀ọ́ ròde.",
+     "en": "I don't blame them; the economy drove them away. But it's at home that we wrap our cloth before going out.",
+     "gloss": "I NEG judge them at.guilt PART matter economy FOC.3SG chase them go but house FOC.we from PROG wrap.cloth go.out",
+     "key": true,
+     "real": [
+      "proverb"
+     ],
+     "notes": "The proverb says that everything starts at home: here, that the country must first be put right.",
+     "id": "d-radio-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kí ìjọba tún ilé ṣe, kí àwọn ọmọ wa lè dúró.",
+     "en": "Let the government repair the home, so our children can stay.",
+     "gloss": "that government repair house do that PL child our can stay",
+     "notes": "She turns the proverb's ilé (home) into a metaphor for the nation.",
+     "id": "d-radio-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé, Màmá. Ọ̀rọ̀ yín wọ̀ wá lára. Fẹ́mi láti Èkó, ẹ ń gbọ́ wa?",
+     "en": "Thank you, Mama. Your words have touched us. Fẹ́mi from Lagos, can you hear us?",
+     "gloss": "you.HON thank Mama word your.HON enter us on.body Fẹ́mi from Lagos you.HON PROG hear us",
+     "id": "d-radio-l7",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Mo ń gbọ́ yín kedere, sà. Ẹ kú iṣẹ́ o.",
+     "en": "I can hear you clearly, sir. Well done for your work.",
+     "gloss": "I PROG hear you.HON clearly sir you.HON greet work PART",
+     "id": "d-radio-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ṣé ẹ rí i, èmi náà ti gba ìwé ìrìnnà, ṣùgbọ́n mi ò tíì pinnu.",
+     "en": "You see, I've got my passport too, but I haven't decided yet.",
+     "gloss": "Q you.HON see 3SG I too PERF take paper travel but I NEG yet decide",
+     "grammar": [
+      "g-particles",
+      "g-negation-2"
+     ],
+     "id": "d-radio-l9",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Bí mo bá tilẹ̀ lọ, ìlú mi ò ní kúrò lọ́kàn mi.",
+     "en": "Even if I do go, my town will never leave my heart.",
+     "gloss": "if I COND even go town my NEG FUT leave in.heart my",
+     "key": true,
+     "grammar": [
+      "g-concessive"
+     ],
+     "id": "d-radio-l10",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ọ̀pọ̀ àwa ọ̀dọ́ ń fi owó ránṣẹ́ sílé; a kò gbàgbé ibi tí a ti wá.",
+     "en": "Many of us young people send money home; we haven't forgotten where we came from.",
+     "gloss": "many we youth PROG use money send to.house we NEG forget place REL we from come",
+     "id": "d-radio-l11",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Lóòótọ́, àjò ò lè dà bí ilé, ṣùgbọ́n ebi ló ń lé wa lọ.",
+     "en": "It's true that abroad can never be like home, but it's hunger that drives us away.",
+     "gloss": "truly journey NEG can become like home but hunger FOC.3SG PROG chase us go",
+     "key": true,
+     "real": [
+      "proverb"
+     ],
+     "notes": "He quotes the saying Àjò ò lè dà bí ilé and answers it.",
+     "id": "d-radio-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ̀yin olùgbọ́, ẹ gbọ́ ọ: ọ̀rọ̀ yìí ní ojú méjì. A ó padà wá lẹ́yìn ìpolówó.",
+     "en": "Listeners, you've heard it: this matter has two sides. We'll be back after the adverts.",
+     "gloss": "you.PL listener you.PL hear 3SG matter this have face two we FUT return come after advert",
+     "key": true,
+     "notes": "ní ojú méjì “has two faces” = has two sides.",
+     "id": "d-radio-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Yoruba radio phone-ins are a great source of rich, natural Yoruba: presenters use formal greetings and proverbs, callers open with blessings.",
+    "Callers often frame an argument around a proverb and then apply it, as both callers do here.",
+    "This programme and its callers are invented for learning."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is the programme about?",
+     "o": [
+      "Young people emigrating",
+      "Football",
+      "Food prices"
+     ],
+     "a": "Young people emigrating"
+    },
+    {
+     "t": "choice",
+     "q": "How many of the mother's children have left the country?",
+     "o": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": "Two"
+    },
+    {
+     "t": "choice",
+     "q": "How does she use the proverb about the home?",
+     "o": [
+      "To blame her children",
+      "To say the country must be put right first",
+      "To praise the presenter"
+     ],
+     "a": "To say the country must be put right first"
+    },
+    {
+     "t": "choice",
+     "q": "What is Fẹ́mi's situation?",
+     "o": [
+      "He has already left",
+      "He has a passport but hasn't decided",
+      "He will never leave"
+     ],
+     "a": "He has a passport but hasn't decided"
+    },
+    {
+     "t": "choice",
+     "q": "According to Fẹ́mi, what drives young people away?",
+     "o": [
+      "Hunger and hardship",
+      "Adventure",
+      "Their parents"
+     ],
+     "a": "Hunger and hardship"
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

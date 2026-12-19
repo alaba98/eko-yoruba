@@ -1,0 +1,326 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "abstract3",
+  "title": "Ideas for reports and debates",
+  "titleYo": "Ọ̀rọ̀ fún àlàyé àti àríyànjiyàn",
+  "level": "B2",
+  "order": 84,
+  "desc": "Challenge, use, supervision, implementation, replacement, background: abstract nouns for discussing plans and problems.",
+  "notes": "Most of these are built from a verb with à- or ì-: mú … ṣẹ (carry out) → àmúṣẹ (implementation), rọ́pò (replace) → ìrọ́pò (replacement)."
+ },
+ "words": [
+  {
+   "id": "voc-abstract3-idojuko",
+   "yo": "ìdojúkọ",
+   "en": "challenge, difficulty faced",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìdojúkọ tó tóbi jù ni owó.",
+    "en": "The biggest challenge is money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "dojú kọ"
+   ],
+   "verify": false,
+   "tones": "L-M-H-M",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-afihan",
+   "yo": "àfihàn",
+   "en": "exhibition, display, showing",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A lọ wo àfihàn àwọn àwòrán.",
+    "en": "We went to see an exhibition of paintings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-amulo",
+   "yo": "àmúlò",
+   "en": "use, application",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àmúlò ayélujára ti pọ̀ sí i.",
+    "en": "Use of the internet has increased."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-akojopo",
+   "yo": "àkójọpọ̀",
+   "en": "collection, compilation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwé yìí jẹ́ àkójọpọ̀ àwọn ìtàn àtijọ́.",
+    "en": "This book is a collection of old stories."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-atinuda",
+   "yo": "àtinúdá",
+   "en": "creativity, originality",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Iṣẹ́ ọnà rẹ̀ kún fún àtinúdá.",
+    "en": "Her artwork is full of creativity."
+   },
+   "register": null,
+   "notes": "Literally “what is created from inside”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-aridaju",
+   "yo": "àrídájú",
+   "en": "certainty; making sure",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A gbọ́dọ̀ ṣe àrídájú pé gbogbo ènìyàn dé.",
+    "en": "We must make sure everyone has arrived."
+   },
+   "register": null,
+   "notes": "ṣe àrídájú = make sure.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-amojuto",
+   "yo": "àmójútó",
+   "en": "supervision, oversight",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọmọdé nílò àmójútó àgbàlagbà.",
+    "en": "Children need adult supervision."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-arowoto",
+   "yo": "àrọ́wọ́tó",
+   "en": "reach; affordability",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Owó ilé kò sí ní àrọ́wọ́tó àwọn tálákà mọ́.",
+    "en": "Housing is no longer within reach of poor people."
+   },
+   "register": null,
+   "notes": "Literally “what the hand can reach”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-idaduro",
+   "yo": "ìdádúró",
+   "en": "suspension, pause",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n kéde ìdádúró iṣẹ́ náà fún ọ̀sẹ̀ kan.",
+    "en": "They announced a one-week suspension of the work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-amuse",
+   "yo": "àmúṣẹ",
+   "en": "implementation, carrying out",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìṣòro wà nínú àmúṣẹ òfin náà.",
+    "en": "There are problems in implementing the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-isodotun",
+   "yo": "ìsọdọ̀tun",
+   "en": "renewal, renovation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìsọdọ̀tun ọjà náà máa gba oṣù mẹ́fà.",
+    "en": "The renovation of the market will take six months."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-M",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-iropo",
+   "yo": "ìrọ́pò",
+   "en": "replacement",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A ń wá ìrọ́pò fún olùkọ́ tó fẹ̀yìntì.",
+    "en": "We're looking for a replacement for the teacher who retired."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-gbedeke",
+   "yo": "gbèdéke",
+   "en": "limit; deadline",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Fi gbèdéke lé àkókò tí o fi ń wo fóònù.",
+    "en": "Put a limit on the time you spend on your phone."
+   },
+   "register": null,
+   "notes": "fi gbèdéke lé = put a limit on.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-atowodowo",
+   "yo": "àtọwọ́dọ́wọ́",
+   "en": "handed down, traditional",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àṣà àtọwọ́dọ́wọ́ ni wọ́n ń tẹ̀lé.",
+    "en": "They follow traditional custom."
+   },
+   "register": null,
+   "notes": "Literally “from hand to hand”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-ajogunba",
+   "yo": "àjogúnbá",
+   "en": "inheritance, something inherited",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé yìí jẹ́ àjogúnbá láti ọ̀dọ̀ bàbá àgbà.",
+    "en": "This house was inherited from grandfather."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ogún"
+   ],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-iwulo",
+   "yo": "ìwúlò",
+   "en": "usefulness, purpose",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kí ni ìwúlò ẹ̀rọ yìí?",
+    "en": "What is this machine for?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "wúlò"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract3",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract3-atilewa",
+   "yo": "àtilẹ̀wá",
+   "en": "background, origins",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ipò àtilẹ̀wá wa yàtọ̀ síra.",
+    "en": "We come from different backgrounds."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-H",
+   "topic": "abstract3",
+   "audio": null
+  }
+ ]
+}

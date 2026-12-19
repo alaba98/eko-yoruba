@@ -1,0 +1,876 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "countries",
+  "title": "Countries, languages and people",
+  "titleYo": "Orílẹ̀-èdè, èdè àti ẹ̀yà",
+  "level": "A1",
+  "order": 29,
+  "desc": "Saying where you are from, the countries and languages around you, and the Yoruba states and cities of south-west Nigeria.",
+  "notes": "\"Where are you from?\" is Ibo lo ti wá? (to an elder: Ibo lẹ ti wá?). Answer Mo wá láti … (I come from …) or Ọmọ … ni mí (I'm a child of …, I'm from …): Ọmọ Ọ̀yọ́ ni mí. People are usually named with ọmọ (child) + the place: ọmọ Nàìjíríà (a Nigerian), ọmọ Èkìtì (someone from Ekiti). A language is èdè + its name: èdè Yorùbá, èdè Gẹ̀ẹ́sì. Most country names are borrowed from English and written the Yoruba way. Yoruba is spoken mainly in Ọ̀yọ́, Ògùn, Ọ̀ṣun, Oǹdó, Èkìtì and Lagos States, in parts of Kwara and Kogi, and in the Republic of Benin and Togo; Yoruba religion and words also live on in Brazil and Cuba."
+ },
+ "words": [
+  {
+   "id": "voc-countries-ibo-lo-ti-wa",
+   "yo": "Ibo lo ti wá?",
+   "en": "where are you from?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo lo ti wá? — Mo wá láti Ilẹ̀ Gẹ̀ẹ́sì.",
+    "en": "Where are you from? — I'm from England."
+   },
+   "register": "familiar",
+   "notes": "To an elder or a stranger: Ibo lẹ ti wá?",
+   "related": [
+    "Mo wá láti …"
+   ],
+   "verify": false,
+   "tones": "M-M M M H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-mo-wa-lati",
+   "yo": "Mo wá láti …",
+   "en": "I come from …",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo wá láti Amẹ́ríkà, ṣùgbọ́n ọmọ Nàìjíríà ni àwọn òbí mi.",
+    "en": "I'm from America, but my parents are Nigerian."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "Ibo lo ti wá?"
+   ],
+   "verify": false,
+   "tones": "M H H-M",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-omo-naijiria",
+   "yo": "ọmọ Nàìjíríà",
+   "en": "a Nigerian",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ Nàìjíríà ni mí, ọmọ Èkìtì.",
+    "en": "I'm Nigerian, from Ekiti."
+   },
+   "register": null,
+   "notes": "ọmọ + place = a person from there: ọmọ Èkó (a Lagosian), ọmọ Gánà (a Ghanaian).",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-omo-yoruba",
+   "yo": "ọmọ Yorùbá",
+   "en": "a Yoruba person",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ Yorùbá ni ìyá mi, ọmọ Haúsá ni bàbá mi.",
+    "en": "My mother is Yoruba and my father is Hausa."
+   },
+   "register": null,
+   "notes": "Yorùbá names both the people and the language.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-omo-ile-geesi",
+   "yo": "ọmọ ilẹ̀ Gẹ̀ẹ́sì",
+   "en": "an English person; a Briton",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ ilẹ̀ Gẹ̀ẹ́sì ni ọkọ rẹ̀.",
+    "en": "Her husband is English."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-L L-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ede",
+   "yo": "èdè",
+   "en": "language",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Èdè mélòó lo gbọ́?",
+    "en": "How many languages do you speak?"
+   },
+   "register": null,
+   "notes": "To \"speak\" a language is gbọ́ (understand) or sọ (say) it. Nigeria has hundreds of languages.",
+   "related": [
+    "ẹ̀ka èdè"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ede-yoruba",
+   "yo": "èdè Yorùbá",
+   "en": "the Yoruba language",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Èdè Yorùbá dùn láti gbọ́.",
+    "en": "Yoruba is lovely to listen to."
+   },
+   "register": null,
+   "notes": "Often just Yorùbá: Ṣé o gbọ́ Yorùbá?",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-geesi",
+   "yo": "Gẹ̀ẹ́sì",
+   "en": "English (the language)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ń sọ Gẹ̀ẹ́sì àti Yorùbá pọ̀.",
+    "en": "She mixes English and Yoruba."
+   },
+   "register": null,
+   "notes": "Also èdè Gẹ̀ẹ́sì. Older people sometimes call it èdè òyìnbó (the white people's language).",
+   "related": [
+    "Ilẹ̀ Gẹ̀ẹ́sì"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ede-abinibi",
+   "yo": "èdè àbínibí",
+   "en": "mother tongue, native language",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Yorùbá ni èdè àbínibí mi.",
+    "en": "Yoruba is my mother tongue."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "èdè abínibí"
+   ],
+   "tones": "L-L L-H-M-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-eka-ede",
+   "yo": "ẹ̀ka èdè",
+   "en": "dialect",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀ka èdè Èkìtì yàtọ̀ díẹ̀ sí ti Ọ̀yọ́.",
+    "en": "The Ekiti dialect is a little different from Ọ̀yọ́'s."
+   },
+   "register": null,
+   "notes": "Literally \"branch of a language\". This course teaches standard Yoruba, which is based on the Ọ̀yọ́ dialect.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-hausa",
+   "yo": "Haúsá",
+   "en": "Hausa (people, language)",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Haúsá ni wọ́n ń sọ jù ní Kánò.",
+    "en": "Hausa is the main language in Kano."
+   },
+   "register": null,
+   "notes": "The largest group in northern Nigeria.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-igbo",
+   "yo": "Ìgbò",
+   "en": "Igbo (people, language)",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀rẹ́ mi kan ń kọ́ mi ní Ìgbò.",
+    "en": "A friend of mine is teaching me Igbo."
+   },
+   "register": null,
+   "notes": "The largest group in south-eastern Nigeria. Careful with tones: igbó is \"forest\".",
+   "related": [
+    "igbó"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-larubawa",
+   "yo": "Lárúbáwá",
+   "en": "Arabic; Arabs",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń kọ́ èdè Lárúbáwá kí ó lè ka Kùránì.",
+    "en": "He's learning Arabic so that he can read the Qur'an."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-faranse",
+   "yo": "Faransé",
+   "en": "France; French",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Èdè Faransé ni wọ́n ń sọ ní Bẹ̀nẹ̀.",
+    "en": "French is spoken in Benin."
+   },
+   "register": null,
+   "notes": "The country is also Ilẹ̀ Faransé; the language, èdè Faransé.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-eya",
+   "yo": "ẹ̀yà",
+   "en": "ethnic group",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀yà mélòó ló wà ní Nàìjíríà?",
+    "en": "How many ethnic groups are there in Nigeria?"
+   },
+   "register": null,
+   "notes": "Also \"part, kind\": ẹ̀yà ara (part of the body).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-oyinbo",
+   "yo": "òyìnbó",
+   "en": "white person; European",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òyìnbó kan ń kọ́ Yorùbá ní kíláàsì wa.",
+    "en": "A white person is learning Yoruba in our class."
+   },
+   "register": null,
+   "notes": "Not an insult; children may call \"Òyìnbó!\" after a foreigner. It also means \"foreign, imported\": aṣọ òyìnbó (Western clothes).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ajeji",
+   "yo": "àjèjì",
+   "en": "stranger, foreigner",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àjèjì ni mí níbí, mi ò mọ ọ̀nà.",
+    "en": "I'm a stranger here; I don't know the way."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-naijiria",
+   "yo": "Nàìjíríà",
+   "en": "Nigeria",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ lọ sí Nàìjíríà lọ́dún tó ń bọ̀.",
+    "en": "I want to go to Nigeria next year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "L-L-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ile-geesi",
+   "yo": "Ilẹ̀ Gẹ̀ẹ́sì",
+   "en": "England; Britain",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Ilẹ̀ Gẹ̀ẹ́sì ni mo ti dàgbà.",
+    "en": "I grew up in England."
+   },
+   "register": null,
+   "notes": "Literally \"the land of English\". Gẹ̀ẹ́sì alone usually means the language.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-amerika",
+   "yo": "Amẹ́ríkà",
+   "en": "America, the USA",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀gbọ́n mi ń gbé ní Amẹ́ríkà.",
+    "en": "My older sibling lives in America."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "M-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-gana",
+   "yo": "Gánà",
+   "en": "Ghana",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "A gba ọ̀nà Tógò lọ sí Gánà.",
+    "en": "We went to Ghana by way of Togo."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-bene",
+   "yo": "Bẹ̀nẹ̀",
+   "en": "Republic of Benin",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn ọmọ Yorùbá pọ̀ ní Bẹ̀nẹ̀.",
+    "en": "There are many Yoruba people in Benin."
+   },
+   "register": null,
+   "notes": "Nigeria's western neighbour, not Benin City in Edo State.",
+   "related": [],
+   "verify": true,
+   "loan": true,
+   "tones": "L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-togo",
+   "yo": "Tógò",
+   "en": "Togo",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "Tógò wà láàrin Gánà àti Bẹ̀nẹ̀.",
+    "en": "Togo lies between Ghana and Benin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-afirika",
+   "yo": "Áfíríkà",
+   "en": "Africa",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Nàìjíríà ni orílẹ̀-èdè tí èèyàn pọ̀ sí jù ní Áfíríkà.",
+    "en": "Nigeria is the most populous country in Africa."
+   },
+   "register": null,
+   "notes": "Ilẹ̀ Adúláwọ̀ (\"land of the black-skinned\") is also used, especially in the media.",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-jamani",
+   "yo": "Jámánì",
+   "en": "Germany",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ó lọ kàwé ní Jámánì.",
+    "en": "She went to study in Germany."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-saina",
+   "yo": "Ṣáínà",
+   "en": "China",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣáínà ni wọ́n ti ṣe fóònù yìí.",
+    "en": "This phone was made in China."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-india",
+   "yo": "Íńdíà",
+   "en": "India",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Oúnjẹ Íńdíà máa ń ta.",
+    "en": "Indian food is often spicy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-kanada",
+   "yo": "Kánádà",
+   "en": "Canada",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Òtútù máa ń mú gan-an ní Kánádà.",
+    "en": "It gets very cold in Canada."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-jamaika",
+   "yo": "Jàmáíkà",
+   "en": "Jamaica",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rẹ́ mi kan wá láti Jàmáíkà.",
+    "en": "A friend of mine comes from Jamaica."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "L-H-H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ile-yoruba",
+   "yo": "Ilẹ̀ Yorùbá",
+   "en": "Yorubaland",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀pọ̀ ìlú ńlá ló wà ní Ilẹ̀ Yorùbá.",
+    "en": "There are many big towns in Yorubaland."
+   },
+   "register": null,
+   "notes": "South-western Nigeria and parts of Benin and Togo.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-eko",
+   "yo": "Èkó",
+   "en": "Lagos",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Èkó ni ìlú tó tóbi jù ní Nàìjíríà.",
+    "en": "Lagos is the biggest city in Nigeria."
+   },
+   "register": null,
+   "notes": "Both the city and Lagos State. Careful: ẹ̀kọ́ is \"lesson\" and ẹ̀kọ is \"pap\".",
+   "related": [
+    "ẹ̀kọ́",
+    "ẹ̀kọ"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ibadan",
+   "yo": "Ìbàdàn",
+   "en": "Ibadan",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Ìbàdàn ni olú ìlú Ìpínlẹ̀ Ọ̀yọ́.",
+    "en": "Ibadan is the capital of Ọ̀yọ́ State."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-oyo",
+   "yo": "Ọ̀yọ́",
+   "en": "Ọ̀yọ́ (town and state)",
+   "pos": "name",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀yọ́ ni ìlú Aláàfin.",
+    "en": "Ọ̀yọ́ is the town of the Aláàfin (its king)."
+   },
+   "register": null,
+   "notes": "Seat of the old Ọ̀yọ́ empire. Standard Yoruba is based on Ọ̀yọ́ speech.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ogun",
+   "yo": "Ògùn",
+   "en": "Ogun (state and river)",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Abẹ́òkúta ni olú ìlú Ìpínlẹ̀ Ògùn.",
+    "en": "Abeokuta is the capital of Ogun State."
+   },
+   "register": null,
+   "notes": "Named after the Ògùn river. Careful: Ògún is the god of iron, ogun is \"war\", ogún is \"twenty\".",
+   "related": [
+    "Ògún",
+    "ogun",
+    "ogún"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-osun",
+   "yo": "Ọ̀ṣun",
+   "en": "Osun (state, river and goddess)",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Òṣogbo ni olú ìlú Ìpínlẹ̀ Ọ̀ṣun.",
+    "en": "Osogbo is the capital of Osun State."
+   },
+   "register": null,
+   "notes": "Named after the river and its goddess, Ọ̀ṣun.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ondo",
+   "yo": "Oǹdó",
+   "en": "Ondo (town and state)",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Àkúrẹ́ ni olú ìlú Ìpínlẹ̀ Oǹdó.",
+    "en": "Akure is the capital of Ondo State."
+   },
+   "register": null,
+   "notes": "Also written Oǹdó.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ekiti",
+   "yo": "Èkìtì",
+   "en": "Ekiti",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ Èkìtì ni ọ̀rẹ́ mi.",
+    "en": "My friend is from Ekiti."
+   },
+   "register": null,
+   "notes": "Ekiti State is known for its hills and for its many professors.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-kwara",
+   "yo": "Kwárà",
+   "en": "Kwara State",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ìlọrin ni olú ìlú Ìpínlẹ̀ Kwárà.",
+    "en": "Ilorin is the capital of Kwara State."
+   },
+   "register": null,
+   "notes": "Also written Kwara.",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-abuja",
+   "yo": "Àbújá",
+   "en": "Abuja",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Àbújá ni olú ìlú Nàìjíríà.",
+    "en": "Abuja is the capital of Nigeria."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "L-H-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ile-ife",
+   "yo": "Ilé-Ifẹ̀",
+   "en": "Ile-Ife",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn Yorùbá gbà pé Ilé-Ifẹ̀ ni ayé ti bẹ̀rẹ̀.",
+    "en": "Yoruba people hold that the world began at Ile-Ife."
+   },
+   "register": null,
+   "notes": "The sacred home of the Yoruba, ruled by the Ọọ̀ni. Also just Ifẹ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-abeokuta",
+   "yo": "Abẹ́òkúta",
+   "en": "Abeokuta",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ra àdìrẹ ní Abẹ́òkúta.",
+    "en": "I bought adire cloth in Abeokuta."
+   },
+   "register": null,
+   "notes": "Literally \"under the rock\", after Olúmọ Rock.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-M",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-osogbo",
+   "yo": "Òṣogbo",
+   "en": "Osogbo",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdún Ọ̀ṣun máa ń wáyé ní Òṣogbo.",
+    "en": "The Ọ̀ṣun festival takes place in Osogbo."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-akure",
+   "yo": "Àkúrẹ́",
+   "en": "Akure",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "A dé Àkúrẹ́ ní ọ̀sán.",
+    "en": "We reached Akure in the afternoon."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-ilorin",
+   "yo": "Ìlọrin",
+   "en": "Ilorin",
+   "pos": "name",
+   "level": "B1",
+   "example": {
+    "yo": "Yorùbá àti Haúsá ni wọ́n ń sọ ní Ìlọrin.",
+    "en": "Yoruba and Hausa are spoken in Ilorin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-kano",
+   "yo": "Kánò",
+   "en": "Kano",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Kánò ni ìlú tó tóbi jù ní àríwá.",
+    "en": "Kano is the biggest city in the north."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "countries",
+   "audio": null
+  },
+  {
+   "id": "voc-countries-olu-ilu",
+   "yo": "olú ìlú",
+   "en": "capital city",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ni olú ìlú Ìpínlẹ̀ Èkìtì? — Adó-Èkìtì ni.",
+    "en": "What's the capital of Ekiti State? — Ado-Ekiti."
+   },
+   "register": null,
+   "notes": "Literally \"head town\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "countries",
+   "audio": null
+  }
+ ]
+}

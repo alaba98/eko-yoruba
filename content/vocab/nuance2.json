@@ -1,0 +1,374 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "nuance2",
+  "title": "Judging, weighing and summing up",
+  "titleYo": "Àgbéyẹ̀wò àti àkópọ̀",
+  "level": "B2",
+  "order": 90,
+  "desc": "Criticism and assessment, identity and character, greed and carelessness, doing harm, remarkable work, closing remarks, colonial rule.",
+  "notes": "ṣàkóbá is ṣe + àkóbá (harm): Ó ṣàkóbá fún X = it harmed X. ribiribi is an ideophone of size and worth: iṣẹ́ ribiribi = outstanding work."
+ },
+ "words": [
+  {
+   "id": "voc-nuance2-gbongan",
+   "yo": "gbọ̀ngàn",
+   "en": "hall",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣe ìpàdé náà nínú gbọ̀ngàn ìlú.",
+    "en": "We held the meeting in the town hall."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-abewo",
+   "yo": "àbẹ̀wò",
+   "en": "visit",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ààrẹ ṣe àbẹ̀wò sí ìpínlẹ̀ wa.",
+    "en": "The president paid a visit to our state."
+   },
+   "register": null,
+   "notes": "ṣe àbẹ̀wò sí = pay a visit to. rel: bẹ̀wò",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-ariwisi",
+   "yo": "àríwísí",
+   "en": "criticism",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba gba àríwísí púpọ̀ lórí òfin náà.",
+    "en": "The government received a lot of criticism over the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-agbeyewo",
+   "yo": "àgbéyẹ̀wò",
+   "en": "assessment, review",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ṣe àgbéyẹ̀wò iṣẹ́ wa ní òpin ọdún.",
+    "en": "They assessed our work at the end of the year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-akopo",
+   "yo": "àkópọ̀",
+   "en": "summary; total",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ní àkópọ̀, ìpàdé náà yọrí sí rere.",
+    "en": "In short, the meeting went well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-idanimo",
+   "yo": "ìdánimọ̀",
+   "en": "identity; identification",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Mú káàdì ìdánimọ̀ rẹ dání.",
+    "en": "Bring your ID card."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-abuda",
+   "yo": "àbùdá",
+   "en": "characteristic, nature",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Sùúrù jẹ́ ọ̀kan lára àbùdá rẹ̀.",
+    "en": "Patience is one of his traits."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-iwora",
+   "yo": "ìwọra",
+   "en": "greed",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwọra ló jẹ́ kí ó jí owó náà.",
+    "en": "Greed made him steal the money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-ojukokoro",
+   "yo": "ojúkòkòrò",
+   "en": "covetousness, greed for what others have",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ojúkòkòrò ló ba ọ̀rẹ́ wọn jẹ́.",
+    "en": "Covetousness ruined their friendship."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-aibikita",
+   "yo": "àìbìkítà",
+   "en": "carelessness, indifference",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àìbìkítà awakọ̀ ló fa ìjàǹbá náà.",
+    "en": "The driver's carelessness caused the accident."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-sakoba",
+   "yo": "ṣàkóbá",
+   "en": "do harm, have a bad effect",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Sìgá mímu máa ń ṣàkóbá fún ìlera.",
+    "en": "Smoking harms your health."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-ribiribi",
+   "yo": "ribiribi",
+   "en": "outstanding, remarkable",
+   "pos": "ideophone",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ṣe iṣẹ́ ribiribi fún ìlú yìí.",
+    "en": "He did outstanding work for this town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-fipa",
+   "yo": "fipá",
+   "en": "by force",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fipá mú un láti fọwọ́ sí ìwé náà.",
+    "en": "They forced him to sign the document."
+   },
+   "register": null,
+   "notes": "fipá mú = force (someone). From fi ipá, “with force”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-ifojusun",
+   "yo": "ìfojúsùn",
+   "en": "aim, objective",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ìfojúsùn wa ni láti kọ́ ọmọ ẹgbẹ̀rún kan.",
+    "en": "Our aim is to teach a thousand children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-itokasi",
+   "yo": "ìtọ́kasí",
+   "en": "reference",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ó ṣe ìtọ́kasí ìwé kan tí ó kà.",
+    "en": "He referred to a book he had read."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-apola",
+   "yo": "àpólà",
+   "en": "phrase (in grammar)",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ẹ fa ìlà sí àpólà ọ̀rọ̀-orúkọ inú gbólóhùn yìí.",
+    "en": "Underline the noun phrase in this sentence."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-oro-asokagba",
+   "yo": "ọ̀rọ̀ àsọkágbá",
+   "en": "closing remarks",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ọ̀gá àgbà ló sọ ọ̀rọ̀ àsọkágbá.",
+    "en": "The principal gave the closing remarks."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-M-H-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-idakeroro",
+   "yo": "ìdákẹ́rọ́rọ́",
+   "en": "silence, stillness",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ìdákẹ́rọ́rọ́ wà nínú yàrá náà fún ìṣẹ́jú kan.",
+    "en": "There was silence in the room for a minute."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H-H",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-amunisin",
+   "yo": "amúnisìn",
+   "en": "colonialist",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Lábẹ́ ìjọba amúnisìn, èdè Gẹ̀ẹ́sì di èdè ìjọba.",
+    "en": "Under colonial rule, English became the language of government."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "nuance2",
+   "audio": null
+  },
+  {
+   "id": "voc-nuance2-kolakosagbe",
+   "yo": "kòlàkòṣagbe",
+   "en": "getting by; neither rich nor a beggar",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ọ̀pọ̀ ìdílé ló wà ní ipò kòlàkòṣagbe.",
+    "en": "Many families are just getting by."
+   },
+   "register": null,
+   "notes": "Literally “not rich, not begging”.",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-L-M-M",
+   "topic": "nuance2",
+   "audio": null
+  }
+ ]
+}

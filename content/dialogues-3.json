@@ -1,0 +1,2547 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-buka",
+   "level": "A1",
+   "title": "Lunch at a buka",
+   "titleYo": "Oúnjẹ ọ̀sán ní búkà",
+   "scenario": "Lunchtime at a busy buka near a bus stop in Ibadan. Ṣèyí, a young man, orders from Ìyá Rónkẹ́, who runs it.",
+   "after": [
+    "g-questions-1",
+    "food"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ṣèyí",
+     "role": "a young man in his twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Rónkẹ́",
+     "role": "the owner of the buka",
+     "in her fifties": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán mà.",
+     "en": "Good afternoon, ma'am.",
+     "gloss": "you.HON greet.afternoon ma'am",
+     "key": true,
+     "notes": "Greet the woman serving before you order. Ṣèyí uses ẹ because she is older.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-buka-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàsán, ọmọ mi. Kí lo fẹ́ jẹ?",
+     "en": "Good afternoon, my dear. What would you like to eat?",
+     "gloss": "greet.afternoon child my what FOC.you want eat",
+     "key": true,
+     "notes": "lo is ni + o. She uses o, the familiar “you”, because he is young.",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-buka-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé àmàlà wà?",
+     "en": "Is there any amala?",
+     "gloss": "Q amala be.there",
+     "key": true,
+     "notes": "wà here means “there is”.",
+     "grammar": [
+      "g-questions-1",
+      "g-to-be"
+     ],
+     "id": "d-buka-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àmàlà ti tán o. Ẹ̀bà wà, iyán wà.",
+     "en": "The amala's all gone, I'm afraid. There's eba, and there's pounded yam.",
+     "gloss": "amala PERF finish PART eba be.there pounded.yam be.there",
+     "notes": "ti tán: “has run out”. Popular food goes early.",
+     "grammar": [
+      "g-aspect-1",
+      "g-to-be"
+     ],
+     "id": "d-buka-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Mo fẹ́ ẹ̀bà àti ọbẹ̀ ẹ̀gúsí.",
+     "en": "OK. I'd like eba and egusi soup.",
+     "gloss": "it good I want eba and soup egusi",
+     "key": true,
+     "notes": "Ó dáa is short for Ó dára, “it's good, OK”.",
+     "grammar": [
+      "g-svo"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-buka-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹran àbí ẹja?",
+     "en": "Meat or fish?",
+     "gloss": "meat or fish",
+     "key": true,
+     "notes": "àbí is the everyday spoken “or” in questions.",
+     "id": "d-buka-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹran méjì, ẹ jọ̀ọ́.",
+     "en": "Two pieces of meat, please.",
+     "gloss": "meat two you.HON please",
+     "key": true,
+     "notes": "Meat is counted, and paid for, by the piece.",
+     "grammar": [
+      "g-numbers-1"
+     ],
+     "id": "d-buka-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Ṣé o fẹ́ omi?",
+     "en": "Fine. Do you want water?",
+     "gloss": "it good Q you want water",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-buka-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Rárá mà. Èló ni gbogbo rẹ̀?",
+     "en": "No, ma'am. How much is it altogether?",
+     "gloss": "no ma'am how.much FOC all its",
+     "key": true,
+     "notes": "Èló ni …? “How much is …?” Learn it as a whole phrase for now.",
+     "id": "d-buka-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "«Two thousand five hundred» ni.",
+     "en": "Two thousand five hundred.",
+     "gloss": "two.thousand.five.hundred FOC",
+     "notes": "In towns, prices are usually said in English. In Yoruba it is ẹgbẹ̀rún méjì ààbọ̀ “two and a half thousand”.",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-buka-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Owó rèé. Ẹ ṣé mà.",
+     "en": "Here's the money. Thank you, ma'am.",
+     "gloss": "money here.is you.HON thank ma'am",
+     "key": true,
+     "id": "d-buka-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé, ọmọ mi. Gbádùn oúnjẹ rẹ o!",
+     "en": "Thank you, dear. Enjoy your food!",
+     "gloss": "you thank child my enjoy food your PART",
+     "id": "d-buka-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "A {búkà} is a simple local eatery. You choose a swallow ({ẹ̀bà}, {àmàlà}, {iyán}), a soup and pieces of meat or fish, and the price adds up piece by piece.",
+    "Swallows are eaten with the right hand: pinch off a small piece, dip it in the soup and swallow it without chewing. Many bukas bring a bowl of water to wash your hands first.",
+    "Eating or handing over money with the left hand is seen as rude.",
+    "In Nigerian English the woman serving at a food stall is jokingly called “Mama Put”, from asking her to put more on your plate. In Yoruba, call her {mà} or {Ìyá} with a name."
+   ],
+   "real": [
+    "{Kí lo fẹ́ jẹ?} has {lo} for {ni o}; {Ó dáa} is {Ó dára}.",
+    "Prices said in English («two thousand five hundred») inside a Yoruba sentence are normal everyday speech."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Ṣèyí ask for first?",
+     "o": [
+      "Amala",
+      "Eba",
+      "Rice"
+     ],
+     "a": "Amala"
+    },
+    {
+     "t": "choice",
+     "q": "Why can't he have it?",
+     "o": [
+      "It has run out",
+      "It is too expensive",
+      "It isn't cooked yet"
+     ],
+     "a": "It has run out"
+    },
+    {
+     "t": "choice",
+     "q": "Which soup does he choose?",
+     "o": [
+      "Egusi",
+      "Ewedu",
+      "Efo riro"
+     ],
+     "a": "Egusi"
+    },
+    {
+     "t": "choice",
+     "q": "“Ẹran àbí ẹja?” means…",
+     "o": [
+      "Meat or fish?",
+      "Is the meat fresh?",
+      "Where is the fish?"
+     ],
+     "a": "Meat or fish?"
+    },
+    {
+     "t": "choice",
+     "q": "How much does he pay?",
+     "o": [
+      "₦2,500",
+      "₦2,000",
+      "₦500"
+     ],
+     "a": "₦2,500"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-classmates",
+   "level": "A1",
+   "title": "A new classmate",
+   "titleYo": "Ọmọ kíláàsì tuntun",
+   "scenario": "First week at the University of Ibadan. Tọ́lá sits down next to a new classmate before a lecture.",
+   "after": [
+    "d-intro",
+    "g-emphatic"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Tọ́lá",
+     "role": "a first-year student who grew up in London",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Ìdòwú",
+     "role": "a classmate",
+     "the same age": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Báwo ni? Orúkọ mi ni Tọ́lá.",
+     "en": "Hi, how's it going? My name's Tọ́lá.",
+     "gloss": "how FOC name my FOC Tọ́lá",
+     "key": true,
+     "notes": "Báwo ni? is the greeting between people of the same age.",
+     "grammar": [
+      "g-possession",
+      "g-to-be"
+     ],
+     "id": "d-classmates-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Dáadáa ni. Èmi ni Ìdòwú.",
+     "en": "Fine. I'm Ìdòwú.",
+     "gloss": "well FOC me FOC Ìdòwú",
+     "key": true,
+     "notes": "Èmi ni Ìdòwú: “I am Ìdòwú”, with the emphatic pronoun èmi.",
+     "grammar": [
+      "g-emphatic"
+     ],
+     "id": "d-classmates-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọmọ Ìbàdàn ni ọ́, àbí?",
+     "en": "You're from Ibadan, aren't you?",
+     "gloss": "child Ìbàdàn FOC you right",
+     "key": true,
+     "notes": "Ọmọ X ni mí, literally “I'm a child of X”, says where you are from. àbí at the end turns a statement into “…, right?”",
+     "grammar": [
+      "g-to-be"
+     ],
+     "real": [
+      "filler"
+     ],
+     "id": "d-classmates-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá o, ọmọ Èkó ni mí. Ìwọ ńkọ́?",
+     "en": "No, I'm from Lagos. What about you?",
+     "gloss": "no PART child Lagos FOC me you.EMPH what.about",
+     "key": true,
+     "grammar": [
+      "g-emphatic",
+      "g-to-be"
+     ],
+     "id": "d-classmates-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọmọ Ọ̀yọ́ ni mí, ṣùgbọ́n mo dàgbà ní Lọ́ńdọ̀nù.",
+     "en": "I'm from Ọ̀yọ́, but I grew up in London.",
+     "gloss": "child Ọ̀yọ́ FOC me but I grow.up in London",
+     "key": true,
+     "notes": "A bare action verb is past: mo dàgbà “I grew up”.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-classmates-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà! Ṣé o gbọ́ Yorùbá?",
+     "en": "Oh! Do you speak Yoruba?",
+     "gloss": "ah Q you hear Yoruba",
+     "key": true,
+     "notes": "gbọ́ “hear” also means understand or speak a language.",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-classmates-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo gbọ́ ọ díẹ̀. Mo gbọ́ Gẹ̀ẹ́sì àti Faransé dáadáa.",
+     "en": "A little. I speak English and French well.",
+     "gloss": "I hear 3SG little I hear English and French well",
+     "key": true,
+     "grammar": [
+      "g-obj-pron"
+     ],
+     "id": "d-classmates-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa o! Mo gbọ́ Haúsá díẹ̀; bàbá mi ń ṣiṣẹ́ ní Kánò.",
+     "en": "Nice! I speak a bit of Hausa; my dad works in Kano.",
+     "gloss": "it good PART I hear Hausa little father my PROG work in Kano",
+     "notes": "ń also covers what someone regularly does: ń ṣiṣẹ́ “works”.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-classmates-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà, o gbọ́ èdè mẹ́ta!",
+     "en": "Wow, you speak three languages!",
+     "gloss": "ah you hear language three",
+     "key": true,
+     "grammar": [
+      "g-numbers-1"
+     ],
+     "id": "d-classmates-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìwọ náà gbọ́ èdè mẹ́ta!",
+     "en": "So do you!",
+     "gloss": "you.EMPH too hear language three",
+     "notes": "Ìwọ náà: “you too”.",
+     "grammar": [
+      "g-emphatic"
+     ],
+     "id": "d-classmates-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Òótọ́ ni! A ti di ọ̀rẹ́ báyìí.",
+     "en": "True! Now we're friends.",
+     "gloss": "truth FOC we PERF become friend now",
+     "key": true,
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-classmates-l11",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "{Ọmọ Èkó ni mí} or {Ọmọ Ọ̀yọ́ ni mí} names your home town, usually your family's town, even if you grew up somewhere else.",
+    "Nigeria has more than 500 languages. Many people speak three or four: their own language, English, Nigerian Pidgin, and often Hausa, Igbo or Yoruba.",
+    "Classmates of the same age use first names and {o}. Lecturers get {ẹ} and a title: {sà}, {mà}, {Dókítà}, or {Ọ̀jọ̀gbọ́n} (professor)."
+   ],
+   "real": [
+    "{àbí} at the end of a sentence asks for agreement, like English “…, right?” or “…, isn't it?”"
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Where is Ìdòwú from?",
+     "o": [
+      "Lagos",
+      "Ibadan",
+      "Kano"
+     ],
+     "a": "Lagos"
+    },
+    {
+     "t": "choice",
+     "q": "Where did Tọ́lá grow up?",
+     "o": [
+      "London",
+      "Ọ̀yọ́",
+      "Lagos"
+     ],
+     "a": "London"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Ìdòwú speak some Hausa?",
+     "o": [
+      "His father works in Kano",
+      "His mother is Hausa",
+      "He studied it at school"
+     ],
+     "a": "His father works in Kano"
+    },
+    {
+     "t": "choice",
+     "q": "“Ọmọ Ìbàdàn ni ọ́, àbí?” means…",
+     "o": [
+      "You're from Ibadan, aren't you?",
+      "Is your child in Ibadan?",
+      "Are you going to Ibadan?"
+     ],
+     "a": "You're from Ibadan, aren't you?"
+    },
+    {
+     "t": "choice",
+     "q": "Which languages does Tọ́lá speak well?",
+     "o": [
+      "English and French",
+      "Yoruba and Hausa",
+      "French and Hausa"
+     ],
+     "a": "English and French"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-family-photo",
+   "level": "A1",
+   "title": "A family photo",
+   "titleYo": "Àwòrán ìdílé",
+   "scenario": "Lunch break. Àdùnní shows her friend Bímpé a family photo on her phone.",
+   "after": [
+    "g-possession",
+    "family"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Àdùnní",
+     "role": "a young woman",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Bímpé",
+     "role": "her friend",
+     "the same age": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Bímpé, wo àwòrán yìí. Ìdílé mi nìyí.",
+     "en": "Bímpé, look at this picture. This is my family.",
+     "gloss": "Bímpé look picture this family my FOC.this",
+     "key": true,
+     "notes": "nìyí is ni + èyí: “this is”. Point and say X nìyí.",
+     "grammar": [
+      "g-possession"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-family-photo-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, ẹ pọ̀ o! Ta ni obìnrin yìí?",
+     "en": "Wow, there are lots of you! Who's this woman?",
+     "gloss": "ah you.PL be.many PART who FOC woman this",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-family-photo-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìyá mi ni. Wọ́n jẹ́ olùkọ́.",
+     "en": "That's my mother. She's a teacher.",
+     "gloss": "mother my FOC 3PL.HON be teacher",
+     "key": true,
+     "notes": "Àdùnní says wọ́n, the respectful “they”, for her mother, even in a photo.",
+     "grammar": [
+      "g-to-be",
+      "g-subj-pron"
+     ],
+     "id": "d-family-photo-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wọ́n rẹwà gan-an! Bàbá rẹ dà?",
+     "en": "She's really beautiful! Where's your dad?",
+     "gloss": "3PL.HON be.beautiful really father your where.is",
+     "notes": "X dà? is a quick, casual “where's X?”",
+     "id": "d-family-photo-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wọn kò sí nínú rẹ̀. Wọ́n ya fọ́tò yìí.",
+     "en": "He isn't in it. He took this photo.",
+     "gloss": "3PL.HON NEG be.at inside its 3PL.HON take photo this",
+     "key": true,
+     "notes": "kò sí is the negative of wà. wọ́n loses its high tone before kò: wọn kò.",
+     "grammar": [
+      "g-negation-1"
+     ],
+     "id": "d-family-photo-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ọmọkùnrin yìí ńkọ́?",
+     "en": "And this boy?",
+     "gloss": "boy this what.about",
+     "id": "d-family-photo-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àbúrò mi ni, Ṣeun. Ó ń lọ sí ilé ìwé.",
+     "en": "That's my younger brother, Ṣeun. He goes to school.",
+     "gloss": "younger.sibling my FOC Ṣeun 3SG PROG go to house book",
+     "key": true,
+     "notes": "Plain ó for a younger brother. ilé ìwé, “house of books”, is a school.",
+     "grammar": [
+      "g-subj-pron",
+      "g-aspect-1"
+     ],
+     "id": "d-family-photo-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ̀gbọ́n àti àbúrò mélòó lo ní?",
+     "en": "How many brothers and sisters have you got?",
+     "gloss": "older.sibling and younger.sibling how.many FOC.you have",
+     "key": true,
+     "notes": "mélòó “how many” comes after the noun.",
+     "grammar": [
+      "g-numbers-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-family-photo-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo ní ẹ̀gbọ́n kan àti àbúrò méjì. Ìyá mi bí ọmọ mẹ́rin.",
+     "en": "One older and two younger. My mother had four children.",
+     "gloss": "I have older.sibling one and younger.sibling two mother my bear child four",
+     "key": true,
+     "grammar": [
+      "g-to-be",
+      "g-numbers-1"
+     ],
+     "id": "d-family-photo-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ̀yin mẹ́rin! Mi ò ní ẹ̀gbọ́n tàbí àbúrò. Ọmọ kan ṣoṣo ni mí.",
+     "en": "Four of you! I haven't got any brothers or sisters. I'm an only child.",
+     "gloss": "you.PL four I NEG have older.sibling or younger.sibling child one only FOC me",
+     "key": true,
+     "grammar": [
+      "g-negation-1",
+      "g-to-be"
+     ],
+     "id": "d-family-photo-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé o fẹ́ àbúrò? Mú Ṣeun!",
+     "en": "Do you want a little brother? Take Ṣeun!",
+     "gloss": "Q you want younger.sibling take Ṣeun",
+     "notes": "A friendly joke.",
+     "id": "d-family-photo-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá o! Ṣùgbọ́n ìdílé rẹ dára gan-an.",
+     "en": "No thanks! But your family is lovely.",
+     "gloss": "no PART but family your be.good really",
+     "id": "d-family-photo-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Yoruba has no everyday word for “brother” or “sister”. You say {ẹ̀gbọ́n} (older sibling) or {àbúrò} (younger sibling), and add {ọkùnrin} (male) or {obìnrin} (female) only if you need to. Age matters more than sex.",
+    "Parents and other elders are {wọ́n}, even when they are only in a photo. A younger brother or sister is {ó}.",
+    "Families are wide: cousins are often called {ẹ̀gbọ́n} or {àbúrò} too, so “my brother” may turn out to be a cousin.",
+    "In families where a man has more than one wife, {ọmọ ìyá} (“mother's child”) marks a brother or sister with the same mother."
+   ],
+   "real": [
+    "{nìyí} (“this is”) is {ni} + {èyí}; {lo} in {mélòó lo ní} is {ni} + {o}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is Àdùnní's mother's job?",
+     "o": [
+      "Teacher",
+      "Doctor",
+      "Trader"
+     ],
+     "a": "Teacher"
+    },
+    {
+     "t": "choice",
+     "q": "Why isn't her dad in the photo?",
+     "o": [
+      "He took it",
+      "He was at work",
+      "He was asleep"
+     ],
+     "a": "He took it"
+    },
+    {
+     "t": "choice",
+     "q": "How many children did Àdùnní's mother have?",
+     "o": [
+      "Four",
+      "Three",
+      "Two"
+     ],
+     "a": "Four"
+    },
+    {
+     "t": "choice",
+     "q": "Who is Ṣeun?",
+     "o": [
+      "Her younger brother",
+      "Her older brother",
+      "Her cousin"
+     ],
+     "a": "Her younger brother"
+    },
+    {
+     "t": "choice",
+     "q": "“Ọmọ kan ṣoṣo ni mí” means…",
+     "o": [
+      "I'm an only child.",
+      "I have one child.",
+      "I'm the first child."
+     ],
+     "a": "I'm an only child."
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-taxi",
+   "level": "A2",
+   "title": "Taking an okada",
+   "titleYo": "Wíwọ ọ̀kadà",
+   "scenario": "Bọ́sẹ̀ needs to get across Ibadan to Bódìjà. She stops an okada (motorbike taxi) ridden by an older man and agrees the fare.",
+   "after": [
+    "d-directions",
+    "g-numbers-2",
+    "travel"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bọ́sẹ̀",
+     "role": "a student in her twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Àlàó",
+     "role": "an okada rider in his forties",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ọlọ́kadà! Ẹ jọ̀ọ́, mo ń lọ sí Bódìjà.",
+     "en": "Okada! Excuse me, I'm going to Bodija.",
+     "gloss": "okada.rider you.HON please I PROG go to Bódìjà",
+     "key": true,
+     "notes": "ọlọ́kadà = oní + ọ̀kadà, “okada owner”: the rider.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-taxi-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ibo gan-an ní Bódìjà?",
+     "en": "Where exactly in Bodija?",
+     "gloss": "where exactly in Bódìjà",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-taxi-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Lẹ́gbẹ̀ẹ́ ọjà Bódìjà. Èló ni?",
+     "en": "Near Bodija market. How much?",
+     "gloss": "beside market Bódìjà how.much FOC",
+     "key": true,
+     "grammar": [
+      "g-location",
+      "g-questions-2"
+     ],
+     "id": "d-taxi-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹgbẹ̀rún kan ààbọ̀.",
+     "en": "One thousand five hundred.",
+     "gloss": "thousand one half",
+     "notes": "ẹgbẹ̀rún kan ààbọ̀: “one thousand and a half”.",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-taxi-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà, ó wọ́n jù! Mo máa ń san ẹgbẹ̀ta.",
+     "en": "Ah, that's too much! I usually pay six hundred.",
+     "gloss": "ah it be.expensive too.much I HAB PROG pay six.hundred",
+     "key": true,
+     "notes": "ẹgbẹ̀ta is 600 (3 × 200).",
+     "grammar": [
+      "g-habitual",
+      "g-numbers-2"
+     ],
+     "id": "d-taxi-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "«Aunty», epo ti wọ́n gan-an báyìí. Ẹ mú ẹgbẹ̀rún kan wá.",
+     "en": "Aunty, fuel's really expensive now. Make it a thousand.",
+     "gloss": "aunty fuel PERF be.expensive really now you.HON take thousand one come",
+     "notes": "mú … wá, literally “take … come”: “bring”.",
+     "grammar": [
+      "g-serial"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-taxi-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ jẹ́ ká ṣe ẹgbẹ̀rin.",
+     "en": "Let's say eight hundred.",
+     "gloss": "you.HON let we make eight.hundred",
+     "key": true,
+     "notes": "ẹgbẹ̀rin is 800 (4 × 200).",
+     "grammar": [
+      "g-imperative",
+      "g-numbers-2"
+     ],
+     "id": "d-taxi-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa, ẹ wá. Ẹ dé «helmet» yìí.",
+     "en": "OK, come on. Put this helmet on.",
+     "gloss": "it good you.HON come you.HON put.on helmet this",
+     "notes": "dé is “put on” for anything worn on the head: a cap, a head-tie, a helmet.",
+     "real": [
+      "code-switch",
+      "contraction"
+     ],
+     "id": "d-taxi-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé. Ẹ jọ̀ọ́, ẹ má sáré jù o.",
+     "en": "Thanks. Please don't go too fast.",
+     "gloss": "you.HON thank you.HON please you.HON don't run too.much PART",
+     "key": true,
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-taxi-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ má bẹ̀rù. Ọ̀nà wo ni kí n gbà?",
+     "en": "Don't worry. Which way shall I go?",
+     "gloss": "you.HON don't fear road which FOC that I take",
+     "notes": "Ẹ má bẹ̀rù, literally “don't fear”.",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-taxi-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ máa lọ tààrà. Ní ìkóríta kejì, ẹ yà sí ọ̀tún.",
+     "en": "Keep going straight. At the second junction, turn right.",
+     "gloss": "you.HON keep go straight at junction second you.HON turn to right",
+     "key": true,
+     "grammar": [
+      "g-imperative",
+      "g-location"
+     ],
+     "id": "d-taxi-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ṣé ibí ni?",
+     "en": "Is it here?",
+     "gloss": "Q here FOC",
+     "id": "d-taxi-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni. Ẹ dúró níwájú ilé aláwọ̀ ewé yẹn. Owó yín rèé.",
+     "en": "Yes. Stop in front of that green house. Here's your money.",
+     "gloss": "so FOC you.HON stop in.front house of.colour leaf that money your.HON here.is",
+     "key": true,
+     "notes": "aláwọ̀ ewé, “having the colour of leaves”: green.",
+     "grammar": [
+      "g-location",
+      "g-qualifiers"
+     ],
+     "id": "d-taxi-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé, «Aunty». Ó dàbọ̀ o!",
+     "en": "Thank you, Aunty. Bye!",
+     "gloss": "you.HON thank aunty it until.return PART",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-taxi-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Agree the fare before you get on. The first price leaves room to bargain; meet in the middle, with good humour.",
+    "Okadas get through traffic fast but are risky: ask for a helmet. Lagos has banned them from many areas, so there you may need a bus, a car or a ride-hailing app instead.",
+    "Riders and drivers call women customers «Aunty» or {Màmá} and men «Oga» ({ọ̀gá}, “boss”). Strangers doing business usually use the polite {ẹ} with each other, whatever their ages.",
+    "Fares follow fuel prices, which is the rider's argument here."
+   ],
+   "real": [
+    "Nigerian English forms of address («Aunty», «Oga») are used inside Yoruba all the time."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Where in Bodija is Bọ́sẹ̀ going?",
+     "o": [
+      "Near the market",
+      "Near the hospital",
+      "Near the church"
+     ],
+     "a": "Near the market"
+    },
+    {
+     "t": "choice",
+     "q": "What price does the rider ask first?",
+     "o": [
+      "₦1,500",
+      "₦1,000",
+      "₦800"
+     ],
+     "a": "₦1,500"
+    },
+    {
+     "t": "choice",
+     "q": "What fare do they agree on?",
+     "o": [
+      "₦800",
+      "₦600",
+      "₦1,000"
+     ],
+     "a": "₦800"
+    },
+    {
+     "t": "choice",
+     "q": "Why does the rider say the price is high?",
+     "o": [
+      "Fuel is expensive",
+      "The road is bad",
+      "It's late at night"
+     ],
+     "a": "Fuel is expensive"
+    },
+    {
+     "t": "choice",
+     "q": "What does Bọ́sẹ̀ ask the rider not to do?",
+     "o": [
+      "Go too fast",
+      "Take the long way",
+      "Talk on the phone"
+     ],
+     "a": "Go too fast"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-doctor",
+   "level": "A2",
+   "title": "At the clinic",
+   "titleYo": "Ní ilé ìwòsàn",
+   "scenario": "Fúnkẹ́ has felt ill since Sunday. She sees Dr Ọlágúnjú, an older doctor, at a clinic in Ọ̀ṣogbo.",
+   "after": [
+    "g-imperative",
+    "body"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Fúnkẹ́",
+     "role": "a young woman",
+     "the patient": null,
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Dókítà Ọlágúnjú",
+     "role": "a doctor in his fifties",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàárọ̀, dókítà.",
+     "en": "Good morning, doctor.",
+     "gloss": "you.HON greet.morning doctor",
+     "key": true,
+     "real": [
+      "contraction"
+     ],
+     "id": "d-doctor-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàárọ̀. Jókòó. Kí ló ń ṣe ọ́?",
+     "en": "Morning. Sit down. What's the matter?",
+     "gloss": "greet.morning sit what FOC.3SG PROG do you",
+     "key": true,
+     "notes": "Kí ló ń ṣe ọ́?, literally “what is doing you?”, asks what's wrong. ló = ni + ó.",
+     "real": [
+      "elision"
+     ],
+     "id": "d-doctor-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Orí ń fọ́ mi, ara mi sì ń gbóná.",
+     "en": "I've got a headache, and I feel feverish.",
+     "gloss": "head PROG break me body my and PROG be.hot",
+     "key": true,
+     "notes": "Pain happens to you: Orí ń fọ́ mi, “my head is breaking me”. Ara mi ń gbóná, “my body is hot”.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-doctor-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Pẹ̀lẹ́. Ìgbà wo ló bẹ̀rẹ̀?",
+     "en": "Sorry to hear that. When did it start?",
+     "gloss": "sorry time which FOC.3SG begin",
+     "notes": "Pẹ̀lẹ́ shows sympathy. It is not an apology.",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-doctor-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Láti ọjọ́ Àìkú. Inú mi náà ń run mí. Mi ò lè jẹun dáadáa.",
+     "en": "Since Sunday. My stomach hurts too. I can't eat properly.",
+     "gloss": "from day Sunday inside my too PROG ache me I NEG can eat well",
+     "key": true,
+     "notes": "Inú ń run mí: “I have a stomach ache”.",
+     "grammar": [
+      "g-negation-1"
+     ],
+     "id": "d-doctor-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Jẹ́ kí n yẹ̀ ọ́ wò.",
+     "en": "Let me examine you.",
+     "gloss": "let that I check you look",
+     "notes": "yẹ̀ … wò “examine” is a split verb: the object goes in the middle.",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-doctor-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ibà ni. Ṣé o máa ń sùn nínú àwọ̀n ẹ̀fọn?",
+     "en": "It's malaria. Do you sleep under a mosquito net?",
+     "gloss": "fever FOC Q you HAB PROG sleep inside net mosquito",
+     "key": true,
+     "notes": "ibà means both fever and malaria.",
+     "grammar": [
+      "g-habitual"
+     ],
+     "id": "d-doctor-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Rárá o. Ṣé ó burú?",
+     "en": "No. Is it serious?",
+     "gloss": "no PART Q 3SG be.bad",
+     "id": "d-doctor-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò burú jù. Màá kọ oògùn fún ọ. Lò ó lẹ́ẹ̀mẹ́ta lóòjọ́.",
+     "en": "It's not too bad. I'll prescribe some medicine. Take it three times a day.",
+     "gloss": "NEG be.bad too.much I.FUT write medicine for you use 3SG times.three daily",
+     "key": true,
+     "notes": "kọ oògùn, “write medicine”: prescribe. You “use” (lò) medicine rather than “take” it.",
+     "grammar": [
+      "g-future",
+      "g-imperative"
+     ],
+     "id": "d-doctor-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mu omi púpọ̀, kí o sì sinmi.",
+     "en": "Drink plenty of water, and rest.",
+     "gloss": "drink water much that you and rest",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-doctor-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé mo lè lọ síbi iṣẹ́ lọ́la?",
+     "en": "Can I go to work tomorrow?",
+     "gloss": "Q I can go to.place work tomorrow",
+     "notes": "síbi = sí ibi, “to the place of”.",
+     "real": [
+      "elision"
+     ],
+     "id": "d-doctor-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá. Sinmi fún ọjọ́ méjì.",
+     "en": "No. Rest for two days.",
+     "gloss": "no rest for day two",
+     "id": "d-doctor-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa, dókítà. Ẹ ṣé gan-an.",
+     "en": "All right, doctor. Thank you very much.",
+     "gloss": "it good doctor you.HON thank very",
+     "key": true,
+     "id": "d-doctor-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò tọ́pẹ́. Ara á yá o.",
+     "en": "Not at all. Get well soon.",
+     "gloss": "NEG reach.thanks body FUT be.well PART",
+     "key": true,
+     "notes": "Ara á yá, literally “the body will be well”: get well soon.",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-doctor-l14",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àmín, ẹ ṣé.",
+     "en": "Amen, thank you.",
+     "gloss": "amen you.HON thank",
+     "id": "d-doctor-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "{Ibà} covers fever and malaria. Malaria is so common that many people call any fever {ibà}, but a proper test is worth having.",
+    "Pain is said with the body part as the subject: {Orí ń fọ́ mi} (I have a headache), {Inú ń run mí} (I have a stomach ache), {Ẹsẹ̀ ń dùn mí} (my leg hurts).",
+    "Say {Pẹ̀lẹ́ o} to anyone who is ill or hurt. To an elder who is ill, say {Ẹ kú àìsàn}. People answer {Ara á yá} with {Àmín}.",
+    "Many families also use {àgbo}, herbal remedies boiled from leaves and roots, alongside hospital medicine. Tell the doctor if you are taking any."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What are Fúnkẹ́'s symptoms?",
+     "o": [
+      "A headache, a fever and a stomach ache",
+      "A cough and a cold",
+      "A sore leg"
+     ],
+     "a": "A headache, a fever and a stomach ache"
+    },
+    {
+     "t": "choice",
+     "q": "When did it start?",
+     "o": [
+      "Sunday",
+      "Yesterday",
+      "Last month"
+     ],
+     "a": "Sunday"
+    },
+    {
+     "t": "choice",
+     "q": "What does the doctor say it is?",
+     "o": [
+      "Malaria",
+      "A cold",
+      "Food poisoning"
+     ],
+     "a": "Malaria"
+    },
+    {
+     "t": "choice",
+     "q": "How often should she take the medicine?",
+     "o": [
+      "Three times a day",
+      "Once a day",
+      "Twice a day"
+     ],
+     "a": "Three times a day"
+    },
+    {
+     "t": "choice",
+     "q": "“Ara á yá” means…",
+     "o": [
+      "Get well soon",
+      "Take your medicine",
+      "Go home and rest"
+     ],
+     "a": "Get well soon"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-tailor",
+   "level": "A2",
+   "title": "At the tailor's",
+   "titleYo": "Lọ́dọ̀ aránṣọ",
+   "scenario": "Kẹ́mi brings fabric for her friend's wedding to Ìyá Ìbùkún, the tailor she has used for years.",
+   "after": [
+    "d-market",
+    "clothing"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Kẹ́mi",
+     "role": "a customer in her twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Ìbùkún",
+     "role": "a tailor in her fifties",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kú iṣẹ́ o, mà.",
+     "en": "Hello, ma'am. Well done with your work.",
+     "gloss": "you.HON greet work PART ma'am",
+     "key": true,
+     "notes": "She is at her sewing machine, so Kẹ́mi greets her work.",
+     "id": "d-tailor-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, Kẹ́mi! Káàbọ̀. Kí ni mo lè ṣe fún ọ?",
+     "en": "Ah, Kẹ́mi! Welcome. What can I do for you?",
+     "gloss": "ah Kẹ́mi welcome what FOC I can do for you",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-tailor-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo fẹ́ kí ẹ bá mi rán aṣọ ẹbí yìí. Ìgbéyàwó ọ̀rẹ́ mi ni.",
+     "en": "I'd like you to sew this aso ebi for me. It's for my friend's wedding.",
+     "gloss": "I want that you.HON with me sew cloth family this wedding friend my FOC",
+     "key": true,
+     "notes": "bá mi + verb: do something for me. aṣọ ẹbí is the fabric everyone close to the couple wears.",
+     "id": "d-tailor-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Aṣọ yìí dára o! Irú «style» wo lo fẹ́?",
+     "en": "This fabric is lovely! What style do you want?",
+     "gloss": "cloth this be.good PART kind style which FOC.you want",
+     "key": true,
+     "grammar": [
+      "g-questions-2"
+     ],
+     "real": [
+      "code-switch",
+      "elision"
+     ],
+     "id": "d-tailor-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bùbá àti ìró. Ẹ wo àwòrán yìí lórí fóònù mi.",
+     "en": "A buba and wrapper. Look at this picture on my phone.",
+     "gloss": "buba and wrapper you.HON look picture this on phone my",
+     "notes": "Customers often show the tailor a photo of a style they like.",
+     "id": "d-tailor-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo rí i. Ó rọrùn. Dúró, kí n wọ̀n ọ́.",
+     "en": "I see. That's easy. Stand up so I can measure you.",
+     "gloss": "I see 3SG 3SG be.easy stand that I measure you",
+     "key": true,
+     "notes": "wọ̀n “measure”; ìwọ̀n “measurement”.",
+     "id": "d-tailor-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ jọ̀ọ́, ẹ má jẹ́ kí ó há jù o.",
+     "en": "Please don't make it too tight.",
+     "gloss": "you.HON please you.HON don't let that 3SG be.tight too.much PART",
+     "key": true,
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-tailor-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí wàhálà. Ṣùgbọ́n apá rẹ̀ ńkọ́, ṣé kí ó gùn tàbí kí ó kúrú?",
+     "en": "No problem. And the sleeves: long or short?",
+     "gloss": "NEG be.there trouble but arm its what.about Q that 3SG be.long or that 3SG be.short",
+     "notes": "apá “arm” is also a sleeve.",
+     "id": "d-tailor-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kí ó kúrú, mà. Ìgbà wo ló máa parí?",
+     "en": "Short, ma'am. When will it be ready?",
+     "gloss": "that 3SG be.short ma'am time which FOC.3SG FUT finish",
+     "key": true,
+     "grammar": [
+      "g-questions-2",
+      "g-future"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-tailor-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wá gbà á lọ́jọ́ Ẹtì tó ń bọ̀.",
+     "en": "Come and collect it next Friday.",
+     "gloss": "come take 3SG on.day Friday REL PROG come",
+     "key": true,
+     "notes": "tó ń bọ̀, “that is coming”: next.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-tailor-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọjọ́ Àbámẹ́ta ni ìgbéyàwó náà o. Ẹ má jẹ́ kí ó pẹ́!",
+     "en": "The wedding's on Saturday, mind. Please don't let it be late!",
+     "gloss": "day Saturday FOC wedding the PART you.HON don't let that 3SG be.late",
+     "key": true,
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-tailor-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Má bẹ̀rù. Ọjọ́ Ẹtì ni, mo ṣèlérí.",
+     "en": "Don't worry. Friday it is, I promise.",
+     "gloss": "don't fear day Friday FOC I promise",
+     "id": "d-tailor-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Èló ni owó iṣẹ́ yín?",
+     "en": "OK. How much do you charge?",
+     "gloss": "it good how.much FOC money work your.HON",
+     "notes": "owó iṣẹ́, “money for the work”: the tailor's charge. The fabric is yours already.",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-tailor-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "«Twenty thousand». San ìdajì báyìí, kí o san ìyókù lọ́jọ́ Ẹtì.",
+     "en": "Twenty thousand. Pay half now and the rest on Friday.",
+     "gloss": "twenty.thousand pay half now that you pay remainder on.day Friday",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-tailor-l14",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Owó rèé. Ẹ ṣé mà!",
+     "en": "Here's the money. Thank you, ma'am!",
+     "gloss": "money here.is you.HON thank ma'am",
+     "key": true,
+     "id": "d-tailor-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Many Nigerians buy fabric (ankara, lace, {aṣọ òkè}) and have it made up by a tailor ({aránṣọ}; in Lagos speech also {télọ̀}) rather than buying clothes ready-made.",
+    "For a wedding, the families and friends of the couple buy the same fabric ({aṣọ ẹbí}), and each person has it sewn in their own style.",
+    "Tailors are famous for running late before big events. Say the date of the event clearly, and collect early.",
+    "A woman's classic outfit is {bùbá} (top), {ìró} (wrapper) and {gèlè} (head-tie); a man's is {bùbá}, {ṣòkòtò} and {fìlà}, with an {agbádá} for big occasions."
+   ],
+   "real": [
+    "«style» is the everyday word for a clothing design, used inside Yoruba: {Irú «style» wo lo fẹ́?}"
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is the outfit for?",
+     "o": [
+      "A friend's wedding",
+      "A birthday",
+      "Work"
+     ],
+     "a": "A friend's wedding"
+    },
+    {
+     "t": "choice",
+     "q": "What style does Kẹ́mi want?",
+     "o": [
+      "A buba and wrapper",
+      "An agbada",
+      "A long gown"
+     ],
+     "a": "A buba and wrapper"
+    },
+    {
+     "t": "choice",
+     "q": "What does she ask the tailor not to do?",
+     "o": [
+      "Make it too tight",
+      "Make it too long",
+      "Use a different fabric"
+     ],
+     "a": "Make it too tight"
+    },
+    {
+     "t": "choice",
+     "q": "When should she collect it?",
+     "o": [
+      "Next Friday",
+      "Saturday",
+      "Tomorrow"
+     ],
+     "a": "Next Friday"
+    },
+    {
+     "t": "choice",
+     "q": "How much does she pay today?",
+     "o": [
+      "Half of twenty thousand",
+      "Twenty thousand",
+      "Nothing"
+     ],
+     "a": "Half of twenty thousand"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-weekend",
+   "level": "A2",
+   "title": "How was your weekend?",
+   "titleYo": "Báwo ni òpin ọ̀sẹ̀?",
+   "scenario": "Monday morning before a lecture. Ṣọlá asks her classmate Dayọ̀ about his weekend.",
+   "after": [
+    "g-aspect-1",
+    "g-negation-1",
+    "time"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ṣọlá",
+     "role": "a student",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Dayọ̀",
+     "role": "her classmate",
+     "the same age": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Dayọ̀! Báwo ni «weekend»?",
+     "en": "Dayọ̀! How was the weekend?",
+     "gloss": "Dayọ̀ how FOC weekend",
+     "key": true,
+     "notes": "Most people say «weekend» in English. The Yoruba is òpin ọ̀sẹ̀, “end of the week”.",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-weekend-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dùn gan-an! Mo lọ síbi ìgbéyàwó ẹ̀gbọ́n mi lọ́jọ́ Àbámẹ́ta.",
+     "en": "Really good! I went to my older brother's wedding on Saturday.",
+     "gloss": "it be.sweet really I go to.place wedding older.sibling my on.day Saturday",
+     "key": true,
+     "notes": "A bare action verb is past: mo lọ “I went”. lọ́jọ́ = ní ọjọ́, “on the day”.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-weekend-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà, ẹ kú oríire o! Ṣé ẹ jó dáadáa?",
+     "en": "Oh, congratulations to you all! Did you dance a lot?",
+     "gloss": "ah you.PL greet good.fortune PART Q you.PL dance well",
+     "notes": "ẹ here is plural: Dayọ̀ and his family.",
+     "id": "d-weekend-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "A jó títí di aago mọ́kànlá alẹ́! Ìwọ ńkọ́? Kí lo ṣe?",
+     "en": "We danced till eleven at night! What about you? What did you do?",
+     "gloss": "we dance until reach clock eleven night you.EMPH what.about what FOC.you do",
+     "key": true,
+     "grammar": [
+      "g-numbers-2",
+      "g-questions-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-weekend-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mi ò ṣe nǹkan kan lọ́jọ́ Àbámẹ́ta. Mo sùn, mo sì wo fíìmù.",
+     "en": "I didn't do anything on Saturday. I slept and watched films.",
+     "gloss": "I NEG do thing one on.day Saturday I sleep I and watch film",
+     "key": true,
+     "grammar": [
+      "g-negation-1"
+     ],
+     "id": "d-weekend-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Lánàá ńkọ́?",
+     "en": "And yesterday?",
+     "gloss": "yesterday what.about",
+     "notes": "On a Monday, lánàá “yesterday” is Sunday.",
+     "id": "d-weekend-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo lọ sí ṣọ́ọ̀ṣì láàárọ̀. Lẹ́yìn náà, mo lọ kí ìyá àgbà mi.",
+     "en": "I went to church in the morning. After that I went to see my grandmother.",
+     "gloss": "I go to church in.morning after that I go greet mother old my",
+     "key": true,
+     "notes": "lọ kí, “go and greet”: visit.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-weekend-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ṣé wọ́n wà dáadáa?",
+     "en": "Is she well?",
+     "gloss": "Q 3PL.HON be.at well",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "id": "d-weekend-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wọ́n wà. Wọ́n se iyán fún mi; ó dùn gan-an!",
+     "en": "She's fine. She made me pounded yam; it was delicious!",
+     "gloss": "3PL.HON be.at 3PL.HON cook pounded.yam for me it be.tasty really",
+     "id": "d-weekend-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Ṣé o ti ṣe «assignment» yẹn?",
+     "en": "Nice. Have you done that assignment?",
+     "gloss": "it good Q you PERF do assignment that",
+     "key": true,
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-weekend-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "«Assignment» wo?",
+     "en": "What assignment?",
+     "gloss": "assignment which",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-weekend-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ti Dókítà Bánkọ́lé! Wọ́n máa gbà á ní aago méjì ọ̀sán òní.",
+     "en": "Dr Bánkọ́lé's! She's collecting it at two this afternoon.",
+     "gloss": "of Doctor Bánkọ́lé 3PL.HON FUT take 3SG at clock two afternoon today",
+     "notes": "A lecturer is wọ́n, even when she isn't there.",
+     "grammar": [
+      "g-future",
+      "g-numbers-2"
+     ],
+     "id": "d-weekend-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà! Mi ò tíì ṣe é! Mo gbàgbé pátápátá.",
+     "en": "Oh no! I haven't done it! I completely forgot.",
+     "gloss": "ah I NEG yet do 3SG I forget completely",
+     "key": true,
+     "grammar": [
+      "g-negation-1"
+     ],
+     "id": "d-weekend-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó yá, bẹ̀rẹ̀ báyìí! Ọjọ́ Ajé ti dé o.",
+     "en": "Come on, start now! Monday's here.",
+     "gloss": "it be.ready begin now day Monday PERF arrive PART",
+     "id": "d-weekend-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Saturday is the big day for parties, weddings and funerals. Many people spend Sunday morning at church, and Friday afternoon is for prayers at the mosque.",
+    "Visiting grandparents and older relatives at the weekend is expected, and they will usually feed you.",
+    "Congratulations go to the whole family: {Ẹ kú oríire} takes plural {ẹ} even to a friend, because the good news belongs to all of them.",
+    "Students call a lecturer with a doctorate {Dókítà} and a professor {Ọ̀jọ̀gbọ́n}, and talk about them with {wọ́n}."
+   ],
+   "real": [
+    "Student talk is full of English («weekend», «assignment»), but time words like {lánàá} (yesterday) and {lọ́jọ́ Àbámẹ́ta} (on Saturday) stay Yoruba."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What did Dayọ̀ do on Saturday?",
+     "o": [
+      "Went to his brother's wedding",
+      "Watched films",
+      "Went to church"
+     ],
+     "a": "Went to his brother's wedding"
+    },
+    {
+     "t": "choice",
+     "q": "Until what time did they dance?",
+     "o": [
+      "Eleven at night",
+      "Two in the afternoon",
+      "Midnight"
+     ],
+     "a": "Eleven at night"
+    },
+    {
+     "t": "choice",
+     "q": "What did Ṣọlá's grandmother cook?",
+     "o": [
+      "Pounded yam",
+      "Jollof rice",
+      "Efo riro"
+     ],
+     "a": "Pounded yam"
+    },
+    {
+     "t": "choice",
+     "q": "What has Ṣọlá forgotten?",
+     "o": [
+      "The assignment",
+      "Her grandmother's birthday",
+      "The wedding"
+     ],
+     "a": "The assignment"
+    },
+    {
+     "t": "choice",
+     "q": "“Mi ò tíì ṣe é” means…",
+     "o": [
+      "I haven't done it yet.",
+      "I won't do it.",
+      "I did it yesterday."
+     ],
+     "a": "I haven't done it yet."
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-hotel",
+   "level": "A2",
+   "title": "Checking into a hotel",
+   "titleYo": "Ní ilé ìtura",
+   "scenario": "Mrs Adébáyọ̀ arrives at a small hotel in Abẹ́òkúta for a family event. Túndé, a young receptionist, checks her in.",
+   "after": [
+    "g-questions-2",
+    "home"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Túndé",
+     "role": "a receptionist in his early twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyáàfin Adébáyọ̀",
+     "role": "a guest in her sixties",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán mà. Ẹ káàbọ̀ sí Ilé Ìtura Ayọ̀.",
+     "en": "Good afternoon, ma'am. Welcome to the Ayọ̀ Hotel.",
+     "gloss": "you.HON greet.afternoon ma'am you.HON welcome to house rest Ayọ̀",
+     "key": true,
+     "notes": "ilé ìtura, “house of refreshment”, is a hotel.",
+     "real": [
+      "contraction"
+     ],
+     "id": "d-hotel-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé, ọmọ mi. Mo fẹ́ yàrá kan.",
+     "en": "Thank you, my dear. I'd like a room.",
+     "gloss": "you thank child my I want room one",
+     "key": true,
+     "notes": "She is older, so she uses o to him; he uses ẹ to her.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "id": "d-hotel-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa mà. Alẹ́ mélòó lẹ máa sùn?",
+     "en": "Certainly, ma'am. How many nights will you stay?",
+     "gloss": "it good ma'am night how.many FOC.you.HON FUT sleep",
+     "key": true,
+     "notes": "lẹ = ni + ẹ. sùn “sleep” also means “spend the night”.",
+     "grammar": [
+      "g-questions-2",
+      "g-future"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-hotel-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Alẹ́ méjì. Èló ni yàrá kan fún alẹ́ kan?",
+     "en": "Two nights. How much is a room for one night?",
+     "gloss": "night two how.much FOC room one for night one",
+     "key": true,
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-hotel-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "«Twenty-five thousand» ni yàrá kékeré, «forty thousand» ni yàrá ńlá.",
+     "en": "A small room is twenty-five thousand, a big room forty thousand.",
+     "gloss": "twenty-five.thousand FOC room small forty.thousand FOC room big",
+     "grammar": [
+      "g-qualifiers"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-hotel-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Màá gba yàrá kékeré. Ṣé oúnjẹ àárọ̀ wà nínú rẹ̀?",
+     "en": "I'll take a small room. Is breakfast included?",
+     "gloss": "I.FUT take room small Q food morning be.at inside its",
+     "key": true,
+     "notes": "oúnjẹ àárọ̀, “morning food”: breakfast. wà nínú rẹ̀, “is inside it”: included.",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-hotel-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni mà. Oúnjẹ àárọ̀ máa ń wà láti aago méje sí aago mẹ́wàá.",
+     "en": "Yes, ma'am. Breakfast is from seven to ten.",
+     "gloss": "so FOC ma'am food morning HAB PROG be.at from clock seven to clock ten",
+     "notes": "láti … sí …: “from … to …”.",
+     "grammar": [
+      "g-habitual",
+      "g-numbers-2"
+     ],
+     "id": "d-hotel-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Ṣé iná máa ń wà ní gbogbo ìgbà?",
+     "en": "Good. Is there power all the time?",
+     "gloss": "it good Q light HAB PROG be.at at all time",
+     "key": true,
+     "notes": "iná is fire, light and electricity.",
+     "grammar": [
+      "g-habitual"
+     ],
+     "id": "d-hotel-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni mà, a ní «generator» àti «solar».",
+     "en": "Yes, ma'am, we have a generator and solar power.",
+     "gloss": "so FOC ma'am we have generator and solar",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-hotel-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dára. Ṣé mo lè san owó pẹ̀lú «transfer»?",
+     "en": "Good. Can I pay by transfer?",
+     "gloss": "it be.good Q I can pay money with transfer",
+     "key": true,
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-hotel-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ lè ṣe «transfer», tàbí kí ẹ lo «card». Ẹ jọ̀ọ́, orúkọ yín ńkọ́?",
+     "en": "You can do a transfer, or use a card. And your name, please?",
+     "gloss": "you.HON can do transfer or that you.HON use card you.HON please name your.HON what.about",
+     "grammar": [
+      "g-possession"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-hotel-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Adébáyọ̀ ni. Ìyáàfin Adébáyọ̀.",
+     "en": "Adébáyọ̀. Mrs Adébáyọ̀.",
+     "gloss": "Adébáyọ̀ FOC Mrs Adébáyọ̀",
+     "id": "d-hotel-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé mà. Kọ́kọ́rọ́ yín rèé: yàrá kejìlá, ní àjà kejì. Ṣé kí n bá yín gbé àpò yín?",
+     "en": "Thank you, ma'am. Here's your key: room twelve, on the second floor. Shall I carry your bag for you?",
+     "gloss": "you.HON thank ma'am key your.HON here.is room twelfth at floor second Q that I with you.HON carry bag your.HON",
+     "key": true,
+     "notes": "yàrá kejìlá, “the twelfth room”: room twelve. bá yín gbé, “carry with you”: carry for you.",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-hotel-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé, ọmọ mi. Ọlọ́run á bùkún fún ọ.",
+     "en": "Thank you, my child. God bless you.",
+     "gloss": "you thank child my God FUT bless for you",
+     "notes": "Elders often thank a younger person with a blessing.",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-hotel-l14",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àmín mà. Ẹ sinmi dáadáa o.",
+     "en": "Amen, ma'am. Have a good rest.",
+     "gloss": "amen ma'am you.HON rest well PART",
+     "key": true,
+     "id": "d-hotel-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Hotel staff use {ẹ} with {sà} or {mà} for guests, especially older ones. An older guest answers with {o}, and often with a blessing.",
+    "Power cuts are common in Nigeria, so hotels advertise their generators and solar power. It's normal to ask about power ({iná}) and water.",
+    "Bank transfers are the everyday way to pay in Nigeria, at hotels and at market stalls alike; cash and cards are used too.",
+    "Offering to carry an older person's bag is ordinary good manners, not just hotel service."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "How many nights will Mrs Adébáyọ̀ stay?",
+     "o": [
+      "Two",
+      "One",
+      "Three"
+     ],
+     "a": "Two"
+    },
+    {
+     "t": "choice",
+     "q": "How much is a small room for one night?",
+     "o": [
+      "₦25,000",
+      "₦40,000",
+      "₦12,000"
+     ],
+     "a": "₦25,000"
+    },
+    {
+     "t": "choice",
+     "q": "When is breakfast?",
+     "o": [
+      "From seven to ten",
+      "From six to nine",
+      "From eight to eleven"
+     ],
+     "a": "From seven to ten"
+    },
+    {
+     "t": "choice",
+     "q": "How can she pay?",
+     "o": [
+      "By transfer or card",
+      "Only in cash",
+      "Only when she leaves"
+     ],
+     "a": "By transfer or card"
+    },
+    {
+     "t": "choice",
+     "q": "What does she do when Túndé offers to carry her bag?",
+     "o": [
+      "She thanks him and blesses him",
+      "She refuses",
+      "She asks for another room"
+     ],
+     "a": "She thanks him and blesses him"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-cooking",
+   "level": "A2",
+   "title": "Cooking efo riro with Grandma",
+   "titleYo": "Sísè ẹ̀fọ́ rírò pẹ̀lú ìyá àgbà",
+   "scenario": "Saturday morning in Ọ̀ṣogbo. Bùkọ́lá, visiting from Lagos, asks her grandmother to teach her to cook efo riro.",
+   "after": [
+    "g-imperative",
+    "food"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ìyá àgbà",
+     "role": "Bùkọ́lá's grandmother",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Bùkọ́lá",
+     "role": "her granddaughter",
+     "in her twenties": null,
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "Ìyá àgbà, ẹ káàárọ̀ o.",
+     "en": "Good morning, Grandma.",
+     "gloss": "mother old you.HON greet.morning PART",
+     "key": true,
+     "notes": "She kneels as she greets her grandmother.",
+     "real": [
+      "contraction"
+     ],
+     "id": "d-cooking-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Káàárọ̀, ọmọ mi. Ṣé o jí dáadáa?",
+     "en": "Good morning, my child. Did you sleep well?",
+     "gloss": "greet.morning child my Q you wake well",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-cooking-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo jí dáadáa. Ẹ jọ̀ọ́, mo fẹ́ kọ́ bí a ṣe ń se ẹ̀fọ́ rírò.",
+     "en": "Yes, thank you. Please, I want to learn how to make efo riro.",
+     "gloss": "I wake well you.HON please I want learn how we do PROG cook vegetable stirred",
+     "key": true,
+     "notes": "bí a ṣe ń …, “how we …”: how to. se “cook” is a different word from ṣe “do”.",
+     "id": "d-cooking-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa! Kọ́kọ́ fọ ọwọ́ rẹ. Lẹ́yìn náà, fọ ẹ̀fọ́ yìí kí o sì gé e.",
+     "en": "Good! First wash your hands. Then wash these greens and chop them.",
+     "gloss": "it good first wash hand your after that wash vegetable this that you and cut 3SG",
+     "key": true,
+     "notes": "Bare commands are normal from an elder to a younger person. kọ́kọ́ “first” goes before the verb.",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-cooking-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ṣé kí n gé e kéékèèké?",
+     "en": "Should I chop them small?",
+     "gloss": "Q that I cut 3SG small.small",
+     "id": "d-cooking-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni. Ní báyìí, da epo pupa sínú ìkòkò, kí o gbé e sórí iná.",
+     "en": "Yes. Now pour palm oil into the pot and put it on the fire.",
+     "gloss": "so FOC at now pour oil red into pot that you lift 3SG onto fire",
+     "key": true,
+     "notes": "sínú = sí inú “into”; sórí = sí orí “onto”.",
+     "real": [
+      "elision"
+     ],
+     "id": "d-cooking-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Epo ti gbóná. Kí ni kí n fi sí i báyìí?",
+     "en": "The oil's hot. What do I put in now?",
+     "gloss": "oil PERF be.hot what FOC that I put to 3SG now",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-cooking-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Da ata yìí sí i. Máa rò ó o; má jẹ́ kí ó jóná.",
+     "en": "Pour in this pepper. Keep stirring; don't let it burn.",
+     "gloss": "pour pepper this to 3SG keep stir 3SG PART don't let that 3SG burn",
+     "key": true,
+     "notes": "The “pepper” is fresh peppers, tomatoes and onions ground together. máa + verb as a command: “keep …ing”.",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-cooking-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó ti ń hó! Ṣé kí n fi ẹran àti ẹja kún un?",
+     "en": "It's bubbling! Shall I add the meat and fish?",
+     "gloss": "3SG PERF PROG boil Q that I put meat and fish add 3SG",
+     "notes": "fi … kún “add … to”.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-cooking-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni, àti irú díẹ̀. Fi iyọ̀ àti «Maggi» sí i.",
+     "en": "Yes, and a little iru. Add salt and a stock cube.",
+     "gloss": "so FOC and locust.beans little put salt and Maggi to 3SG",
+     "notes": "irú: fermented locust beans, strong-smelling and essential. «Maggi», a brand name, means any stock cube.",
+     "real": [
+      "code-switch"
+     ],
+     "verify": true,
+     "id": "d-cooking-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìyá àgbà, ẹ tọ́ ọ wò. Ṣé ó dùn?",
+     "en": "Grandma, taste it. Is it good?",
+     "gloss": "mother old you.HON taste 3SG look Q 3SG be.tasty",
+     "key": true,
+     "notes": "tọ́ … wò “taste” is a split verb, like yẹ̀ … wò “examine”.",
+     "id": "d-cooking-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dùn! Fi ẹ̀fọ́ sí i báyìí, kí o rò ó fún ìṣẹ́jú márùn-ún, kí o sì pa iná.",
+     "en": "Delicious! Now put the greens in, stir for five minutes, then turn off the fire.",
+     "gloss": "3SG be.tasty put vegetable to 3SG now that you stir 3SG for minute five that you and kill fire",
+     "key": true,
+     "notes": "The greens go in last so they stay fresh. pa iná, “kill the fire”: turn it off.",
+     "grammar": [
+      "g-imperative",
+      "g-numbers-1"
+     ],
+     "id": "d-cooking-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Òórùn rẹ̀ dùn gan-an!",
+     "en": "It smells wonderful!",
+     "gloss": "smell its be.sweet really",
+     "id": "d-cooking-l13",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yá, bu ọbẹ̀ fún bàbá àgbà rẹ. Àwọn àgbà máa ń kọ́kọ́ jẹun.",
+     "en": "Right, dish some up for your grandfather. Elders eat first.",
+     "gloss": "it be.ready dish.out soup for father old your PL elder HAB PROG first eat",
+     "key": true,
+     "grammar": [
+      "g-habitual"
+     ],
+     "id": "d-cooking-l14",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa mà. Ẹ ṣé tí ẹ kọ́ mi!",
+     "en": "Yes, ma'am. Thank you for teaching me!",
+     "gloss": "it good ma'am you.HON thank REL you.HON teach me",
+     "key": true,
+     "id": "d-cooking-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "A granddaughter kneels ({kúnlẹ̀}) to greet her grandmother in the morning; a grandson prostrates ({dọ̀bálẹ̀}) or bows.",
+    "Cooking is learned by watching and helping, not from written recipes. Older cooks measure by eye and taste: {díẹ̀}, “a little”, is the usual amount.",
+    "{Ẹ̀fọ́ rírò} (“stirred greens”) is a rich vegetable soup made with palm oil, pepper, {irú}, meat and fish, and eaten with {iyán} or {ẹ̀bà}.",
+    "In many homes the head of the house and the elders are served first."
+   ],
+   "real": [
+    "«Maggi» for any stock cube is a brand name that became an ordinary word in Nigeria."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Grandma tell Bùkọ́lá to do first?",
+     "o": [
+      "Wash her hands",
+      "Light the fire",
+      "Buy pepper"
+     ],
+     "a": "Wash her hands"
+    },
+    {
+     "t": "choice",
+     "q": "What goes into the pot first?",
+     "o": [
+      "Palm oil",
+      "The greens",
+      "The meat"
+     ],
+     "a": "Palm oil"
+    },
+    {
+     "t": "choice",
+     "q": "When do the greens go in?",
+     "o": [
+      "Last, for about five minutes",
+      "First",
+      "With the meat"
+     ],
+     "a": "Last, for about five minutes"
+    },
+    {
+     "t": "choice",
+     "q": "Who is served first?",
+     "o": [
+      "Bùkọ́lá's grandfather",
+      "Bùkọ́lá",
+      "The neighbours"
+     ],
+     "a": "Bùkọ́lá's grandfather"
+    },
+    {
+     "t": "choice",
+     "q": "“Ẹ tọ́ ọ wò” means…",
+     "o": [
+      "Taste it",
+      "Stir it",
+      "Cover it"
+     ],
+     "a": "Taste it"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-invite",
+   "level": "A2",
+   "title": "Making plans",
+   "titleYo": "Ṣíṣe ètò",
+   "scenario": "Tóyìn bumps into her friend Gbénga after work and invites him to see a new Yoruba film.",
+   "after": [
+    "g-future",
+    "time"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Tóyìn",
+     "role": "a young woman",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Gbénga",
+     "role": "her friend",
+     "the same age": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Gbénga, ṣé o ti gbọ́? Fíìmù Yorùbá tuntun kan ti jáde.",
+     "en": "Gbénga, have you heard? There's a new Yoruba film out.",
+     "gloss": "Gbénga Q you PERF hear film Yoruba new one PERF come.out",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-invite-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Lóòótọ́? Mo fẹ́ wò ó!",
+     "en": "Really? I want to see it!",
+     "gloss": "in.truth I want watch 3SG",
+     "id": "d-invite-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé o fẹ́ bá mi lọ wò ó lọ́jọ́ Ẹtì?",
+     "en": "Do you want to come and see it with me on Friday?",
+     "gloss": "Q you want with me go watch 3SG on.day Friday",
+     "key": true,
+     "notes": "bá mi lọ “go with me”.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-invite-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mi ò lè wá lọ́jọ́ Ẹtì. Màá ṣiṣẹ́ títí di alẹ́.",
+     "en": "I can't on Friday. I'll be working till late.",
+     "gloss": "I NEG can come on.day Friday I.FUT work until reach night",
+     "key": true,
+     "grammar": [
+      "g-future",
+      "g-negation-1"
+     ],
+     "id": "d-invite-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọjọ́ Àbámẹ́ta ńkọ́?",
+     "en": "What about Saturday?",
+     "gloss": "day Saturday what.about",
+     "key": true,
+     "id": "d-invite-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ọjọ́ Àbámẹ́ta dára. Aago mélòó ni?",
+     "en": "Saturday's good. What time?",
+     "gloss": "day Saturday be.good clock how.many FOC",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-invite-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Fíìmù náà máa bẹ̀rẹ̀ ní aago mẹ́fà ìrọ̀lẹ́.",
+     "en": "The film starts at six in the evening.",
+     "gloss": "film the FUT begin at clock six evening",
+     "grammar": [
+      "g-future",
+      "g-numbers-2"
+     ],
+     "id": "d-invite-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Ibo la ti máa pàdé?",
+     "en": "OK. Where shall we meet?",
+     "gloss": "it good where FOC.we at FUT meet",
+     "key": true,
+     "notes": "la = ni + a “we”. ti marks the place where something happens.",
+     "real": [
+      "elision"
+     ],
+     "id": "d-invite-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Jẹ́ ká pàdé níwájú «cinema» ní aago márùn-ún ààbọ̀.",
+     "en": "Let's meet outside the cinema at half past five.",
+     "gloss": "let we meet in.front cinema at clock five half",
+     "key": true,
+     "grammar": [
+      "g-imperative",
+      "g-numbers-2"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-invite-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó yá! Màá ra «popcorn» fún wa.",
+     "en": "Deal! I'll buy popcorn for us.",
+     "gloss": "it be.ready I.FUT buy popcorn for us",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-invite-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa, ṣùgbọ́n má pẹ́ o. O máa ń pẹ́ jù!",
+     "en": "Great, but don't be late. You're always late!",
+     "gloss": "it good but don't be.late PART you HAB PROG be.late too.much",
+     "key": true,
+     "grammar": [
+      "g-habitual",
+      "g-imperative"
+     ],
+     "id": "d-invite-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, mi ò ní pẹ́ lọ́tẹ̀ yìí. Mo ṣèlérí!",
+     "en": "Hey, I won't be late this time. I promise!",
+     "gloss": "ah I NEG FUT be.late at.turn this I promise",
+     "key": true,
+     "notes": "kò ní / ò ní + verb: “won't”.",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-invite-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "A máa rí i! Màá fi «location» ránṣẹ́ sí ọ lórí «WhatsApp».",
+     "en": "We'll see! I'll send you the location on WhatsApp.",
+     "gloss": "we FUT see 3SG I.FUT put location send to you on WhatsApp",
+     "notes": "fi … ránṣẹ́ sí “send … to”.",
+     "grammar": [
+      "g-future"
+     ],
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-invite-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Ó di ọjọ́ Àbámẹ́ta!",
+     "en": "Great. See you on Saturday!",
+     "gloss": "it good it become day Saturday",
+     "key": true,
+     "notes": "Ó di …, “it becomes …”: see you on …",
+     "verify": true,
+     "id": "d-invite-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Whoever invites usually pays, so Tóyìn is treating Gbénga; offering to buy the snacks is his way of sharing.",
+    "Yoruba-language films are a big part of Nollywood, Nigeria's film industry. New ones open in cinemas and on streaming services.",
+    "Nigerians joke about “African time”, the habit of arriving late. Friends tease each other about it, but with elders and at work, be on time.",
+    "The days of the week: {Ọjọ́ Àìkú} Sunday, {Ọjọ́ Ajé} Monday, {Ọjọ́ Ìṣẹ́gun} Tuesday, {Ọjọ́rú} Wednesday, {Ọjọ́bọ̀} Thursday, {Ọjọ́ Ẹtì} Friday, {Ọjọ́ Àbámẹ́ta} Saturday. With {ní}, {ọjọ́} becomes {lọ́jọ́}: {lọ́jọ́ Ẹtì} “on Friday”."
+   ],
+   "real": [
+    "Phone and app words stay English: «location», «WhatsApp»."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Tóyìn invite Gbénga to?",
+     "o": [
+      "A new Yoruba film",
+      "A wedding",
+      "A football match"
+     ],
+     "a": "A new Yoruba film"
+    },
+    {
+     "t": "choice",
+     "q": "Why can't Gbénga go on Friday?",
+     "o": [
+      "He's working late",
+      "He's ill",
+      "He's travelling"
+     ],
+     "a": "He's working late"
+    },
+    {
+     "t": "choice",
+     "q": "What time does the film start?",
+     "o": [
+      "Six in the evening",
+      "Half past five",
+      "Five o'clock"
+     ],
+     "a": "Six in the evening"
+    },
+    {
+     "t": "choice",
+     "q": "Where will they meet?",
+     "o": [
+      "Outside the cinema",
+      "At Tóyìn's house",
+      "At the bus stop"
+     ],
+     "a": "Outside the cinema"
+    },
+    {
+     "t": "choice",
+     "q": "What does Tóyìn tease Gbénga about?",
+     "o": [
+      "Always being late",
+      "Eating too much popcorn",
+      "Not liking films"
+     ],
+     "a": "Always being late"
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,424 @@
+{
+ "kind": "listening",
+ "source": "Google OpenSLR 86, “Crowdsourced high-quality Yoruba speech” (Gutkin et al. 2020), CC BY-SA 4.0",
+ "sets": [
+  {
+   "id": "ls-a2-4",
+   "level": "A2",
+   "title": "Real voices 13 — at home",
+   "titleYo": "Ohùn gidi 13",
+   "intro": "Eight short things people say around the house, from five different speakers. Listen for ló (ni + ó) and the dropped k- in ò ní.",
+   "lines": [
+    {
+     "id": "ls-a2-4-1",
+     "rec": "yof_01208_00289556156",
+     "yo": "Ilẹ̀kùn yàrá Tádé ti bàjẹ́.",
+     "en": "The door of Tádé's room is broken.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-4-2",
+     "rec": "yom_04310_00623693494",
+     "yo": "Gbogbo abọ́ ló ti dọ̀tí.",
+     "en": "All the plates are dirty.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-4-3",
+     "rec": "yof_08784_00690046189",
+     "yo": "Bàbá àgbà, ṣé ẹ ti jí?",
+     "en": "Grandpa, are you awake?",
+     "speaker": "woman",
+     "note": "Respectful ẹ to an elder."
+    },
+    {
+     "id": "ls-a2-4-4",
+     "rec": "yom_07049_01406295206",
+     "yo": "Ibo ni kí n fi fìlà yìí sí?",
+     "en": "Where should I put this cap?",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-4-5",
+     "rec": "yof_09334_01071921055",
+     "yo": "Màmá mi, mo ti yó.",
+     "en": "Mum, I'm full.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-4-6",
+     "rec": "yom_00610_01911961373",
+     "yo": "Ta ló gbé omi tí mo pọn?",
+     "en": "Who took the water I fetched?",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-4-7",
+     "rec": "yof_03034_00063417513",
+     "yo": "Bàbá yín ò ní pẹ́ dé o.",
+     "en": "Your father won't be long.",
+     "speaker": "woman",
+     "note": "ò ní = kò ní “will not”."
+    },
+    {
+     "id": "ls-a2-4-8",
+     "rec": "yom_04310_01669842088",
+     "yo": "Lọ gbá ilẹ̀ àárín ilé àti ti ẹ̀yìnkùlé.",
+     "en": "Go and sweep the middle of the house and the back yard.",
+     "speaker": "man",
+     "note": "ẹ̀yìnkùlé = the back of the compound, the back yard."
+    }
+   ]
+  },
+  {
+   "id": "ls-a2-5",
+   "level": "A2",
+   "title": "Real voices 14 — out and about",
+   "titleYo": "Ohùn gidi 14",
+   "intro": "Plans, phones, journeys and clothes. One speaker says mo ò tí ì for “I haven't yet”, the way many people talk.",
+   "lines": [
+    {
+     "id": "ls-a2-5-1",
+     "rec": "yof_07508_00372321037",
+     "yo": "Ra ọtí tàbí ẹmu fún wa.",
+     "en": "Buy us a drink or some palm wine.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-5-2",
+     "rec": "yom_00295_01863644465",
+     "yo": "Ẹ̀rọ ìbánisọ̀rọ̀ mi ti sọnù.",
+     "en": "I've lost my phone.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-5-3",
+     "rec": "yof_02121_00907251659",
+     "yo": "Mo ò tí ì dé Àbújá rí.",
+     "en": "I've never been to Abuja.",
+     "speaker": "woman",
+     "note": "Spoken form of Mi ò tíì dé Àbújá rí."
+    },
+    {
+     "id": "ls-a2-5-4",
+     "rec": "yom_00295_01762325604",
+     "yo": "Ìrìn àjò láti Èkó sí Ìbàdàn tó wákàtí méjì ààbọ̀.",
+     "en": "The journey from Lagos to Ibadan takes two and a half hours.",
+     "speaker": "man",
+     "note": "tó here means “comes to, amounts to”."
+    },
+    {
+     "id": "ls-a2-5-5",
+     "rec": "yof_02436_02054636419",
+     "yo": "Ibo ni fàájì wà lálẹ́ òní?",
+     "en": "Where's the party tonight?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-5-6",
+     "rec": "yom_00295_00965293189",
+     "yo": "Ọjọ́ ìbí mi ń bọ̀ lọ́nà.",
+     "en": "My birthday is coming up.",
+     "speaker": "man",
+     "note": "ń bọ̀ lọ́nà = is on its way."
+    },
+    {
+     "id": "ls-a2-5-7",
+     "rec": "yof_09334_01107654466",
+     "yo": "A fẹ́ lọ dá aṣọ náà padà sí ilé aránṣọ.",
+     "en": "We want to take the clothes back to the tailor's.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-5-8",
+     "rec": "yom_08784_00818036389",
+     "yo": "Ṣòkòtò náà dára lára rẹ̀.",
+     "en": "Those trousers look good on him.",
+     "speaker": "man",
+     "note": "dára lára (someone) = look good on them."
+    }
+   ]
+  },
+  {
+   "id": "ls-b1-4",
+   "level": "B1",
+   "title": "Real voices 15 — feelings and questions",
+   "titleYo": "Ohùn gidi 15",
+   "intro": "Questions and feelings from everyday conversations. Notice why-questions with fi, and the spoken pronouns ò (you) and ẹ (you, object).",
+   "lines": [
+    {
+     "id": "ls-b1-4-1",
+     "rec": "yof_02121_00546763487",
+     "yo": "Kí ni ìṣẹ̀lẹ̀ tó ń da ọkàn rẹ rú?",
+     "en": "What's troubling you?",
+     "speaker": "woman",
+     "note": "da ọkàn … rú = trouble someone's heart."
+    },
+    {
+     "id": "ls-b1-4-2",
+     "rec": "yof_03034_00325997819",
+     "yo": "Kí ló dé tí o ní ìkáàánú fún mi tó bẹ́ẹ̀?",
+     "en": "Why do you feel so sorry for me?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-4-3",
+     "rec": "yof_03397_01560512845",
+     "yo": "Ṣe ìlérí fún mi pé ò ní fi mí sílẹ̀.",
+     "en": "Promise me you won't leave me.",
+     "speaker": "woman",
+     "note": "ò ní = o kò ní “you will not”."
+    },
+    {
+     "id": "ls-b1-4-4",
+     "rec": "yom_03034_01498022930",
+     "yo": "Wọ́n rò pé èmi ni mo sọ fún ẹ bẹ́ẹ̀.",
+     "en": "They think I was the one who told you that.",
+     "speaker": "man",
+     "note": "ẹ = ọ “you” (object) in everyday speech."
+    },
+    {
+     "id": "ls-b1-4-5",
+     "rec": "yof_07508_01952773975",
+     "yo": "Ṣé o mọ ìdí tí mo fi sọ bẹ́ẹ̀?",
+     "en": "Do you know why I said that?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-4-6",
+     "rec": "yom_04310_00425358829",
+     "yo": "Kò bìkítà bóyá ó dára tàbí kò dára.",
+     "en": "He doesn't care whether it's good or not.",
+     "speaker": "man",
+     "note": "bìkítà = care, mind."
+    },
+    {
+     "id": "ls-b1-4-7",
+     "rec": "yof_04310_01758880915",
+     "yo": "Mi ò ṣeré o; òdodo ọ̀rọ̀ ni.",
+     "en": "I'm not joking; it's the truth.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-4-8",
+     "rec": "yof_01208_00434121672",
+     "yo": "Ṣé iṣẹ́ lo fẹ́ kọ́ àbí ìwé lo fẹ́ kà?",
+     "en": "Do you want to learn a trade or go on with your studies?",
+     "speaker": "woman",
+     "note": "kọ́ iṣẹ́ = learn a trade (apprenticeship); ka ìwé = study at school."
+    }
+   ]
+  },
+  {
+   "id": "ls-b1-5",
+   "level": "B1",
+   "title": "Real voices 16 — family and community",
+   "titleYo": "Ohùn gidi 16",
+   "intro": "Funerals, savings clubs, presents from abroad and local roads: the life of a family and a neighbourhood.",
+   "lines": [
+    {
+     "id": "ls-b1-5-1",
+     "rec": "yof_00295_01512514976",
+     "yo": "Bàbá àti màmá ti lọ sí òde òkú àwọn Ṣeun.",
+     "en": "Dad and Mum have gone to the funeral at Ṣeun's family's.",
+     "speaker": "woman",
+     "note": "òde òkú = funeral celebration; àwọn Ṣeun = Ṣeun and his people."
+    },
+    {
+     "id": "ls-b1-5-2",
+     "rec": "yom_01523_02109343690",
+     "yo": "Bàbá àgbà ti lé ní ọgọ́rùn-ún ọdún.",
+     "en": "Grandpa is over a hundred years old.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b1-5-3",
+     "rec": "yof_07505_02028522943",
+     "yo": "Ṣé o fẹ́ràn aṣọ tí ẹ̀gbọ́n rẹ fi ránṣẹ́ láti òkè òkun?",
+     "en": "Do you like the clothes your brother sent from abroad?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-5-4",
+     "rec": "yof_01208_01876513226",
+     "yo": "Ìjọba ìbílẹ̀ ti ń tún àwọn ọ̀nà àdúgbò wa ṣe.",
+     "en": "The local government has been repairing the roads in our area.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-5-5",
+     "rec": "yof_00610_01190059110",
+     "yo": "Wọ́n ní ká dá àjọ kí owó baà le pọ̀.",
+     "en": "They said we should start a savings club so the money can grow.",
+     "speaker": "woman",
+     "note": "dá àjọ = start a rotating savings club; baà = so that."
+    },
+    {
+     "id": "ls-b1-5-6",
+     "rec": "yof_01208_01430688171",
+     "yo": "Ta ni á kó àjọ ní oṣù tó ń bọ̀?",
+     "en": "Who collects the savings pot next month?",
+     "speaker": "woman",
+     "note": "kó àjọ = take the pot (each member takes the whole pot in turn)."
+    },
+    {
+     "id": "ls-b1-5-7",
+     "rec": "yof_07049_01386967596",
+     "yo": "Bàbá àti ìyá mi ló fún mi lówó tí mo ná.",
+     "en": "It was my father and mother who gave me the money I spent.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-5-8",
+     "rec": "yof_00295_01875330645",
+     "yo": "Mo ní àǹfààní láti dé ibi tí wọ́n ti ń hun aṣọ.",
+     "en": "I had the chance to visit a place where they weave cloth.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b2-3",
+   "level": "B2",
+   "title": "Real voices 17 — opinions and observations",
+   "titleYo": "Ohùn gidi 17",
+   "intro": "Longer sentences with opinions, complaints and comments, at natural speed.",
+   "lines": [
+    {
+     "id": "ls-b2-3-1",
+     "rec": "yof_07049_00005976462",
+     "yo": "Kò yẹ ká máa sọ̀rọ̀ ṣàkàṣàkà torí a ò mọ ẹni tó lè ranni lọ́wọ́.",
+     "en": "We shouldn't speak rudely, because we never know who might help us.",
+     "speaker": "woman",
+     "note": "ṣàkàṣàkà = harshly, rudely; torí = nítorí; ranni lọ́wọ́ = help one."
+    },
+    {
+     "id": "ls-b2-3-2",
+     "rec": "yof_02436_01947241225",
+     "yo": "Yèyé mi a máa bínú ní ọ̀pọ̀ ìgbà lórí ohun tí kò tó nǹkan.",
+     "en": "My mother often gets angry about little things.",
+     "speaker": "woman",
+     "note": "Yèyé = mother (affectionate); a máa = habitual “would, tends to”."
+    },
+    {
+     "id": "ls-b2-3-3",
+     "rec": "yof_07049_00492240564",
+     "yo": "Ẹ̀kọ́ tí mo kọ́ láti ilé ló mú kí ayé mi ṣì gbádùn báyìí.",
+     "en": "The lessons I learned at home are why my life is still good today.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-3-4",
+     "rec": "yof_09697_01103354325",
+     "yo": "Ata ni Bọ́láfadé ń tà láti rán ara rẹ̀ lọ sí ilé-ìwé.",
+     "en": "Bọ́láfadé sells pepper to put herself through school.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-3-5",
+     "rec": "yom_00610_01122977341",
+     "yo": "Owó ẹyọ là ń ná láyé àtijọ́.",
+     "en": "In the old days we spent cowries as money.",
+     "speaker": "man",
+     "note": "owó ẹyọ = cowrie money; là = ni a."
+    },
+    {
+     "id": "ls-b2-3-6",
+     "rec": "yof_09697_01853091173",
+     "yo": "Akọ̀wé bàbá mi máa ń dá sí àwọn ẹjọ́ tí kò kàn án.",
+     "en": "My father's secretary meddles in matters that don't concern him.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-3-7",
+     "rec": "yof_02121_00227440284",
+     "yo": "Mo ti fi àtẹ̀jíṣẹ́ ránṣẹ́ sí alága lórí ọ̀rọ̀ owó orí tí a fẹ́ san.",
+     "en": "I've sent the chairman a message about the levy we're supposed to pay.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-3-8",
+     "rec": "yof_09697_01599872597",
+     "yo": "Bí àwọn dókítà mìíràn ṣe máa ń bá ni sọ̀rọ̀ kò dáa rárá.",
+     "en": "The way some doctors talk to people isn't nice at all.",
+     "speaker": "woman",
+     "note": "bá ni sọ̀rọ̀ = talk to one (ni = ẹni “a person”)."
+    }
+   ]
+  },
+  {
+   "id": "ls-c1-3",
+   "level": "C1",
+   "title": "Real voices 18 — language, belief and memory",
+   "titleYo": "Ohùn gidi 18",
+   "intro": "Formal and reflective speech: language, Ifá, a mother's blessing and a memory of war.",
+   "lines": [
+    {
+     "id": "ls-c1-3-1",
+     "rec": "yof_08784_00749352779",
+     "yo": "Bí kò bá sí èdè, kò ní sí ìtàkùrọ̀sọ láàárín ọmọ ẹ̀dá ádámọ̀ méjì tàbí jù bẹ́ẹ̀ lọ.",
+     "en": "Without language, there would be no conversation between two or more human beings.",
+     "speaker": "woman",
+     "note": "ọmọ ẹ̀dá ádámọ̀ = human beings (literally “descendants of Adam”)."
+    },
+    {
+     "id": "ls-c1-3-2",
+     "rec": "yof_03349_01003076462",
+     "yo": "Nígbà tí ènìyàn tó burú báyìí bá ń ronú kó jáwọ́ nínú ìwà ìbàjẹ́, mélòómélòó ìwọ.",
+     "en": "If someone as bad as that is thinking of giving up wrongdoing, how much more you!",
+     "speaker": "woman",
+     "note": "jáwọ́ nínú = give up; mélòómélòó = how much more."
+    },
+    {
+     "id": "ls-c1-3-3",
+     "rec": "yof_07505_00898111970",
+     "yo": "Ìyá tó mọ ìbẹ̀rẹ̀ ayé mi kó má ṣe mọ ìgbẹ̀yìn ayé mi.",
+     "en": "May the mother who saw the beginning of my life not see its end.",
+     "speaker": "woman",
+     "note": "A prayer that a child should not die before their mother."
+    },
+    {
+     "id": "ls-c1-3-4",
+     "rec": "yof_03034_01553782781",
+     "yo": "Ní ìgbà kan rí, kò tilẹ̀ sí lítíréṣọ̀ àpilẹ̀kọ rárá, débi pé wọ́n á ní ìwé ìtàn àròsọ.",
+     "en": "At one time there was no written literature at all, let alone novels.",
+     "speaker": "woman",
+     "note": "débi pé = to the point that; here “let alone”.",
+     "verify": true
+    },
+    {
+     "id": "ls-c1-3-5",
+     "rec": "yof_03397_00377246441",
+     "yo": "Ọdún Ifá jẹ́ ọdún pàtàkì kan tí a fi ń dúpẹ́ lọ́wọ́ Elédùmarè.",
+     "en": "The Ifá festival is an important festival at which we give thanks to God.",
+     "speaker": "woman",
+     "note": "Elédùmarè = another name for Olódùmarè, the Supreme Being."
+    },
+    {
+     "id": "ls-c1-3-6",
+     "rec": "yof_01208_00769499782",
+     "yo": "Èyí já sí pé gbogbo ìmọ̀ pátá ló ń bẹ nínú Ifá.",
+     "en": "This means that all knowledge is contained in Ifá.",
+     "speaker": "woman",
+     "note": "já sí pé = come to mean that; ń bẹ = exists (formal)."
+    },
+    {
+     "id": "ls-c1-3-7",
+     "rec": "yof_02436_00255535432",
+     "yo": "Ó ṣe pàtàkì láti mọ̀ pé gbogbo ohun tí Ifá sọ yìí ni wọ́n yóò kọ sílẹ̀.",
+     "en": "It's important to know that everything Ifá has said here will be written down.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-3-8",
+     "rec": "yof_08784_01606463174",
+     "yo": "Nígbà tí ogun wọ ìlú, abẹ́ àpáta ni èmi àti àwọn mọ̀lẹ́bí mi fara pamọ́ sí.",
+     "en": "When war came to the town, my relatives and I hid under a rock.",
+     "speaker": "woman",
+     "note": "mọ̀lẹ́bí = relatives; fara pamọ́ = hide oneself.",
+     "verify": true
+    }
+   ]
+  }
+ ]
+}

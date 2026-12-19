@@ -1,0 +1,320 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs6",
+  "title": "Doing things with your hands",
+  "titleYo": "Iṣẹ́ ọwọ́ ojoojúmọ́",
+  "level": "A2",
+  "order": 67,
+  "desc": "Cover, remove, add, erase, glue, knock, dig, build and demolish, bring and take, postpone and cancel.",
+  "notes": "Many of these are split verbs: yọ … kúrò “remove”, fi … kún “add to”, pa … rẹ́ “erase”, sún … síwájú “postpone” (push forward)."
+ },
+ "words": [
+  {
+   "id": "voc-verbs6-bo",
+   "yo": "bò",
+   "en": "cover",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bo oúnjẹ náà kí eṣinṣin má bà lé e.",
+    "en": "Cover the food so that flies don't land on it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-yo-kuro",
+   "yo": "yọ … kúrò",
+   "en": "remove, take out",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Yọ ìdọ̀tí kúrò nínú yàrá.",
+    "en": "Take the rubbish out of the room."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-fi-kun",
+   "yo": "fi … kún",
+   "en": "add to",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fi iyọ̀ díẹ̀ kún un.",
+    "en": "Add a little salt to it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-mu-wa",
+   "yo": "mú … wá",
+   "en": "bring",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mú ìwé rẹ wá lọ́la.",
+    "en": "Bring your book tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-mu-lo",
+   "yo": "mú … lọ",
+   "en": "take (away)",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mú àwọn abọ́ wọ̀nyí lọ sí ilé ìdáná.",
+    "en": "Take these plates to the kitchen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-kan-ilekun",
+   "yo": "kan ilẹ̀kùn",
+   "en": "knock on the door",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹnìkan ń kan ilẹ̀kùn.",
+    "en": "Someone's knocking at the door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-L-L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-gbe-iho",
+   "yo": "gbẹ́ ihò",
+   "en": "dig a hole",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n gbẹ́ ihò láti gbin igi.",
+    "en": "They dug a hole to plant a tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-ko-ile",
+   "yo": "kọ́ ilé",
+   "en": "build a house",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá mi ń kọ́ ilé ní abúlé.",
+    "en": "My father is building a house in the village."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-le",
+   "yo": "lẹ̀",
+   "en": "stick, glue",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Lẹ fọ́tò náà mọ́ ògiri.",
+    "en": "Stick the photo on the wall."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-ke-si",
+   "yo": "ké sí",
+   "en": "call out to; invite",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ké sí mi láti wá síbi ayẹyẹ rẹ̀.",
+    "en": "She invited me to her party."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-pa-re",
+   "yo": "pa … rẹ́",
+   "en": "erase, delete, wipe out",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Pa ohun tí o kọ rẹ́.",
+    "en": "Rub out what you wrote."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-wo",
+   "yo": "wó",
+   "en": "demolish; collapse",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n wó ilé àtijọ́ náà.",
+    "en": "They knocked down the old house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-sun-siwaju",
+   "yo": "sún … síwájú",
+   "en": "postpone",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n sún ìpàdé náà síwájú.",
+    "en": "They postponed the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-H-H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-fagile",
+   "yo": "fagilé",
+   "en": "cancel",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fagilé ìrìn àjò wa.",
+    "en": "They cancelled our trip."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-rahun",
+   "yo": "ráhùn",
+   "en": "complain",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn aládùúgbò ń ráhùn nípa ariwo.",
+    "en": "The neighbours are complaining about the noise."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-toka-si",
+   "yo": "tọ́ka sí",
+   "en": "point to, point at",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó tọ́ka sí ilé náà.",
+    "en": "He pointed at the house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M H",
+   "topic": "verbs6",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs6-pa-enu-mo",
+   "yo": "pa ẹnu mọ́",
+   "en": "keep quiet, keep one's mouth shut",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ó pa ẹnu mọ́, kò sọ nǹkan kan.",
+    "en": "He kept quiet; he said nothing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-M H",
+   "topic": "verbs6",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,978 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "core",
+  "title": "Little words that hold sentences together",
+  "titleYo": "Ọ̀rọ̀ kéékèèké tó ṣe pàtàkì",
+  "level": "A1",
+  "order": 24,
+  "desc": "The most frequent function words: and, but, or, because, in, to, the, this, that, only, again, still, not, the tense markers, and the question marker ṣé.",
+  "notes": "These short words carry the grammar. Most go in a fixed place: tense and aspect markers (ti, ń, máa) and adverbs like tún, ṣì, kàn come between the subject and the verb; náà, yìí, yẹn, kan come after the noun. Many of them have look-alikes that differ only in tone (ti/tí, ni/ní, sì/sí), so listen for the tones. Related words in other topics: gbogbo, púpọ̀, díẹ̀ (Market), níbí, níbẹ̀ (Travel), báyìí, lẹ́yìn náà (Time), wà and fún (Everyday verbs)."
+ },
+ "words": [
+  {
+   "id": "voc-core-ati",
+   "yo": "àti",
+   "en": "and (between nouns)",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ra ẹja àti ìrẹsì.",
+    "en": "I bought fish and rice."
+   },
+   "register": null,
+   "notes": "Joins nouns only. To join two sentences use sì: Mo jẹun, mo sì sùn.",
+   "related": [
+    "sì",
+    "pẹ̀lú"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-pelu",
+   "yo": "pẹ̀lú",
+   "en": "with; and",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Mo lọ sí ọjà pẹ̀lú ìyá mi.",
+    "en": "I went to the market with my mother."
+   },
+   "register": null,
+   "notes": "Also joins nouns, like àti: ẹ̀wà pẹ̀lú dòdò (beans and fried plantain).",
+   "related": [
+    "àti"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-sugbon",
+   "yo": "ṣùgbọ́n",
+   "en": "but",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ wá, ṣùgbọ́n ara mi kò yá.",
+    "en": "I wanted to come, but I wasn't well."
+   },
+   "register": null,
+   "notes": "àmọ́ means the same and is very common in speech.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-tabi",
+   "yo": "tàbí",
+   "en": "or",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé lónìí ni tàbí lọ́la?",
+    "en": "Is it today or tomorrow?"
+   },
+   "register": null,
+   "notes": "In questions you also hear àbí: Ṣé o ń bọ̀ àbí o ò ní wá? (Are you coming or not?) A sentence-final àbí? means \"isn't it? right?\"",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nitori",
+   "yo": "nítorí",
+   "en": "because of",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò jáde nítorí òjò.",
+    "en": "I didn't go out because of the rain."
+   },
+   "register": null,
+   "notes": "Before a noun. Before a whole sentence use nítorí pé.",
+   "related": [
+    "nítorí pé"
+   ],
+   "verify": false,
+   "tones": "H-M-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nitori-pe",
+   "yo": "nítorí pé",
+   "en": "because",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Mi ò wá nítorí pé ó rẹ̀ mí.",
+    "en": "I didn't come because I was tired."
+   },
+   "register": null,
+   "notes": "In speech often shortened to torí pé.",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-si",
+   "yo": "sì",
+   "en": "and (between sentences); also",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Ó wá, ó sì jẹun.",
+    "en": "He came and ate."
+   },
+   "register": null,
+   "notes": "Goes after the subject of the second sentence, just before the verb.",
+   "related": [
+    "àti"
+   ],
+   "verify": false,
+   "tones": "L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-pe",
+   "yo": "pé",
+   "en": "that (after say, know, think)",
+   "pos": "conjunction",
+   "level": "A1",
+   "example": {
+    "yo": "Ó sọ pé òun ń bọ̀.",
+    "en": "She said that she's coming."
+   },
+   "register": null,
+   "notes": "Used after verbs like sọ (say), mọ̀ (know), rò (think), gbọ́ (hear). Unlike English \"that\", it is never left out.",
+   "related": [
+    "kí"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ti",
+   "yo": "tí",
+   "en": "who, which, that (joins a description to a noun)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkùnrin tí mo rí lánàá nìyẹn.",
+    "en": "That's the man I saw yesterday."
+   },
+   "register": null,
+   "notes": "ìwé tí mo rà (the book that I bought). Never left out, unlike English. Not the same as ti (already).",
+   "related": [
+    "ti"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ki",
+   "yo": "kí",
+   "en": "so that; that (wishes and requests)",
+   "pos": "conjunction",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ní kí n dúró.",
+    "en": "She told me to wait."
+   },
+   "register": null,
+   "notes": "Used for wishes, orders and purposes: Mo fẹ́ kí o wá (I want you to come). In kí … tó it means \"before\": Fọ ọwọ́ rẹ kí o tó jẹun.",
+   "related": [
+    "pé"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-bi",
+   "yo": "bí",
+   "en": "if; like, as",
+   "pos": "conjunction",
+   "level": "A2",
+   "example": {
+    "yo": "Bí òjò bá rọ̀, a ò ní lọ.",
+    "en": "If it rains, we won't go."
+   },
+   "register": null,
+   "notes": "\"If\" is bí … bá. Bí also means \"like\": Ó ń sọ̀rọ̀ bí bàbá rẹ̀ (He talks like his father).",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nigba-ti",
+   "yo": "nígbà tí",
+   "en": "when (+ a sentence)",
+   "pos": "conjunction",
+   "level": "A2",
+   "example": {
+    "yo": "Nígbà tí mo dé, wọ́n ti jẹun tán.",
+    "en": "When I arrived, they had already eaten."
+   },
+   "register": null,
+   "notes": "To ask \"when?\" say Ìgbà wo? or Nígbà wo?",
+   "related": [],
+   "verify": false,
+   "tones": "H-L H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-titi",
+   "yo": "títí",
+   "en": "until; up to",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "A ṣiṣẹ́ títí di alẹ́.",
+    "en": "We worked until night."
+   },
+   "register": null,
+   "notes": "títí di (until), títí dé (as far as): Mo rìn títí dé ọjà (I walked all the way to the market).",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ni",
+   "yo": "ní",
+   "en": "in, at, on",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń gbé ní Èkó.",
+    "en": "I live in Lagos."
+   },
+   "register": null,
+   "notes": "Before a vowel it often joins the noun as l-: ní ilé → nílé, ní àárọ̀ → láàárọ̀. It also comes before a second object: Fún mi ní omi (Give me water). Not the same as the verb ní (have).",
+   "related": [
+    "sí"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-si-2",
+   "yo": "sí",
+   "en": "to, towards; into, onto",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń lọ sí ọjà.",
+    "en": "I'm going to the market."
+   },
+   "register": null,
+   "notes": "After verbs of moving and putting: lọ sí (go to), fi … sí (put in, put on). It also joins vowels: sí ilé → sílé.",
+   "related": [
+    "ní"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-lati",
+   "yo": "láti",
+   "en": "from; to (before a verb)",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Mo wá láti Ìbàdàn.",
+    "en": "I come from Ibadan."
+   },
+   "register": null,
+   "notes": "Before a verb it means \"to\": Inú mi dùn láti rí ọ (I'm happy to see you).",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nipa",
+   "yo": "nípa",
+   "en": "about",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "Sọ fún mi nípa ìdílé rẹ.",
+    "en": "Tell me about your family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-leyin",
+   "yo": "lẹ́yìn",
+   "en": "after; behind",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Lẹ́yìn iṣẹ́, mo máa ń sinmi.",
+    "en": "After work, I rest."
+   },
+   "register": null,
+   "notes": "From ní ẹ̀yìn (at the back of): lẹ́yìn ilé (behind the house). Lẹ́yìn náà = afterwards.",
+   "related": [
+    "ṣáájú"
+   ],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-saaju",
+   "yo": "ṣáájú",
+   "en": "before; in front of",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "Mo dé ṣáájú rẹ.",
+    "en": "I arrived before you."
+   },
+   "register": null,
+   "notes": "Before a sentence use kí … tó: Mo dé kí o tó dé.",
+   "related": [
+    "lẹ́yìn"
+   ],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-naa",
+   "yo": "náà",
+   "en": "the (the one we know); too",
+   "pos": "determiner",
+   "level": "A1",
+   "example": {
+    "yo": "Ìwé náà wà lórí tábìlì.",
+    "en": "The book is on the table."
+   },
+   "register": null,
+   "notes": "After a noun it means \"the\" (one already mentioned). After a pronoun it means \"too\": Èmi náà (me too).",
+   "related": [
+    "yìí",
+    "yẹn"
+   ],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-yii",
+   "yo": "yìí",
+   "en": "this (after a noun)",
+   "pos": "determiner",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé yìí tóbi.",
+    "en": "This house is big."
+   },
+   "register": null,
+   "notes": "In speech also yí. For \"this one\" on its own, use èyí.",
+   "related": [
+    "èyí",
+    "yẹn"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-yen",
+   "yo": "yẹn",
+   "en": "that (after a noun)",
+   "pos": "determiner",
+   "level": "A1",
+   "example": {
+    "yo": "Ta ni ọkùnrin yẹn?",
+    "en": "Who is that man?"
+   },
+   "register": null,
+   "notes": "For \"that one\" on its own, use ìyẹn.",
+   "related": [
+    "ìyẹn",
+    "yìí"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-eyi",
+   "yo": "èyí",
+   "en": "this, this one",
+   "pos": "pronoun",
+   "level": "A1",
+   "example": {
+    "yo": "Èyí ni ọ̀rẹ́ mi, Ṣadé.",
+    "en": "This is my friend, Ṣadé."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "yìí",
+    "ìyẹn"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-iyen",
+   "yo": "ìyẹn",
+   "en": "that, that one",
+   "pos": "pronoun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyẹn kọ́, èyí ni mo fẹ́.",
+    "en": "Not that one; this is the one I want."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "yẹn",
+    "èyí"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-kan",
+   "yo": "kan",
+   "en": "a, an; one; a certain",
+   "pos": "determiner",
+   "level": "A1",
+   "example": {
+    "yo": "Mo rí ajá kan níta.",
+    "en": "I saw a dog outside."
+   },
+   "register": null,
+   "notes": "After a noun it works like English \"a\" or \"one\": ọ̀rẹ́ kan (a friend). With a negative, kankan means \"any\": Kò sí owó kankan (There's no money at all). On its own, \"one\" is ọ̀kan.",
+   "related": [
+    "ọ̀kan"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-miiran",
+   "yo": "mìíràn",
+   "en": "other, another",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Fún mi ní ìwé mìíràn.",
+    "en": "Give me another book."
+   },
+   "register": null,
+   "notes": "On its own, \"another one\" is òmíràn.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-awon",
+   "yo": "àwọn",
+   "en": "(plural marker); they, them",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọ ń ṣeré níta.",
+    "en": "The children are playing outside."
+   },
+   "register": null,
+   "notes": "Before a noun it shows plural: àwọn ìwé (the books). With a number you don't need it: ìwé mẹ́ta.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nikan",
+   "yo": "nìkan",
+   "en": "only, alone",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Omi nìkan ni mo mu.",
+    "en": "I only drank water."
+   },
+   "register": null,
+   "notes": "Goes after the word it limits: èmi nìkan (only me, me alone).",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-tun",
+   "yo": "tún",
+   "en": "again",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó tún pè mí.",
+    "en": "She called me again."
+   },
+   "register": null,
+   "notes": "Goes just before the verb. Tún … ṣe means \"redo, repair, tidy\".",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-si-3",
+   "yo": "ṣì",
+   "en": "still",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ṣì ń sùn.",
+    "en": "He's still sleeping."
+   },
+   "register": null,
+   "notes": "Goes just before the verb.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-kan-2",
+   "yo": "kàn",
+   "en": "just, simply",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò fẹ́ rà á, mo kàn ń wò ó ni.",
+    "en": "I don't want to buy it; I'm just looking."
+   },
+   "register": null,
+   "notes": "Softens what you say. Not the same as kan (a, one).",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-mo",
+   "yo": "mọ́",
+   "en": "(not) any more",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò ṣiṣẹ́ níbẹ̀ mọ́.",
+    "en": "I don't work there any more."
+   },
+   "register": null,
+   "notes": "Used with kò, at the end of the sentence. Not the same as mọ́ (be clean).",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-gan-an",
+   "yo": "gan-an",
+   "en": "very, really",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Oúnjẹ yìí dùn gan-an.",
+    "en": "This food is really tasty."
+   },
+   "register": null,
+   "notes": "Goes after the word it strengthens.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-daadaa",
+   "yo": "dáadáa",
+   "en": "well, properly",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ń sọ Yorùbá dáadáa.",
+    "en": "She speaks Yoruba well."
+   },
+   "register": null,
+   "notes": "Dáadáa ni (fine, well) is the usual reply to Báwo ni?",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-rara",
+   "yo": "rárá",
+   "en": "not at all; no!",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Kò dùn rárá.",
+    "en": "It's not tasty at all."
+   },
+   "register": null,
+   "notes": "Strengthens a negative. On its own, Rárá! is a firm \"No!\"",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-nisinsinyi",
+   "yo": "nísinsìnyí",
+   "en": "now, right now",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń bọ̀ nísinsìnyí.",
+    "en": "I'm coming right now."
+   },
+   "register": null,
+   "notes": "báyìí also means \"now\".",
+   "related": [
+    "báyìí"
+   ],
+   "verify": false,
+   "tones": "H-M-L-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-bakan-naa",
+   "yo": "bákan náà",
+   "en": "the same; likewise",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀wù wa rí bákan náà.",
+    "en": "Our tops look the same."
+   },
+   "register": null,
+   "notes": "Also \"in the same way, likewise\".",
+   "related": [],
+   "verify": false,
+   "tones": "H-M H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-bee",
+   "yo": "bẹ́ẹ̀",
+   "en": "so, like that",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé bẹ́ẹ̀ ni?",
+    "en": "Is that so?"
+   },
+   "register": null,
+   "notes": "Bẹ́ẹ̀ ni (yes) and Bẹ́ẹ̀ kọ́ (no) are built on it. Ṣe bẹ́ẹ̀ = do it that way.",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ibi",
+   "yo": "ibí",
+   "en": "here, this place",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ibí ni mo ń gbé.",
+    "en": "This is where I live."
+   },
+   "register": null,
+   "notes": "With ní it becomes níbí (here, at this place).",
+   "related": [
+    "ibẹ̀"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ibe",
+   "yo": "ibẹ̀",
+   "en": "there, that place",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o ti dé ibẹ̀ rí?",
+    "en": "Have you ever been there?"
+   },
+   "register": null,
+   "notes": "With ní it becomes níbẹ̀ (there, at that place).",
+   "related": [
+    "ibí"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ti-2",
+   "yo": "ti",
+   "en": "already; have (done)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ti jẹun.",
+    "en": "I've already eaten."
+   },
+   "register": null,
+   "notes": "Marks a completed action, like English \"have done\". Not the same as tí (who, which).",
+   "related": [
+    "tíì",
+    "tí"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-tii",
+   "yo": "tíì",
+   "en": "(not) yet",
+   "pos": "particle",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò tíì jẹun.",
+    "en": "I haven't eaten yet."
+   },
+   "register": null,
+   "notes": "Only after kò or ò.",
+   "related": [
+    "ti"
+   ],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-n",
+   "yo": "ń",
+   "en": "-ing (an action going on)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń kàwé.",
+    "en": "I'm reading."
+   },
+   "register": null,
+   "notes": "Goes just before the verb. With máa it marks habits: Mo máa ń sáré (I usually run).",
+   "related": [
+    "máa"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-maa",
+   "yo": "máa",
+   "en": "will; (with ń) usually",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Màá wá lọ́la.",
+    "en": "I'll come tomorrow."
+   },
+   "register": null,
+   "notes": "Mo + máa → Màá. Máa ń = usually. Other future markers: á and yóò (Ó á dé, he'll come).",
+   "related": [
+    "ń"
+   ],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ko",
+   "yo": "kò",
+   "en": "not",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Bọ́lá kò sí nílé.",
+    "en": "Bọ́lá isn't at home."
+   },
+   "register": null,
+   "notes": "Goes before the verb. After a pronoun it shortens to ò: Mi ò mọ̀ (I don't know), A ò lọ (We didn't go). Kò sí = there isn't.",
+   "related": [
+    "má"
+   ],
+   "verify": false,
+   "tones": "L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ma",
+   "yo": "má",
+   "en": "don't (in commands)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Má sáré!",
+    "en": "Don't run!"
+   },
+   "register": "familiar",
+   "notes": "To an elder or several people: Ẹ má…: Ẹ má bínú.",
+   "related": [
+    "kò"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-le",
+   "yo": "lè",
+   "en": "can, be able to",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o lè ràn mí lọ́wọ́?",
+    "en": "Can you help me?"
+   },
+   "register": null,
+   "notes": "Negative: Mi ò lè wá (I can't come).",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-ni-2",
+   "yo": "ni",
+   "en": "it is (puts the focus on a word)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Adé ni orúkọ mi.",
+    "en": "My name is Adé."
+   },
+   "register": null,
+   "notes": "Shines a spotlight on the word before it: Èmi ni! (It's me!). Ni + ó shortens to ló: Ta ló wá? (Who came?) Its negative is kọ́: Èmi kọ́ (not me).",
+   "related": [
+    "jẹ́"
+   ],
+   "verify": false,
+   "tones": "M",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-je",
+   "yo": "jẹ́",
+   "en": "be (is, am, are)",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyá mi jẹ́ olùkọ́.",
+    "en": "My mother is a teacher."
+   },
+   "register": null,
+   "notes": "Links two nouns. Often replaced by the ni pattern: Olùkọ́ ni ìyá mi. For where something is, use wà: Ó wà nílé.",
+   "related": [
+    "ni",
+    "wà"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  },
+  {
+   "id": "voc-core-se",
+   "yo": "ṣé",
+   "en": "(turns a sentence into a yes/no question)",
+   "pos": "particle",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o ti jẹun?",
+    "en": "Have you eaten?"
+   },
+   "register": null,
+   "notes": "Put it at the start of a statement. A more formal word is ǹjẹ́: Ǹjẹ́ ẹ ti jẹun?",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "core",
+   "audio": null
+  }
+ ]
+}

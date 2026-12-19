@@ -1,0 +1,800 @@
+{
+ "kind": "listening",
+ "source": "Google OpenSLR 86, “Crowdsourced high-quality Yoruba speech” (Gutkin et al. 2020), CC BY-SA 4.0",
+ "sets": [
+  {
+   "id": "ls-a1-1",
+   "level": "A1",
+   "title": "Real voices 1 — short everyday sentences",
+   "titleYo": "Ohùn gidi 1",
+   "intro": "Eight short sentences read by Nigerian volunteers, not a computer voice. Real speakers are faster, their voices differ, and tones glide into each other. Listen first without reading; then check the text.",
+   "lines": [
+    {
+     "id": "ls-a1-1-1",
+     "rec": "yom_07508_01790608095",
+     "yo": "Ohùn ọmọ náà dùn.",
+     "en": "The child's voice is sweet.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a1-1-2",
+     "rec": "yof_07508_00219129694",
+     "yo": "Ìlú ńlá ni Èkó.",
+     "en": "Lagos is a big city.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-3",
+     "rec": "yof_00610_01401576616",
+     "yo": "Mo fẹ́ràn àwọn ọ̀rẹ́ mi.",
+     "en": "I love my friends.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-4",
+     "rec": "yof_07505_00441090939",
+     "yo": "Mo fẹ́ ra àgbàdo.",
+     "en": "I want to buy some maize.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-5",
+     "rec": "yof_05223_01265600293",
+     "yo": "Mo ra ìwé mẹ́ta níbẹ̀.",
+     "en": "I bought three books there.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-6",
+     "rec": "yof_07049_01570519517",
+     "yo": "Ta ló wà nínú ọjà náà?",
+     "en": "Who is in the market?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-7",
+     "rec": "yof_02121_00427135576",
+     "yo": "Fìlà náà dára lórí rẹ̀.",
+     "en": "The cap looks good on him.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-1-8",
+     "rec": "yof_03397_00267961680",
+     "yo": "Ọkọ̀ ayọ́kẹ́lẹ́ náà rẹwà púpọ̀.",
+     "en": "The car is really beautiful.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-a1-2",
+   "level": "A1",
+   "title": "Real voices 2 — at home and around town",
+   "titleYo": "Ohùn gidi 2",
+   "intro": "More short sentences from different speakers. Listen for ló and ni, which mark the important word, and for ò tíì, “not yet”.",
+   "lines": [
+    {
+     "id": "ls-a1-2-1",
+     "rec": "yof_00295_00759398392",
+     "yo": "Àwọn pẹ́pẹ́yẹ ń wẹ̀ nínú odò.",
+     "en": "The ducks are bathing in the river.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-2-2",
+     "rec": "yof_00295_01942917421",
+     "yo": "Gbogbo abọ́ ló ti dọ̀tí.",
+     "en": "All the plates are dirty.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-2-3",
+     "rec": "yof_08421_00969878974",
+     "yo": "Ọ̀gá mi ló kọ ìwé náà.",
+     "en": "It was my boss who wrote the letter.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-2-4",
+     "rec": "yom_09334_00181171924",
+     "yo": "Ta ló fi ọṣẹ síbí?",
+     "en": "Who put the soap here?",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a1-2-5",
+     "rec": "yof_08421_01304470463",
+     "yo": "Àwọn ọlọ́jà ò tíì dé.",
+     "en": "The traders haven't arrived yet.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-2-6",
+     "rec": "yof_02436_00691876145",
+     "yo": "Ṣé ẹ ní dòdò àti ẹran?",
+     "en": "Do you have fried plantain and meat?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a1-2-7",
+     "rec": "yof_00295_01069902556",
+     "yo": "Ọkàn mí wúwo púpọ̀.",
+     "en": "My heart is very heavy.",
+     "speaker": "woman",
+     "note": "mí, not mi: in speech a high tone joins the subject to the verb."
+    },
+    {
+     "id": "ls-a1-2-8",
+     "rec": "yom_09334_00231754677",
+     "yo": "Ìwé mélòó lo ti kà?",
+     "en": "How many books have you read?",
+     "speaker": "man",
+     "note": "lo = ni + o (“that you”)."
+    }
+   ]
+  },
+  {
+   "id": "ls-a2-1",
+   "level": "A2",
+   "title": "Real voices 3 — plans and news",
+   "titleYo": "Ohùn gidi 3",
+   "intro": "Slightly longer sentences about the past and the future. Listen for ti (already), máa (will) and lánàá (yesterday).",
+   "lines": [
+    {
+     "id": "ls-a2-1-1",
+     "rec": "yof_07505_01552261130",
+     "yo": "Ìpàdé tí mo lọ lánàá dára jọjọ.",
+     "en": "The meeting I went to yesterday was really good.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-1-2",
+     "rec": "yom_08784_01792196659",
+     "yo": "Ó sọ pé kí n má bínú.",
+     "en": "He said I shouldn't be angry.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-1-3",
+     "rec": "yom_02121_00290465209",
+     "yo": "Mo fẹ́ mu gààrí àti ẹ̀pà.",
+     "en": "I want to drink garri with groundnuts.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-a2-1-4",
+     "rec": "yof_07505_01679855606",
+     "yo": "Ọjọ́ ìbí mi ń bọ̀ lọ́nà.",
+     "en": "My birthday is coming up.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-1-5",
+     "rec": "yof_02436_00858126349",
+     "yo": "Gúsù orílẹ̀-èdè yìí ni mo ti wá.",
+     "en": "I come from the south of this country.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-1-6",
+     "rec": "yof_07508_00574923742",
+     "yo": "Mo ò tíì wẹ̀ láti àárọ̀.",
+     "en": "I haven't had a bath since morning.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-1-7",
+     "rec": "yof_03349_01417324168",
+     "yo": "Mo máa lọ sí Àbújá ní oṣù kẹsàn-án.",
+     "en": "I'll go to Abuja in September.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-1-8",
+     "rec": "yof_09697_00386236079",
+     "yo": "Ẹsẹ̀ ẹran náà ti kán.",
+     "en": "The animal's leg is broken.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-a2-2",
+   "level": "A2",
+   "title": "Real voices 4 — opinions and orders",
+   "titleYo": "Ohùn gidi 4",
+   "intro": "People giving opinions and instructions. Listen for àbí bẹ́ẹ̀ kọ́ (“isn't it?”) and rárá (“at all”).",
+   "lines": [
+    {
+     "id": "ls-a2-2-1",
+     "rec": "yof_09697_00541693597",
+     "yo": "Owó ni kókó o.",
+     "en": "Money is what matters.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-2",
+     "rec": "yof_06136_00414323577",
+     "yo": "Mo dúpẹ́ lọ́wọ́ Olúwa fún gbogbo iṣẹ́ rere rẹ̀.",
+     "en": "I thank the Lord for all his good works.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-3",
+     "rec": "yof_03034_00296669137",
+     "yo": "Ọmọ rere ni ẹ́, àbí bẹ́ẹ̀ kọ́?",
+     "en": "You're a good child, aren't you?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-4",
+     "rec": "yof_02436_00420088301",
+     "yo": "Kò bìkítà bóyá ó dára tàbí kò dára.",
+     "en": "He doesn't care whether it's good or not.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-5",
+     "rec": "yof_07049_00917793398",
+     "yo": "Ọmọ yìí ò ní àpọ́nlé kankan rárá.",
+     "en": "This child has no manners at all.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-6",
+     "rec": "yof_09697_00630489963",
+     "yo": "Lọ gbá ilẹ̀ àárín ilé àti ti ẹ̀yìnkùlé.",
+     "en": "Go and sweep the middle of the house and the backyard too.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-7",
+     "rec": "yof_08421_01859320941",
+     "yo": "Àwọn àgbò ń kan ara wọn pa.",
+     "en": "The rams are butting each other to death.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-2-8",
+     "rec": "yof_00295_01192786224",
+     "yo": "Ẹ jẹ́ ká ṣeré nínú òjò.",
+     "en": "Let's play in the rain.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-a2-3",
+   "level": "A2",
+   "title": "Real voices 5 — people and things",
+   "titleYo": "Ohùn gidi 5",
+   "intro": "Everyday descriptions. Several speakers drop sounds when they talk fast; read the text after listening to see what was said.",
+   "lines": [
+    {
+     "id": "ls-a2-3-1",
+     "rec": "yof_07049_00078850866",
+     "yo": "Yọ ẹ̀rọ ìbánisọ̀rọ̀ kúrò nínú iná.",
+     "en": "Unplug the phone from the power.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-2",
+     "rec": "yof_08784_00954030997",
+     "yo": "Ó ti jẹ gbèsè púpọ̀.",
+     "en": "He has run up a lot of debt.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-3",
+     "rec": "yof_07049_00153738067",
+     "yo": "Ọlọ́kadà ló gbá ọmọ náà.",
+     "en": "It was a motorbike-taxi rider who hit the child.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-4",
+     "rec": "yof_05223_01377045141",
+     "yo": "Iṣẹ́ ni wọ́n ń wá kiri.",
+     "en": "They're going around looking for work.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-5",
+     "rec": "yof_09697_00233502332",
+     "yo": "Ẹlẹ́dẹ̀ náà bí ọmọ mẹ́fà péré.",
+     "en": "The pig gave birth to only six piglets.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-6",
+     "rec": "yof_03034_01026748314",
+     "yo": "Ṣòkòtò náà dára lára rẹ̀.",
+     "en": "The trousers look good on him.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-7",
+     "rec": "yof_02436_00136590423",
+     "yo": "Ilé ìgbọ̀nsẹ̀ náà rẹwà.",
+     "en": "The toilet is lovely.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-a2-3-8",
+     "rec": "yof_06136_00566491540",
+     "yo": "Owó tó san ti pé.",
+     "en": "The money he paid is complete.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b1-1",
+   "level": "B1",
+   "title": "Real voices 6 — talking about people",
+   "titleYo": "Ohùn gidi 6",
+   "intro": "Longer sentences with relative clauses (tí …) and focus (… ni). Try to catch the main idea first, then the details.",
+   "lines": [
+    {
+     "id": "ls-b1-1-1",
+     "rec": "yof_07505_00373776736",
+     "yo": "O jọ ẹni tí yóò ní ẹ̀mí gígùn.",
+     "en": "You look like someone who will live a long life.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-2",
+     "rec": "yof_02436_00377441497",
+     "yo": "Ilé-iṣẹ́ agbóhùnsáfẹ́fẹ́ ni ìyàwó mi kejì wà.",
+     "en": "My second wife works at the radio station.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-3",
+     "rec": "yom_02484_00593913844",
+     "yo": "Ọ̀pọ̀lọpọ̀ ohun ni mo rí kọ́ níbi ìpàdé yẹn.",
+     "en": "I learned a lot at that meeting.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b1-1-4",
+     "rec": "yof_08784_00516833474",
+     "yo": "Ẹ̀sìn ilẹ̀ wa ni ẹ̀sìn Àbáláyé.",
+     "en": "Our native religion is the traditional faith of our ancestors.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-5",
+     "rec": "yof_00610_01744276413",
+     "yo": "Fẹ́rànmí ti wà ní ilé ìwé gíga.",
+     "en": "Fẹ́rànmí is already at university.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-6",
+     "rec": "yof_00610_01053621422",
+     "yo": "Ọ̀lẹ ni ọmọ yẹn, bí mo ṣe gbọ́.",
+     "en": "That child is lazy, from what I've heard.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-7",
+     "rec": "yof_08421_01351103764",
+     "yo": "Ọmọ iṣẹ́ méjì ló wà ní ibi iṣẹ́ yín.",
+     "en": "There are two apprentices at your workplace.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-1-8",
+     "rec": "yof_02484_01688731934",
+     "yo": "Orí ibùsùn yìí ni gbogbo ìṣẹ̀lẹ̀ yìí ti ṣẹlẹ̀.",
+     "en": "It was on this bed that all of this happened.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b1-2",
+   "level": "B1",
+   "title": "Real voices 7 — reasons and results",
+   "titleYo": "Ohùn gidi 7",
+   "intro": "Sentences that join ideas with kí, nítorí, tí … bá and láti. Notice the contractions — ká (kí a), fọṣọ (fọ aṣọ), ṣè'jọ̀gbọ̀n (ṣe ìjọ̀gbọ̀n) — which is how people really talk.",
+   "lines": [
+    {
+     "id": "ls-b1-2-1",
+     "rec": "yof_00295_01261514292",
+     "yo": "Ẹ jẹ́ ká lọ fọṣọ wa kó baà lè mọ́.",
+     "en": "Let's go and wash our clothes so they'll be clean.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-2",
+     "rec": "yom_03034_02036646410",
+     "yo": "Ìjọba ti ní kí wọ́n tilé náà pa nítorí wàhálà tó ń ṣẹlẹ̀ lọ́wọ́.",
+     "en": "The government has ordered the building to be shut because of the trouble going on.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b1-2-3",
+     "rec": "yof_07049_02051094706",
+     "yo": "Ẹni rere ni alábàágbé mi tí mo sọ fún ẹ nípa ẹ̀.",
+     "en": "The housemate I told you about is a good person.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-4",
+     "rec": "yof_08784_00327138730",
+     "yo": "Kò ní mú ọgbọ́n wá tí a ò bá dá owó tó kù padà.",
+     "en": "It won't make sense if we don't give back the money that's left.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-5",
+     "rec": "yof_00295_01733959908",
+     "yo": "Fi ara balẹ̀ ṣá, má ṣè'jọ̀gbọ̀n.",
+     "en": "Just calm down, don't make trouble.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-6",
+     "rec": "yof_02121_00367675809",
+     "yo": "Ọládèjọ kú ikú akin.",
+     "en": "Ọládèjọ died a hero's death.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-7",
+     "rec": "yof_03349_01673975940",
+     "yo": "Ọjọ́ ọ̀la mi ló jẹ mí lógún.",
+     "en": "My future is what matters to me.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-2-8",
+     "rec": "yof_00610_01995980793",
+     "yo": "Mo gba ààyè ní ibi iṣẹ́ láti lè lọ fún ìrìn àjò náà.",
+     "en": "I took time off work so I could go on the trip.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b1-3",
+   "level": "B1",
+   "title": "Real voices 8 — feelings and events",
+   "titleYo": "Ohùn gidi 8",
+   "intro": "Everyday drama. Oò is o ò (“you don't”) said quickly; à ń is a ń (“we are …”).",
+   "lines": [
+    {
+     "id": "ls-b1-3-1",
+     "rec": "yof_02436_00111533593",
+     "yo": "Moyọ̀ àti Bíbí ń bínú sí ara wọn.",
+     "en": "Moyọ̀ and Bíbí are angry with each other.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-2",
+     "rec": "yof_07505_00974694815",
+     "yo": "À ń lọ sí Ìfẹ́lódùn lọ ṣe ayẹyẹ.",
+     "en": "We're going to Ìfẹ́lódùn for a celebration.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-3",
+     "rec": "yof_08784_01884325288",
+     "yo": "Edé mẹ́fà ni Músá fi mu gààrí.",
+     "en": "Músá had six crayfish with his garri.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-4",
+     "rec": "yof_00610_01710662243",
+     "yo": "Ayé ń lọ, à ń tọ̀ ọ́.",
+     "en": "The world moves on, and we follow it.",
+     "speaker": "woman",
+     "note": "A common saying: keep up with the times."
+    },
+    {
+     "id": "ls-b1-3-5",
+     "rec": "yof_03034_02139854889",
+     "yo": "Mo fẹ́ ra ọtí fún Ìyá Sùlíyá.",
+     "en": "I want to buy a drink for Sùlíyá's mother.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-6",
+     "rec": "yof_09697_00676928850",
+     "yo": "Àwọn tí wọ́n darí iná fún eré orí ìtàgé náà gbìyànjú.",
+     "en": "The people who handled the lighting for the stage play did well.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-7",
+     "rec": "yof_07508_02028350467",
+     "yo": "Ìsọkúsọ Àmọ́dù ti pọ̀ jù.",
+     "en": "Àmọ́dù's nonsense has gone too far.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b1-3-8",
+     "rec": "yof_02121_01101113850",
+     "yo": "Oò tiẹ̀ bẹ̀rù bí mo ṣe ga tó.",
+     "en": "You're not even scared of how tall I am.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b2-1",
+   "level": "B2",
+   "title": "Real voices 9 — explaining and reporting",
+   "titleYo": "Ohùn gidi 9",
+   "intro": "Formal, information-heavy sentences like those on the radio or in a talk. Listen twice — once for the gist, once for the details.",
+   "lines": [
+    {
+     "id": "ls-b2-1-1",
+     "rec": "yof_06136_00959726417",
+     "yo": "Ó yẹ kí ó sọ fún mi ná kó tó di pé ó gbé ọ̀rọ̀ náà lọ sí ọ̀dọ̀ bàbá àgbà.",
+     "en": "He should have told me first before taking the matter to Grandfather.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-1-2",
+     "rec": "yof_07508_00371216868",
+     "yo": "Ó ṣe pàtàkì láti mọ̀ pé gbogbo èdè kọ́ ni ó wà ní ti kíkọ sílẹ̀.",
+     "en": "It's important to know that not every language exists in written form.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-1-3",
+     "rec": "yof_02436_00910528190",
+     "yo": "Gbogbo àwọn ohun tí ó ṣẹlẹ̀ nínú àwùjọ ni wọ́n lò láti fi ṣe àgbékalẹ̀ eré àgbéléwò.",
+     "en": "They used everything that happened in society to put the film together.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-1-4",
+     "rec": "yof_09334_01682319679",
+     "yo": "A gbàgbọ́ pé wọ́n jẹ́ ẹ̀mí àwọn ará ọ̀run tí wọ́n máa ń bẹ ilé ayé wò.",
+     "en": "We believe they are the spirits of those in heaven who come to visit the earth.",
+     "speaker": "woman",
+     "note": "Said of the egúngún (masquerades)."
+    },
+    {
+     "id": "ls-b2-1-5",
+     "rec": "yof_07508_01968711190",
+     "yo": "Ìwádìí fi hàn pé Ògún ni ẹni àkọ́kọ́ tí ó ṣe orò ìṣípá ọdẹ ní ìlú Ìrè.",
+     "en": "Research shows that Ògún was the first to perform the hunters' rite in the town of Ìrè.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-1-6",
+     "rec": "yof_07505_00437825811",
+     "yo": "Ìjíròrò yó ti máa lọ lábẹ́lẹ̀ lórí ètò ìdìbò tí ń bọ̀ lọ́nà.",
+     "en": "Discussions will already be going on behind the scenes about the coming election.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-1-7",
+     "rec": "yom_08784_01964755890",
+     "yo": "A ṣì ní ọ̀pọ̀ ǹkan láti mọ̀ nípa àwọn àdán àti iye ẹ̀yà tó wà.",
+     "en": "We still have a lot to learn about bats and how many kinds there are.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b2-1-8",
+     "rec": "yof_05223_01965398017",
+     "yo": "Ojúṣe àwọn olùkọ́ ni láti rí i dájú pé àwọn ọmọ tí wọ́n kọ́ ní òye kíkún nípa iṣẹ́ ọ̀hún.",
+     "en": "It's the teachers' duty to make sure the children they teach fully understand the work.",
+     "speaker": "woman"
+    }
+   ]
+  },
+  {
+   "id": "ls-b2-2",
+   "level": "B2",
+   "title": "Real voices 10 — history and society",
+   "titleYo": "Ohùn gidi 10",
+   "intro": "Sentences about culture and history, with contractions such as d'ẹ́ṣẹ̀ (dá ẹ̀ṣẹ̀, “commit an offence”) and dá'wọ́ … dúró (dá ọwọ́ … dúró, “put a stop to”).",
+   "lines": [
+    {
+     "id": "ls-b2-2-1",
+     "rec": "yof_00610_01201903823",
+     "yo": "Dàdàkúàdà jẹ́ ọ̀kan lára ọ̀nà ìgbé àṣà àti ìṣe ilẹ̀ Yorùbá lárugẹ.",
+     "en": "Dàdàkúàdà is one of the ways of promoting Yoruba culture and customs.",
+     "speaker": "woman",
+     "note": "Dàdàkúàdà is a genre of sung poetry from Ilorin."
+    },
+    {
+     "id": "ls-b2-2-2",
+     "rec": "yom_01208_00236356618",
+     "yo": "Mary Slessor ló dá'wọ́ kí a máa pa ìbejì dúró ní orílẹ̀-èdè Nàìjíríà.",
+     "en": "It was Mary Slessor who put a stop to the killing of twins in Nigeria.",
+     "speaker": "man",
+     "note": "Historical: in the Calabar area, in the late 1800s."
+    },
+    {
+     "id": "ls-b2-2-3",
+     "rec": "yom_00295_00211433715",
+     "yo": "Bí Ọládùnúní àti Ọláfibọ̀ tilẹ̀ d'ẹ́ṣẹ̀ náà, wọ́n ti tọrọ àforíjì.",
+     "en": "Although Ọládùnúní and Ọláfibọ̀ committed the offence, they have apologised.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b2-2-4",
+     "rec": "yof_07505_00167726127",
+     "yo": "Wọ́n ti ń lo àwọn mọ́tò ìjàpá ní ìlú yìí, ọjọ́ ti pẹ́; ọ̀pọ̀lọpọ̀ yín ni kò tíì dáyé nígbà náà.",
+     "en": "They've been driving “tortoise” cars in this town for a long time; many of you weren't born then.",
+     "speaker": "woman",
+     "note": "Mọ́tò ìjàpá: the Volkswagen Beetle."
+    },
+    {
+     "id": "ls-b2-2-5",
+     "rec": "yom_01208_01534119960",
+     "yo": "Kò yẹ ká máa sọ̀rọ̀ ṣàkàṣàkà torí a ò mọ ẹni tó lè ranni lọ́wọ́.",
+     "en": "We shouldn't speak harshly to people because we don't know who might help us.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-b2-2-6",
+     "rec": "yof_09697_00964602293",
+     "yo": "Ọ̀rẹ́ kì í ṣe ẹnìkan tí ó kàn ń ṣe alábàápín ìgbà tí nǹkan rọ̀ dẹ̀dẹ̀.",
+     "en": "A friend isn't someone who only shares the times when things are easy.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-2-7",
+     "rec": "yof_01208_00808064175",
+     "yo": "Kí ni ǹ bá tún sọ fún ẹ ju gbogbo èyí tí mo ti sọ lọ?",
+     "en": "What more could I tell you beyond all I've already said?",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-b2-2-8",
+     "rec": "yof_07049_01485518599",
+     "yo": "Òtútù ń mú ọmọ tí ń sọ ọ̀kan fún mi yìí, ńṣe ló ká jọ bí i adìẹ tí òjò pa.",
+     "en": "The child who's telling me this is cold — he's huddled up like a chicken caught in the rain.",
+     "speaker": "woman",
+     "verify": true
+    }
+   ]
+  },
+  {
+   "id": "ls-c1-1",
+   "level": "C1",
+   "title": "Real voices 11 — sayings and tradition",
+   "titleYo": "Ohùn gidi 11",
+   "intro": "Proverbial and ceremonial language. Yorùbá bọ wọ́n ní … (“the Yoruba have a saying …”) introduces a proverb; Mo júbà … opens a performance by paying homage.",
+   "lines": [
+    {
+     "id": "ls-c1-1-1",
+     "rec": "yof_00610_00215942120",
+     "yo": "Yorùbá bọ wọ́n ní kí ilà ó tó di oge, ó ní ohun ojú rí.",
+     "en": "As the Yoruba say: before facial marks become a thing of beauty, the face goes through a lot.",
+     "speaker": "woman",
+     "note": "Meaning: success comes after hardship."
+    },
+    {
+     "id": "ls-c1-1-2",
+     "rec": "yof_02436_00408573672",
+     "yo": "Àtàrí àjànàkú ni ọ̀rọ̀ náà jẹ́, kì í ṣẹrù ọmọdé.",
+     "en": "The matter is an elephant's skull — not a load for a child.",
+     "speaker": "woman",
+     "note": "Meaning: this is too weighty for the young or inexperienced."
+    },
+    {
+     "id": "ls-c1-1-3",
+     "rec": "yof_00295_00708065118",
+     "yo": "Mo júbà àwọn tó layé, àwọn tó ti wà káwa tó dé.",
+     "en": "I pay homage to the owners of the world, those who were here before we came.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-1-4",
+     "rec": "yof_07505_00130217514",
+     "yo": "Òwe lẹ ó máa pa, ẹ ò ní pànìyàn.",
+     "en": "You will “kill” proverbs, you will not kill people.",
+     "speaker": "woman",
+     "note": "A blessing built on the verb pa: pa òwe is to tell a proverb, pa ènìyàn to kill someone."
+    },
+    {
+     "id": "ls-c1-1-5",
+     "rec": "yof_03034_01279003043",
+     "yo": "Ìrètí ń bẹ, bí ẹ̀mí bá ti wà.",
+     "en": "While there is life, there is hope.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-1-6",
+     "rec": "yom_00295_01636505434",
+     "yo": "Àwọn àgbà ló máa ń sọ pé igúnnugún kì í kú léwe.",
+     "en": "The elders say that the vulture does not die young.",
+     "speaker": "man",
+     "note": "Said to wish someone long life."
+    },
+    {
+     "id": "ls-c1-1-7",
+     "rec": "yof_01208_01663278651",
+     "yo": "Ẹni tó bá lówó lọ́wọ́ kó ṣe bí ẹni tí ò ní.",
+     "en": "Whoever has money should behave like someone who doesn't.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-1-8",
+     "rec": "yom_04310_00491607396",
+     "yo": "Nígbà tí ènìyàn tó burú báyìí bá ń ronú kó jáwọ́ nínú ìwà ìbàjẹ́, mélòómélòó ìwọ.",
+     "en": "If someone as bad as this is thinking of giving up wrongdoing, how much more should you!",
+     "speaker": "man"
+    }
+   ]
+  },
+  {
+   "id": "ls-c1-2",
+   "level": "C1",
+   "title": "Real voices 12 — society and argument",
+   "titleYo": "Ohùn gidi 12",
+   "intro": "The language of commentary and debate. Many words here are built from smaller parts — ọ̀làjú (civilisation), àtọ̀húnrìnwá (foreign, “that came from over there”), alábòsí (hypocrite).",
+   "lines": [
+    {
+     "id": "ls-c1-2-1",
+     "rec": "yom_02484_00803394816",
+     "yo": "Ọ̀làjú àti ẹ̀sìn àtọ̀húnrìnwá ti ń mú kí àwọn àṣà àti ìṣe wa dẹnukọlẹ̀.",
+     "en": "Modern life and foreign religions are making our customs and traditions decline.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-c1-2-2",
+     "rec": "yof_05223_01673220954",
+     "yo": "Orí àga ìwàásù ni àlùfáà ti fẹnu ṣáátá àwọn alábòsí inú ìjọ.",
+     "en": "It was from the pulpit that the priest criticised the hypocrites in the church.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-2-3",
+     "rec": "yom_00295_00169173375",
+     "yo": "Èyí ni ó mú wa fi òwe wá àwọn ohun tó sọnù sínú ọ̀rọ̀ Yorùbá.",
+     "en": "This is why we use proverbs to find what has been lost in Yoruba speech.",
+     "speaker": "man",
+     "note": "Echoes the saying Òwe lẹṣin ọ̀rọ̀: proverbs are the horses of speech; when words get lost, proverbs find them."
+    },
+    {
+     "id": "ls-c1-2-4",
+     "rec": "yof_08784_01776438841",
+     "yo": "Ifá ní pé, ìtì ọ̀gẹ̀dẹ̀ ni kí wọ́n fi máa koná àgbo fún àwọn tí ara wọn kò yá.",
+     "en": "Ifá says they should use plantain stems to light the fire for the herbal brew for those who are unwell.",
+     "speaker": "woman",
+     "verify": true
+    },
+    {
+     "id": "ls-c1-2-5",
+     "rec": "yom_06136_00990047285",
+     "yo": "Fálànà jẹ́ ògbóǹtarìgì agbẹjọ́rò àgbà ní orílẹ̀-èdè yìí.",
+     "en": "Fálànà is an outstanding senior lawyer in this country.",
+     "speaker": "man"
+    },
+    {
+     "id": "ls-c1-2-6",
+     "rec": "yof_06136_01949694738",
+     "yo": "Ìyá wa ṣe àkíyèsí ìwà ìmẹ́lẹ́ Ọmọṣẹwà, ó sì ti pè é lọ́pọ̀ ìgbà láti bá a sọ̀rọ̀ ìjìnlẹ̀.",
+     "en": "Our mother noticed Ọmọṣẹwà's laziness, and she has called him many times to have a serious talk with him.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-2-7",
+     "rec": "yof_03349_01837686344",
+     "yo": "Ohun tó yàtọ̀ pátápátá ni ọ̀la jẹ́, kò sí ẹni tó mọ ọ̀la.",
+     "en": "Tomorrow is something completely different; no one knows tomorrow.",
+     "speaker": "woman"
+    },
+    {
+     "id": "ls-c1-2-8",
+     "rec": "yof_07049_01324447191",
+     "yo": "Olórí ilé ló lágbára láti dáríjì ẹni tó bá dá irú ẹ̀ṣẹ̀ yìí.",
+     "en": "Only the head of the household has the power to forgive someone who commits this kind of offence.",
+     "speaker": "woman"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,410 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "food2",
+  "title": "More food and drink",
+  "titleYo": "Oúnjẹ àti ohun mímu sí i",
+  "level": "A2",
+  "order": 49,
+  "desc": "Meals of the day, fruit, snacks, street food and the ingredients of a Yoruba kitchen.",
+  "notes": "Meat is named “meat of” the animal: ẹran ewúrẹ́ “goat meat”, ẹran màlúù “beef”. “Swallow” foods (àmàlà, iyán, ẹ̀bà) are eaten in òkèlè, morsels shaped with the fingers."
+ },
+ "words": [
+  {
+   "id": "voc-food2-ounje-aaro",
+   "yo": "oúnjẹ àárọ̀",
+   "en": "breakfast",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kí lo jẹ fún oúnjẹ àárọ̀?",
+    "en": "What did you have for breakfast?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M L-H-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ounje-osan",
+   "yo": "oúnjẹ ọ̀sán",
+   "en": "lunch",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "A jọ jẹ oúnjẹ ọ̀sán.",
+    "en": "We had lunch together."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M L-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ounje-ale",
+   "yo": "oúnjẹ alẹ́",
+   "en": "dinner, supper",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Oúnjẹ alẹ́ ti ṣetán.",
+    "en": "Dinner is ready."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M M-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-kofi",
+   "yo": "kọfí",
+   "en": "coffee",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń mu kọfí láàárọ̀.",
+    "en": "I drink coffee in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-wara",
+   "yo": "wàrà",
+   "en": "milk",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fi wàrà sínú tíì mi.",
+    "en": "Put some milk in my tea."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-eran-ewure",
+   "yo": "ẹran ewúrẹ́",
+   "en": "goat meat",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹran ewúrẹ́ ni mo fẹ́.",
+    "en": "I'd like goat meat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-eran-maluu",
+   "yo": "ẹran màlúù",
+   "en": "beef",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n fi ẹran màlúù se ọbẹ̀ náà.",
+    "en": "They made the stew with beef."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-eja-gbigbe",
+   "yo": "ẹja gbígbẹ",
+   "en": "dried fish",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi ẹja gbígbẹ sínú ẹ̀fọ́.",
+    "en": "Put some dried fish in the vegetable soup."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-M",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ila",
+   "yo": "ilá",
+   "en": "okra",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọbẹ̀ ilá ni mo fẹ́ jẹ lónìí.",
+    "en": "I want okra soup today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ibepe",
+   "yo": "ìbẹ́pẹ",
+   "en": "pawpaw, papaya",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbẹ́pẹ yìí ti pọ́n.",
+    "en": "This pawpaw is ripe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ope-oyinbo",
+   "yo": "ọ̀pẹ̀ òyìnbó",
+   "en": "pineapple",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀pẹ̀ òyìnbó dùn gan-an.",
+    "en": "Pineapple is really sweet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-epa",
+   "yo": "ẹ̀pà",
+   "en": "groundnuts, peanuts",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A ra ẹ̀pà àti ọ̀gẹ̀dẹ̀.",
+    "en": "We bought groundnuts and plantain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ogi",
+   "yo": "ògì",
+   "en": "pap (fermented corn porridge)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ògì gbígbóná ni mo mu láàárọ̀.",
+    "en": "I had hot pap this morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-suya",
+   "yo": "súyà",
+   "en": "suya (spiced grilled meat)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká ra súyà lálẹ́ yìí.",
+    "en": "Let's buy suya tonight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-dundu",
+   "yo": "dùndú",
+   "en": "fried yam",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dùndú àti ẹ̀wà ni a jẹ.",
+    "en": "We ate fried yam and beans."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-iresi-joloofu",
+   "yo": "ìrẹsì jọ̀lọ́ọ̀fù",
+   "en": "jollof rice",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrẹsì jọ̀lọ́ọ̀fù ni wọ́n sè níbi ayẹyẹ náà.",
+    "en": "They cooked jollof rice at the party."
+   },
+   "register": null,
+   "notes": "A loanword; spellings vary.",
+   "related": [],
+   "verify": true,
+   "tones": "L-M-L L-H-L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-okele",
+   "yo": "òkèlè",
+   "en": "morsel (of a swallow food)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi òkèlè kan bọ ọbẹ̀.",
+    "en": "He dipped a morsel into the soup."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-agbalumo",
+   "yo": "àgbálùmọ̀",
+   "en": "African star apple (agbalumo)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àgbálùmọ̀ máa ń pọ̀ nígbà ẹ̀rùn.",
+    "en": "Agbalumo is plentiful in the dry season."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-H-L-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ipapanu",
+   "yo": "ìpápánu",
+   "en": "snack",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìpápánu díẹ̀ ni mo jẹ lọ́sàn-án.",
+    "en": "I only had a snack at midday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-ewebe",
+   "yo": "ewébẹ̀",
+   "en": "vegetables, greens",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Jẹ ewébẹ̀ púpọ̀, ó dára fún ara.",
+    "en": "Eat plenty of vegetables; they're good for you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-bota",
+   "yo": "bọ́tà",
+   "en": "butter",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fi bọ́tà sí búrẹ́dì mi.",
+    "en": "Put butter on my bread."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "food2",
+   "audio": null
+  },
+  {
+   "id": "voc-food2-warakasi",
+   "yo": "wàràkàṣì",
+   "en": "soft cheese (local)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wàràkàṣì sísun dùn gan-an.",
+    "en": "Fried wara cheese is delicious."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "food2",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,630 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "travel",
+  "title": "Travel and directions",
+  "titleYo": "Ìrìnàjò àti ìtọ́sọ́nà",
+  "level": "A2",
+  "order": 10,
+  "desc": "Vehicles, roads, asking the way and arriving safely.",
+  "notes": "Directions are usually given by landmarks (a church, a mosque, a filling station, a junction) rather than street names. Travellers are greeted on arrival (Ẹ kú ìrìnàjò) and blessed on departure."
+ },
+ "words": [
+  {
+   "id": "voc-travel-irinajo",
+   "yo": "ìrìnàjò",
+   "en": "journey, trip",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrìnàjò náà gùn.",
+    "en": "The journey was long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-rinrin-ajo",
+   "yo": "rìnrìn àjò",
+   "en": "travel",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A máa rìnrìn àjò lọ sí Ọ̀yọ́.",
+    "en": "We'll travel to Ọ̀yọ́."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-ona",
+   "yo": "ọ̀nà",
+   "en": "road, way",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀nà wo ló lọ sí ọjà?",
+    "en": "Which way goes to the market?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-opopona",
+   "yo": "òpópónà",
+   "en": "street, main road",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òpópónà yìí lọ sí Ìbàdàn.",
+    "en": "This road goes to Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-oko",
+   "yo": "ọkọ̀",
+   "en": "vehicle",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkọ̀ wo ló ń lọ sí Èkó?",
+    "en": "Which vehicle is going to Lagos?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọkọ",
+    "ọkọ́",
+    "ọ̀kọ̀"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-oko-ayokele",
+   "yo": "ọkọ̀ ayọ́kẹ́lẹ́",
+   "en": "car",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ra ọkọ̀ ayọ́kẹ́lẹ́ tuntun.",
+    "en": "He bought a new car."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-H-H-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-oko-ofuurufu",
+   "yo": "ọkọ̀ òfuurufú",
+   "en": "aeroplane",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ òfuurufú máa gbéra ní aago mẹ́ta.",
+    "en": "The plane takes off at three."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-M-M-M-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-oko-oju-omi",
+   "yo": "ọkọ̀ ojú omi",
+   "en": "boat, ship",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A wọ ọkọ̀ ojú omi lọ sí erékùṣù náà.",
+    "en": "We took a boat to the island."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-H M-M",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-oko-oju-irin",
+   "yo": "ọkọ̀ ojú irin",
+   "en": "train",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ̀ ojú irin láti Èkó sí Ìbàdàn yára.",
+    "en": "The train from Lagos to Ibadan is fast."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-H M-M",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-boosi",
+   "yo": "bọ́ọ̀sì",
+   "en": "bus",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń wọ bọ́ọ̀sì lọ síbi iṣẹ́.",
+    "en": "I take the bus to work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-okada",
+   "yo": "ọ̀kadà",
+   "en": "motorbike taxi",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Tí o bá wọ ọ̀kadà, wàá tètè dé.",
+    "en": "If you take an okada, you'll get there fast."
+   },
+   "register": null,
+   "notes": "Named after a former airline.",
+   "related": [],
+   "verify": true,
+   "tones": "L-M-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-sunkere-fakere",
+   "yo": "súnkẹrẹ-fàkẹrẹ",
+   "en": "traffic jam",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Súnkẹrẹ-fàkẹrẹ pọ̀ ní Èkó.",
+    "en": "There's a lot of traffic in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-M-L-M-M",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-ibudoko",
+   "yo": "ibùdókọ̀",
+   "en": "motor park, bus station",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ sọ̀ mí kalẹ̀ ní ibùdókọ̀.",
+    "en": "Drop me at the motor park."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-papako-ofuurufu",
+   "yo": "pápákọ̀ òfuurufú",
+   "en": "airport",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A dé pápákọ̀ òfuurufú lásìkò.",
+    "en": "We got to the airport on time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L L-M-M-M-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-tikeeti",
+   "yo": "tíkẹ́ẹ̀tì",
+   "en": "ticket",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ti ra tíkẹ́ẹ̀tì.",
+    "en": "I've bought the ticket."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-otun",
+   "yo": "ọ̀tún",
+   "en": "right",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Yà sí ọ̀tún.",
+    "en": "Turn right."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-osi",
+   "yo": "òsì",
+   "en": "left",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé náà wà lápá òsì.",
+    "en": "The house is on the left."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-taara",
+   "yo": "tààrà",
+   "en": "straight",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Máa lọ tààrà.",
+    "en": "Keep going straight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-ya",
+   "yo": "yà",
+   "en": "turn",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Yà sí òsì ní ìkóríta.",
+    "en": "Turn left at the junction."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-ikorita",
+   "yo": "ìkóríta",
+   "en": "junction, crossroads",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dúró ní ìkóríta.",
+    "en": "Stop at the junction."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-odikeji",
+   "yo": "òdìkejì",
+   "en": "opposite side",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé ìwòsàn wà ní òdìkejì ọ̀nà.",
+    "en": "The hospital is across the road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-jinna",
+   "yo": "jìnnà",
+   "en": "be far",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ó jìnnà sí ibí?",
+    "en": "Is it far from here?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-sunmo",
+   "yo": "súnmọ́",
+   "en": "be near",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjà súnmọ́ ilé wa.",
+    "en": "The market is near our house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-nibi",
+   "yo": "níbí",
+   "en": "here",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo wà níbí.",
+    "en": "I'm here."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-nibe",
+   "yo": "níbẹ̀",
+   "en": "there",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo rí i níbẹ̀.",
+    "en": "I saw him there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-de",
+   "yo": "dé",
+   "en": "arrive",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ìgbà wo lo dé?",
+    "en": "When did you arrive?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-kuro",
+   "yo": "kúrò",
+   "en": "leave (a place)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A kúrò ní Èkó láàárọ̀.",
+    "en": "We left Lagos in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-pada",
+   "yo": "padà",
+   "en": "return, go back",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Màá padà lọ́la.",
+    "en": "I'll come back tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-sokale",
+   "yo": "sọ̀kalẹ̀",
+   "en": "get off (a vehicle)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Màá sọ̀kalẹ̀ níbí.",
+    "en": "I'll get off here."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-apo-irinajo",
+   "yo": "àpò ìrìnàjò",
+   "en": "suitcase, travel bag",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àpò ìrìnàjò mi wúwo.",
+    "en": "My suitcase is heavy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-iwe-irinna",
+   "yo": "ìwé ìrìnnà",
+   "en": "passport",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má gbàgbé ìwé ìrìnnà rẹ.",
+    "en": "Don't forget your passport."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-ile-okeere",
+   "yo": "ilẹ̀ òkèèrè",
+   "en": "abroad",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń gbé ní ilẹ̀ òkèèrè.",
+    "en": "She lives abroad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-e-ku-irinajo",
+   "yo": "Ẹ kú ìrìnàjò",
+   "en": "welcome (after a journey)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ìrìnàjò o! Ṣé ẹ dé lálàáfíà?",
+    "en": "Welcome! Did you arrive safely?"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-L-L-L",
+   "topic": "travel",
+   "audio": null
+  },
+  {
+   "id": "voc-travel-olorun-a-sin-o-lo",
+   "yo": "Ọlọ́run á sìn ọ́ lọ",
+   "en": "safe journey (God go with you)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ó dàbọ̀, Ọlọ́run á sìn ọ́ lọ.",
+    "en": "Goodbye; God go with you."
+   },
+   "register": "familiar",
+   "notes": "To an elder: Ọlọ́run á sìn yín lọ.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M H L H M",
+   "topic": "travel",
+   "audio": null
+  }
+ ]
+}

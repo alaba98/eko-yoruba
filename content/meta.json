@@ -1,0 +1,120 @@
+{
+ "kind": "meta",
+ "title": "Ẹ̀kọ́ Yorùbá",
+ "standard": "Yorùbá Àjùmọ̀lò (Standard Yoruba)",
+ "sections": [
+  {
+   "id": "foundations",
+   "title": "Foundations",
+   "titleYo": "Ìpìlẹ̀",
+   "desc": "Sounds, tones and spelling. The base everything else rests on.",
+   "long": "The alphabet, vowels, the three tones, syllables, and the contractions that make native speech fast. Start here if you are new; come back whenever a word sounds wrong."
+  },
+  {
+   "id": "grammar",
+   "title": "Grammar",
+   "titleYo": "Gírámà",
+   "desc": "How sentences are built, from A1 to C1, with glossed examples and drills.",
+   "long": "A sequenced reference. Each point has a plain explanation, the pattern as a formula, glossed examples (Yoruba, word by word, English), the mistakes English speakers make, and a drill set. Explanations are in English at A1–A2, bilingual at B1 and mostly Yoruba from B2."
+  },
+  {
+   "id": "vocab",
+   "title": "Vocabulary",
+   "titleYo": "Àkójọ ọ̀rọ̀",
+   "desc": "Words by topic, each with tones, an example and register notes.",
+   "long": "Every word shows its tone pattern, part of speech, a natural example sentence and, where it matters, whether it is respectful or familiar. Study a topic with flashcards, then practise it."
+  },
+  {
+   "id": "dialogues",
+   "title": "Conversations",
+   "titleYo": "Ìfọ̀rọ̀wérọ̀",
+   "desc": "Real situations, graded A1 to C1, with role-play.",
+   "long": "Each dialogue has the full script, a line-by-line breakdown linked to grammar, culture notes, a listen or read-along mode, role-play where you take one part, and a comprehension quiz. Features of real speech (elision, fillers, Lagos code-switching) are labelled."
+  },
+  {
+   "id": "proverbs",
+   "title": "Proverbs & culture",
+   "titleYo": "Òwe, àkànlò èdè àti àṣà",
+   "desc": "Òwe, idioms and the culture the language lives in.",
+   "long": "Proverbs with literal translations, meanings and when to use them; everyday idioms; and culture lessons on greetings and posture, names, respect, food, festivals, religion, the talking drum and media."
+  },
+  {
+   "id": "practice",
+   "title": "Practice & review",
+   "titleYo": "Ìdánrawò àti àtúnyẹ̀wò",
+   "desc": "Your daily review queue plus ten exercise types.",
+   "long": "Spaced repetition across every topic, and targeted practice."
+  }
+ ],
+ "levels": [
+  {
+   "id": "A1",
+   "name": "Beginner",
+   "lang": "Explanations in English.",
+   "cando": [
+    "Greet people of different ages correctly at any time of day, using {ẹ} for elders and {o} for friends.",
+    "Introduce yourself — your name, where you are from, where you live and what you do.",
+    "Read any Yoruba word aloud with its tones, and hear the difference between {ọkọ}, {ọkọ̀} and {ọkọ́}.",
+    "Count to twenty, name family members, foods and everyday things.",
+    "Ask and answer simple questions with {kí ni}, {ta ni}, {ibo ni} and {báwo ni}."
+   ]
+  },
+  {
+   "id": "A2",
+   "name": "Elementary",
+   "lang": "Explanations in English.",
+   "cando": [
+    "Say what you do every day, what you did and what you will do ({ń}, {ti}, {máa ń}, {máa}).",
+    "Shop and count money in the market; ask for and follow simple directions.",
+    "Use the {ẹ kú …} greetings for work, weather, festivals, condolences and congratulations.",
+    "Describe people, places and things with qualifiers and possessives.",
+    "Follow slow, clear speech on familiar topics, including the common contractions."
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Intermediate",
+   "lang": "Explanations in Yoruba and English side by side.",
+   "cando": [
+    "Handle a market negotiation and describe your day in connected sentences.",
+    "Report what someone said ({pé}) and talk about conditions ({bí … bá}).",
+    "Visit someone's family, take part in a party and talk on the phone.",
+    "Recognise common proverbs and explain what they mean."
+   ]
+  },
+  {
+   "id": "B2",
+   "name": "Upper intermediate",
+   "lang": "Explanations mostly in Yoruba, with English on tap.",
+   "cando": [
+    "Discuss news, work and social issues and give reasons for your views.",
+    "Follow natural speech with elision, ideophones and Lagos code-switching.",
+    "Use set expressions and a few proverbs where they fit.",
+    "Read straightforward Yoruba articles without translation."
+   ]
+  },
+  {
+   "id": "C1",
+   "name": "Advanced",
+   "lang": "Explanations in Yoruba, with English on tap.",
+   "cando": [
+    "Follow a Yoruba film without subtitles.",
+    "Use proverbs appropriately and recognise oríkì and other verbal art.",
+    "Tell a story with suspense, reported speech and ideophones.",
+    "Move smoothly between registers for elders, peers and formal settings."
+   ]
+  }
+ ],
+ "startHere": [
+  "f-welcome",
+  "f-alphabet",
+  "f-vowels",
+  "f-nasals",
+  "f-consonants",
+  "f-tones",
+  "f-minimal",
+  "f-nasal-tones",
+  "f-syllables",
+  "f-elision"
+ ]
+}

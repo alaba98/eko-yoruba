@@ -1,0 +1,284 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "language",
+  "title": "Talking about language",
+  "titleYo": "Ọ̀rọ̀ nípa èdè",
+  "level": "A2",
+  "order": 56,
+  "desc": "Tone, tone marks, syllables, nouns, verbs, dialects, mother tongue, translation: the words to ask about Yoruba in Yoruba.",
+  "notes": "Yoruba grammar terms are often descriptive compounds: ọ̀rọ̀-orúkọ “naming word” (noun), ọ̀rọ̀-ìṣe “doing word” (verb), ọ̀rọ̀ arọ́pò orúkọ “word that replaces a name” (pronoun)."
+ },
+ "words": [
+  {
+   "id": "voc-language-ede-ajeji",
+   "yo": "èdè àjèjì",
+   "en": "foreign language",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gẹ̀ẹ́sì jẹ́ èdè àjèjì fún wọn.",
+    "en": "English is a foreign language for them."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-ohun-oke",
+   "yo": "ohùn òkè",
+   "en": "high tone",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀rọ̀ yìí ní ohùn òkè méjì.",
+    "en": "This word has two high tones."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-ohun-aarin",
+   "yo": "ohùn àárín",
+   "en": "mid tone",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ohùn àárín kò ní àmì.",
+    "en": "The mid tone has no mark."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-H-H",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-ohun-isale",
+   "yo": "ohùn ìsàlẹ̀",
+   "en": "low tone",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "“Ọkọ̀” ní ohùn ìsàlẹ̀ ní òpin rẹ̀.",
+    "en": "“Ọkọ̀” has a low tone at the end."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-ami-ohun",
+   "yo": "àmì ohùn",
+   "en": "tone mark",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Má gbàgbé àwọn àmì ohùn.",
+    "en": "Don't forget the tone marks."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-tumo",
+   "yo": "túmọ̀",
+   "en": "translate; mean",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o lè túmọ̀ rẹ̀ sí Gẹ̀ẹ́sì?",
+    "en": "Can you translate it into English?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-oro-oruko",
+   "yo": "ọ̀rọ̀-orúkọ",
+   "en": "noun",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "“Ilé” jẹ́ ọ̀rọ̀-orúkọ.",
+    "en": "“Ilé” is a noun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-H-M",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-oro-ise",
+   "yo": "ọ̀rọ̀-ìṣe",
+   "en": "verb",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "“Lọ” jẹ́ ọ̀rọ̀-ìṣe.",
+    "en": "“Lọ” is a verb."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-M",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-oro-aropo-oruko",
+   "yo": "ọ̀rọ̀ arọ́pò orúkọ",
+   "en": "pronoun",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "“Mo” jẹ́ ọ̀rọ̀ arọ́pò orúkọ.",
+    "en": "“Mo” is a pronoun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-H-L M-H-M",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-silebu",
+   "yo": "sílébù",
+   "en": "syllable",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "“Bàbá” ní sílébù méjì.",
+    "en": "“Bàbá” has two syllables."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-faweli",
+   "yo": "fáwẹ̀lì",
+   "en": "vowel",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fáwẹ̀lì méje ló wà nínú Yorùbá.",
+    "en": "Yoruba has seven (oral) vowels."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-konsonanti",
+   "yo": "kọ́ńsónáǹtì",
+   "en": "consonant",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kọ́ńsónáǹtì “gb” àti “p” ṣòro fún àwọn àjèjì.",
+    "en": "The consonants “gb” and “p” are hard for foreigners."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H-L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-atumo-ede",
+   "yo": "atúmọ̀ èdè",
+   "en": "translator, interpreter",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n gba atúmọ̀ èdè fún ìpàdé náà.",
+    "en": "They hired an interpreter for the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L L-L",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-akaye",
+   "yo": "àkàyé",
+   "en": "reading comprehension",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ka àkàyé yìí, kí o sì dáhùn àwọn ìbéèrè.",
+    "en": "Read this passage and answer the questions."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "language",
+   "audio": null
+  },
+  {
+   "id": "voc-language-imo-ede",
+   "yo": "ìmọ̀ èdè",
+   "en": "knowledge of a language, proficiency",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmọ̀ èdè rẹ ti dára sí i.",
+    "en": "Your language skills have improved."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L",
+   "topic": "language",
+   "audio": null
+  }
+ ]
+}

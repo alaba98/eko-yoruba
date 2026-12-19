@@ -1,0 +1,302 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "discourse",
+  "title": "Linking ideas when you speak and write",
+  "titleYo": "Ọ̀rọ̀ àsopọ̀ fún àlàyé",
+  "level": "B2",
+  "order": 72,
+  "desc": "For example, especially, in addition, in short, in fact, nevertheless, after all, in conclusion: the words that organise an argument.",
+  "notes": "Put these at the start of a sentence, followed by a comma, as in English: Fún àpẹẹrẹ, … ; Ní kúkúrú, …"
+ },
+ "words": [
+  {
+   "id": "voc-discourse-fun-apeere",
+   "yo": "fún àpẹẹrẹ",
+   "en": "for example",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Èso pọ̀ ní Nàìjíríà, fún àpẹẹrẹ, ọ̀gẹ̀dẹ̀ àti ọsàn.",
+    "en": "There's lots of fruit in Nigeria, for example bananas and oranges."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-M-M-M",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-pataki",
+   "yo": "ní pàtàkì",
+   "en": "especially, in particular",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́ràn orin, ní pàtàkì orin jùjú.",
+    "en": "I love music, especially jùjú."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L-L",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-lakooko",
+   "yo": "lákọ̀ọ́kọ́",
+   "en": "first(ly)",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Lákọ̀ọ́kọ́, ẹ jẹ́ ká kí ara wa.",
+    "en": "First, let's greet each other."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-paapaa",
+   "yo": "pàápàá",
+   "en": "even; especially",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Pàápàá àwọn ọmọdé mọ̀ ọ́n.",
+    "en": "Even the children know it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-koda",
+   "yo": "kódà",
+   "en": "even, in fact",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Kò wá, kódà kò pè mí.",
+    "en": "He didn't come; he didn't even call me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-tooto",
+   "yo": "ní tòótọ́",
+   "en": "in truth, actually",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ní tòótọ́, mi ò mọ̀.",
+    "en": "Actually, I don't know."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-H-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ayafi",
+   "yo": "àyàfi",
+   "en": "except, unless",
+   "pos": "conjunction",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo wa la lọ àyàfi Túndé.",
+    "en": "We all went except Túndé."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-afikun",
+   "yo": "ní àfikún",
+   "en": "in addition, moreover",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Ní àfikún, a nílò owó púpọ̀ sí i.",
+    "en": "In addition, we need more money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-M-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-sibesibe",
+   "yo": "síbẹ̀síbẹ̀",
+   "en": "nevertheless, all the same",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó le, síbẹ̀síbẹ̀ a ṣe é.",
+    "en": "It was hard; nevertheless we did it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-nitori-idi-eyi",
+   "yo": "nítorí ìdí èyí",
+   "en": "for this reason",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Nítorí ìdí èyí, a pinnu láti dúró.",
+    "en": "For this reason, we decided to stay."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H L-H L-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-kukuru",
+   "yo": "ní kúkúrú",
+   "en": "in short",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Ní kúkúrú, ìrìn àjò náà dára.",
+    "en": "In short, the trip was good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-H-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-gbogbo-gboo",
+   "yo": "ní gbogbo gbòò",
+   "en": "in general, generally",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Ní gbogbo gbòò, àwọn ènìyàn ibẹ̀ ṣe dáadáa.",
+    "en": "In general, the people there are kind."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-M L-L",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-leyin-gbogbo-re",
+   "yo": "lẹ́yìn gbogbo rẹ̀",
+   "en": "after all",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Lẹ́yìn gbogbo rẹ̀, ọmọ wa ni.",
+    "en": "After all, he's our child."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L M-M L",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-bi-o-ti-wu-ki",
+   "yo": "bí ó ti wù kí ó rí",
+   "en": "however that may be; anyway",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Bí ó ti wù kí ó rí, a gbọ́dọ̀ parí iṣẹ́ náà.",
+    "en": "Be that as it may, we must finish the work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H M L H H H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-ni-ipari",
+   "yo": "ní ìparí",
+   "en": "in conclusion, finally",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Ní ìparí, mo dúpẹ́ lọ́wọ́ gbogbo yín.",
+    "en": "In conclusion, I thank you all."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-M-H",
+   "topic": "discourse",
+   "audio": null
+  },
+  {
+   "id": "voc-discourse-bi-ko-se",
+   "yo": "bí kò ṣe",
+   "en": "but rather, except",
+   "pos": "conjunction",
+   "level": "C1",
+   "example": {
+    "yo": "Kì í ṣe owó ló ṣe pàtàkì, bí kò ṣe ìwà.",
+    "en": "It isn't money that matters, but character."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L M",
+   "topic": "discourse",
+   "audio": null
+  }
+ ]
+}

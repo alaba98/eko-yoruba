@@ -1,0 +1,554 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "relationships",
+  "title": "Friends, love and social life",
+  "titleYo": "Ọ̀rẹ́, ìfẹ́ àti àjọṣe",
+  "level": "B1",
+  "order": 32,
+  "desc": "Friends and partners, love and marriage, quarrels and making up, promises, trust and the idea of the well-brought-up person (ọmọlúàbí).",
+  "notes": "fẹ́ means both “want” and “marry”: Ó fẹ́ ẹ means “He married her” (or “He wants it”). owú is jealousy; òwú is cotton."
+ },
+ "words": [
+  {
+   "id": "voc-relationships-ore-korikosun",
+   "yo": "ọ̀rẹ́ kòríkòsùn",
+   "en": "close friend, best friend",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rẹ́ kòríkòsùn mi ni Bíọ́lá.",
+    "en": "Bíọ́lá is my best friend."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H-L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ba-sore",
+   "yo": "bá … ṣọ̀rẹ́",
+   "en": "make friends with, befriend",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo bá a ṣọ̀rẹ́ nílé ìwé.",
+    "en": "I made friends with him at school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ojulumo",
+   "yo": "ojúlùmọ̀",
+   "en": "acquaintance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ojúlùmọ̀ ni wá, kì í ṣe ọ̀rẹ́.",
+    "en": "We're acquaintances, not friends."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-alabaagbe",
+   "yo": "alábàágbé",
+   "en": "housemate, flatmate",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Alábàágbé mi ń kọ́ èdè Faransé.",
+    "en": "My flatmate is learning French."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-egbe",
+   "yo": "ẹgbẹ́",
+   "en": "group, club; peer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo dara pọ̀ mọ́ ẹgbẹ́ akọrin.",
+    "en": "I joined a choir."
+   },
+   "register": null,
+   "notes": "ẹgbẹ́ mi also means “my age-mate”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-orekunrin",
+   "yo": "ọ̀rẹ́kùnrin",
+   "en": "boyfriend",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o ní ọ̀rẹ́kùnrin?",
+    "en": "Do you have a boyfriend?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-orebinrin",
+   "yo": "ọ̀rẹ́bìnrin",
+   "en": "girlfriend",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rẹ́bìnrin rẹ̀ ń gbé ní Ìbàdàn.",
+    "en": "His girlfriend lives in Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ololufe",
+   "yo": "olólùfẹ́",
+   "en": "beloved, darling; partner",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olólùfẹ́ mi ni.",
+    "en": "She's my sweetheart."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-fe",
+   "yo": "fẹ́",
+   "en": "marry; want",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdún tó kọjá ni Túndé fẹ́ Àdùkẹ́.",
+    "en": "Túndé married Àdùkẹ́ last year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-afesona",
+   "yo": "àfẹ́sọ́nà",
+   "en": "fiancé, fiancée",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àfẹ́sọ́nà mi ni ọkùnrin yìí.",
+    "en": "This man is my fiancé."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ikosile",
+   "yo": "ìkọ̀sílẹ̀",
+   "en": "divorce",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkọ̀sílẹ̀ kì í ṣe nǹkan tó rọrùn.",
+    "en": "Divorce is not an easy thing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ko-sile",
+   "yo": "kọ … sílẹ̀",
+   "en": "divorce; abandon",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó kọ ìyàwó rẹ̀ sílẹ̀.",
+    "en": "He divorced his wife."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ija",
+   "yo": "ìjà",
+   "en": "quarrel, fight",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjà ò dára láàárín ọ̀rẹ́.",
+    "en": "Quarrels aren't good between friends."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ba-ja",
+   "yo": "bá … jà",
+   "en": "quarrel or fight with",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Má bá àbúrò rẹ jà!",
+    "en": "Don't fight with your little brother!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-dari-ji",
+   "yo": "dárí … jì",
+   "en": "forgive",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Jọ̀ọ́, dárí jì mí.",
+    "en": "Please forgive me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-seleri",
+   "yo": "ṣèlérí",
+   "en": "promise",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣèlérí pé òun á wá.",
+    "en": "He promised he would come."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ileri",
+   "yo": "ìlérí",
+   "en": "a promise",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó mú ìlérí rẹ̀ ṣẹ.",
+    "en": "He kept his promise."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-gbekele",
+   "yo": "gbẹ́kẹ̀lé",
+   "en": "trust, rely on",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo gbẹ́kẹ̀lé ọ.",
+    "en": "I trust you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-tan-je",
+   "yo": "tàn … jẹ",
+   "en": "deceive, cheat",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó tàn mí jẹ.",
+    "en": "He deceived me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L M",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-adehun",
+   "yo": "àdéhùn",
+   "en": "agreement, appointment",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ní àdéhùn ní aago méjì.",
+    "en": "We have an appointment at two."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ibewo",
+   "yo": "ìbẹ̀wò",
+   "en": "a visit",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìbẹ̀wò rẹ mú inú mi dùn.",
+    "en": "Your visit made me happy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-sebewo",
+   "yo": "ṣèbẹ̀wò",
+   "en": "visit, pay a visit",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣèbẹ̀wò sí ìdílé rẹ̀.",
+    "en": "We paid his family a visit."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-omoluabi",
+   "yo": "ọmọlúàbí",
+   "en": "well-brought-up, honourable person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọlúàbí ni ọmọ yìí: ó máa ń kí àgbà.",
+    "en": "This child is well brought up: she always greets elders."
+   },
+   "register": null,
+   "notes": "The Yoruba ideal of a person with good character, respect and self-control.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-L-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ajose",
+   "yo": "àjọṣe",
+   "en": "relationship, dealings",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àjọṣe wa dán mọ́rán.",
+    "en": "We have a good relationship."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ibasepo",
+   "yo": "ìbáṣepọ̀",
+   "en": "relationship, partnership",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìbáṣepọ̀ tó dára wà láàárín ìlú méjèèjì.",
+    "en": "There's a good relationship between the two towns."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-jowu",
+   "yo": "jowú",
+   "en": "be jealous",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ rẹ̀ máa ń jowú.",
+    "en": "Her husband gets jealous."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-toro-aforiji",
+   "yo": "tọrọ àforíjì",
+   "en": "apologise",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Mo tọrọ àforíjì fún ohun tí mo ṣe.",
+    "en": "I apologise for what I did."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M-H-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-pari-ija",
+   "yo": "parí ìjà",
+   "en": "make peace, end a quarrel",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ jẹ́ ká parí ìjà yìí.",
+    "en": "Please, let's end this quarrel."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-feran-ara-won",
+   "yo": "fẹ́ràn ara wọn",
+   "en": "be fond of each other",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fẹ́ràn ara wọn gan-an.",
+    "en": "They're very fond of each other."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L M-M M",
+   "topic": "relationships",
+   "audio": null
+  },
+  {
+   "id": "voc-relationships-ki",
+   "yo": "kí",
+   "en": "greet; visit",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo lọ kí ọ̀rẹ́ mi lánàá.",
+    "en": "I went to see my friend yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "relationships",
+   "audio": null
+  }
+ ]
+}

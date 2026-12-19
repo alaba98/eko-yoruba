@@ -1,0 +1,1715 @@
+{
+ "kind": "proverbs",
+ "proverbs": [
+  {
+   "id": "pv-owe-lesin-oro",
+   "audio": null,
+   "verify": false,
+   "yo": "Òwe lẹṣin ọ̀rọ̀; bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a.",
+   "literal": "Proverb is the horse of speech; if speech gets lost, proverb is what we use to find it.",
+   "meaning": "Proverbs carry and recover meaning in conversation. Skilled speakers use them to make a point indirectly.",
+   "gist": "Proverbs carry meaning where plain words fail.",
+   "usage": "Said about proverbs themselves: to explain why elders speak in them, or to praise someone's way with words.",
+   "situations": [
+    "Someone asks why elders keep speaking in proverbs instead of saying things plainly.",
+    "A discussion has gone round in circles until an elder sums it up with one saying."
+   ],
+   "example": [
+    {
+     "who": "Àdé",
+     "yo": "Kí ló dé tí bàbá àgbà fi ń pòwe ṣáá?",
+     "en": "Why does Grandpa use proverbs all the time?"
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Òwe lẹṣin ọ̀rọ̀, ọmọ mi. Bí ọ̀rọ̀ bá sọnù, òwe la fi ń wá a.",
+     "en": "Proverbs are the horse of speech, my child. When the meaning gets lost, a proverb finds it."
+    }
+   ],
+   "words": [
+    [
+     "òwe",
+     "proverb"
+    ],
+    [
+     "ẹṣin",
+     "horse"
+    ],
+    [
+     "sọnù",
+     "get lost"
+    ],
+    [
+     "pòwe",
+     "use a proverb (pa òwe)"
+    ]
+   ],
+   "tags": [
+    "speech"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-agbajo-owo",
+   "audio": null,
+   "verify": false,
+   "yo": "Àgbájọ ọwọ́ la fi ń sọ̀yà; àjèjì ọwọ́ kan ò gbẹ́rù dórí.",
+   "literal": "It is with joined hands that we beat the chest; a single hand cannot lift a load onto the head.",
+   "meaning": "Unity is strength. People achieve together what nobody can achieve alone.",
+   "gist": "Unity is strength.",
+   "usage": "Calling for cooperation in a family, a community project or a team.",
+   "situations": [
+    "Neighbours need to pool their money to repair the road.",
+    "One team member insists on doing the whole project alone."
+   ],
+   "example": [
+    {
+     "who": "Túndé",
+     "yo": "Èmi nìkan ò lè tún ọ̀nà yìí ṣe.",
+     "en": "I can't repair this road on my own."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Òótọ́ ni. Àgbájọ ọwọ́ la fi ń sọ̀yà. Ẹ jẹ́ ká jọ ṣe é.",
+     "en": "True. It's with joined hands we beat the chest. Let's all do it together."
+    }
+   ],
+   "words": [
+    [
+     "àgbájọ",
+     "gathering together"
+    ],
+    [
+     "sọ̀yà",
+     "beat the chest (sọ àyà)"
+    ],
+    [
+     "gbẹ́rù",
+     "lift a load (gbé ẹrù)"
+    ]
+   ],
+   "tags": [
+    "unity",
+    "community"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-ile-la-ti-n-kesoo",
+   "audio": null,
+   "verify": true,
+   "yo": "Ilé la ti ń kẹ́ṣọ̀ọ́ ròde.",
+   "literal": "It is from home that one gathers one's finery before going out.",
+   "meaning": "Charity begins at home. What you show in public starts with how you behave at home.",
+   "gist": "Charity begins at home.",
+   "usage": "Reminding someone to put their own house in order before turning to outsiders.",
+   "situations": [
+    "Someone is generous to strangers but ignores their own struggling sibling.",
+    "A politician promises to fix the country but can't manage his own household."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "O fẹ́ ran gbogbo ayé lọ́wọ́, ṣùgbọ́n o kò ran àbúrò rẹ lọ́wọ́.",
+     "en": "You want to help the whole world, but you won't help your own younger brother."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ilé la ti ń kẹ́ṣọ̀ọ́ ròde.",
+     "en": "We gather our finery at home before going out."
+    }
+   ],
+   "tags": [
+    "home",
+    "character"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-bi-omode-ba-mo-owo-we",
+   "audio": null,
+   "verify": false,
+   "yo": "Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun.",
+   "literal": "If a child knows how to wash his hands, he will eat with elders.",
+   "meaning": "A young person who behaves well earns a place among the elders.",
+   "gist": "Good conduct earns the young a place among elders.",
+   "usage": "Praising a well-mannered young person, or encouraging one to behave well.",
+   "situations": [
+    "A teenager always greets elders properly and is invited into their discussions.",
+    "A father tells his son that good manners will open doors for him."
+   ],
+   "example": [
+    {
+     "who": "Bàbá",
+     "yo": "Ọmọ yìí ní ọ̀wọ̀ gan-an; ó máa ń kí gbogbo àgbà.",
+     "en": "This boy is very respectful; he greets every elder."
+    },
+    {
+     "who": "Ìyá Àgbà",
+     "yo": "Bí ọmọdé bá mọ ọwọ́ wẹ̀, á bá àgbà jẹun.",
+     "en": "A child who knows how to wash his hands eats with the elders."
+    }
+   ],
+   "tags": [
+    "respect",
+    "youth"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-omo-ti-a-ko-ko",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọmọ tí a kò kọ́ ni yóò gbé ilé tí a kọ́ tà.",
+   "literal": "The child we do not train is the one who will sell the house we built.",
+   "meaning": "Neglect your children's upbringing and they will squander everything you built.",
+   "gist": "Train your children or they will waste what you built.",
+   "usage": "Stressing the importance of raising children well; often said when an heir wastes an inheritance.",
+   "situations": [
+    "A young man sells his late father's house to fund parties.",
+    "Parents debate whether to spend time teaching their children values."
+   ],
+   "example": [
+    {
+     "who": "Bàbá",
+     "yo": "Àwọn òbí rẹ̀ kò kọ́ ọ ní ìwà rere; ó ti ń ta ilẹ̀ ìdílé báyìí.",
+     "en": "His parents never taught him good conduct; now he's selling the family land."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ọmọ tí a kò kọ́ ni yóò gbé ilé tí a kọ́ tà.",
+     "en": "The child we don't train will sell the house we built."
+    }
+   ],
+   "words": [
+    [
+     "kọ́ (ọmọ)",
+     "train, teach (a child)"
+    ],
+    [
+     "kọ́ (ilé)",
+     "build (a house)"
+    ]
+   ],
+   "notes": "A play on kọ́: the same word means both “teach” and “build”.",
+   "tags": [
+    "children",
+    "upbringing"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-eyin-loro",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹyin lọ̀rọ̀; bí ó bá bọ́, fífọ́ ní ń fọ́.",
+   "literal": "Speech is an egg; if it falls, it breaks.",
+   "meaning": "Words cannot be taken back once spoken, so speak with care.",
+   "gist": "Words, once spoken, can't be taken back.",
+   "usage": "Warning someone to think before speaking, or after a hurtful remark.",
+   "situations": [
+    "Someone regrets an angry remark they made to a friend.",
+    "A mother warns her son before a tense family meeting to choose his words carefully."
+   ],
+   "example": [
+    {
+     "who": "Ṣadé",
+     "yo": "Mo kábàámọ̀ ọ̀rọ̀ tí mo sọ sí i.",
+     "en": "I regret what I said to her."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ẹyin lọ̀rọ̀; bí ó bá bọ́, fífọ́ ní ń fọ́. Lọ tọrọ àforíjì.",
+     "en": "Words are eggs; drop one and it breaks. Go and apologise."
+    }
+   ],
+   "tags": [
+    "speech"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-oro-pupo",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n.",
+   "literal": "Many words do not fill a basket.",
+   "meaning": "Talk is cheap. Action counts more than a lot of words.",
+   "gist": "Talk doesn't get things done.",
+   "usage": "Cutting short someone who talks a lot and does little.",
+   "situations": [
+    "A friend keeps describing his plans but never starts.",
+    "A meeting goes on for hours without a decision."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Màá ṣe èyí, màá ṣe ìyẹn, màá…",
+     "en": "I'll do this, I'll do that, I'll…"
+    },
+    {
+     "who": "Bọ́lá",
+     "yo": "Ọ̀rọ̀ púpọ̀ kì í kún agbọ̀n. Ṣe é ná!",
+     "en": "Lots of words don't fill a basket. Just do it!"
+    }
+   ],
+   "tags": [
+    "speech",
+    "action"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-igi-kan",
+   "audio": null,
+   "verify": false,
+   "yo": "Igi kan kì í dágbó ṣe.",
+   "literal": "One tree does not make a forest.",
+   "meaning": "One person alone can achieve little; we need each other.",
+   "gist": "One person can't do it all.",
+   "usage": "Encouraging teamwork or reminding someone they need others.",
+   "situations": [
+    "A manager tells a new employee to stop trying to do everything alone.",
+    "A village needs many families to build a school."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀gá",
+     "yo": "Ìwọ nìkan kọ́ lo máa parí iṣẹ́ yìí.",
+     "en": "You're not going to finish this job by yourself."
+    },
+    {
+     "who": "Ọ̀gá",
+     "yo": "Igi kan kì í dágbó ṣe. Pe àwọn yòókù.",
+     "en": "One tree doesn't make a forest. Call the others."
+    }
+   ],
+   "tags": [
+    "unity"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-agba-ki-i-wa-loja",
+   "audio": null,
+   "verify": false,
+   "yo": "Àgbà kì í wà lọ́jà kí orí ọmọ títún wọ́.",
+   "literal": "An elder does not stay in the market while the head of a newborn (on its mother's back) hangs crooked.",
+   "meaning": "Where a responsible elder is present, things should not be allowed to go wrong.",
+   "gist": "Elders must put things right when they see them going wrong.",
+   "usage": "Calling on elders to act, or praising an elder who stepped in.",
+   "situations": [
+    "Children are fighting while the adults stand and watch.",
+    "An older colleague sees a junior about to make a serious mistake."
+   ],
+   "example": [
+    {
+     "who": "Ìyá Àgbà",
+     "yo": "Àwọn ọmọ ń jà níta, ẹ̀yin àgbà sì ń wò wọ́n!",
+     "en": "The children are fighting outside and you elders are just watching!"
+    },
+    {
+     "who": "Ìyá Àgbà",
+     "yo": "Àgbà kì í wà lọ́jà kí orí ọmọ títún wọ́. Ẹ lọ là wọ́n.",
+     "en": "An elder doesn't stand in the market while the baby's head lolls. Go and separate them."
+    }
+   ],
+   "tags": [
+    "elders",
+    "responsibility"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-ile-oba-to-jo",
+   "audio": null,
+   "verify": false,
+   "yo": "Ilé ọba tó jó, ẹwà ló bù kún un.",
+   "literal": "The king's palace that burned: the fire only added to its beauty.",
+   "meaning": "A disaster can lead to something better, because what is rebuilt will be finer.",
+   "gist": "A setback can lead to something better.",
+   "usage": "Comforting someone after a loss or a setback.",
+   "situations": [
+    "A friend's shop has burned down.",
+    "Someone has lost their job and is worried about the future."
+   ],
+   "example": [
+    {
+     "who": "Fẹ́mi",
+     "yo": "Iná jó ṣọ́ọ̀bù mi. Gbogbo ọjà mi ti lọ.",
+     "en": "My shop burned down. All my goods are gone."
+    },
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Pẹ̀lẹ́. Ilé ọba tó jó, ẹwà ló bù kún un. O máa tún un kọ́, á sì dára ju ti tẹ́lẹ̀ lọ.",
+     "en": "Sorry. When the palace burns, it only adds to its beauty. You'll rebuild, and it'll be better than before."
+    }
+   ],
+   "tags": [
+    "hope",
+    "setbacks"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-omo-eni-ki-i-sedi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọmọ ẹni kì í ṣèdí bẹ̀bẹ̀rẹ̀ ká fi ìlẹ̀kẹ̀ sídìí ọmọ ẹlòmíì.",
+   "literal": "Even if one's own child lacks a shapely waist, one does not put waist beads on someone else's child.",
+   "meaning": "You stand by your own people, flaws and all.",
+   "gist": "Stand by your own, flaws and all.",
+   "usage": "Defending loyalty to one's family, team or town.",
+   "situations": [
+    "A mother supports her son after he fails an exam.",
+    "Someone is tempted to praise a rival company over their own struggling team."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Ọmọ mi kò yege nínú ìdánwò, ṣùgbọ́n màá dúró tì í.",
+     "en": "My son didn't pass the exam, but I'll stand by him."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ọmọ ẹni kì í ṣèdí bẹ̀bẹ̀rẹ̀ ká fi ìlẹ̀kẹ̀ sídìí ọmọ ẹlòmíì.",
+     "en": "Your own child may not be shapely, but you don't put waist beads on someone else's."
+    }
+   ],
+   "tags": [
+    "family",
+    "loyalty"
+   ],
+   "level": "C1"
+  },
+  {
+   "id": "pv-iwa-rere",
+   "audio": null,
+   "verify": false,
+   "yo": "Ìwà rere lẹ̀ṣọ́ ènìyàn.",
+   "literal": "Good character is a person's adornment.",
+   "meaning": "Character matters more than looks, wealth or status.",
+   "gist": "Character is what makes a person beautiful.",
+   "usage": "Teaching values to children; judging someone by behaviour rather than appearance.",
+   "situations": [
+    "Someone admires a person's looks but ignores how rudely they behave.",
+    "Parents tell their children what really matters in a future spouse."
+   ],
+   "example": [
+    {
+     "who": "Bọ́lá",
+     "yo": "Ó lẹ́wà gan-an, ṣùgbọ́n kò ní ọ̀wọ̀.",
+     "en": "She's very beautiful, but she has no respect."
+    },
+    {
+     "who": "Ìyá Bọ́lá",
+     "yo": "Ìwà rere lẹ̀ṣọ́ ènìyàn, ọmọ mi.",
+     "en": "Good character is a person's adornment, my child."
+    }
+   ],
+   "tags": [
+    "character"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-suuru-ni-baba-iwa",
+   "audio": null,
+   "verify": false,
+   "yo": "Sùúrù ni baba ìwà.",
+   "literal": "Patience is the father of character.",
+   "meaning": "Patience is the greatest of virtues.",
+   "gist": "Patience is the greatest virtue.",
+   "usage": "Telling someone to be patient.",
+   "situations": [
+    "Someone has waited two hours and wants to storm out.",
+    "A young trader is frustrated that business is slow in the first month."
+   ],
+   "example": [
+    {
+     "who": "Ṣọlá",
+     "yo": "Mo ti ń dúró fún wákàtí méjì. Mo fẹ́ lọ!",
+     "en": "I've been waiting for two hours. I want to leave!"
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Fara balẹ̀. Sùúrù ni baba ìwà.",
+     "en": "Calm down. Patience is the father of character."
+    }
+   ],
+   "tags": [
+    "patience",
+    "character"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-eni-to-jin-si-koto",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹni tó jìn sí kòtò, ó kọ́ ará ẹ̀yìn lọ́gbọ́n.",
+   "literal": "The one who falls into a pit teaches wisdom to those behind.",
+   "meaning": "Learn from other people's mistakes.",
+   "gist": "Learn from others' mistakes.",
+   "usage": "Pointing to someone else's misfortune as a lesson.",
+   "situations": [
+    "Your brother was swindled buying land without checking the papers.",
+    "A friend lost money in a scheme that promised quick riches."
+   ],
+   "example": [
+    {
+     "who": "Túndé",
+     "yo": "Ẹ̀gbọ́n mi ra ilẹ̀ láìwo ìwé, wọ́n sì lù ú ní jìbìtì.",
+     "en": "My older brother bought land without checking the papers, and he was swindled."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Ẹni tó jìn sí kòtò, ó kọ́ ará ẹ̀yìn lọ́gbọ́n. Ìwọ, máa wo ìwé dáadáa.",
+     "en": "Whoever falls into the pit teaches those behind. You, check the papers properly."
+    }
+   ],
+   "tags": [
+    "wisdom",
+    "experience"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-obe-ki-i-mu",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọ̀bẹ kì í mú títí kó gbẹ́ èkù ara rẹ̀.",
+   "literal": "A knife is never so sharp that it can carve its own handle.",
+   "meaning": "Everyone needs help from others; no one is fully self-sufficient.",
+   "gist": "Nobody can do everything for themselves.",
+   "usage": "Gently telling a capable person to accept help.",
+   "situations": [
+    "A skilled boss refuses all help with a big project.",
+    "A doctor needs another doctor to treat her own illness."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀gá",
+     "yo": "Mo lè ṣe gbogbo rẹ̀ fúnra mi.",
+     "en": "I can do it all myself."
+    },
+    {
+     "who": "Akọ̀wé",
+     "yo": "Ọ̀bẹ kì í mú títí kó gbẹ́ èkù ara rẹ̀, sà. Ẹ jẹ́ ká ràn yín lọ́wọ́.",
+     "en": "No knife is sharp enough to carve its own handle, sir. Let us help you."
+    }
+   ],
+   "tags": [
+    "interdependence"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-oju-lalakan",
+   "audio": null,
+   "verify": false,
+   "yo": "Ojú lalákàn fi ń ṣọ́rí.",
+   "literal": "It is with its eyes that the crab guards its head.",
+   "meaning": "Stay alert; watchfulness keeps you safe.",
+   "gist": "Stay alert and careful.",
+   "usage": "A warning to be careful, especially to someone going somewhere new or risky.",
+   "situations": [
+    "A mother sees her son off to Lagos for the first time.",
+    "A friend is about to sign a deal with people he doesn't know."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Tí o bá dé Èkó, ojú lalákàn fi ń ṣọ́rí o.",
+     "en": "When you get to Lagos, remember the crab guards its head with its eyes."
+    },
+    {
+     "who": "Ọmọ",
+     "yo": "Màá ṣọ́ra, mà.",
+     "en": "I'll be careful, ma'am."
+    }
+   ],
+   "tags": [
+    "caution"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-owo-omode-ko-to-pepe",
+   "audio": null,
+   "verify": true,
+   "yo": "Ọwọ́ ọmọdé kò tó pẹpẹ, tàgbàlagbà kò wọ akèrègbè.",
+   "literal": "A child's hand cannot reach the high shelf; an elder's hand cannot fit into the gourd.",
+   "meaning": "Young and old each have strengths the other lacks; they need each other.",
+   "gist": "Young and old need each other.",
+   "usage": "Answering a generational complaint, from either side.",
+   "situations": [
+    "An elder complains that young people never listen any more.",
+    "A young programmer and an experienced manager are working on a project together."
+   ],
+   "example": [
+    {
+     "who": "Àgbà",
+     "yo": "Ẹ̀yin ọ̀dọ́ ò fẹ́ gbọ́ ọ̀rọ̀ wa mọ́.",
+     "en": "You young people won't listen to us any more."
+    },
+    {
+     "who": "Ọ̀dọ́",
+     "yo": "Ọwọ́ ọmọdé kò tó pẹpẹ, tàgbàlagbà kò wọ akèrègbè. A nílò ara wa, sà.",
+     "en": "A child can't reach the shelf, an elder's hand won't fit in the gourd. We need each other, sir."
+    }
+   ],
+   "tags": [
+    "interdependence",
+    "elders",
+    "youth"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-bi-a-ba-ran-ni-nise",
+   "audio": null,
+   "verify": false,
+   "yo": "Bí a bá rán ni níṣẹ́ ẹrú, a fi tọmọ jẹ́ ẹ.",
+   "literal": "If one is sent on a slave's errand, one delivers it as a freeborn child would.",
+   "meaning": "Carry out even a humble task with dignity and tact; deliver unpleasant messages kindly.",
+   "gist": "Do even a lowly task with dignity and tact.",
+   "usage": "Advising someone who has to deliver bad news or do a demeaning job.",
+   "situations": [
+    "You have to tell your aunt that the family can't come to her event.",
+    "A junior is sent to collect a debt from a respected elder."
+   ],
+   "example": [
+    {
+     "who": "Bàbá",
+     "yo": "Lọ sọ fún wọn pé a kò lè wá.",
+     "en": "Go and tell them we can't come."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Bí a bá rán ni níṣẹ́ ẹrú, a fi tọmọ jẹ́ ẹ. Sọ ọ́ pẹ̀lú ọ̀wọ̀.",
+     "en": "Sent on a slave's errand, you deliver it as a freeborn would. Say it respectfully."
+    }
+   ],
+   "tags": [
+    "character",
+    "tact"
+   ],
+   "level": "C1"
+  },
+  {
+   "id": "pv-ajo-o-le-da-bi-ile",
+   "audio": null,
+   "verify": false,
+   "yo": "Àjò ò lè dà bí ilé.",
+   "literal": "A journey away can never be like home.",
+   "meaning": "There's no place like home.",
+   "gist": "There's no place like home.",
+   "usage": "Said by or to people living away from home.",
+   "situations": [
+    "A Nigerian living in London says she misses home despite her good job.",
+    "Someone returns from years abroad and is glad to be back."
+   ],
+   "example": [
+    {
+     "who": "Kẹ́mi",
+     "yo": "Lọ́ńdọ̀nù dára, ṣùgbọ́n ọkàn mi wà nílé.",
+     "en": "London is nice, but my heart is at home."
+    },
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Àjò ò lè dà bí ilé.",
+     "en": "Being away is never like home."
+    }
+   ],
+   "tags": [
+    "home"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-ile-labo-sinmi-oko",
+   "audio": null,
+   "verify": false,
+   "yo": "Ilé làbọ̀ sinmi oko.",
+   "literal": "Home is where one comes back to rest from the farm.",
+   "meaning": "However far you go, home is where you rest; remember your roots.",
+   "gist": "Home is where you return to rest.",
+   "usage": "Welcoming someone back, or reminding someone not to forget home.",
+   "situations": [
+    "A daughter comes home exhausted after years of travelling for work.",
+    "Someone abroad is deciding whether to build a house in their home town."
+   ],
+   "example": [
+    {
+     "who": "Ọmọ",
+     "yo": "Mo ti rin ìrìnàjò kárí ayé, ó sì ti rẹ̀ mí.",
+     "en": "I've travelled all over the world, and I'm worn out."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Káàbọ̀, ọmọ mi. Ilé làbọ̀ sinmi oko.",
+     "en": "Welcome, my child. Home is where we rest from the farm."
+    }
+   ],
+   "tags": [
+    "home"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-agbara-kaka",
+   "audio": null,
+   "verify": false,
+   "yo": "Agbára káká lèkúté fi ń gun ọ̀pẹ.",
+   "literal": "It is with great difficulty that the mouse climbs the palm tree.",
+   "meaning": "Some things can only be achieved with a great struggle.",
+   "gist": "It was achieved, but only with a struggle.",
+   "usage": "Describing something done, but only just.",
+   "situations": [
+    "A student finally finishes a very hard assignment the night before it's due.",
+    "A small business barely survives its first year."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Ṣé o parí iṣẹ́ náà?",
+     "en": "Did you finish the job?"
+    },
+    {
+     "who": "Ṣọlá",
+     "yo": "Agbára káká lèkúté fi ń gun ọ̀pẹ. Mo parí i, ṣùgbọ́n kò rọrùn rárá.",
+     "en": "Like the mouse up the palm tree. I finished, but it wasn't easy at all."
+    }
+   ],
+   "tags": [
+    "effort"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-ona-kan-o-woja",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọ̀nà kan ò wọjà.",
+   "literal": "Not just one road leads into the market.",
+   "meaning": "There is more than one way to reach a goal.",
+   "gist": "There's more than one way to succeed.",
+   "usage": "Encouraging someone whose first plan has failed.",
+   "situations": [
+    "A student was rejected by her first-choice university.",
+    "A business loan was refused and the owner is losing hope."
+   ],
+   "example": [
+    {
+     "who": "Akẹ́kọ̀ọ́",
+     "yo": "Wọn ò gbà mí sí yunifásítì yẹn.",
+     "en": "That university didn't accept me."
+    },
+    {
+     "who": "Olùkọ́",
+     "yo": "Ọ̀nà kan ò wọjà. Gbìyànjú àwọn mìíràn.",
+     "en": "There's more than one road into the market. Try others."
+    }
+   ],
+   "tags": [
+    "options",
+    "hope"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-adie-funfun",
+   "audio": null,
+   "verify": false,
+   "yo": "Adìẹ funfun kò mọ ara rẹ̀ lágbà.",
+   "literal": "The white chicken does not know that it is old.",
+   "meaning": "Said of an older person who behaves childishly or doesn't act their age (the white feathers hide the grey).",
+   "gist": "Said of an elder who doesn't act their age.",
+   "usage": "A pointed criticism. Use it carefully: aimed at an elder, it is cutting.",
+   "situations": [
+    "An old man starts a shouting match with teenagers.",
+    "A senior figure behaves recklessly at a party."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Wo bàbá yẹn bí ó ṣe ń jà bí ọmọdé.",
+     "en": "Look at that old man fighting like a child."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Adìẹ funfun kò mọ ara rẹ̀ lágbà.",
+     "en": "The white hen doesn't know it's old."
+    }
+   ],
+   "tags": [
+    "elders",
+    "behaviour"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-atelewo",
+   "audio": null,
+   "verify": false,
+   "yo": "Àtẹ́lẹwọ́ ẹni kì í tan ni jẹ.",
+   "literal": "One's own palm does not deceive one.",
+   "meaning": "Rely on yourself; what you earn with your own hands is dependable.",
+   "gist": "Rely on your own efforts.",
+   "usage": "Encouraging self-reliance and hard work.",
+   "situations": [
+    "Someone is waiting for a rich relative to solve their money problems.",
+    "A young woman decides to start her own business rather than wait for help."
+   ],
+   "example": [
+    {
+     "who": "Ṣadé",
+     "yo": "Kí ló dé tí o kò dúró de owó ìjọba?",
+     "en": "Why don't you wait for government money?"
+    },
+    {
+     "who": "Tọ́lá",
+     "yo": "Àtẹ́lẹwọ́ ẹni kì í tan ni jẹ. Mo fẹ́ ṣiṣẹ́ fúnra mi.",
+     "en": "Your own palm never deceives you. I want to work for myself."
+    }
+   ],
+   "tags": [
+    "self-reliance",
+    "work"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-enu-agba-lobi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹnu àgbà lobì ti ń gbó.",
+   "literal": "It is in the mouth of elders that kola nut matures.",
+   "meaning": "Elders' words carry weight; some matters are best settled by elders.",
+   "gist": "Elders' words carry weight.",
+   "usage": "Asking an elder to speak or decide; deferring to an elder's judgement.",
+   "situations": [
+    "Two young cousins quarrel and ask their grandfather to settle it.",
+    "A community meeting waits for the chief to give the final word."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀dọ́",
+     "yo": "Ẹ jọ̀ọ́, ẹ bá wa yanjú ọ̀rọ̀ yìí.",
+     "en": "Please help us settle this matter."
+    },
+    {
+     "who": "Ọ̀dọ́ kejì",
+     "yo": "Bẹ́ẹ̀ ni, ẹnu àgbà lobì ti ń gbó.",
+     "en": "Yes, kola ripens in the mouth of elders."
+    }
+   ],
+   "tags": [
+    "elders",
+    "speech"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-aja-to-maa-sonu",
+   "audio": null,
+   "verify": false,
+   "yo": "Ajá tó máa sọnù kì í gbọ́ fèrè ọdẹ.",
+   "literal": "The dog that is going to get lost does not hear the hunter's whistle.",
+   "meaning": "Someone heading for ruin ignores every warning.",
+   "gist": "Those heading for ruin ignore warnings.",
+   "usage": "Despairing of someone who won't listen.",
+   "situations": [
+    "A son keeps running with a bad crowd despite his parents' warnings.",
+    "A friend ignores everyone's advice and invests in an obvious scam."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Mo ti sọ fún un pé kó fi àwọn ọ̀rẹ́ búburú sílẹ̀, kò gbọ́.",
+     "en": "I've told him to leave those bad friends; he won't listen."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Ajá tó máa sọnù kì í gbọ́ fèrè ọdẹ.",
+     "en": "The dog that will get lost doesn't hear the hunter's whistle."
+    }
+   ],
+   "tags": [
+    "warnings",
+    "stubbornness"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ika-owo-ko-dogba",
+   "audio": null,
+   "verify": false,
+   "yo": "Ìka ọwọ́ kò dọ́gba.",
+   "literal": "The fingers of the hand are not equal.",
+   "meaning": "People differ in ability and fortune; don't expect everyone to be the same.",
+   "gist": "People differ; don't expect equality in everything.",
+   "usage": "Explaining or accepting differences between people.",
+   "situations": [
+    "A child asks why his friend's family is richer than his.",
+    "A teacher explains why students learn at different speeds."
+   ],
+   "example": [
+    {
+     "who": "Ọmọ",
+     "yo": "Kí ló dé tí Bọ́lá fi lówó jù mí lọ?",
+     "en": "Why is Bọ́lá richer than me?"
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ìka ọwọ́ kò dọ́gba, ọmọ mi.",
+     "en": "The fingers are not equal, my child."
+    }
+   ],
+   "tags": [
+    "difference"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-iya-ni-wura",
+   "audio": null,
+   "verify": true,
+   "yo": "Ìyá ni wúrà, baba ni jígí.",
+   "literal": "Mother is gold, father is a mirror.",
+   "meaning": "Mothers are precious beyond measure; fathers are the model children look to.",
+   "gist": "Mother is precious; father is the model.",
+   "usage": "Honouring parents, especially mothers.",
+   "situations": [
+    "Someone thanks his mother at her seventieth birthday.",
+    "A daughter says her mother sacrificed everything for her."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Màmá mi ló ṣe gbogbo nǹkan fún mi.",
+     "en": "My mother did everything for me."
+    },
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Ìyá ni wúrà, baba ni jígí.",
+     "en": "Mother is gold, father is a mirror."
+    }
+   ],
+   "tags": [
+    "family"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-bi-a-ti-n-se-nile-wa",
+   "audio": null,
+   "verify": false,
+   "yo": "Bí a ti ń ṣe nílé wa, èèwọ̀ ibòmíì.",
+   "literal": "The way we do things in our house is taboo somewhere else.",
+   "meaning": "Customs differ from place to place; respect other people's ways.",
+   "gist": "Customs differ from place to place.",
+   "usage": "Explaining cultural difference without judging.",
+   "situations": [
+    "A visitor from abroad is surprised that people kneel to greet elders.",
+    "A new bride finds her in-laws do things differently."
+   ],
+   "example": [
+    {
+     "who": "Lúsì",
+     "yo": "Ní orílẹ̀-èdè mi, a kì í kúnlẹ̀ kí àgbà.",
+     "en": "In my country we don't kneel to greet elders."
+    },
+    {
+     "who": "Àdùkẹ́",
+     "yo": "Bí a ti ń ṣe nílé wa, èèwọ̀ ibòmíì. Kò burú.",
+     "en": "What we do at home is taboo elsewhere. That's fine."
+    }
+   ],
+   "tags": [
+    "culture",
+    "difference"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ise-ni-oogun-ise",
+   "audio": null,
+   "verify": false,
+   "yo": "Iṣẹ́ ni oògùn ìṣẹ́.",
+   "literal": "Work is the medicine for poverty.",
+   "meaning": "Hard work cures poverty.",
+   "gist": "Work is the cure for poverty.",
+   "usage": "Encouraging someone to work rather than complain.",
+   "situations": [
+    "A young man complains about having no money but won't look for work.",
+    "A grandmother explains how she built her business."
+   ],
+   "example": [
+    {
+     "who": "Túndé",
+     "yo": "Mi ò lówó rárá.",
+     "en": "I've got no money at all."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Iṣẹ́ ni oògùn ìṣẹ́. Wá iṣẹ́ kan ṣe.",
+     "en": "Work is the cure for poverty. Find some work to do."
+    }
+   ],
+   "notes": "A tone pun: iṣẹ́ (mid-high) is work; ìṣẹ́ (low-high) is poverty.",
+   "tags": [
+    "work"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-ikoko-ti-yoo-jata",
+   "audio": null,
+   "verify": false,
+   "yo": "Ìkòkò tí yóò jata, ìdí rẹ̀ á gbóná.",
+   "literal": "The pot that will cook pepper stew must have its bottom heated.",
+   "meaning": "Success means enduring hardship first. No gain without pain.",
+   "gist": "No gain without pain.",
+   "usage": "Encouraging someone through a hard stretch of work or study.",
+   "situations": [
+    "A student is exhausted from studying late every night before exams.",
+    "An apprentice complains about the long hours of training."
+   ],
+   "example": [
+    {
+     "who": "Akẹ́kọ̀ọ́",
+     "yo": "Mo ti ń kàwé títí di ọ̀gànjọ́ òru.",
+     "en": "I've been studying until midnight."
+    },
+    {
+     "who": "Olùkọ́",
+     "yo": "Ìkòkò tí yóò jata, ìdí rẹ̀ á gbóná. Ìdánwò náà á yọrí sí rere.",
+     "en": "The pot that cooks the stew must sit on the fire. The exam will go well."
+    }
+   ],
+   "tags": [
+    "effort"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-owo-osi",
+   "audio": null,
+   "verify": false,
+   "yo": "A kì í fi ọwọ́ òsì júwe ilé bàbá ẹni.",
+   "literal": "One does not point to one's father's house with the left hand.",
+   "meaning": "Honour your origins; never speak of your heritage with contempt.",
+   "gist": "Never disrespect your own origins.",
+   "usage": "Rebuking someone who looks down on their home town or family.",
+   "situations": [
+    "A city-raised young man mocks his father's village.",
+    "Someone abroad is ashamed to say where they come from."
+   ],
+   "example": [
+    {
+     "who": "Ọmọ",
+     "yo": "Ìlú bàbá mi kò dára, kò sí nǹkan níbẹ̀.",
+     "en": "My father's home town is rubbish; there's nothing there."
+    },
+    {
+     "who": "Ìyá Àgbà",
+     "yo": "A kì í fi ọwọ́ òsì júwe ilé bàbá ẹni.",
+     "en": "You don't point to your father's house with your left hand."
+    }
+   ],
+   "notes": "Giving, receiving or pointing with the left hand is considered disrespectful.",
+   "tags": [
+    "respect",
+    "heritage"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ogbon-ju-agbara",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọgbọ́n ju agbára lọ.",
+   "literal": "Wisdom is greater than strength.",
+   "meaning": "Brains beat brawn.",
+   "gist": "Brains beat brawn.",
+   "usage": "Praising a clever solution over force.",
+   "situations": [
+    "A smaller player beats a stronger one through strategy.",
+    "A dispute is settled by negotiation rather than a fight."
+   ],
+   "example": [
+    {
+     "who": "Túndé",
+     "yo": "Kò lágbára tó mi, ṣùgbọ́n ó ṣẹ́gun mi nínú eré náà.",
+     "en": "He's not as strong as me, but he beat me in the game."
+    },
+    {
+     "who": "Bọ́lá",
+     "yo": "Ọgbọ́n ju agbára lọ.",
+     "en": "Wisdom beats strength."
+    }
+   ],
+   "tags": [
+    "wisdom"
+   ],
+   "level": "A2"
+  },
+  {
+   "id": "pv-eni-to-soko-soja",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹni tó sọ̀kò sọ́jà, ará ilé rẹ̀ ló bá.",
+   "literal": "Whoever throws a stone into the market hits someone from his own house.",
+   "meaning": "Harm done carelessly to the community comes back to you and your own.",
+   "gist": "Harm you do to everyone comes back to you.",
+   "usage": "Warning someone against reckless or spiteful public actions.",
+   "situations": [
+    "Someone posts insults about their whole town online.",
+    "A trader cheats customers in his own community."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Ó ń sọ ọ̀rọ̀ burúkú nípa gbogbo ìlú lórí ayélujára.",
+     "en": "He's posting nasty things about the whole town online."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Ẹni tó sọ̀kò sọ́jà, ará ilé rẹ̀ ló bá.",
+     "en": "Throw a stone into the market and you hit your own family."
+    }
+   ],
+   "tags": [
+    "consequences"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-aye-loja",
+   "audio": null,
+   "verify": false,
+   "yo": "Ayé lọjà, ọ̀run nilé.",
+   "literal": "The world is a market; heaven is home.",
+   "meaning": "Life on earth is a temporary trip to market; in the end everyone goes home.",
+   "gist": "Life is a trip to market; we all go home.",
+   "usage": "Reflecting on death and the shortness of life, often at funerals.",
+   "situations": [
+    "A grandson grieves after his grandfather's death.",
+    "Friends talk about what really matters in life."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Bàbá àgbà ti lọ. Ọkàn mi bàjẹ́.",
+     "en": "Grandfather is gone. I'm heartbroken."
+    },
+    {
+     "who": "Àgbà",
+     "yo": "Ayé lọjà, ọ̀run nilé. Wọ́n ti lọ sílé.",
+     "en": "The world is a market, heaven is home. He has gone home."
+    }
+   ],
+   "tags": [
+    "life",
+    "death"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-bi-omode-ba-subu",
+   "audio": null,
+   "verify": false,
+   "yo": "Bí ọmọdé bá ṣubú, á wo iwájú; bí àgbà bá ṣubú, á wo ẹ̀yìn.",
+   "literal": "When a child falls, he looks ahead; when an elder falls, he looks back.",
+   "meaning": "The young move on without reflecting; the mature ask what made them fall.",
+   "gist": "The wise reflect on what caused their failure.",
+   "usage": "Encouraging reflection after a failure.",
+   "situations": [
+    "A young entrepreneur's business fails and he immediately starts another the same way.",
+    "A team reviews why a project went wrong."
+   ],
+   "example": [
+    {
+     "who": "Bàbá",
+     "yo": "Ọ̀dọ́ máa ń tẹ̀síwájú láì ronú; àgbà máa ń wo ibi tí ó ti ṣubú.",
+     "en": "The young carry on without thinking; elders look at where they fell."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Bẹ́ẹ̀ ni: bí ọmọdé bá ṣubú, á wo iwájú; bí àgbà bá ṣubú, á wo ẹ̀yìn.",
+     "en": "Yes: when a child falls he looks ahead; when an elder falls he looks back."
+    }
+   ],
+   "tags": [
+    "wisdom",
+    "experience"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-ohun-ti-agba-ri",
+   "audio": null,
+   "verify": false,
+   "yo": "Ohun tí àgbà rí lórí ìjókòó, ọmọdé gun orí igi kò lè rí i.",
+   "literal": "What an elder sees sitting down, a child cannot see even from the top of a tree.",
+   "meaning": "Experience gives insight that youth cannot match.",
+   "gist": "Experience sees what youth cannot.",
+   "usage": "Defending an elder's judgement against a confident younger person.",
+   "situations": [
+    "A young graduate dismisses his grandfather's advice about a business partner.",
+    "A new employee ignores a veteran's warning."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀dọ́",
+     "yo": "Mo ti ka gbogbo ìwé lórí ọ̀rọ̀ yìí.",
+     "en": "I've read every book on this subject."
+    },
+    {
+     "who": "Àgbà",
+     "yo": "Ohun tí àgbà rí lórí ìjókòó, ọmọdé gun orí igi kò lè rí i.",
+     "en": "What an elder sees sitting, a child can't see from a treetop."
+    }
+   ],
+   "tags": [
+    "elders",
+    "wisdom"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-ojo-gbogbo-ni-tole",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọjọ́ gbogbo ni tolè, ọjọ́ kan ni ti olóhun.",
+   "literal": "Every day belongs to the thief; one day belongs to the owner.",
+   "meaning": "A wrongdoer may get away with it many times, but one day they will be caught.",
+   "gist": "The wrongdoer will be caught one day.",
+   "usage": "Commenting on someone who has long escaped justice.",
+   "situations": [
+    "A thief who has stolen for years is finally arrested.",
+    "A corrupt official seems untouchable."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Olè yẹn ti ń jalè fún ọ̀pọ̀ ọdún, wọn ò mú un rí.",
+     "en": "That thief has been stealing for years and has never been caught."
+    },
+    {
+     "who": "Ṣọlá",
+     "yo": "Ọjọ́ gbogbo ni tolè, ọjọ́ kan ni ti olóhun.",
+     "en": "Every day is the thief's; one day is the owner's."
+    }
+   ],
+   "tags": [
+    "justice"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-oro-abo",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí; tó bá dénú rẹ̀, á di odidi.",
+   "literal": "We say half a word to a well-raised person; once it gets inside him, it becomes whole.",
+   "meaning": "A sensible, well-brought-up person understands a hint.",
+   "gist": "A word to the wise is enough.",
+   "usage": "Signalling that you've understood a hint, or giving one.",
+   "situations": [
+    "A mother hints that her son's flat is untidy.",
+    "A boss mentions casually that reports have been arriving late."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Ọmọ mi, mo rí i pé ilé rẹ ti dọ̀tí díẹ̀…",
+     "en": "My child, I notice your place is a bit untidy…"
+    },
+    {
+     "who": "Ọmọ",
+     "yo": "Mo gbọ́, mà. Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí.",
+     "en": "I understand, ma'am. Half a word is enough for a well-raised person."
+    }
+   ],
+   "words": [
+    [
+     "ọmọlúàbí",
+     "a person of good character and upbringing"
+    ],
+    [
+     "àbọ̀",
+     "half"
+    ],
+    [
+     "odidi",
+     "whole"
+    ]
+   ],
+   "tags": [
+    "speech",
+    "character"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-eni-ti-a-o-ri-feyin-ti",
+   "audio": null,
+   "verify": false,
+   "yo": "Bí a kò bá rí ẹni fẹ̀yìn tì, bí ọ̀lẹ là á rí.",
+   "literal": "If we have no one to lean our back against, we look like a lazy person.",
+   "meaning": "Without support, even hard workers struggle and can be misjudged.",
+   "gist": "Without support, even the hardworking look lazy.",
+   "usage": "Defending someone who is struggling, or asking for support.",
+   "situations": [
+    "A single mother works two jobs but still can't get ahead.",
+    "A talented student has no one to pay his fees."
+   ],
+   "example": [
+    {
+     "who": "Ṣadé",
+     "yo": "Ó ń ṣiṣẹ́ kára, ṣùgbọ́n kò ní olùrànlọ́wọ́ kankan.",
+     "en": "She works hard, but she has nobody to help her."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Bí a kò bá rí ẹni fẹ̀yìn tì, bí ọ̀lẹ là á rí.",
+     "en": "Without someone to lean on, we look lazy."
+    }
+   ],
+   "tags": [
+    "support",
+    "interdependence"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-aseju",
+   "audio": null,
+   "verify": false,
+   "yo": "Àṣejù, baba àṣetẹ́.",
+   "literal": "Excess is the father of disgrace.",
+   "meaning": "Overdoing things leads to shame; moderation is wise.",
+   "gist": "Excess leads to disgrace.",
+   "usage": "Warning against showing off, overindulging or going too far.",
+   "situations": [
+    "A guest throws money around wildly at a party.",
+    "Someone keeps teasing a friend long after the joke has stopped being funny."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Ẹ wo bí ó ṣe ń ná owó níbi ayẹyẹ yẹn!",
+     "en": "Look how he's throwing money about at that party!"
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Àṣejù, baba àṣetẹ́.",
+     "en": "Excess is the father of disgrace."
+    }
+   ],
+   "tags": [
+    "moderation"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-oju-loro-wa",
+   "audio": null,
+   "verify": false,
+   "yo": "Ojú lọ̀rọ̀ wà.",
+   "literal": "Speech lives in the eyes.",
+   "meaning": "Important matters are best discussed face to face.",
+   "gist": "Talk important things over face to face.",
+   "usage": "Insisting on a face-to-face conversation.",
+   "situations": [
+    "Someone wants to settle a quarrel by text message.",
+    "A family wants to discuss an inheritance over the phone."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Ṣé kí n fi àtẹ̀jíṣẹ́ ránṣẹ́ sí i nípa ọ̀rọ̀ náà?",
+     "en": "Should I send him a text about it?"
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Rárá. Ojú lọ̀rọ̀ wà. Lọ bá a sọ̀rọ̀.",
+     "en": "No. Speech lives in the eyes. Go and talk to him."
+    }
+   ],
+   "tags": [
+    "speech"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ile-ti-a-fi-ito-mo",
+   "audio": null,
+   "verify": false,
+   "yo": "Ilé tí a fi itọ́ mọ, ìrì ni yóò wó o.",
+   "literal": "A house built with spittle will be brought down by the dew.",
+   "meaning": "What is built on a weak or dishonest foundation will not last.",
+   "gist": "What's built on a weak foundation won't last.",
+   "usage": "Predicting the collapse of something built on lies or shortcuts.",
+   "situations": [
+    "A company grew fast on fake figures.",
+    "A relationship is built on lies."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Ilé-iṣẹ́ rẹ̀ dàgbà kíákíá, ṣùgbọ́n gbogbo rẹ̀ jẹ́ irọ́.",
+     "en": "His company grew fast, but it was all lies."
+    },
+    {
+     "who": "Ọ̀rẹ́ kejì",
+     "yo": "Ilé tí a fi itọ́ mọ, ìrì ni yóò wó o.",
+     "en": "A house built with spit will be knocked down by the dew."
+    }
+   ],
+   "tags": [
+    "integrity"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-owo-eni-la-fi-n-tun-iwa",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọwọ́ ẹni la fi ń tún ìwà ara ẹni ṣe.",
+   "literal": "It is with one's own hand that one mends one's own character.",
+   "meaning": "Only you can change your own behaviour.",
+   "gist": "Only you can improve your character.",
+   "usage": "Encouraging personal responsibility for change.",
+   "situations": [
+    "A young man asks his mother to change his bad habits for him.",
+    "Someone blames everyone else for their temper."
+   ],
+   "example": [
+    {
+     "who": "Ọmọ",
+     "yo": "Ẹ bá mi yí ìwà mi padà.",
+     "en": "Help me change my behaviour."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ọwọ́ ẹni la fi ń tún ìwà ara ẹni ṣe, ọmọ mi.",
+     "en": "It's with your own hand that you mend your character, my child."
+    }
+   ],
+   "tags": [
+    "character",
+    "self-reliance"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-omo-to-so-pe-iya-oun",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọmọ tó sọ pé ìyá òun kò ní sùn, òun náà kò ní fojú kan oorun.",
+   "literal": "The child who says his mother will not sleep will not get a wink of sleep himself.",
+   "meaning": "Set out to trouble others and you'll suffer too.",
+   "gist": "Trouble others and you'll suffer too.",
+   "usage": "Warning a troublemaker, or commenting when one suffers for it.",
+   "situations": [
+    "A boy keeps his little brother awake out of spite and ends up exhausted himself.",
+    "A neighbour plays loud music all night to annoy others."
+   ],
+   "example": [
+    {
+     "who": "Bàbá",
+     "yo": "Ó fẹ́ dààmú àbúrò rẹ̀, ṣùgbọ́n òun náà ò rí oorun sùn.",
+     "en": "He wanted to trouble his younger brother, but he couldn't sleep either."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ọmọ tó sọ pé ìyá òun kò ní sùn, òun náà kò ní fojú kan oorun.",
+     "en": "The child who says his mother won't sleep won't sleep himself."
+    }
+   ],
+   "tags": [
+    "consequences"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-ewe-pe-lara-ose",
+   "audio": null,
+   "verify": true,
+   "yo": "Ewé pẹ́ lára ọṣẹ, ó di ọṣẹ.",
+   "literal": "The leaf stayed long on the soap and became soap.",
+   "meaning": "You become like the company you keep.",
+   "gist": "You become like the company you keep.",
+   "usage": "Warning about bad company, or noting someone's change.",
+   "situations": [
+    "A once-sober young man starts drinking heavily with his new friends.",
+    "A shy girl has become confident after years among actors."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Látìgbà tí ó ti ń bá àwọn ọ̀mùtí rìn, ó ti di ọ̀mùtí.",
+     "en": "Since he started going around with drunks, he's become a drunk."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Ewé pẹ́ lára ọṣẹ, ó di ọṣẹ.",
+     "en": "The leaf stayed on the soap and turned into soap."
+    }
+   ],
+   "tags": [
+    "company",
+    "influence"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ohun-ti-o-wa-leyin-ofa",
+   "audio": null,
+   "verify": true,
+   "yo": "Ohun tí ó wà lẹ́yìn ọfà, ó ju òje lọ.",
+   "literal": "What lies behind the arrow is more than its lead tip.",
+   "meaning": "There's more to this than meets the eye.",
+   "gist": "There's more to it than meets the eye.",
+   "usage": "Expressing suspicion of hidden motives.",
+   "situations": [
+    "Someone who ignored you for years is suddenly very friendly.",
+    "A company offers a deal that seems too generous."
+   ],
+   "example": [
+    {
+     "who": "Ṣọlá",
+     "yo": "Ó ń ṣe dáadáa sí mi lójijì. Kí ló dé?",
+     "en": "He's suddenly being nice to me. Why?"
+    },
+    {
+     "who": "Kúnlé",
+     "yo": "Ohun tí ó wà lẹ́yìn ọfà, ó ju òje lọ.",
+     "en": "There's more behind the arrow than the tip."
+    }
+   ],
+   "tags": [
+    "hidden meaning",
+    "caution"
+   ],
+   "level": "C1"
+  },
+  {
+   "id": "pv-a-ki-i-binu-ori",
+   "audio": null,
+   "verify": false,
+   "yo": "A kì í bínú orí, ká fi fìlà dé ìdí.",
+   "literal": "One does not get angry with one's head and put one's cap on one's backside.",
+   "meaning": "Don't harm yourself out of anger.",
+   "gist": "Don't act against your own interests in anger.",
+   "usage": "Calming someone about to do something rash.",
+   "situations": [
+    "Someone wants to quit a good job after one argument with the boss.",
+    "A student wants to drop out because of one bad grade."
+   ],
+   "example": [
+    {
+     "who": "Túndé",
+     "yo": "Ọ̀gá mi bínú sí mi; mo fẹ́ fi iṣẹ́ sílẹ̀ lónìí!",
+     "en": "My boss shouted at me; I'm quitting today!"
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Fara balẹ̀. A kì í bínú orí, ká fi fìlà dé ìdí.",
+     "en": "Calm down. You don't get angry with your head and wear your cap on your bottom."
+    }
+   ],
+   "tags": [
+    "anger"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-ipako-onipako",
+   "audio": null,
+   "verify": false,
+   "yo": "Ìpàkọ́ onípàkọ́ là ń rí; ẹnìkan kò rí tirẹ̀.",
+   "literal": "We see the backs of other people's heads; nobody sees his own.",
+   "meaning": "It's easy to see other people's faults and hard to see our own.",
+   "gist": "We see others' faults, not our own.",
+   "usage": "Pointing out hypocrisy, often gently.",
+   "situations": [
+    "Someone who is always late complains that a friend is never on time.",
+    "A gossip criticises others for gossiping."
+   ],
+   "example": [
+    {
+     "who": "Kẹ́mi",
+     "yo": "Ṣadé máa ń pẹ́ níbi gbogbo!",
+     "en": "Ṣadé is late for everything!"
+    },
+    {
+     "who": "Fẹ́mi",
+     "yo": "Ìpàkọ́ onípàkọ́ là ń rí. Ìwọ náà máa ń pẹ́ o.",
+     "en": "We only see the backs of other people's heads. You're always late too, you know."
+    }
+   ],
+   "tags": [
+    "self-awareness"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-aimowe-lodo",
+   "audio": null,
+   "verify": true,
+   "yo": "Àìmọ̀wẹ̀ lodò ń gbéni lọ.",
+   "literal": "It is not knowing how to swim that lets the river carry one away.",
+   "meaning": "Ignorance or lack of skill leads to disaster.",
+   "gist": "Ignorance is what leads to disaster.",
+   "usage": "Explaining a failure caused by lack of knowledge, or urging someone to learn first.",
+   "situations": [
+    "A man put all his savings into a business he knew nothing about.",
+    "Someone signs a contract without reading it."
+   ],
+   "example": [
+    {
+     "who": "Ìyá",
+     "yo": "Ó fi gbogbo owó rẹ̀ sí òwò tí kò mọ̀ nípa rẹ̀, ó sì pàdánù.",
+     "en": "He put all his money into a business he knew nothing about, and lost it."
+    },
+    {
+     "who": "Bàbá",
+     "yo": "Àìmọ̀wẹ̀ lodò ń gbéni lọ.",
+     "en": "It's not knowing how to swim that lets the river take you."
+    }
+   ],
+   "tags": [
+    "knowledge"
+   ],
+   "level": "B2"
+  },
+  {
+   "id": "pv-igba-o-lo-bi-orere",
+   "audio": null,
+   "verify": true,
+   "yo": "Ìgbà ò lọ bí òréré; ayé ò lọ bí ọ̀pá ìbọn.",
+   "literal": "Time does not stretch on endlessly; the world does not run straight like a gun barrel.",
+   "meaning": "Circumstances change; neither good times nor bad last forever.",
+   "gist": "Times change; nothing lasts forever.",
+   "usage": "Comforting someone in hard times, or warning the comfortable not to be complacent.",
+   "situations": [
+    "A friend is going through a very difficult year.",
+    "A rich man is arrogant towards those less fortunate."
+   ],
+   "example": [
+    {
+     "who": "Fẹ́mi",
+     "yo": "Nǹkan ò rọrùn fún mi báyìí.",
+     "en": "Things aren't easy for me right now."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Ìgbà ò lọ bí òréré; ayé ò lọ bí ọ̀pá ìbọn. Á yí padà.",
+     "en": "Time doesn't run on endlessly; the world doesn't run straight. It will change."
+    }
+   ],
+   "tags": [
+    "change",
+    "life"
+   ],
+   "level": "C1"
+  },
+  {
+   "id": "pv-bi-enikan-ba-ni-oun-o-fun-o-laso",
+   "audio": null,
+   "verify": true,
+   "yo": "Bí ẹnìkan bá ní òun ó fún ọ láṣọ, ọrùn rẹ̀ ni kí o wò.",
+   "literal": "If someone says he will give you clothes, look at what he is wearing around his own neck.",
+   "meaning": "Judge a promise by what the person promising actually has.",
+   "gist": "Judge promises by the promiser's own means.",
+   "usage": "Expressing scepticism about big promises.",
+   "situations": [
+    "A jobless man promises to find you a great job.",
+    "A politician with a failing business promises to fix the economy."
+   ],
+   "example": [
+    {
+     "who": "Ṣadé",
+     "yo": "Ó ní òun máa bá mi wá iṣẹ́ tó dára.",
+     "en": "He says he'll find me a good job."
+    },
+    {
+     "who": "Ìyá",
+     "yo": "Bí ẹnìkan bá ní òun ó fún ọ láṣọ, ọrùn rẹ̀ ni kí o wò.",
+     "en": "If someone says he'll give you clothes, look at his own neck."
+    }
+   ],
+   "tags": [
+    "trust",
+    "promises"
+   ],
+   "level": "C1"
+  },
+  {
+   "id": "pv-ko-si-ohun-ti-o-ni-ibere",
+   "audio": null,
+   "verify": false,
+   "yo": "Kò sí ohun tí ó ní ìbẹ̀rẹ̀ tí kò ní òpin.",
+   "literal": "There is nothing that has a beginning that will not have an end.",
+   "meaning": "Everything ends, including hard times.",
+   "gist": "Everything that begins must end.",
+   "usage": "Comfort in a long hardship; reflection on change.",
+   "situations": [
+    "A worker is exhausted by a project that seems endless.",
+    "A family is waiting out a long illness."
+   ],
+   "example": [
+    {
+     "who": "Ọ̀rẹ́",
+     "yo": "Ìṣòro yìí kò ní tán.",
+     "en": "This problem will never end."
+    },
+    {
+     "who": "Ọ̀rẹ́ kejì",
+     "yo": "Kò sí ohun tí ó ní ìbẹ̀rẹ̀ tí kò ní òpin.",
+     "en": "Nothing that has a beginning lacks an end."
+    }
+   ],
+   "tags": [
+    "change"
+   ],
+   "level": "B1"
+  },
+  {
+   "id": "pv-eni-ti-yoo-je-oyin",
+   "audio": null,
+   "verify": true,
+   "yo": "Ẹni tí yóò jẹ oyin inú àpáta kò ní wo ẹnu àáké.",
+   "literal": "Whoever wants to eat the honey inside the rock will not worry about the edge of the axe.",
+   "meaning": "To get something valuable, you must accept the cost and the risk.",
+   "gist": "Great rewards require accepting risk and cost.",
+   "usage": "Encouraging someone facing a hard but worthwhile task.",
+   "situations": [
+    "A well-paid job is very demanding.",
+    "Someone hesitates to emigrate because it will be hard at first."
+   ],
+   "example": [
+    {
+     "who": "Kúnlé",
+     "yo": "Iṣẹ́ yìí le, ṣùgbọ́n owó rẹ̀ pọ̀.",
+     "en": "This job is hard, but it pays well."
+    },
+    {
+     "who": "Túndé",
+     "yo": "Ẹni tí yóò jẹ oyin inú àpáta kò ní wo ẹnu àáké.",
+     "en": "Whoever wants the honey in the rock won't worry about the axe's edge."
+    }
+   ],
+   "tags": [
+    "effort",
+    "risk"
+   ],
+   "level": "C1"
+  }
+ ]
+}

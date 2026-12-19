@@ -1,0 +1,284 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "food3",
+  "title": "Taste and Yoruba dishes",
+  "titleYo": "Adùn àti oúnjẹ ìbílẹ̀",
+  "level": "A2",
+  "order": 69,
+  "desc": "Salty, peppery, oily, tasty; fried, boiled and roasted; and the classic Yoruba dishes: gbẹ̀gìrì, àbùlà, ẹ̀fọ́ rírò and more.",
+  "notes": "Cooking methods make adjectives by copying the first syllable: dín “fry” → dídín “fried”, sè “boil, cook” → sísè “boiled”, sun “roast” → sísun “roasted”. They follow the noun: ẹja dídín “fried fish”."
+ },
+ "words": [
+  {
+   "id": "voc-food3-adun",
+   "yo": "adùn",
+   "en": "taste, flavour; sweetness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọbẹ̀ yìí ní adùn gan-an.",
+    "en": "This stew is really tasty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-ta",
+   "yo": "ta",
+   "en": "be hot, peppery",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ata yìí ta jù.",
+    "en": "This pepper is too hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-iyo-po-ju",
+   "yo": "iyọ̀ pọ̀ jù",
+   "en": "too salty",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Iyọ̀ pọ̀ jù nínú oúnjẹ yìí.",
+    "en": "This food is too salty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-eyin-didin",
+   "yo": "ẹyin dídín",
+   "en": "fried egg(s)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹyin dídín àti búrẹ́dì ni mo jẹ.",
+    "en": "I had fried eggs and bread."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-H",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-eyin-sise",
+   "yo": "ẹyin sísè",
+   "en": "boiled egg(s)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fún mi ní ẹyin sísè méjì.",
+    "en": "Give me two boiled eggs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-eja-didin",
+   "yo": "ẹja dídín",
+   "en": "fried fish",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹja dídín dùn gan-an.",
+    "en": "Fried fish is delicious."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-H",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-eran-sisun",
+   "yo": "ẹran sísun",
+   "en": "roast meat",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n ń ta ẹran sísun lẹ́gbẹ̀ẹ́ ọ̀nà.",
+    "en": "They're selling roast meat by the roadside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-M",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-omi-osan",
+   "yo": "omi ọsàn",
+   "en": "orange juice",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o fẹ́ omi ọsàn?",
+    "en": "Would you like some orange juice?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-itowo",
+   "yo": "ìtọ́wò",
+   "en": "taste (the act of tasting)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìtọ́wò kan ṣoṣo ni mo fi mọ̀ pé ó dùn.",
+    "en": "One taste and I knew it was good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-ora",
+   "yo": "ọ̀rá",
+   "en": "fat, grease",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rá pọ̀ nínú ẹran yìí.",
+    "en": "This meat is very fatty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-gbegiri",
+   "yo": "gbẹ̀gìrì",
+   "en": "bean soup (gbegiri)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbẹ̀gìrì àti ewédú ni wọ́n fi jẹ àmàlà.",
+    "en": "They ate amala with gbegiri and ewedu."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-abula",
+   "yo": "àbùlà",
+   "en": "mixed gbegiri and ewedu",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àmàlà àbùlà ni oúnjẹ Ìbàdàn tí mo fẹ́ràn jù.",
+    "en": "Amala with abula is my favourite Ibadan food."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-efo-riro",
+   "yo": "ẹ̀fọ́ rírò",
+   "en": "rich vegetable soup (efo riro)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá mi máa ń se ẹ̀fọ́ rírò dáadáa.",
+    "en": "My mother makes a great efo riro."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H H-L",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-obe-ata",
+   "yo": "ọbẹ̀ ata",
+   "en": "pepper stew",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọbẹ̀ ata yìí ta díẹ̀.",
+    "en": "This pepper stew is a little hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-M",
+   "topic": "food3",
+   "audio": null
+  },
+  {
+   "id": "voc-food3-ewa-aganyin",
+   "yo": "ẹ̀wà àgànyìn",
+   "en": "mashed beans with spicy sauce (ewa agoyin)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀wà àgànyìn ni mo fẹ́ jẹ lónìí.",
+    "en": "I want ewa agoyin today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-L L-L-L",
+   "topic": "food3",
+   "audio": null
+  }
+ ]
+}

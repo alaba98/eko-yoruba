@@ -1,0 +1,1093 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-police",
+   "level": "B2",
+   "title": "Reporting a scam",
+   "titleYo": "Fífi ẹjọ́ jìbìtì sùn",
+   "scenario": "Kúnlé paid for a cheap phone he saw online and it never arrived. He reports the scam at the police station.",
+   "after": [
+    "g-time",
+    "g-reported",
+    "security"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Kúnlé",
+     "role": "a young man in his twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ọ̀gá Àjàyí",
+     "role": "a police sergeant in his fifties",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "Kí ló ṣẹlẹ̀? Kí ni mo lè ṣe fún ọ?",
+     "en": "What happened? What can I do for you?",
+     "gloss": "what FOC.3SG happen what FOC I can do for you",
+     "id": "d-police-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ kú iṣẹ́, sà. Mo fẹ́ fẹjọ́ sùn. Wọ́n lù mí ní jìbìtì.",
+     "en": "Good afternoon, sir. I want to make a report. I've been scammed.",
+     "gloss": "you.HON greet work sir I want put.case sleep they hit me in fraud",
+     "key": true,
+     "notes": "fẹjọ́ sùn (fi ẹjọ́ sùn) = report, file a complaint. lù … ní jìbìtì = defraud, scam.",
+     "id": "d-police-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Jókòó, kí o sì ṣàlàyé bí ó ṣe ṣẹlẹ̀ fún mi.",
+     "en": "All right. Sit down and explain to me how it happened.",
+     "gloss": "3SG be.good sit that you and explain how 3SG do happen for me",
+     "grammar": [
+      "g-embedded"
+     ],
+     "id": "d-police-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo rí fóònù kan tí wọ́n ń tà lórí ayélujára. Owó rẹ̀ kéré gan-an.",
+     "en": "I saw a phone for sale online. It was really cheap.",
+     "gloss": "I see phone one that they PROG sell on internet money its small very",
+     "grammar": [
+      "g-relative"
+     ],
+     "id": "d-police-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Èló ni?",
+     "en": "How much?",
+     "gloss": "how.much FOC",
+     "id": "d-police-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹgbẹ̀rún lọ́nà àádọ́ta náírà péré. Mo san owó náà sí àkáǹtì wọn, ṣùgbọ́n wọn ò fi fóònù náà ránṣẹ́ rárá.",
+     "en": "Only fifty thousand naira. I paid the money into their account, but they never sent the phone.",
+     "gloss": "thousand by.way fifty naira only I pay money the to account their but they NEG put phone the send at.all",
+     "key": true,
+     "notes": "ẹgbẹ̀rún lọ́nà àádọ́ta = 50,000 (a thousand, fifty times).",
+     "id": "d-police-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ṣé o ti fojú rí wọn rí?",
+     "en": "Have you ever actually seen them?",
+     "gloss": "Q you PERF use.eye see them ever",
+     "notes": "rí at the end of the sentence = ever.",
+     "id": "d-police-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Rárá o. Orí fóònù nìkan la ti ń sọ̀rọ̀. Nígbà tí mo pè wọ́n lánàá, nọ́ńbà náà ti kú.",
+     "en": "No. We only ever talked on the phone. When I called them yesterday, the number was dead.",
+     "gloss": "no PART head phone only FOC.we PERF PROG talk time that I call them yesterday number the PERF die",
+     "grammar": [
+      "g-focus",
+      "g-time"
+     ],
+     "id": "d-police-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ̀yin ọ̀dọ́ yìí! Ẹ̀ẹ̀melòó la ti kìlọ̀ pé kí ẹ ṣọ́ra fún irú nǹkan bẹ́ẹ̀?",
+     "en": "You young people! How many times have we warned you to watch out for this kind of thing?",
+     "gloss": "you.PL youth this times.how.many FOC.we PERF warn that that you.PL be.careful for kind thing such",
+     "key": true,
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-police-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ jọ̀ọ́, mo mọ̀ pé mo ṣàṣìṣe. Ṣùgbọ́n ṣé ẹ lè tọpa wọn?",
+     "en": "Please, I know I made a mistake. But can you trace them?",
+     "gloss": "you.HON please I know that I make.mistake but Q you.HON can trace them",
+     "key": true,
+     "id": "d-police-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "A máa gbìyànjú. Fún wa ní nọ́ńbà àkáǹtì náà àti gbogbo àtẹ̀jíṣẹ́ tí ẹ fi ránṣẹ́ sí ara yín.",
+     "en": "We'll try. Give us the account number and all the messages you sent each other.",
+     "gloss": "we FUT try give us in number account the and all message that you.PL put send to body your.PL",
+     "grammar": [
+      "g-reflexive"
+     ],
+     "id": "d-police-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé, sà. Ṣé mo máa san owó kankan?",
+     "en": "Thank you, sir. Do I have to pay anything?",
+     "gloss": "you.HON thank sir Q I FUT pay money any",
+     "id": "d-police-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá, ọ̀fẹ́ ni. Má ṣe jẹ́ kí ẹnikẹ́ni gba owó lọ́wọ́ rẹ. A máa pè ọ́ tí a bá rí nǹkankan.",
+     "en": "No, it's free. Don't let anyone take money from you. We'll call you if we find anything.",
+     "gloss": "no free FOC NEG do let that anyone take money from.hand your we FUT call you if we COND see something",
+     "key": true,
+     "grammar": [
+      "g-indefinites",
+      "g-conditional"
+     ],
+     "id": "d-police-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Greet someone at work with Ẹ kú iṣẹ́ and add sà (sir) or mà (ma'am) to an officer, even when you're upset.",
+    "Making a report at a police station is free; the sergeant says so outright so that no one asks Kúnlé for money."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What did Kúnlé try to buy?",
+     "o": [
+      "A phone",
+      "A laptop",
+      "A car"
+     ],
+     "a": "A phone"
+    },
+    {
+     "t": "choice",
+     "q": "How much did he pay?",
+     "o": [
+      "Fifty thousand naira",
+      "Five thousand naira",
+      "Five hundred thousand naira"
+     ],
+     "a": "Fifty thousand naira"
+    },
+    {
+     "t": "choice",
+     "q": "What happened when he called the sellers?",
+     "o": [
+      "The number was dead",
+      "They promised to send it",
+      "They asked for more money"
+     ],
+     "a": "The number was dead"
+    },
+    {
+     "t": "choice",
+     "q": "What does the sergeant ask for?",
+     "o": [
+      "The account number and the messages",
+      "A photo of the phone",
+      "A fee for the report"
+     ],
+     "a": "The account number and the messages"
+    },
+    {
+     "t": "choice",
+     "q": "Does Kúnlé have to pay for the report?",
+     "o": [
+      "No, it's free",
+      "Yes, a small fee",
+      "Only if they find the scammers"
+     ],
+     "a": "No, it's free"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-bank",
+   "level": "B2",
+   "title": "A loan for the business",
+   "titleYo": "Yíyá owó fún iṣẹ́",
+   "scenario": "Fọláṣadé, a tailor with three workers, asks her bank for a loan to buy two sewing machines and negotiates the interest.",
+   "after": [
+    "g-conditional",
+    "g-purpose",
+    "economy"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Fọláṣadé",
+     "role": "a tailor who runs a small shop",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ọ̀gbẹ́ni Ọ̀kẹ́",
+     "role": "an account officer at the bank",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "Ẹ káàbọ̀, ẹ jókòó. Kí ni mo lè ṣe fún yín lónìí?",
+     "en": "Welcome, have a seat. What can I do for you today?",
+     "gloss": "you.HON welcome you.HON sit what FOC I can do for you.HON today",
+     "id": "d-bank-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé. Mo fẹ́ yá owó láti fi ra ẹ̀rọ ìránṣọ tuntun méjì.",
+     "en": "Thank you. I'd like to borrow money to buy two new sewing machines.",
+     "gloss": "you.HON thank I want borrow money to use buy machine sewing new two",
+     "key": true,
+     "grammar": [
+      "g-purpose"
+     ],
+     "notes": "yá owó = borrow money; yá … ní owó = lend someone money.",
+     "id": "d-bank-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Irú iṣẹ́ wo lẹ ń ṣe?",
+     "en": "Fine. What kind of business do you do?",
+     "gloss": "3SG be.good kind work which FOC.you.HON PROG do",
+     "id": "d-bank-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Aránṣọ ni mí. Mo ní ṣọ́ọ̀bù kékeré kan, òṣìṣẹ́ mẹ́ta sì ń bá mi ṣiṣẹ́.",
+     "en": "I'm a tailor. I have a small shop, and three people work for me.",
+     "gloss": "tailor FOC me I have shop small one worker three and PROG with me work",
+     "id": "d-bank-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Èló lẹ fẹ́ yá, báwo lẹ sì ṣe fẹ́ san án padà?",
+     "en": "How much do you want to borrow, and how do you plan to pay it back?",
+     "gloss": "how.much FOC.you.HON want borrow how FOC.you.HON and do want pay it back",
+     "key": true,
+     "id": "d-bank-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mílíọ̀nù kan náírà. Mo lè máa san ẹgbẹ̀rún lọ́nà ọgọ́rùn-ún lóṣooṣù.",
+     "en": "One million naira. I can pay a hundred thousand a month.",
+     "gloss": "million one naira I can HAB pay thousand by.way hundred monthly",
+     "id": "d-bank-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ jẹ́ kí n ṣàlàyé: owó èlé wa jẹ́ ìdá mẹ́ẹ̀dógún nínú ọgọ́rùn-ún lọ́dún.",
+     "en": "Let me explain: our interest rate is fifteen per cent a year.",
+     "gloss": "you.HON let that I explain money interest our be part fifteen inside hundred in.year",
+     "key": true,
+     "notes": "ìdá X nínú ọgọ́rùn-ún = X per cent (X parts in a hundred).",
+     "id": "d-bank-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó ga díẹ̀ o. Ṣé kò sí àdínkù fún oníbàárà tó ti pẹ́?",
+     "en": "That's a bit high. Isn't there a reduction for a long-standing customer?",
+     "gloss": "3SG high little PART Q NEG exist reduction for customer that PERF be.long",
+     "key": true,
+     "id": "d-bank-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Tí ẹ bá rí ẹnì kan tó máa dúró fún yín, a lè dín in kù sí ìdá méjìlá.",
+     "en": "If you can find someone to act as your guarantor, we can bring it down to twelve per cent.",
+     "gloss": "if you.HON COND see person one that FUT stand for you.HON we can reduce it fall to part twelve",
+     "key": true,
+     "grammar": [
+      "g-conditional",
+      "g-split-verbs"
+     ],
+     "notes": "dúró fún = stand for, guarantee. dín … kù = reduce (a split verb).",
+     "id": "d-bank-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ̀gbọ́n mi lè dúró fún mi. Oníṣòwò ni, ó sì ní àkáǹtì níbí.",
+     "en": "My older brother can be my guarantor. He's a businessman and he has an account here.",
+     "gloss": "elder.sibling my can stand for me trader FOC 3SG and have account here",
+     "id": "d-bank-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ìyẹn dára. Ẹ mú káàdì ìdánimọ̀ yín wá, pẹ̀lú àkọsílẹ̀ àkáǹtì yín ti oṣù mẹ́fà àti fọ́ọ̀mù tí ẹ̀gbọ́n yín bá fọwọ́ sí.",
+     "en": "Good. Bring your ID card, with six months of your account statements and the form your brother signs.",
+     "gloss": "that good you.HON take card identity your.HON come with record account your.HON of month six and form that elder.sibling your.HON COND sign",
+     "id": "d-bank-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìgbà wo ni màá mọ̀ bóyá wọ́n ti fọwọ́ sí owó náà?",
+     "en": "When will I know whether the loan has been approved?",
+     "gloss": "time which FOC I.FUT know whether they PERF sign money the",
+     "grammar": [
+      "g-embedded",
+      "g-impersonal"
+     ],
+     "notes": "wọ́n ti fọwọ́ sí = it has been approved (impersonal wọ́n, no passive).",
+     "id": "d-bank-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Láàárín ọ̀sẹ̀ méjì. Ẹ má ṣe dààmú; iṣẹ́ yín dà bí iṣẹ́ tó ń mówó wọlé.",
+     "en": "Within two weeks. Don't worry; your business looks like one that brings money in.",
+     "gloss": "within week two you.HON NEG do worry work your.HON resemble work that PROG bring.money enter",
+     "notes": "mówó wọlé (mú owó wọlé) = bring in money, be profitable.",
+     "id": "d-bank-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "People and banks give interest rates as ìdá X nínú ọgọ́rùn-ún, “X parts in a hundred”.",
+    "A guarantor, someone who “stands for you” (dúró fún ọ), is a common requirement for loans, jobs and tenancies, and is usually a family member."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Fọláṣadé want to buy?",
+     "o": [
+      "Two sewing machines",
+      "A shop",
+      "Cloth for her workers"
+     ],
+     "a": "Two sewing machines"
+    },
+    {
+     "t": "choice",
+     "q": "How much does she want to borrow?",
+     "o": [
+      "One million naira",
+      "A hundred thousand naira",
+      "Fifteen thousand naira"
+     ],
+     "a": "One million naira"
+    },
+    {
+     "t": "choice",
+     "q": "What is the interest rate at first?",
+     "o": [
+      "Fifteen per cent",
+      "Twelve per cent",
+      "Ten per cent"
+     ],
+     "a": "Fifteen per cent"
+    },
+    {
+     "t": "choice",
+     "q": "What would bring the rate down?",
+     "o": [
+      "A guarantor",
+      "Paying it all early",
+      "Opening a new account"
+     ],
+     "a": "A guarantor"
+    },
+    {
+     "t": "choice",
+     "q": "When will she hear back?",
+     "o": [
+      "Within two weeks",
+      "Tomorrow",
+      "In six months"
+     ],
+     "a": "Within two weeks"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-residents",
+   "level": "B2",
+   "title": "A residents' meeting",
+   "titleYo": "Ìpàdé àwọn olùgbé àdúgbò",
+   "scenario": "The residents of a street meet about their broken road. The chairman runs the meeting, a resident raises concerns and a young engineer makes a proposal.",
+   "after": [
+    "g-discourse",
+    "g-conditional",
+    "verbs8"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bàbá Oyèlẹ́yẹ",
+     "role": "the chairman of the residents' association",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Bímbọ́",
+     "role": "a resident and trader",
+     "register": "respectful"
+    },
+    {
+     "id": "C",
+     "name": "Ṣẹ̀gun",
+     "role": "a young engineer who lives on the street",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàbọ̀ sí ìpàdé àwọn olùgbé àdúgbò. Ọ̀rọ̀ ọ̀nà wa ló gbé wa dé ibí.",
+     "en": "Welcome to the residents' meeting. It's the matter of our road that's brought us here.",
+     "gloss": "you.PL welcome to meeting PL resident area matter road our FOC.3SG carry us reach here",
+     "key": true,
+     "grammar": [
+      "g-focus"
+     ],
+     "id": "d-residents-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé, Alága. Ọ̀nà náà ti bàjẹ́ pátápátá; tí òjò bá rọ̀, ẹnikẹ́ni kò lè kọjá.",
+     "en": "Thank you, Chairman. The road is completely ruined; when it rains no one can get through.",
+     "gloss": "you.HON thank chairman road the PERF spoil completely if rain COND fall anyone NEG can pass",
+     "grammar": [
+      "g-indefinites",
+      "g-conditional"
+     ],
+     "id": "d-residents-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Òótọ́ ni. A ti kọ̀wé sí ìjọba ìbílẹ̀ lẹ́ẹ̀mejì, ṣùgbọ́n wọn ò dáhùn.",
+     "en": "That's true. We've written to the local government twice, but they haven't replied.",
+     "gloss": "truth FOC we PERF write.letter to government local twice but they NEG answer",
+     "id": "d-residents-l3",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Mo ní àbá kan. Ẹ jẹ́ ká dáwó jọ, ká sì tún apá tó burú jù ṣe fúnra wa.",
+     "en": "I have a suggestion. Let's club together and repair the worst part ourselves.",
+     "gloss": "I have suggestion one you.HON let that.we contribute.money together that.we and again part that bad most do by.self our",
+     "key": true,
+     "grammar": [
+      "g-imperative",
+      "g-split-verbs"
+     ],
+     "notes": "dáwó jọ (dá owó jọ) = pool money. tún … ṣe = repair.",
+     "id": "d-residents-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Èló ni gbogbo rẹ̀ máa ná wa? Kì í ṣe gbogbo ènìyàn ló lówó lọ́wọ́.",
+     "en": "How much will it all cost us? Not everyone has money to hand.",
+     "gloss": "how.much FOC all its FUT spend us NEG HAB do all person FOC.3SG have.money in.hand",
+     "id": "d-residents-l5",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Mo ti ṣírò rẹ̀. Tí ilé kọ̀ọ̀kan bá san ẹgbẹ̀rún mẹ́wàá, ó máa tó.",
+     "en": "I've worked it out. If each house pays ten thousand, it'll be enough.",
+     "gloss": "I PERF calculate it if house each COND pay thousand ten 3SG FUT be.enough",
+     "id": "d-residents-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìyẹn bọ́gbọ́n mu. Ṣùgbọ́n ta ló máa ṣe àmójútó owó náà?",
+     "en": "That makes sense. But who will look after the money?",
+     "gloss": "that meet.wisdom fit but who FOC.3SG FUT do oversight money the",
+     "key": true,
+     "notes": "bọ́gbọ́n mu = make sense (lit. fit with wisdom).",
+     "id": "d-residents-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ jẹ́ ká yan ẹni mẹ́ta, kí wọ́n sì máa fi àkọsílẹ̀ owó hàn wá lóṣooṣù.",
+     "en": "Let's choose three people, and they should show us the accounts every month.",
+     "gloss": "you.HON let that.we choose person three that they and HAB use record money show us monthly",
+     "id": "d-residents-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àbá tó dáa nìyẹn. Ṣé gbogbo wa la fẹnukò?",
+     "en": "That's a good suggestion. Are we all agreed?",
+     "gloss": "suggestion that good be.that Q all we FOC.we agree",
+     "key": true,
+     "id": "d-residents-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "A fẹnukò!",
+     "en": "Agreed!",
+     "gloss": "we agree",
+     "id": "d-residents-l10",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ jẹ́ kí n fi kún un: a ò gbọ́dọ̀ dákẹ́ lọ́dọ̀ ìjọba. Ẹ jẹ́ ká máa kọ̀wé sí wọn síbẹ̀.",
+     "en": "Let me add something: we mustn't go quiet with the government. Let's keep writing to them all the same.",
+     "gloss": "you.HON let that I put fill it we NEG must be.silent at government you.HON let that.we HAB write.letter to them still",
+     "grammar": [
+      "g-modals"
+     ],
+     "notes": "Ẹ jẹ́ kí n fi kún un = let me add (to that).",
+     "id": "d-residents-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ní àkópọ̀: a máa dáwó jọ, a máa yan ìgbìmọ̀ ẹlẹ́ni mẹ́ta, a ó sì máa kọ̀wé sí ìjọba. Ẹ ṣé o.",
+     "en": "To sum up: we'll pool our money, choose a three-person committee, and keep writing to the government. Thank you.",
+     "gloss": "in summary we FUT contribute.money together we FUT choose committee of.person three we FUT and HAB write.letter to government you.PL thank PART",
+     "key": true,
+     "notes": "Ní àkópọ̀ = in summary. A chair closes by listing what was agreed.",
+     "id": "d-residents-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Residents' and family meetings follow a pattern: the chair opens and states the matter, everyone speaks, and the chair sums up what was agreed (Ní àkópọ̀ …).",
+    "Ìyá Bímbọ́ means “Bímbọ́'s mother”: adults are often called after their first child as a mark of respect."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is the problem?",
+     "o": [
+      "The road is broken",
+      "There's no water",
+      "The market is closing"
+     ],
+     "a": "The road is broken"
+    },
+    {
+     "t": "choice",
+     "q": "What have they already tried?",
+     "o": [
+      "Writing to the local government",
+      "Calling the police",
+      "Repairing it once"
+     ],
+     "a": "Writing to the local government"
+    },
+    {
+     "t": "choice",
+     "q": "What does Ṣẹ̀gun suggest?",
+     "o": [
+      "Pooling money and repairing it themselves",
+      "Moving away",
+      "Suing the government"
+     ],
+     "a": "Pooling money and repairing it themselves"
+    },
+    {
+     "t": "choice",
+     "q": "How much will each house pay?",
+     "o": [
+      "Ten thousand naira",
+      "A hundred thousand naira",
+      "One thousand naira"
+     ],
+     "a": "Ten thousand naira"
+    },
+    {
+     "t": "choice",
+     "q": "Who will look after the money?",
+     "o": [
+      "A committee of three",
+      "The chairman alone",
+      "The local government"
+     ],
+     "a": "A committee of three"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-speech",
+   "level": "C1",
+   "title": "Polishing a birthday speech",
+   "titleYo": "Ṣíṣe àtúnṣe ọ̀rọ̀ ọjọ́ ìbí",
+   "scenario": "Tọ́lá is writing a speech for her father's seventieth birthday. Her younger brother Dàpọ̀ helps her turn plain sentences into something worthy of the elders who will be there.",
+   "after": [
+    "g-rhetoric",
+    "g-focus",
+    "nuance2"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Tọ́lá",
+     "role": "the eldest daughter",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Dàpọ̀",
+     "role": "her younger brother",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Dàpọ̀, gbọ́ ohun tí mo kọ: “Ẹ kú ọjọ́ ìbí, Bàbá. A fẹ́ràn yín gan-an.”",
+     "en": "Dàpọ̀, listen to what I've written: “Happy birthday, Dad. We love you very much.”",
+     "gloss": "Dàpọ̀ hear thing that I write you.HON greet day birth father we love you.HON very",
+     "id": "d-speech-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa, ẹ̀gbọ́n mi, ṣùgbọ́n ó ti rọrùn jù. Àwọn àgbà ìlú máa wà níbẹ̀; ó yẹ kí ọ̀rọ̀ yín ní ìjìnlẹ̀ díẹ̀.",
+     "en": "It's nice, sister, but it's too plain. The town's elders will be there; your words should have a bit of depth.",
+     "gloss": "3SG be.good elder.sibling my but 3SG PERF be.easy too.much PL elder town FUT be.at there 3SG fit that word your.HON have depth little",
+     "key": true,
+     "notes": "A younger sibling says ẹ̀gbọ́n mi and uses ẹ to an older one; the older one uses the name and o.",
+     "id": "d-speech-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Báwo ni kí n ṣe é?",
+     "en": "How should I do it?",
+     "gloss": "how FOC that I do it",
+     "id": "d-speech-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ bẹ̀rẹ̀ pẹ̀lú ìkíni fún gbogbo ènìyàn: “Ẹ̀yin àgbà wa, ẹ̀yin ẹbí àti ọ̀rẹ́, mo kí gbogbo yín.”",
+     "en": "Start by greeting everyone: “Our elders, family and friends, I greet you all.”",
+     "gloss": "you.HON begin with greeting for all person you.PL elder our you.PL family and friend I greet all you.PL",
+     "key": true,
+     "id": "d-speech-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Lẹ́yìn náà, ṣé kí n sọ bí Bàbá ṣe tọ́ wa dàgbà?",
+     "en": "After that, should I say how Dad brought us up?",
+     "gloss": "after that Q that I say how father do raise us grow",
+     "grammar": [
+      "g-embedded",
+      "g-split-verbs"
+     ],
+     "id": "d-speech-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bẹ́ẹ̀ ni, ṣùgbọ́n ẹ má kàn sọ pé “Ó tọ́jú wa.” Ẹ fi àpẹẹrẹ hàn: bí ó ṣe máa ń jí ní aago márùn-ún láti lọ síbi iṣẹ́.",
+     "en": "Yes, but don't just say “He looked after us.” Give an example: how he used to get up at five to go to work.",
+     "gloss": "yes but you.HON NEG just say that 3SG care.for us you.HON use example show how 3SG do HAB PROG wake at clock five to go to.place work",
+     "key": true,
+     "grammar": [
+      "g-preverbs"
+     ],
+     "id": "d-speech-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Òótọ́ ni. Ìtàn kékeré máa wọ àwọn ènìyàn lọ́kàn ju ọ̀rọ̀ ìyìn lásán lọ.",
+     "en": "True. A little story will touch people more than empty praise.",
+     "gloss": "truth FOC story small FUT enter PL person in.heart surpass word praise mere go",
+     "key": true,
+     "grammar": [
+      "g-comparison"
+     ],
+     "notes": "wọ … lọ́kàn = touch someone's heart.",
+     "id": "d-speech-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Gbólóhùn mìíràn: dípò “Bàbá ò lówó púpọ̀,” ẹ sọ pé “Kì í ṣe owó ni Bàbá fi kọ́ wa, ìwà ni.”",
+     "en": "Another sentence: instead of “Dad didn't have much money,” say “It wasn't with money that Dad taught us, but with character.”",
+     "gloss": "sentence other instead.of father NEG have.money much you.HON say that NEG HAB do money FOC father use teach us character FOC",
+     "key": true,
+     "grammar": [
+      "g-focus",
+      "g-rhetoric"
+     ],
+     "notes": "Kì í ṣe X ni …, Y ni: “it isn't X …, it's Y”. Contrast with focus is a favourite device of good speakers.",
+     "id": "d-speech-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Áà, ìyẹn dùn ún gbọ́! Ṣé kí n fi òwe kan kún un?",
+     "en": "Ah, that sounds lovely! Should I add a proverb?",
+     "gloss": "ah that sweet it hear Q that I put proverb one fill it",
+     "id": "d-speech-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àyàfi tí ẹ bá mọ òwe tó bá a mu dáadáa. Òwe tí kò bá ọ̀rọ̀ mu máa ń ba ọ̀rọ̀ jẹ́.",
+     "en": "Only if you know one that really fits. A proverb that doesn't fit the occasion spoils the speech.",
+     "gloss": "unless if you.HON COND know proverb that meet it fit well proverb that NEG meet word fit HAB PROG spoil word",
+     "key": true,
+     "grammar": [
+      "g-relative",
+      "g-split-verbs"
+     ],
+     "id": "d-speech-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yé mi. Báwo ni kí n parí rẹ̀?",
+     "en": "I see. How should I end it?",
+     "gloss": "3SG clear me how FOC that I finish it",
+     "id": "d-speech-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ fi àdúrà parí rẹ̀: “Ọlọ́run á jẹ́ kí ẹ pẹ́ fún wa, kí ẹ sì máa jẹ èrè iṣẹ́ yín.” Àwọn ènìyàn á sì dáhùn pé “Àṣẹ!”",
+     "en": "End it with a prayer: “May God let you live long for us, and may you enjoy the fruit of your labour.” And people will answer “Àṣẹ!”",
+     "gloss": "you.HON use prayer finish it God FUT let that you.HON last for us that you.HON and HAB eat profit work your.HON PL person FUT and answer that amen",
+     "key": true,
+     "id": "d-speech-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "O ṣé, àbúrò mi. Ọ̀rọ̀ mi ti dára ju ti tẹ́lẹ̀ lọ.",
+     "en": "Thanks, little brother. My speech is better than it was.",
+     "gloss": "you thank younger.sibling my word my PERF be.good surpass of before go",
+     "grammar": [
+      "g-comparison"
+     ],
+     "id": "d-speech-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "A formal speech opens by greeting the elders first, tells a short concrete story rather than listing virtues, and closes with prayers that the audience answers with Àṣẹ.",
+    "Use a proverb only when it fits exactly. A misused proverb is worse than none, and elders will notice."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Why does Dàpọ̀ say the first draft needs work?",
+     "o": [
+      "It's too plain for the elders who will be there",
+      "It's too long",
+      "It has mistakes in it"
+     ],
+     "a": "It's too plain for the elders who will be there"
+    },
+    {
+     "t": "choice",
+     "q": "How should the speech begin?",
+     "o": [
+      "By greeting the elders, family and friends",
+      "With a proverb",
+      "With a prayer"
+     ],
+     "a": "By greeting the elders, family and friends"
+    },
+    {
+     "t": "choice",
+     "q": "What example does he suggest?",
+     "o": [
+      "Dad getting up at five to go to work",
+      "Dad's wedding day",
+      "Dad's first car"
+     ],
+     "a": "Dad getting up at five to go to work"
+    },
+    {
+     "t": "choice",
+     "q": "What is his advice about proverbs?",
+     "o": [
+      "Only use one that fits exactly",
+      "Always use at least three",
+      "Never use them in speeches"
+     ],
+     "a": "Only use one that fits exactly"
+    },
+    {
+     "t": "choice",
+     "q": "How do people respond to the closing prayer?",
+     "o": [
+      "Àṣẹ!",
+      "Ẹ ṣé!",
+      "Ó dáa!"
+     ],
+     "a": "Àṣẹ!"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-neighbours",
+   "level": "C1",
+   "title": "Settling a quarrel between neighbours",
+   "titleYo": "Ìlàjà láàárín aládùúgbò",
+   "scenario": "Ìyá Rónkẹ́ is fed up with the fumes from her neighbour's generator. An elder, Bàbá Àṣàbí, brings the two of them together to settle it.",
+   "after": [
+    "g-modals",
+    "g-concessive",
+    "anyone"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bàbá Àṣàbí",
+     "role": "an elder of the compound",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Rónkẹ́",
+     "role": "a mother of three",
+     "register": "respectful"
+    },
+    {
+     "id": "C",
+     "name": "Ọ̀gbẹ́ni Àdìsá",
+     "role": "her neighbour",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ jẹ́ ká fara balẹ̀. Ẹnìkọ̀ọ̀kan yín máa sọ̀rọ̀, ẹnikẹ́ni kò sì ní dá ẹnì kejì lẹ́nu.",
+     "en": "Let's all calm down. Each of you will speak, and no one will interrupt the other.",
+     "gloss": "you.HON let that.we put.body rest person.each your.PL FUT speak anyone NEG and FUT cut person second in.mouth",
+     "key": true,
+     "grammar": [
+      "g-indefinites"
+     ],
+     "notes": "fara balẹ̀ = calm down. dá … lẹ́nu = interrupt.",
+     "id": "d-neighbours-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé, Bàbá. Ẹ̀rọ amúnáwá Ọ̀gbẹ́ni Àdìsá ló ń dá wàhálà sílẹ̀. Ó máa ń tan án láti alẹ́ títí di àárọ̀, èéfín rẹ̀ sì ń wọ yàrá ọmọ mi.",
+     "en": "Thank you, Baba. It's Mr Àdìsá's generator that's causing the trouble. He runs it from night till morning, and the fumes come into my child's room.",
+     "gloss": "you.HON thank father machine generator Mr Àdìsá FOC.3SG PROG create trouble down 3SG HAB PROG light it from night until become morning smoke its and PROG enter room child my",
+     "key": true,
+     "notes": "ẹ̀rọ amúnáwá = generator (lit. machine that brings power).",
+     "id": "d-neighbours-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo gbọ́. Ọ̀gbẹ́ni Àdìsá, kí lẹ fẹ́ sọ sí èyí?",
+     "en": "I've heard. Mr Àdìsá, what do you say to this?",
+     "gloss": "I hear Mr Àdìsá what FOC.you.HON want say to this",
+     "id": "d-neighbours-l3",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Bàbá, kì í ṣe ẹ̀bi mi. Iná mànàmáná kì í sí; mo ní láti tan án kí àwọn ọmọ mi lè sùn.",
+     "en": "Baba, it isn't my fault. There's never any electricity; I have to run it so my children can sleep.",
+     "gloss": "father NEG HAB do fault my light electricity NEG HAB exist I have to light it that PL child my can sleep",
+     "grammar": [
+      "g-modals",
+      "g-purpose"
+     ],
+     "id": "d-neighbours-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ta ló sọ pé kí ẹ má tan án? Ibi tí ẹ gbé e sí ni ìṣòro.",
+     "en": "Who said you shouldn't run it? Where you've put it is the problem.",
+     "gloss": "who FOC.3SG say that that you.HON NEG light it place that you.HON carry it to FOC problem",
+     "key": true,
+     "grammar": [
+      "g-focus",
+      "g-relative"
+     ],
+     "id": "d-neighbours-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ dákun, ẹ jẹ́ kí n béèrè: ṣé kò sí ibòmíràn tí ẹ lè gbé e sí?",
+     "en": "Please, let me ask: is there nowhere else you could put it?",
+     "gloss": "you.HON please you.HON let that I ask Q NEG exist place.other that you.HON can carry it to",
+     "key": true,
+     "id": "d-neighbours-l6",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ó ṣeé ṣe, ṣùgbọ́n ẹ̀rù ń bà mí pé àwọn olè máa jí i tí mo bá gbé e sí ẹ̀yìn ilé.",
+     "en": "It's possible, but I'm afraid thieves will steal it if I put it behind the house.",
+     "gloss": "3SG be.doable do but fear PROG touch me that PL thief FUT steal it if I COND carry it to back house",
+     "grammar": [
+      "g-conditional"
+     ],
+     "id": "d-neighbours-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìyẹn yé mi. Kí ni ẹ rò pé a lè ṣe tí yóò tẹ́ ẹ̀yin méjèèjì lọ́rùn?",
+     "en": "I understand. What do you think we could do that would satisfy you both?",
+     "gloss": "that clear me what FOC you.HON think that we can do that FUT spread you.PL both in.neck",
+     "key": true,
+     "notes": "tẹ́ … lọ́rùn = satisfy someone.",
+     "id": "d-neighbours-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Tí ó bá lè gbé e sí ẹ̀yìn ilé, kí ó sì fi ẹ̀wọ̀n dè é, mi ò ní ráhùn mọ́.",
+     "en": "If he can put it behind the house and chain it up, I won't complain any more.",
+     "gloss": "if 3SG COND can carry it to back house that 3SG and use chain tie it I NEG FUT complain anymore",
+     "notes": "ẹ̀wọ̀n means both “chain” and “prison”.",
+     "id": "d-neighbours-l9",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Mo gbà. Ṣùgbọ́n mi ò ní owó ẹ̀wọ̀n lọ́wọ́ báyìí.",
+     "en": "I agree. But I don't have money for a chain just now.",
+     "gloss": "I accept but I NEG have money chain in.hand now",
+     "id": "d-neighbours-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ jẹ́ ká pín owó rẹ̀ sí méjì. Àlàáfíà ṣe pàtàkì ju owó lọ.",
+     "en": "Let's split the cost in two. Peace matters more than money.",
+     "gloss": "you.HON let that.we divide money its to two peace do importance surpass money go",
+     "key": true,
+     "grammar": [
+      "g-comparison"
+     ],
+     "id": "d-neighbours-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé o, ẹ̀yin méjèèjì. Bí ó ti yẹ kí aládùúgbò máa ṣe nìyẹn. Ọ̀rọ̀ yìí ti parí.",
+     "en": "Thank you both. That's how neighbours ought to behave. This matter is settled.",
+     "gloss": "you.PL thank PART you.PL both how 3SG PERF fit that neighbour HAB do be.that matter this PERF finish",
+     "id": "d-neighbours-l12",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ìyá Rónkẹ́, ẹ má bínú fún gbogbo èéfín yẹn.",
+     "en": "Ìyá Rónkẹ́, I'm sorry about all that smoke.",
+     "gloss": "mother Rónkẹ́ you.HON NEG be.angry for all smoke that",
+     "key": true,
+     "id": "d-neighbours-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò burú. Ọlọ́run á jẹ́ kí iná mànàmáná dé.",
+     "en": "It's all right. May God bring us the electricity.",
+     "gloss": "NEG be.bad God FUT let that light electricity arrive",
+     "id": "d-neighbours-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Disputes between neighbours often go to a respected elder before anyone thinks of the police. The mediator lets each side speak in turn, asks questions rather than taking sides, and steers towards a compromise that “satisfies both” (tẹ́ ẹ̀yin méjèèjì lọ́rùn).",
+    "Ending with an apology (ẹ má bínú) and a prayer repairs the relationship as well as the problem."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What is Ìyá Rónkẹ́'s complaint?",
+     "o": [
+      "Generator fumes come into her child's room",
+      "Her neighbour's children are noisy",
+      "Her neighbour blocks the gate"
+     ],
+     "a": "Generator fumes come into her child's room"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Mr Àdìsá run the generator?",
+     "o": [
+      "There's no electricity and his children need to sleep",
+      "He works at night",
+      "He sells power to others"
+     ],
+     "a": "There's no electricity and his children need to sleep"
+    },
+    {
+     "t": "choice",
+     "q": "Why doesn't he want to move it behind the house?",
+     "o": [
+      "He's afraid it will be stolen",
+      "There's no space",
+      "It's too heavy"
+     ],
+     "a": "He's afraid it will be stolen"
+    },
+    {
+     "t": "choice",
+     "q": "What do they agree?",
+     "o": [
+      "Move it behind the house with a chain",
+      "Stop using it at night",
+      "Buy a new quieter one"
+     ],
+     "a": "Move it behind the house with a chain"
+    },
+    {
+     "t": "choice",
+     "q": "Who pays for the chain?",
+     "o": [
+      "They split the cost",
+      "Ìyá Rónkẹ́",
+      "Bàbá Àṣàbí"
+     ],
+     "a": "They split the cost"
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

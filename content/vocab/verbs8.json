@@ -1,0 +1,340 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs8",
+  "title": "Verbs for getting things done",
+  "titleYo": "Ọ̀rọ̀-ìṣe fún iṣẹ́ àti ìpinnu",
+  "level": "B2",
+  "order": 83,
+  "desc": "Present, agree, rely on, keep at it, look forward to, take decisive action: verbs for meetings, work and public life.",
+  "notes": "Several of these are verb + noun compounds that look like one word: fẹnukò (fi ẹnu kò), gbójú lé (gbé ojú lé), mẹ́nu bà (mú ẹnu bà)."
+ },
+ "words": [
+  {
+   "id": "voc-verbs8-sapa",
+   "yo": "sapá",
+   "en": "make an effort, try hard",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A sapá láti dé lásìkò.",
+    "en": "We made every effort to arrive on time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-polongo",
+   "yo": "polongo",
+   "en": "campaign; publicise",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn òǹdíje ń polongo káàkiri ìlú.",
+    "en": "The candidates are campaigning all over town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìpolongo"
+   ],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-yonda",
+   "yo": "yọ̀ǹda",
+   "en": "allow, permit; volunteer",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá yọ̀ǹda kí a lọ síbi àríyá.",
+    "en": "Dad allowed us to go to the party."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-jeyo",
+   "yo": "jẹyọ",
+   "en": "come up, arise",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìṣòro kan jẹyọ nígbà ìpàdé.",
+    "en": "A problem came up during the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-gbe-kale",
+   "yo": "gbé … kalẹ̀",
+   "en": "present, put forward; set up",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó gbé àbá rẹ̀ kalẹ̀ níwájú ìgbìmọ̀.",
+    "en": "He put his proposal to the committee."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-agbekale",
+   "yo": "àgbékalẹ̀",
+   "en": "presentation; setting up",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àgbékalẹ̀ ètò tuntun náà gba ọdún kan.",
+    "en": "Setting up the new scheme took a year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-pegede",
+   "yo": "pegedé",
+   "en": "be well qualified, measure up",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó pegedé fún iṣẹ́ náà.",
+    "en": "She's well qualified for the job."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-fenuko",
+   "yo": "fẹnukò",
+   "en": "agree, come to an agreement",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn méjèèjì fẹnukò lórí owó náà.",
+    "en": "The two of them agreed on the price."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-topa",
+   "yo": "tọpa",
+   "en": "trace, track",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá tọpa fóònù tí wọ́n jí.",
+    "en": "The police tracked the stolen phone."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-teramo",
+   "yo": "tẹramọ́",
+   "en": "keep at, persist in",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Tẹramọ́ ẹ̀kọ́ rẹ, wàá yege.",
+    "en": "Keep at your studies and you'll pass."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-tuko",
+   "yo": "tukọ̀",
+   "en": "steer, lead (lit. paddle the boat)",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ló ń tukọ̀ ilé iṣẹ́ yìí báyìí?",
+    "en": "Who's running this company now?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-gboju-le",
+   "yo": "gbójú lé",
+   "en": "rely on, count on",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Má gbójú lé ẹlòmíràn, ṣe é fúnra rẹ.",
+    "en": "Don't rely on anyone else; do it yourself."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-menu-ba",
+   "yo": "mẹ́nu bà",
+   "en": "mention",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Kò mẹ́nu ba ọ̀rọ̀ owó rárá.",
+    "en": "He didn't mention money at all."
+   },
+   "register": null,
+   "notes": "bà becomes ba before a noun object.",
+   "related": [],
+   "verify": false,
+   "tones": "H-M L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-foju-sona",
+   "yo": "fojú sọ́nà",
+   "en": "look forward to, expect",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "A ń fojú sọ́nà fún ìsinmi.",
+    "en": "We're looking forward to the holiday."
+   },
+   "register": null,
+   "notes": "Literally “put your eyes on the road”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-satunto",
+   "yo": "ṣàtúntò",
+   "en": "reorganise, reform",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fẹ́ ṣàtúntò ètò ẹ̀kọ́.",
+    "en": "They want to reform the education system."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-gbile",
+   "yo": "gbilẹ̀",
+   "en": "spread, become widespread",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà ìbàjẹ́ ti gbilẹ̀ jù.",
+    "en": "Corruption has become far too widespread."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-wa-woroko-fi-sada",
+   "yo": "wá wọ̀rọ̀kọ̀ fi ṣàdá",
+   "en": "take decisive action",
+   "pos": "expression",
+   "level": "C1",
+   "example": {
+    "yo": "Ìjọba gbọ́dọ̀ wá wọ̀rọ̀kọ̀ fi ṣàdá lórí ọ̀rọ̀ yìí.",
+    "en": "The government must take decisive action on this."
+   },
+   "register": null,
+   "notes": "Literally “find a crooked stick and use it as a cutlass”: make do with what you have and act now.",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L-L M L-H",
+   "topic": "verbs8",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs8-fese-mule",
+   "yo": "fẹsẹ̀ múlẹ̀",
+   "en": "become firmly established",
+   "pos": "verb",
+   "level": "C1",
+   "example": {
+    "yo": "Èdè Yorùbá ti fẹsẹ̀ múlẹ̀ lórí ayélujára.",
+    "en": "Yoruba has become firmly established online."
+   },
+   "register": null,
+   "notes": "Literally “plant your feet on the ground”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L H-L",
+   "topic": "verbs8",
+   "audio": null
+  }
+ ]
+}

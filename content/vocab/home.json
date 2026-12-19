@@ -1,0 +1,612 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "home",
+  "title": "Home and household",
+  "titleYo": "Ilé àti ohun èlò ilé",
+  "level": "A1",
+  "order": 6,
+  "desc": "Rooms, furniture, the kitchen and housework.",
+  "notes": "Many Yoruba families live in compounds (agbo ilé) where several households share a yard. Take your shoes off at the door if your hosts do."
+ },
+ "words": [
+  {
+   "id": "voc-home-ile",
+   "yo": "ilé",
+   "en": "house, home",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo wà nílé.",
+    "en": "I'm at home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-yara",
+   "yo": "yàrá",
+   "en": "room",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Yàrá mi kéré.",
+    "en": "My room is small."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ilekun",
+   "yo": "ilẹ̀kùn",
+   "en": "door",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ti ilẹ̀kùn.",
+    "en": "Close the door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ferese",
+   "yo": "fèrèsé",
+   "en": "window",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣí fèrèsé, ooru mú.",
+    "en": "Open the window; it's hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-aga",
+   "yo": "àga",
+   "en": "chair",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jókòó sórí àga.",
+    "en": "Sit on the chair."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-tabili",
+   "yo": "tábìlì",
+   "en": "table",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fi ìwé sí orí tábìlì.",
+    "en": "Put the book on the table."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ibusun",
+   "yo": "ibùsùn",
+   "en": "bed",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ náà ti sùn lórí ibùsùn.",
+    "en": "The child has fallen asleep on the bed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-idana",
+   "yo": "ilé ìdáná",
+   "en": "kitchen",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Màmá wà ní ilé ìdáná.",
+    "en": "Mum is in the kitchen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-iwe",
+   "yo": "ilé ìwẹ̀",
+   "en": "bathroom",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ilé ìwẹ̀ wà lókè.",
+    "en": "The bathroom is upstairs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-igbonse",
+   "yo": "ilé ìgbọ̀nsẹ̀",
+   "en": "toilet",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo ni ilé ìgbọ̀nsẹ̀ wà?",
+    "en": "Where is the toilet?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-palo",
+   "yo": "pálọ̀",
+   "en": "living room",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn àlejò wà ní pálọ̀.",
+    "en": "The guests are in the living room."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-agbala",
+   "yo": "àgbàlá",
+   "en": "yard, compound",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn ọmọ ń ṣeré ní àgbàlá.",
+    "en": "The children are playing in the yard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-orule",
+   "yo": "òrùlé",
+   "en": "roof",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òrùlé ń jò.",
+    "en": "The roof is leaking."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ogiri",
+   "yo": "ògiri",
+   "en": "wall",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwòrán kan wà lára ògiri.",
+    "en": "There's a picture on the wall."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-2",
+   "yo": "ilẹ̀",
+   "en": "floor; ground",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Má jókòó sílẹ̀.",
+    "en": "Don't sit on the floor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ilé"
+   ],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ategun",
+   "yo": "àtẹ̀gùn",
+   "en": "stairs",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gun àtẹ̀gùn lọ sókè.",
+    "en": "Go up the stairs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-kokoro",
+   "yo": "kọ́kọ́rọ́",
+   "en": "key",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mi ò rí kọ́kọ́rọ́ mi.",
+    "en": "I can't find my key."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ina",
+   "yo": "iná",
+   "en": "fire; light; electricity",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Iná ti lọ.",
+    "en": "The power has gone off."
+   },
+   "register": null,
+   "notes": "Iná dé! “The power's back!” is one of the happiest sentences in Nigeria.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ikoko",
+   "yo": "ìkòkò",
+   "en": "pot",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìkòkò ọbẹ̀ wà lórí iná.",
+    "en": "The stew pot is on the fire."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-awo",
+   "yo": "àwo",
+   "en": "plate",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fọ àwọn àwo.",
+    "en": "Wash the plates."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-sibi",
+   "yo": "ṣíbí",
+   "en": "spoon",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹ ní ṣíbí?",
+    "en": "Do you have a spoon?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ife",
+   "yo": "ife",
+   "en": "cup",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Bu omi sínú ife.",
+    "en": "Pour water into the cup."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-obe",
+   "yo": "ọ̀bẹ",
+   "en": "knife",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀bẹ yìí kò mú.",
+    "en": "This knife isn't sharp."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọbẹ̀"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-gbale",
+   "yo": "gbálẹ̀",
+   "en": "sweep",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo máa ń gbálẹ̀ láràárọ̀.",
+    "en": "I sweep every morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-foso",
+   "yo": "fọṣọ",
+   "en": "do the washing",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fọṣọ lánàá.",
+    "en": "I did the laundry yesterday."
+   },
+   "register": null,
+   "notes": "From fọ aṣọ, wash clothes.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-tun-se",
+   "yo": "tún … ṣe",
+   "en": "tidy; repair",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Tún yàrá rẹ ṣe.",
+    "en": "Tidy your room."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-gbe",
+   "yo": "gbé",
+   "en": "live (somewhere); carry",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo lo ń gbé?",
+    "en": "Where do you live?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-aladuugbo",
+   "yo": "aládùúgbò",
+   "en": "neighbour",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aládùúgbò wa ṣàánú.",
+    "en": "Our neighbour is kind."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-onile",
+   "yo": "onílé",
+   "en": "landlord; owner of the house",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Onílé fẹ́ kí a san owó ilé.",
+    "en": "The landlord wants us to pay the rent."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-owo-ile",
+   "yo": "owó ilé",
+   "en": "rent",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Owó ilé ti lọ sókè.",
+    "en": "The rent has gone up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-alaja",
+   "yo": "ilé alájà",
+   "en": "storey building",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ń kọ́ ilé alájà mẹ́ta.",
+    "en": "They're building a three-storey house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H-L",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-ile-itura",
+   "yo": "ilé ìtura",
+   "en": "hotel",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A dé sí ilé ìtura kan.",
+    "en": "We stayed at a hotel."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-M",
+   "topic": "home",
+   "audio": null
+  },
+  {
+   "id": "voc-home-aso-ibora",
+   "yo": "aṣọ ìbora",
+   "en": "blanket, cover cloth",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fún mi ní aṣọ ìbora, òtútù ń mú mi.",
+    "en": "Give me a blanket; I'm cold."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M-M",
+   "topic": "home",
+   "audio": null
+  }
+ ]
+}

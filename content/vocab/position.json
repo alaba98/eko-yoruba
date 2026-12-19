@@ -1,0 +1,266 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "position",
+  "title": "Where things are",
+  "titleYo": "Ibi tí nǹkan wà",
+  "level": "A1",
+  "order": 71,
+  "desc": "In front of, behind, beside, between, under, on top of, near, upstairs and downstairs.",
+  "notes": "Yoruba builds “prepositions” from ní + a place noun: ní iwájú → níwájú “in front”, ní abẹ́ → lábẹ́ “under”, ní orí → lórí “on top”. After a verb of movement, sí is used instead: Gbé e sórí tábìlì “Put it on the table”."
+ },
+ "words": [
+  {
+   "id": "voc-position-niwaju",
+   "yo": "níwájú",
+   "en": "in front of",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkọ̀ wà níwájú ilé.",
+    "en": "The car is in front of the house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-legbee",
+   "yo": "lẹ́gbẹ̀ẹ́",
+   "en": "beside, next to",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Jókòó lẹ́gbẹ̀ẹ́ mi.",
+    "en": "Sit next to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-laarin",
+   "yo": "láàrin",
+   "en": "between, among",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Ilé wa wà láàrin ṣọ́ọ̀bù méjì.",
+    "en": "Our house is between two shops."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-labe",
+   "yo": "lábẹ́",
+   "en": "under",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Bàtà rẹ wà lábẹ́ ibùsùn.",
+    "en": "Your shoes are under the bed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-lori",
+   "yo": "lórí",
+   "en": "on top of, on",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Ìwé náà wà lórí tábìlì.",
+    "en": "The book is on the table."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-ninu",
+   "yo": "nínú",
+   "en": "inside, in",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ló wà nínú àpò rẹ?",
+    "en": "What's in your bag?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-nitosi",
+   "yo": "nítòsí",
+   "en": "near, nearby",
+   "pos": "preposition",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ọjà wà nítòsí?",
+    "en": "Is there a market nearby?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-lodo",
+   "yo": "lọ́dọ̀",
+   "en": "at (someone's place), with",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "Mo wà lọ́dọ̀ ìyá mi.",
+    "en": "I'm at my mother's."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-loke",
+   "yo": "lókè",
+   "en": "upstairs; above",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Yàrá mi wà lókè.",
+    "en": "My room is upstairs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-nisale",
+   "yo": "nísàlẹ̀",
+   "en": "downstairs; below",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n ń dúró dè ọ́ nísàlẹ̀.",
+    "en": "They're waiting for you downstairs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-aarin",
+   "yo": "àárín",
+   "en": "middle, centre",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àárín ìlú ni ọjà wà.",
+    "en": "The market is in the middle of town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-yika",
+   "yo": "yíká",
+   "en": "around (all round)",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "A rìn yíká ìlú.",
+    "en": "We walked around the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-titi-de",
+   "yo": "títí dé",
+   "en": "as far as, up to",
+   "pos": "preposition",
+   "level": "A2",
+   "example": {
+    "yo": "Rìn títí dé ìkóríta.",
+    "en": "Walk as far as the junction."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H",
+   "topic": "position",
+   "audio": null
+  },
+  {
+   "id": "voc-position-iha",
+   "yo": "ìhà",
+   "en": "direction, side",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìhà wo ni wọ́n gbà lọ?",
+    "en": "Which direction did they go?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "position",
+   "audio": null
+  }
+ ]
+}

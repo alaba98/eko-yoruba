@@ -1,0 +1,1923 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-future",
+   "title": "The future — máa, á, yóò; and kò ní",
+   "titleYo": "Àsìkò ọjọ́ iwájú",
+   "summary": "Three ways to say “will”, how they combine with pronouns, and the negative “won't”.",
+   "after": [
+    "g-aspect-1",
+    "g-emphatic"
+   ],
+   "related": [
+    "g-habitual",
+    "g-negation-2"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Form",
+       "Use",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{máa} + verb",
+        "everyday speech",
+        "{Mo máa lọ.} I'll go."
+       ],
+       [
+        "{á} (contracted with the pronoun)",
+        "everyday speech",
+        "{Màá lọ.} {Wàá rí i.} {Á dára.}"
+       ],
+       [
+        "{yóò} + verb",
+        "careful speech and writing",
+        "{Èmi yóò lọ.} {Yóò dé.}"
+       ],
+       [
+        "{kò ní} + verb",
+        "negative: won't",
+        "{Mi ò ní lọ.} {Kò ní wá.}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Pronouns with the future"
+    },
+    {
+     "list": [
+      "With {máa}, use the ordinary pronouns: {Mo máa lọ}, {Ó máa lọ}, {Wọ́n máa lọ}.",
+      "{á} fuses with the pronoun: {Mo á} → {Màá}, {O á} → {Wàá}, {Ó á} → {Á}.",
+      "{yóò} takes the emphatic pronouns ({Èmi yóò}, {Àwa yóò}) or none at all for he/she ({Yóò lọ})."
+     ]
+    },
+    {
+     "h": "About to"
+    },
+    {
+     "p": "{fẹ́} (want) also means “be about to”: {Ó fẹ́ rọ̀jò} “It's about to rain”, {Ọkọ̀ náà fẹ́ lọ} “The bus is about to leave”."
+    }
+   ],
+   "formula": [
+    "Subject + {máa} + Verb",
+    "Negative: Subject + {kò ní} / {ò ní} + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Mo máa lọ sí Ìbàdàn lọ́la.",
+     "gloss": "I FUT go to Ìbàdàn tomorrow",
+     "en": "I'll go to Ìbàdàn tomorrow.",
+     "id": "g-future-ex1"
+    },
+    {
+     "yo": "Màá pè ọ́.",
+     "gloss": "I.FUT call you",
+     "en": "I'll call you.",
+     "id": "g-future-ex2"
+    },
+    {
+     "yo": "Yóò dé ní aago mẹ́ta.",
+     "gloss": "3SG.FUT arrive at clock three",
+     "en": "He'll arrive at three o'clock.",
+     "id": "g-future-ex3"
+    },
+    {
+     "yo": "Àwa yóò ṣe é.",
+     "gloss": "we.EMPH FUT do 3SG",
+     "en": "We will do it.",
+     "id": "g-future-ex4"
+    },
+    {
+     "yo": "Á dára.",
+     "gloss": "3SG.FUT be.good",
+     "en": "It'll be fine.",
+     "note": "A very common reassurance.",
+     "id": "g-future-ex5"
+    },
+    {
+     "yo": "Mi ò ní gbàgbé.",
+     "gloss": "I NEG FUT forget",
+     "en": "I won't forget.",
+     "id": "g-future-ex6"
+    },
+    {
+     "yo": "Kò ní rọ̀jò lónìí.",
+     "gloss": "NEG FUT rain today",
+     "en": "It won't rain today.",
+     "id": "g-future-ex7"
+    },
+    {
+     "yo": "Ó fẹ́ rọ̀jò.",
+     "gloss": "3SG want rain",
+     "en": "It's about to rain.",
+     "id": "g-future-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo yóò lọ.",
+     "right": "Èmi yóò lọ. / Mo máa lọ.",
+     "why": "yóò needs an emphatic pronoun, or use máa."
+    },
+    {
+     "wrong": "Ó yóò lọ.",
+     "right": "Yóò lọ. / Òun yóò lọ.",
+     "why": "With yóò, he/she is left unsaid or made emphatic."
+    },
+    {
+     "wrong": "Mi ò máa lọ.",
+     "right": "Mi ò ní lọ.",
+     "why": "“Won't” is kò ní, not kò máa."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Mo ___ lọ sí Ìbàdàn lọ́la.",
+     "en": "I'll go to Ibadan tomorrow.",
+     "o": [
+      "máa",
+      "ń",
+      "ti"
+     ],
+     "a": "máa"
+    },
+    {
+     "t": "choice",
+     "q": "“I won't forget.”",
+     "o": [
+      "Mi ò ní gbàgbé.",
+      "Mi ò máa gbàgbé.",
+      "Mo kò gbàgbé."
+     ],
+     "a": "Mi ò ní gbàgbé."
+    },
+    {
+     "t": "choice",
+     "q": "“Màá pè ọ́” means…",
+     "o": [
+      "I'll call you.",
+      "I called you.",
+      "I'm calling you."
+     ],
+     "a": "I'll call you."
+    },
+    {
+     "t": "choice",
+     "q": "Which is correct?",
+     "o": [
+      "Èmi yóò lọ.",
+      "Mo yóò lọ.",
+      "Ó yóò lọ."
+     ],
+     "a": "Èmi yóò lọ."
+    },
+    {
+     "t": "tiles",
+     "en": "It won't rain today.",
+     "a": "Kò ní rọ̀jò lónìí.",
+     "d": [
+      "máa"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: It'll be fine. (one word)",
+     "a": [
+      "Á dára."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 1
+  },
+  {
+   "id": "g-habitual",
+   "title": "Habits — máa ń and kì í",
+   "titleYo": "Ìṣe àṣà",
+   "summary": "“Usually / used to” with máa ń, and “never / not usually” with kì í.",
+   "after": [
+    "g-future"
+   ],
+   "related": [
+    "g-negation-2"
+   ],
+   "blocks": [
+    {
+     "p": "{máa ń} before a verb describes something that happens regularly: {Mo máa ń jí ní aago mẹ́fà} “I usually wake at six”. With a past time phrase it means “used to”."
+    },
+    {
+     "p": "The negative is {kì í} “doesn't (usually), never”: {Èmi kì í mu ọtí} “I don't drink alcohol”. Like {kò}, it drops {ó}: {Kì í pẹ́} “She is never late”."
+    },
+    {
+     "note": "Watch the difference: {máa} alone is **future** ({Mo máa jí} “I'll wake up”); {máa ń} is **habitual** ({Mo máa ń jí} “I usually wake up”). A plain {ń} can also be habitual: {Ó ń ṣiṣẹ́ ní báǹkì} “She works at a bank”."
+    }
+   ],
+   "formula": [
+    "Subject + {máa ń} + Verb (usually)",
+    "Subject + {kì í} + Verb (never, not usually)"
+   ],
+   "examples": [
+    {
+     "yo": "Mo máa ń jí ní aago mẹ́fà.",
+     "gloss": "I HAB PROG wake at clock six",
+     "en": "I usually wake up at six.",
+     "id": "g-habitual-ex1"
+    },
+    {
+     "yo": "Ó máa ń lọ sí ṣọ́ọ̀ṣì lọ́jọ́ Àìkú.",
+     "gloss": "3SG HAB PROG go to church on.day Sunday",
+     "en": "She goes to church on Sundays.",
+     "id": "g-habitual-ex2"
+    },
+    {
+     "yo": "Èmi kì í mu ọtí.",
+     "gloss": "me NEG HAB drink alcohol",
+     "en": "I don't drink alcohol.",
+     "id": "g-habitual-ex3"
+    },
+    {
+     "yo": "Kì í pẹ́.",
+     "gloss": "NEG HAB be.late",
+     "en": "He's never late.",
+     "id": "g-habitual-ex4"
+    },
+    {
+     "yo": "Ṣé o máa ń jẹ ẹran?",
+     "gloss": "Q you HAB PROG eat meat",
+     "en": "Do you eat meat?",
+     "id": "g-habitual-ex5"
+    },
+    {
+     "yo": "A máa ń sọ Yorùbá nílé.",
+     "gloss": "we HAB PROG speak Yoruba at.home",
+     "en": "We speak Yoruba at home.",
+     "id": "g-habitual-ex6"
+    },
+    {
+     "yo": "Nígbà tí mo wà lọ́mọdé, mo máa ń gbá bọ́ọ̀lù.",
+     "gloss": "time REL I be.at as.child I HAB PROG kick ball",
+     "en": "When I was a child, I used to play football.",
+     "id": "g-habitual-ex7"
+    },
+    {
+     "yo": "Ọmọ yìí kì í sunkún.",
+     "gloss": "child this NEG HAB cry",
+     "en": "This baby never cries.",
+     "id": "g-habitual-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mi ò máa ń mu ọtí.",
+     "right": "Èmi kì í mu ọtí.",
+     "why": "The negative of máa ń is kì í."
+    },
+    {
+     "wrong": "Mo máa jí ní aago mẹ́fà. (meaning “usually”)",
+     "right": "Mo máa ń jí ní aago mẹ́fà.",
+     "why": "Without ń, máa means “will”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Mo máa ___ jí ní aago mẹ́fà.",
+     "en": "I usually wake up at six.",
+     "o": [
+      "ń",
+      "ti",
+      "kò"
+     ],
+     "a": "ń"
+    },
+    {
+     "t": "choice",
+     "q": "“I don't drink alcohol.”",
+     "o": [
+      "Èmi kì í mu ọtí.",
+      "Mi ò máa ń mu ọtí.",
+      "Mo kò mu ọtí."
+     ],
+     "a": "Èmi kì í mu ọtí.",
+     "x": "Mi ò mu ọtí would mean “I didn't drink (the) alcohol”."
+    },
+    {
+     "t": "choice",
+     "q": "“Mo máa jí” means…",
+     "o": [
+      "I'll wake up.",
+      "I usually wake up.",
+      "I woke up."
+     ],
+     "a": "I'll wake up."
+    },
+    {
+     "t": "tiles",
+     "en": "We speak Yoruba at home.",
+     "a": "A máa ń sọ Yorùbá nílé.",
+     "d": [
+      "kì"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: He's never late.",
+     "a": [
+      "Kì í pẹ́."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Ṣé o máa ń jẹ ẹran?” asks…",
+     "o": [
+      "Do you eat meat?",
+      "Will you eat meat?",
+      "Did you eat the meat?"
+     ],
+     "a": "Do you eat meat?"
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 2
+  },
+  {
+   "id": "g-imperative",
+   "title": "Commands, requests and “let's”",
+   "titleYo": "Gbólóhùn àṣẹ",
+   "summary": "The bare verb gives an order; ẹ and jọ̀ọ́ make it polite; má means “don't”; jẹ́ ká means “let's”.",
+   "after": [
+    "g-subj-pron"
+   ],
+   "related": [
+    "g-negation-2",
+    "c-respect"
+   ],
+   "blocks": [
+    {
+     "p": "A verb on its own is a command to one person: {Wá!} “Come!”, {Jókòó!} “Sit down!”, {Gbọ́!} “Listen!”. Add {ẹ} for several people or for an elder: {Ẹ wá}, {Ẹ jókòó}."
+    },
+    {
+     "p": "Soften any request with {jọ̀ọ́} (please), or {ẹ jọ̀ọ́} to an elder. Repeat {ẹ} before the verb: {Ẹ jọ̀ọ́, ẹ wọlé} “Please come in”."
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Form",
+       "Example"
+      ],
+      "rows": [
+       [
+        "do it! (one friend)",
+        "verb",
+        "{Wá síbí!}"
+       ],
+       [
+        "do it! (elder / several)",
+        "{ẹ} + verb",
+        "{Ẹ wá síbí.}"
+       ],
+       [
+        "please",
+        "{jọ̀ọ́} / {ẹ jọ̀ọ́}",
+        "{Jọ̀ọ́, fún mi ní omi.}"
+       ],
+       [
+        "don't!",
+        "{má} + verb",
+        "{Má lọ!} {Ẹ má lọ.}"
+       ],
+       [
+        "let's",
+        "{jẹ́ ká} / {ẹ jẹ́ ká} + verb",
+        "{Jẹ́ ká lọ.}"
+       ],
+       [
+        "let him/her",
+        "{jẹ́ kí ó} + verb",
+        "{Jẹ́ kí ó wọlé.}"
+       ]
+      ]
+     }
+    },
+    {
+     "warn": "Bare commands are normal from an elder to a younger person. From a younger person to an elder they sound rude. Always use {ẹ} (and usually {ẹ jọ̀ọ́}) when asking an elder to do something."
+    }
+   ],
+   "formula": [
+    "Verb (+ object): {Wá!}",
+    "{Ẹ jọ̀ọ́}, {ẹ} + Verb: {Ẹ jọ̀ọ́, ẹ jókòó.}",
+    "{Má} + Verb: {Má bínú.}"
+   ],
+   "examples": [
+    {
+     "yo": "Wá síbí!",
+     "gloss": "come to.here",
+     "en": "Come here!",
+     "register": "familiar",
+     "id": "g-imperative-ex1"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ wọlé.",
+     "gloss": "you.HON please you.HON enter",
+     "en": "Please come in.",
+     "register": "respectful",
+     "id": "g-imperative-ex2"
+    },
+    {
+     "yo": "Má bínú.",
+     "gloss": "don't be.angry",
+     "en": "Sorry. (literally: don't be angry)",
+     "register": "familiar",
+     "id": "g-imperative-ex3"
+    },
+    {
+     "yo": "Ẹ má bínú, sà.",
+     "gloss": "you.HON don't be.angry sir",
+     "en": "I'm sorry, sir.",
+     "register": "respectful",
+     "id": "g-imperative-ex4"
+    },
+    {
+     "yo": "Má fọwọ́ kàn án!",
+     "gloss": "don't use.hand touch 3SG",
+     "en": "Don't touch it!",
+     "id": "g-imperative-ex5"
+    },
+    {
+     "yo": "Jẹ́ ká lọ.",
+     "gloss": "let we go",
+     "en": "Let's go.",
+     "id": "g-imperative-ex6"
+    },
+    {
+     "yo": "Ẹ jẹ́ ká jẹun.",
+     "gloss": "you.HON let we eat",
+     "en": "Let's eat.",
+     "register": "respectful",
+     "id": "g-imperative-ex7"
+    },
+    {
+     "yo": "Fún mi ní omi, jọ̀ọ́.",
+     "gloss": "give me OBJ water please",
+     "en": "Give me some water, please.",
+     "id": "g-imperative-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kò lọ! (meaning “Don't go!”)",
+     "right": "Má lọ!",
+     "why": "kò is for statements; má is for commands."
+    },
+    {
+     "wrong": "Wá síbí, bàbá.",
+     "right": "Ẹ jọ̀ọ́, ẹ wá síbí, bàbá.",
+     "why": "A bare command to an elder sounds rude."
+    },
+    {
+     "wrong": "Ẹ jọ̀ọ́ wá.",
+     "right": "Ẹ jọ̀ọ́, ẹ wá.",
+     "why": "Repeat ẹ before the verb."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“Don't go!” to a friend",
+     "o": [
+      "Má lọ!",
+      "Kò lọ!",
+      "Lọ má!"
+     ],
+     "a": "Má lọ!"
+    },
+    {
+     "t": "choice",
+     "q": "Asking an elder to come in",
+     "o": [
+      "Ẹ jọ̀ọ́, ẹ wọlé.",
+      "Wọlé!",
+      "Jọ̀ọ́ wọlé."
+     ],
+     "a": "Ẹ jọ̀ọ́, ẹ wọlé."
+    },
+    {
+     "t": "cloze",
+     "q": "___ ká lọ.",
+     "en": "Let's go.",
+     "o": [
+      "Jẹ́",
+      "Má",
+      "Ẹ"
+     ],
+     "a": "Jẹ́"
+    },
+    {
+     "t": "choice",
+     "q": "What does “Ẹ má bínú” literally mean?",
+     "o": [
+      "Don't be angry",
+      "Thank you",
+      "Excuse me, I'm going"
+     ],
+     "a": "Don't be angry",
+     "x": "It is the everyday apology: “sorry”."
+    },
+    {
+     "t": "tiles",
+     "en": "Please come in. (to an elder)",
+     "a": "Ẹ jọ̀ọ́, ẹ wọlé.",
+     "d": [
+      "má"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Let's go.",
+     "a": [
+      "Jẹ́ ká lọ."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 3
+  },
+  {
+   "id": "g-negation-2",
+   "title": "All the negatives — kò, kò tíì, kò ní, kì í, kì í ṣe, kò sí, má",
+   "titleYo": "Ìyísódì lóríṣiríṣi",
+   "summary": "One table for every way to say “not”, and how to choose.",
+   "after": [
+    "g-negation-1",
+    "g-future",
+    "g-habitual",
+    "g-imperative"
+   ],
+   "related": [
+    "g-to-be"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Negative",
+       "Example",
+       "English"
+      ],
+      "rows": [
+       [
+        "didn't; doesn't (state)",
+        "{kò} / {ò}",
+        "{Kò lọ.} {Mi ò mọ̀.}",
+        "He didn't go. I don't know."
+       ],
+       [
+        "not yet",
+        "{kò tíì}",
+        "{Kò tíì lọ.}",
+        "He hasn't gone yet."
+       ],
+       [
+        "won't",
+        "{kò ní}",
+        "{Kò ní lọ.}",
+        "He won't go."
+       ],
+       [
+        "never, not usually",
+        "{kì í}",
+        "{Kì í lọ.}",
+        "He never goes."
+       ],
+       [
+        "isn't (identity)",
+        "{kì í ṣe}",
+        "{Kì í ṣe olùkọ́.}",
+        "He isn't a teacher."
+       ],
+       [
+        "isn't there; there isn't",
+        "{kò sí}",
+        "{Kò sí níbẹ̀.}",
+        "It isn't there."
+       ],
+       [
+        "don't!",
+        "{má}",
+        "{Má lọ!}",
+        "Don't go!"
+       ],
+       [
+        "no; not at all",
+        "{rárá}",
+        "{Kò dára rárá.}",
+        "It's not good at all."
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Two set phrases you will hear every day: {Kò sí nǹkan} “It's nothing / no problem”, and {Kò burú} “Not bad”."
+    }
+   ],
+   "formula": [
+    "Subject + negative word + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Kò ní wá lónìí.",
+     "gloss": "NEG FUT come today",
+     "en": "She won't come today.",
+     "id": "g-negation-2-ex1"
+    },
+    {
+     "yo": "Èmi kì í jẹ ẹran.",
+     "gloss": "me NEG HAB eat meat",
+     "en": "I don't eat meat.",
+     "id": "g-negation-2-ex2"
+    },
+    {
+     "yo": "Kì í ṣe tèmi.",
+     "gloss": "NEG - be mine",
+     "en": "It's not mine.",
+     "id": "g-negation-2-ex3"
+    },
+    {
+     "yo": "Kò sí níbẹ̀.",
+     "gloss": "NEG be.there there",
+     "en": "It isn't there.",
+     "id": "g-negation-2-ex4"
+    },
+    {
+     "yo": "Má ṣe bẹ́ẹ̀.",
+     "gloss": "don't do so",
+     "en": "Don't do that.",
+     "id": "g-negation-2-ex5"
+    },
+    {
+     "yo": "Kò sí nǹkan.",
+     "gloss": "NEG be.there thing",
+     "en": "It's nothing. / No problem.",
+     "id": "g-negation-2-ex6"
+    },
+    {
+     "yo": "Kò burú.",
+     "gloss": "NEG be.bad",
+     "en": "Not bad.",
+     "id": "g-negation-2-ex7"
+    },
+    {
+     "yo": "A ò tíì parí.",
+     "gloss": "we NEG yet finish",
+     "en": "We haven't finished yet.",
+     "id": "g-negation-2-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Kò lọ! (meaning “Don't go!”)",
+     "right": "Má lọ!",
+     "why": "Commands use má."
+    },
+    {
+     "wrong": "Mi ò máa wá.",
+     "right": "Mi ò ní wá.",
+     "why": "“Won't” is kò ní."
+    },
+    {
+     "wrong": "Mo kì í mu ọtí.",
+     "right": "Èmi kì í mu ọtí.",
+     "why": "mo never appears in negatives; use èmi, mi or n."
+    },
+    {
+     "wrong": "Kò wà níbẹ̀.",
+     "right": "Kò sí níbẹ̀.",
+     "why": "The negative of wà is sí."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Kò ___ wá lónìí.",
+     "en": "She won't come today.",
+     "o": [
+      "ní",
+      "tíì",
+      "sí"
+     ],
+     "a": "ní"
+    },
+    {
+     "t": "cloze",
+     "q": "___ ṣe tèmi.",
+     "en": "It's not mine.",
+     "o": [
+      "Kì í",
+      "Kò",
+      "Má"
+     ],
+     "a": "Kì í"
+    },
+    {
+     "t": "cloze",
+     "q": "Kò ___ níbẹ̀.",
+     "en": "It isn't there.",
+     "o": [
+      "sí",
+      "wà",
+      "ní"
+     ],
+     "a": "sí"
+    },
+    {
+     "t": "choice",
+     "q": "Your friend apologises for stepping on your foot. “No problem!”",
+     "o": [
+      "Kò sí nǹkan.",
+      "Kò burú.",
+      "Má ṣe bẹ́ẹ̀."
+     ],
+     "a": "Kò sí nǹkan."
+    },
+    {
+     "t": "choice",
+     "q": "“He hasn't gone yet.”",
+     "o": [
+      "Kò tíì lọ.",
+      "Kò ní lọ.",
+      "Kì í lọ."
+     ],
+     "a": "Kò tíì lọ."
+    },
+    {
+     "t": "choice",
+     "q": "“He never goes.”",
+     "o": [
+      "Kì í lọ.",
+      "Kò lọ.",
+      "Kò ní lọ."
+     ],
+     "a": "Kì í lọ."
+    },
+    {
+     "t": "type",
+     "q": "Translate: Don't do that.",
+     "a": [
+      "Má ṣe bẹ́ẹ̀."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 4
+  },
+  {
+   "id": "g-questions-2",
+   "title": "All the question words",
+   "titleYo": "Ọ̀rọ̀ ìbéèrè",
+   "summary": "èló (how much), mélòó (how many), ìgbà wo (when), kí ló dé / kí nìdí (why), èwo (which), ti ta ni (whose).",
+   "after": [
+    "g-questions-1"
+   ],
+   "related": [
+    "g-numbers-2",
+    "g-focus"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{kí ni}",
+        "what",
+        "{Kí lo fẹ́?}"
+       ],
+       [
+        "{ta ni}",
+        "who",
+        "{Ta ló wá?}"
+       ],
+       [
+        "{ibo ni}",
+        "where",
+        "{Ibo lo ti wá?} Where are you from?"
+       ],
+       [
+        "{báwo ni … ṣe}",
+        "how",
+        "{Báwo lo ṣe dé ibí?}"
+       ],
+       [
+        "{èló ni}",
+        "how much (price)",
+        "{Èló ni ẹja yìí?}"
+       ],
+       [
+        "noun + {mélòó}",
+        "how many",
+        "{Ọmọ mélòó lẹ ní?}"
+       ],
+       [
+        "{ìgbà wo} / {nígbà wo}",
+        "when",
+        "{Ìgbà wo lo máa dé?}"
+       ],
+       [
+        "{kí ló dé tí …}",
+        "why (what happened that…)",
+        "{Kí ló dé tí o kò wá?}"
+       ],
+       [
+        "{kí nìdí tí … fi}",
+        "why (for what reason)",
+        "{Kí nìdí tí ẹ fi ń sunkún?}"
+       ],
+       [
+        "{èwo}",
+        "which (one)",
+        "{Èwo lo fẹ́?}"
+       ],
+       [
+        "{ti ta ni}",
+        "whose",
+        "{Ti ta ni ìwé yìí?}"
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "{èló} asks about money; {mélòó} counts things and comes **after** the noun.",
+      "{báwo ni} asking “how did you…” needs {ṣe} before the verb: {Báwo lo ṣe dé ibí?}",
+      "{kí nìdí} “why” needs {fi} before the verb: {Kí nìdí tí o fi lọ?}",
+      "{Kí ló dé?} on its own is “What's wrong? What happened?” or a challenging “Why?”"
+     ]
+    }
+   ],
+   "formula": [
+    "Question word + {ni} (+ pronoun) + rest",
+    "{Báwo ni} + subject + {ṣe} + verb",
+    "{Kí nìdí tí} + subject + {fi} + verb"
+   ],
+   "examples": [
+    {
+     "yo": "Èló ni ẹja yìí?",
+     "gloss": "how.much FOC fish this",
+     "en": "How much is this fish?",
+     "id": "g-questions-2-ex1"
+    },
+    {
+     "yo": "Ọmọ mélòó lẹ ní?",
+     "gloss": "child how.many FOC.you.HON have",
+     "en": "How many children do you have?",
+     "register": "respectful",
+     "id": "g-questions-2-ex2"
+    },
+    {
+     "yo": "Ìgbà wo lo máa dé?",
+     "gloss": "time which FOC.you FUT arrive",
+     "en": "When will you arrive?",
+     "id": "g-questions-2-ex3"
+    },
+    {
+     "yo": "Kí ló dé tí o kò wá?",
+     "gloss": "what FOC.3SG happen REL you NEG come",
+     "en": "Why didn't you come?",
+     "id": "g-questions-2-ex4"
+    },
+    {
+     "yo": "Kí nìdí tí ẹ fi ń sunkún?",
+     "gloss": "what reason REL you.HON use PROG cry",
+     "en": "Why are you crying?",
+     "id": "g-questions-2-ex5"
+    },
+    {
+     "yo": "Èwo lo fẹ́?",
+     "gloss": "which FOC.you want",
+     "en": "Which one do you want?",
+     "id": "g-questions-2-ex6"
+    },
+    {
+     "yo": "Ti ta ni ìwé yìí?",
+     "gloss": "of who FOC book this",
+     "en": "Whose book is this?",
+     "id": "g-questions-2-ex7"
+    },
+    {
+     "yo": "Báwo lo ṣe dé ibí?",
+     "gloss": "how FOC.you do arrive here",
+     "en": "How did you get here?",
+     "id": "g-questions-2-ex8"
+    },
+    {
+     "yo": "Ibo lo ti wá?",
+     "gloss": "where FOC.you from come",
+     "en": "Where are you from?",
+     "id": "g-questions-2-ex9"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mélòó ni ẹja yìí? (asking the price)",
+     "right": "Èló ni ẹja yìí?",
+     "why": "èló asks the price; mélòó counts."
+    },
+    {
+     "wrong": "Báwo lo dé ibí?",
+     "right": "Báwo lo ṣe dé ibí?",
+     "why": "“How did you…” needs ṣe before the verb."
+    },
+    {
+     "wrong": "Mélòó ọmọ lẹ ní?",
+     "right": "Ọmọ mélòó lẹ ní?",
+     "why": "mélòó follows the noun."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "___ ni ẹja yìí?",
+     "en": "How much is this fish?",
+     "o": [
+      "Èló",
+      "Mélòó",
+      "Èwo"
+     ],
+     "a": "Èló"
+    },
+    {
+     "t": "cloze",
+     "q": "Ọmọ ___ lẹ ní?",
+     "en": "How many children do you have?",
+     "o": [
+      "mélòó",
+      "èló",
+      "wo"
+     ],
+     "a": "mélòó"
+    },
+    {
+     "t": "choice",
+     "q": "“Whose book is this?”",
+     "o": [
+      "Ti ta ni ìwé yìí?",
+      "Ta ni ìwé yìí?",
+      "Ìwé ta ni yìí?"
+     ],
+     "a": "Ti ta ni ìwé yìí?"
+    },
+    {
+     "t": "cloze",
+     "q": "Báwo lo ___ dé ibí?",
+     "en": "How did you get here?",
+     "o": [
+      "ṣe",
+      "fi",
+      "ti"
+     ],
+     "a": "ṣe"
+    },
+    {
+     "t": "tiles",
+     "en": "Where are you from?",
+     "a": "Ibo lo ti wá?",
+     "d": [
+      "ló"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Someone looks upset. You ask:",
+     "o": [
+      "Kí ló dé?",
+      "Èló ni?",
+      "Èwo lo fẹ́?"
+     ],
+     "a": "Kí ló dé?"
+    },
+    {
+     "t": "type",
+     "q": "Translate: Which one do you want? (to a friend)",
+     "a": [
+      "Èwo lo fẹ́?",
+      "Èwo ni o fẹ́?"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 5
+  },
+  {
+   "id": "g-qualifiers",
+   "title": "Describing things — qualifiers and “this/that”",
+   "titleYo": "Ọ̀rọ̀ àpèjúwe",
+   "summary": "Describing words come after the noun. ilé ńlá, aṣọ funfun, ìwé yìí — and the difference between ilé ńlá and ilé náà tóbi.",
+   "after": [
+    "g-plural",
+    "g-to-be"
+   ],
+   "related": [
+    "g-possession"
+   ],
+   "blocks": [
+    {
+     "p": "Words that describe a noun come **after** it: {ilé ńlá} “a big house”, {aṣọ funfun} “white clothes”, {ọmọ kékeré} “a small child”, {omi tútù} “cold water”."
+    },
+    {
+     "h": "Two ways to describe"
+    },
+    {
+     "p": "{Ilé ńlá} is a phrase, “a big house”. To say the house **is** big, use the describing verb: {Ilé náà tóbi}. Many qualifiers are made from these verbs by repeating the first consonant with a high-tone {í}: {ga} (be tall) → {gíga} (tall), {dùn} (be sweet) → {dídùn} (sweet), {tutù} (be cold) → {tútù} (cold)."
+    },
+    {
+     "table": {
+      "head": [
+       "Verb (is …)",
+       "Qualifier (a … one)",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{tóbi} be big",
+        "{ńlá} big",
+        "{ilé ńlá}"
+       ],
+       [
+        "{kéré} be small",
+        "{kékeré} small",
+        "{ọmọ kékeré}"
+       ],
+       [
+        "{ga} be tall",
+        "{gíga} tall",
+        "{ọkùnrin gíga}"
+       ],
+       [
+        "{dùn} be sweet",
+        "{dídùn} sweet",
+        "{ọbẹ̀ dídùn}"
+       ],
+       [
+        "{dára} be good",
+        "{dáradára} / {rere} good",
+        "{ọmọ rere}"
+       ],
+       [
+        "{funfun} be white",
+        "{funfun} white",
+        "{aṣọ funfun}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "This, that, the"
+    },
+    {
+     "p": "{yìí} (this), {yẹn} (that) and {náà} (the one mentioned) come last: {ìwé yìí}, {ilé yẹn}, {ọkùnrin náà}. A possessive comes before them: {ajá mi yìí} “this dog of mine”."
+    }
+   ],
+   "formula": [
+    "Noun + qualifier + possessive + {yìí}/{yẹn}",
+    "“is big”: Noun + {tóbi} · “a big …”: Noun + {ńlá}"
+   ],
+   "examples": [
+    {
+     "yo": "Mo ń gbé nínú ilé ńlá kan.",
+     "gloss": "I PROG live inside house big one",
+     "en": "I live in a big house.",
+     "id": "g-qualifiers-ex1"
+    },
+    {
+     "yo": "Ilé náà tóbi.",
+     "gloss": "house the be.big",
+     "en": "The house is big.",
+     "id": "g-qualifiers-ex2"
+    },
+    {
+     "yo": "Ó wọ aṣọ funfun.",
+     "gloss": "3SG wear cloth white",
+     "en": "She wore white clothes.",
+     "id": "g-qualifiers-ex3"
+    },
+    {
+     "yo": "Fún mi ní omi tútù.",
+     "gloss": "give me OBJ water cold",
+     "en": "Give me cold water.",
+     "id": "g-qualifiers-ex4"
+    },
+    {
+     "yo": "Ìwé yìí dára.",
+     "gloss": "book this be.good",
+     "en": "This book is good.",
+     "id": "g-qualifiers-ex5"
+    },
+    {
+     "yo": "Ta ni ọkùnrin gíga yẹn?",
+     "gloss": "who FOC man tall that",
+     "en": "Who is that tall man?",
+     "id": "g-qualifiers-ex6"
+    },
+    {
+     "yo": "Ajá dúdú mi ti sọnù.",
+     "gloss": "dog black my PERF get.lost",
+     "en": "My black dog is lost.",
+     "id": "g-qualifiers-ex7"
+    },
+    {
+     "yo": "Ọmọ rere ni.",
+     "gloss": "child good FOC",
+     "en": "She's a good child.",
+     "id": "g-qualifiers-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "ńlá ilé",
+     "right": "ilé ńlá",
+     "why": "Qualifiers follow the noun."
+    },
+    {
+     "wrong": "Ilé náà ńlá.",
+     "right": "Ilé náà tóbi.",
+     "why": "ńlá describes a noun directly; “is big” needs the verb tóbi."
+    },
+    {
+     "wrong": "yẹn ọkùnrin",
+     "right": "ọkùnrin yẹn",
+     "why": "“That” comes after the noun."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“a big house”",
+     "o": [
+      "ilé ńlá",
+      "ńlá ilé",
+      "ilé tóbi ńlá"
+     ],
+     "a": "ilé ńlá"
+    },
+    {
+     "t": "choice",
+     "q": "“The house is big.”",
+     "o": [
+      "Ilé náà tóbi.",
+      "Ilé náà ńlá.",
+      "Ilé ńlá náà."
+     ],
+     "a": "Ilé náà tóbi."
+    },
+    {
+     "t": "cloze",
+     "q": "Fún mi ní omi ___.",
+     "en": "Give me cold water.",
+     "o": [
+      "tútù",
+      "tutù",
+      "gíga"
+     ],
+     "a": "tútù"
+    },
+    {
+     "t": "tiles",
+     "en": "Who is that tall man?",
+     "a": "Ta ni ọkùnrin gíga yẹn?",
+     "d": [
+      "yìí"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: This book is good.",
+     "a": [
+      "Ìwé yìí dára."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Make a qualifier from dùn (be sweet):",
+     "o": [
+      "dídùn",
+      "dùndùn",
+      "dúùn"
+     ],
+     "a": "dídùn"
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 6
+  },
+  {
+   "id": "g-location",
+   "title": "Where — ní, sí and place words",
+   "titleYo": "Ibùdó àti ìrìn",
+   "summary": "ní for where something is, sí for where it's going, and place words built from body parts — lórí, nínú, lẹ́yìn…",
+   "after": [
+    "g-to-be",
+    "f-elision"
+   ],
+   "related": [
+    "d-directions"
+   ],
+   "blocks": [
+    {
+     "p": "{ní} marks location (at, in, on); {sí} marks direction after verbs of movement (to, into). Both join the next vowel ([[f-elision]]): {ní ilé} → {nílé}, {ní ọjà} → {lọ́jà}, {sí ilé} → {sílé}."
+    },
+    {
+     "h": "Place words come from the body"
+    },
+    {
+     "p": "Yoruba builds its words for “on”, “behind” and so on from nouns, many of them body parts, with {ní} in front:"
+    },
+    {
+     "table": {
+      "head": [
+       "Noun",
+       "Literally",
+       "Place word",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{orí}",
+        "head",
+        "{lórí}",
+        "on, on top of"
+       ],
+       [
+        "{inú}",
+        "belly",
+        "{nínú}",
+        "in, inside"
+       ],
+       [
+        "{ẹ̀yìn}",
+        "back",
+        "{lẹ́yìn}",
+        "behind; after"
+       ],
+       [
+        "{iwájú}",
+        "face, front",
+        "{níwájú}",
+        "in front of"
+       ],
+       [
+        "{ẹ̀gbẹ́}",
+        "side",
+        "{lẹ́gbẹ̀ẹ́}",
+        "beside, next to"
+       ],
+       [
+        "{abẹ́}",
+        "underside",
+        "{lábẹ́}",
+        "under"
+       ],
+       [
+        "{òkè}",
+        "top, hill",
+        "{lókè}",
+        "above, upstairs"
+       ],
+       [
+        "{ìsàlẹ̀}",
+        "bottom",
+        "{nísàlẹ̀}",
+        "below, downstairs"
+       ],
+       [
+        "{àárín}",
+        "middle",
+        "{láàárín}",
+        "between, among"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "To say where someone comes **from**, use {ti}: {Ibo lo ti wá?} “Where are you from?” — {Lọ́ńdọ̀nù ni mo ti wá} “I'm from London”."
+    }
+   ],
+   "formula": [
+    "Subject + {wà} + {ní}/place word + noun",
+    "Subject + movement verb + {sí} + place"
+   ],
+   "examples": [
+    {
+     "yo": "Ìwé wà lórí tábìlì.",
+     "gloss": "book be.at on table",
+     "en": "The book is on the table.",
+     "id": "g-location-ex1"
+    },
+    {
+     "yo": "Ológbò wà lábẹ́ àga.",
+     "gloss": "cat be.at under chair",
+     "en": "The cat is under the chair.",
+     "id": "g-location-ex2"
+    },
+    {
+     "yo": "Ọjà wà lẹ́yìn ilé ìwé.",
+     "gloss": "market be.at behind house book",
+     "en": "The market is behind the school.",
+     "id": "g-location-ex3"
+    },
+    {
+     "yo": "Mo ń lọ sí Èkó.",
+     "gloss": "I PROG go to Lagos",
+     "en": "I'm going to Lagos.",
+     "id": "g-location-ex4"
+    },
+    {
+     "yo": "Wá jókòó lẹ́gbẹ̀ẹ́ mi.",
+     "gloss": "come sit beside me",
+     "en": "Come and sit beside me.",
+     "id": "g-location-ex5"
+    },
+    {
+     "yo": "Owó wà nínú àpò mi.",
+     "gloss": "money be.at inside bag my",
+     "en": "The money is in my bag.",
+     "id": "g-location-ex6"
+    },
+    {
+     "yo": "Ó dúró níwájú ṣọ́ọ̀ṣì.",
+     "gloss": "3SG stand in.front church",
+     "en": "He stood in front of the church.",
+     "id": "g-location-ex7"
+    },
+    {
+     "yo": "Lọ́ńdọ̀nù ni mo ti wá.",
+     "gloss": "London FOC I from come",
+     "en": "I'm from London.",
+     "id": "g-location-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo ń lọ ní Èkó.",
+     "right": "Mo ń lọ sí Èkó.",
+     "why": "After a movement verb, use sí (to)."
+    },
+    {
+     "wrong": "Mo wà sí ilé.",
+     "right": "Mo wà nílé.",
+     "why": "Location uses ní."
+    },
+    {
+     "wrong": "tábìlì lórí",
+     "right": "lórí tábìlì",
+     "why": "The place word comes first: on + table."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Ìwé wà ___ tábìlì.",
+     "en": "The book is on the table.",
+     "o": [
+      "lórí",
+      "nínú",
+      "lábẹ́"
+     ],
+     "a": "lórí"
+    },
+    {
+     "t": "cloze",
+     "q": "Mo ń lọ ___ Èkó.",
+     "en": "I'm going to Lagos.",
+     "o": [
+      "sí",
+      "ní",
+      "ti"
+     ],
+     "a": "sí"
+    },
+    {
+     "t": "choice",
+     "q": "lẹ́yìn comes from ẹ̀yìn, which means…",
+     "o": [
+      "back",
+      "head",
+      "belly"
+     ],
+     "a": "back"
+    },
+    {
+     "t": "tiles",
+     "en": "The money is in my bag.",
+     "a": "Owó wà nínú àpò mi.",
+     "d": [
+      "lórí"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“The cat is under the chair.”",
+     "o": [
+      "Ológbò wà lábẹ́ àga.",
+      "Ológbò wà lórí àga.",
+      "Ológbò wà sí àga."
+     ],
+     "a": "Ológbò wà lábẹ́ àga."
+    },
+    {
+     "t": "type",
+     "q": "Translate: Come and sit beside me.",
+     "a": [
+      "Wá jókòó lẹ́gbẹ̀ẹ́ mi."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 7
+  },
+  {
+   "id": "g-numbers-2",
+   "title": "Bigger numbers, money and time",
+   "titleYo": "Òǹkà, owó àti aago",
+   "summary": "Counting in twenties, naira prices, telling the time, days and ordinal numbers.",
+   "after": [
+    "g-numbers-1"
+   ],
+   "related": [
+    "d-market",
+    "time"
+   ],
+   "blocks": [
+    {
+     "h": "Tens — counting in twenties"
+    },
+    {
+     "table": {
+      "head": [
+       " ",
+       "Yoruba",
+       "Built from"
+      ],
+      "rows": [
+       [
+        "20",
+        "{ogún}",
+        "twenty"
+       ],
+       [
+        "30",
+        "{ọgbọ̀n}",
+        "thirty"
+       ],
+       [
+        "40",
+        "{ogójì}",
+        "2 × 20"
+       ],
+       [
+        "50",
+        "{àádọ́ta}",
+        "60 − 10"
+       ],
+       [
+        "60",
+        "{ọgọ́ta}",
+        "3 × 20"
+       ],
+       [
+        "70",
+        "{àádọ́rin}",
+        "80 − 10"
+       ],
+       [
+        "80",
+        "{ọgọ́rin}",
+        "4 × 20"
+       ],
+       [
+        "90",
+        "{àádọ́rùn-ún}",
+        "100 − 10"
+       ],
+       [
+        "100",
+        "{ọgọ́rùn-ún}",
+        "5 × 20"
+       ],
+       [
+        "200",
+        "{igba}",
+        "two hundred"
+       ],
+       [
+        "1,000",
+        "{ẹgbẹ̀rún}",
+        "a thousand"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Numbers in between follow the 11–19 pattern: 21 is {mọ́kànlélógún} (1 added to 20), 25 is {mẹ́ẹ̀ẹ́dọ́gbọ̀n} (30 − 5), 26 is {mẹ́rìndínlọ́gbọ̀n} (30 − 4)."
+    },
+    {
+     "h": "Money"
+    },
+    {
+     "p": "The currency is the {náírà} (₦), divided into 100 {kọ́bọ̀}. Ask the price with {Èló ni?} For a half, use {ààbọ̀}: {ẹgbẹ̀rún kan ààbọ̀} is ₦1,500."
+    },
+    {
+     "real": "In practice, many traders and customers say large prices in English or mix the two: {«two thousand» ni} “it's two thousand”. The full Yoruba system for big numbers is complex and mostly heard from older speakers and on the radio."
+    },
+    {
+     "h": "Time"
+    },
+    {
+     "table": {
+      "head": [
+       "Yoruba",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{Aago mélòó ló lù?}",
+        "What time is it?"
+       ],
+       [
+        "{Aago mẹ́ta ti lù.}",
+        "It's three o'clock."
+       ],
+       [
+        "{aago mẹ́ta ààbọ̀}",
+        "half past three"
+       ],
+       [
+        "{aago mẹ́ta kọjá ìṣẹ́jú márùn-ún}",
+        "five past three"
+       ],
+       [
+        "{aago méje àárọ̀} / {aago méje alẹ́}",
+        "7 a.m. / 7 p.m."
+       ],
+       [
+        "{wákàtí}, {ìṣẹ́jú}",
+        "hour, minute"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "First, second, third"
+    },
+    {
+     "p": "{kìíní} (first), {kejì} (second), {kẹta}, {kẹrin}, {karùn-ún}, {kẹfà}, {keje}, {kẹjọ}, {kẹsàn-án}, {kẹwàá}. Dates use them: {ọjọ́ kẹta oṣù kẹrin} “the third of April” (third day of the fourth month)."
+    }
+   ],
+   "formula": [
+    "{Èló ni} + item? → amount + {náírà}",
+    "{aago} + number (+ {ààbọ̀}): {aago mẹ́ta ààbọ̀}"
+   ],
+   "examples": [
+    {
+     "yo": "Èló ni? — Ẹgbẹ̀rún méjì náírà.",
+     "gloss": "how.much FOC thousand two naira",
+     "en": "How much is it? — Two thousand naira.",
+     "verify": true,
+     "id": "g-numbers-2-ex1"
+    },
+    {
+     "yo": "Aago mélòó ló lù?",
+     "gloss": "clock how.many FOC.3SG strike",
+     "en": "What time is it?",
+     "id": "g-numbers-2-ex2"
+    },
+    {
+     "yo": "Aago mẹ́ta ààbọ̀ ni.",
+     "gloss": "clock three half FOC",
+     "en": "It's half past three.",
+     "id": "g-numbers-2-ex3"
+    },
+    {
+     "yo": "Mo máa dé ní aago méje alẹ́.",
+     "gloss": "I FUT arrive at clock seven night",
+     "en": "I'll arrive at 7 p.m.",
+     "id": "g-numbers-2-ex4"
+    },
+    {
+     "yo": "Ọjọ́ wo ni òní?",
+     "gloss": "day which FOC today",
+     "en": "What day is it today?",
+     "id": "g-numbers-2-ex5"
+    },
+    {
+     "yo": "Òní ni ọjọ́ Ẹtì.",
+     "gloss": "today FOC day Friday",
+     "en": "Today is Friday.",
+     "id": "g-numbers-2-ex6"
+    },
+    {
+     "yo": "Ọmọ ọdún mọ́kànlélógún ni mí.",
+     "gloss": "child year twenty-one FOC me",
+     "en": "I'm twenty-one.",
+     "id": "g-numbers-2-ex7"
+    },
+    {
+     "yo": "Ilé kẹta lápá òsì ni.",
+     "gloss": "house third on.side left FOC",
+     "en": "It's the third house on the left.",
+     "id": "g-numbers-2-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mélòó ni aago?",
+     "right": "Aago mélòó ló lù?",
+     "why": "The noun aago comes first, then mélòó."
+    },
+    {
+     "wrong": "ọjọ́ mẹ́ta oṣù kẹrin",
+     "right": "ọjọ́ kẹta oṣù kẹrin",
+     "why": "Dates use ordinals: kẹta, third."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "ogójì is…",
+     "o": [
+      "40",
+      "14",
+      "24"
+     ],
+     "a": "40",
+     "x": "Two twenties."
+    },
+    {
+     "t": "choice",
+     "q": "àádọ́ta is…",
+     "o": [
+      "50",
+      "15",
+      "60"
+     ],
+     "a": "50",
+     "x": "Ten less than sixty."
+    },
+    {
+     "t": "choice",
+     "q": "“What time is it?”",
+     "o": [
+      "Aago mélòó ló lù?",
+      "Èló ni aago?",
+      "Aago wo ni?"
+     ],
+     "a": "Aago mélòó ló lù?"
+    },
+    {
+     "t": "cloze",
+     "q": "Aago mẹ́ta ___ ni.",
+     "en": "It's half past three.",
+     "o": [
+      "ààbọ̀",
+      "kọjá",
+      "alẹ́"
+     ],
+     "a": "ààbọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "“the third house”",
+     "o": [
+      "ilé kẹta",
+      "ilé mẹ́ta",
+      "ilé ẹ̀ta"
+     ],
+     "a": "ilé kẹta"
+    },
+    {
+     "t": "tiles",
+     "en": "Today is Friday.",
+     "a": "Òní ni ọjọ́ Ẹtì.",
+     "d": [
+      "Ajé"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 8
+  },
+  {
+   "id": "g-serial",
+   "title": "Serial verbs — mú … wá and friends",
+   "titleYo": "Ọ̀wọ́ ọ̀rọ̀-ìṣe",
+   "summary": "Two verbs in a row share one subject and object. “Bring” is take-come, “use X to do” is fi X ṣe.",
+   "after": [
+    "g-svo",
+    "g-obj-pron"
+   ],
+   "related": [
+    "g-split-verbs"
+   ],
+   "blocks": [
+    {
+     "p": "Yoruba often strings verbs together where English uses one verb or a preposition. The object sits between the verbs."
+    },
+    {
+     "table": {
+      "head": [
+       "Pattern",
+       "Literally",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{mú} … {wá}",
+        "take … come",
+        "bring",
+        "{Mú omi wá.}"
+       ],
+       [
+        "{mú} … {lọ}",
+        "take … go",
+        "take (away)",
+        "{Mú u lọ.}"
+       ],
+       [
+        "{gbé} … {lọ}",
+        "carry … go",
+        "carry off",
+        "{Gbé àpótí náà lọ.}"
+       ],
+       [
+        "{fi} … {ṣe}",
+        "use … do",
+        "do with, use to",
+        "{Fi ọ̀bẹ gé e.}"
+       ],
+       [
+        "{bá} … {ra}",
+        "with … buy",
+        "buy for (someone)",
+        "{Bá mi ra ẹyin.}"
+       ],
+       [
+        "{sáré} {lọ}",
+        "run go",
+        "run off",
+        "{Ó sáré lọ.}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "The second verb often shows direction: {wá} (towards the speaker), {lọ} (away). {Ó sáré wá} “He came running”, {Ó sáré lọ} “He ran off”."
+    }
+   ],
+   "formula": [
+    "Subject + Verb₁ + Object + Verb₂"
+   ],
+   "examples": [
+    {
+     "yo": "Mú omi wá.",
+     "gloss": "take water come",
+     "en": "Bring some water.",
+     "id": "g-serial-ex1"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ mú ìwé yẹn wá.",
+     "gloss": "you.HON please you.HON take book that come",
+     "en": "Please bring that book.",
+     "register": "respectful",
+     "id": "g-serial-ex2"
+    },
+    {
+     "yo": "Ó gbé àpótí náà lọ.",
+     "gloss": "3SG carry box the go",
+     "en": "He carried the box away.",
+     "id": "g-serial-ex3"
+    },
+    {
+     "yo": "Mo fi ọ̀bẹ gé ẹran náà.",
+     "gloss": "I use knife cut meat the",
+     "en": "I cut the meat with a knife.",
+     "id": "g-serial-ex4"
+    },
+    {
+     "yo": "Bá mi ra ẹyin.",
+     "gloss": "with me buy egg",
+     "en": "Buy some eggs for me.",
+     "id": "g-serial-ex5"
+    },
+    {
+     "yo": "Ó sáré wá.",
+     "gloss": "3SG run come",
+     "en": "She came running.",
+     "id": "g-serial-ex6"
+    },
+    {
+     "yo": "Wọ́n kó ẹrù wọn lọ.",
+     "gloss": "3PL pack load their go",
+     "en": "They took their luggage away.",
+     "id": "g-serial-ex7"
+    },
+    {
+     "yo": "Mo mú u lọ sílé.",
+     "gloss": "I take 3SG go to.house",
+     "en": "I took it home.",
+     "id": "g-serial-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mú wá omi.",
+     "right": "Mú omi wá.",
+     "why": "The object goes between the two verbs."
+    },
+    {
+     "wrong": "Gbé lọ e.",
+     "right": "Gbé e lọ.",
+     "why": "The pronoun object also goes between the verbs."
+    }
+   ],
+   "drills": [
+    {
+     "t": "tiles",
+     "en": "Bring some water.",
+     "a": "Mú omi wá.",
+     "d": [
+      "lọ"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“I cut the meat with a knife.”",
+     "o": [
+      "Mo fi ọ̀bẹ gé ẹran náà.",
+      "Mo gé fi ọ̀bẹ ẹran náà.",
+      "Mo ọ̀bẹ fi gé ẹran náà."
+     ],
+     "a": "Mo fi ọ̀bẹ gé ẹran náà."
+    },
+    {
+     "t": "choice",
+     "q": "“Ó sáré lọ” means…",
+     "o": [
+      "He ran off.",
+      "He came running.",
+      "He ran to me."
+     ],
+     "a": "He ran off."
+    },
+    {
+     "t": "cloze",
+     "q": "Mú ìwé yẹn ___.",
+     "en": "Bring that book.",
+     "o": [
+      "wá",
+      "lọ",
+      "ṣe"
+     ],
+     "a": "wá"
+    },
+    {
+     "t": "type",
+     "q": "Translate: Buy some eggs for me.",
+     "a": [
+      "Bá mi ra ẹyin."
+     ]
+    },
+    {
+     "t": "tiles",
+     "en": "He carried the box away.",
+     "a": "Ó gbé àpótí náà lọ.",
+     "d": [
+      "wá"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A2",
+   "order": 9
+  }
+ ]
+}

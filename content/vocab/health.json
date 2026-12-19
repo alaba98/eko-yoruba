@@ -1,0 +1,882 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "health",
+  "title": "Health and the doctor",
+  "titleYo": "Ìlera",
+  "level": "A2",
+  "order": 25,
+  "desc": "Saying what's wrong, common illnesses and symptoms, the hospital and the pharmacy, medicine (modern and herbal), getting better.",
+  "notes": "In Yoruba the illness is usually the subject and you are the object: Ibà ń ṣe mí \"fever is doing me\" (I have a fever), Èébì ń gbé mi \"vomit is lifting me\" (I feel sick), Ara ń yún mi \"my body is itching me\". People greet the sick with sympathy, Ẹ pẹ̀lẹ́ o, and a wish, Ara á yá (you'll be well soon). Body parts are in the Body topic; many basic illness words (àìsàn, ibà, ikọ́, oògùn, dókítà, ilé ìwòsàn) are there too."
+ },
+ "words": [
+  {
+   "id": "voc-health-ki-lo-n-se-o",
+   "yo": "Kí ló ń ṣe ọ́?",
+   "en": "what's wrong with you?",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ló ń ṣe ọ́? O kò jẹun rárá.",
+    "en": "What's wrong with you? You haven't eaten anything."
+   },
+   "register": "familiar",
+   "notes": "To an elder: Kí ló ń ṣe yín? Answer with the illness as the subject: Ibà ń ṣe mí.",
+   "related": [],
+   "verify": false,
+   "tones": "H H H M H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ara-mi-ko-ya",
+   "yo": "Ara mi kò yá",
+   "en": "I'm not well",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ara mi kò yá, mi ò ní lè wá síbi iṣẹ́ lónìí.",
+    "en": "I'm not well; I won't be able to come to work today."
+   },
+   "register": null,
+   "notes": "Literally \"my body is not well\".",
+   "related": [
+    "Ara mi ti yá"
+   ],
+   "verify": false,
+   "tones": "M-M M L H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ara-mi-ti-ya",
+   "yo": "Ara mi ti yá",
+   "en": "I'm better now",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ ṣé o, ara mi ti yá báyìí.",
+    "en": "Thank you, I'm better now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "Ara mi kò yá"
+   ],
+   "verify": false,
+   "tones": "M-M M M H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-iba-n-se-mi",
+   "yo": "Ibà ń ṣe mí",
+   "en": "I have a fever (malaria)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ibà ń ṣe mí láti àná.",
+    "en": "I've had a fever since yesterday."
+   },
+   "register": null,
+   "notes": "ibà means fever and also malaria. In Nigeria a fever is often treated as malaria until a test says otherwise.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L H M H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-iba-jefunjefun",
+   "yo": "ibà jẹ̀funjẹ̀fun",
+   "en": "typhoid",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Dókítà sọ pé ibà jẹ̀funjẹ̀fun ló ń ṣe é.",
+    "en": "The doctor said she has typhoid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-M-L-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ara-re-gbona",
+   "yo": "Ara rẹ̀ gbóná",
+   "en": "he/she has a temperature",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Fọwọ́ kàn án, ara rẹ̀ gbóná gan-an.",
+    "en": "Feel him; he's very hot."
+   },
+   "register": null,
+   "notes": "Literally \"his body is hot\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-efori",
+   "yo": "ẹ̀fọ́rí",
+   "en": "headache",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀fọ́rí ń ṣe mí láti àárọ̀.",
+    "en": "I've had a headache since this morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "orí fífọ́"
+   ],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ori-fifo",
+   "yo": "orí fífọ́",
+   "en": "headache",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Oògùn wo ló dára fún orí fífọ́?",
+    "en": "What medicine is good for a headache?"
+   },
+   "register": null,
+   "notes": "From Orí ń fọ́ mi (my head is splitting), the usual way to say \"I have a headache\".",
+   "related": [
+    "ẹ̀fọ́rí"
+   ],
+   "verify": false,
+   "tones": "M-H H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-inu-rirun",
+   "yo": "inú rírun",
+   "en": "stomach ache",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀wà tí mo jẹ ló fa inú rírun yìí.",
+    "en": "The beans I ate caused this stomach ache."
+   },
+   "register": null,
+   "notes": "From Inú ń run mí (my stomach aches).",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-igbe-gbuuru",
+   "yo": "ìgbẹ́ gbuuru",
+   "en": "diarrhoea",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbẹ́ gbuuru ń yọ ọmọ náà lẹ́nu.",
+    "en": "The child has diarrhoea."
+   },
+   "register": null,
+   "notes": "ìgbẹ́ means \"stool, faeces\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-eebi",
+   "yo": "èébì",
+   "en": "vomit; nausea",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èébì ń gbé mi.",
+    "en": "I feel sick (I feel like vomiting)."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "bì"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-bi",
+   "yo": "bì",
+   "en": "vomit, be sick",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń bì, ara rẹ̀ sì gbóná.",
+    "en": "She's vomiting and she has a temperature."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "èébì"
+   ],
+   "verify": false,
+   "tones": "L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ofinkin",
+   "yo": "ọ̀fìnkìn",
+   "en": "a cold, catarrh",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀fìnkìn ti dí imú mi.",
+    "en": "A cold has blocked my nose."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-sin",
+   "yo": "sín",
+   "en": "sneeze",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń sín léraléra.",
+    "en": "He keeps sneezing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-irora",
+   "yo": "ìrora",
+   "en": "pain",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé ìrora náà pọ̀?",
+    "en": "Is the pain bad?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-yun",
+   "yo": "yún",
+   "en": "itch",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ara ń yún mi.",
+    "en": "I'm itching all over."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-wu",
+   "yo": "wú",
+   "en": "swell",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹsẹ̀ mi wú lẹ́yìn tí mo ṣubú.",
+    "en": "My foot swelled up after I fell."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-daku",
+   "yo": "dákú",
+   "en": "faint",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó dákú nítorí ooru.",
+    "en": "She fainted because of the heat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-irewesi",
+   "yo": "ìrẹ̀wẹ̀sì",
+   "en": "weakness, exhaustion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrẹ̀wẹ̀sì bá a lẹ́yìn ibà náà.",
+    "en": "He felt weak after the fever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-arun",
+   "yo": "àrùn",
+   "en": "disease",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àrùn wo ló ń ṣe é?",
+    "en": "What disease does he have?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "àìsàn"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-kokoro-arun",
+   "yo": "kòkòrò àrùn",
+   "en": "germ",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fọ ọwọ́ rẹ kí kòkòrò àrùn má bàa wọ inú oúnjẹ.",
+    "en": "Wash your hands so that germs don't get into the food."
+   },
+   "register": null,
+   "notes": "Literally \"disease insect\".",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-atogbe",
+   "yo": "àtọ̀gbẹ",
+   "en": "diabetes",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá mi ní àrùn àtọ̀gbẹ, kì í jẹ ṣúgà.",
+    "en": "My father has diabetes; he doesn't eat sugar."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-eje-riru",
+   "yo": "ẹ̀jẹ̀ ríru",
+   "en": "high blood pressure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá àgbà ń lo oògùn ẹ̀jẹ̀ ríru.",
+    "en": "Grandma takes medicine for high blood pressure."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-jejere",
+   "yo": "jẹjẹrẹ",
+   "en": "cancer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Sìgá mímu lè fa àrùn jẹjẹrẹ.",
+    "en": "Smoking can cause cancer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-abere",
+   "yo": "abẹ́rẹ́",
+   "en": "injection; needle",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo gba abẹ́rẹ́ lánàá.",
+    "en": "I had an injection yesterday."
+   },
+   "register": null,
+   "notes": "gba abẹ́rẹ́ = have an injection. Also a sewing needle.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-abere-ajesara",
+   "yo": "abẹ́rẹ́ àjẹsára",
+   "en": "vaccine, vaccination",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé ọmọ rẹ ti gba abẹ́rẹ́ àjẹsára?",
+    "en": "Has your child been vaccinated?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H L-M-H-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ayewo",
+   "yo": "àyẹ̀wò",
+   "en": "examination, check-up, test",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dókítà fẹ́ ṣe àyẹ̀wò ẹ̀jẹ̀ rẹ.",
+    "en": "The doctor wants to test your blood."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-itoju",
+   "yo": "ìtọ́jú",
+   "en": "treatment, care",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n fún un ní ìtọ́jú tó dára ní ilé ìwòsàn.",
+    "en": "She got good treatment at the hospital."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-toju",
+   "yo": "tọ́jú",
+   "en": "treat; look after",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Nọ́ọ̀sì náà tọ́jú mi dáadáa.",
+    "en": "The nurse looked after me well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-alaisan",
+   "yo": "aláìsàn",
+   "en": "sick person, patient",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aláìsàn pọ̀ ní ilé ìwòsàn lónìí.",
+    "en": "There are lots of patients at the hospital today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-osibitu",
+   "yo": "ọsibítù",
+   "en": "hospital (everyday word)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Wọ́n gbé e lọ sí ọsibítù.",
+    "en": "They took her to hospital."
+   },
+   "register": null,
+   "notes": "From English \"hospital\". The Yoruba word is ilé ìwòsàn.",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "M-M-H-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-dokita-eyin",
+   "yo": "dókítà eyín",
+   "en": "dentist",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ní láti rí dókítà eyín, eyín ń dùn mí.",
+    "en": "I have to see a dentist; I have toothache."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L M-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-onisegun",
+   "yo": "oníṣègùn",
+   "en": "healer; doctor",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oníṣègùn ìbílẹ̀ ni bàbá àgbà mi.",
+    "en": "My grandfather is a traditional healer."
+   },
+   "register": null,
+   "notes": "Literally \"one who makes medicine (ìṣègùn)\". It is also used for modern doctors.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ile-elegboogi",
+   "yo": "ilé elégbòogi",
+   "en": "pharmacy, chemist's",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Lọ ra oògùn ní ilé elégbòogi.",
+    "en": "Go and buy medicine at the pharmacy."
+   },
+   "register": null,
+   "notes": "elégbòogi is a pharmacist or herbal-medicine seller. In everyday speech many people just say \"chemist\" in English.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H-L-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-agbo",
+   "yo": "àgbo",
+   "en": "herbal medicine (drink)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá àgbà máa ń se àgbo fún ibà.",
+    "en": "Grandma boils up herbal medicine for fever."
+   },
+   "register": null,
+   "notes": "Leaves, bark and roots boiled or soaked in water; very popular. Careful: àgbò is a ram.",
+   "related": [
+    "àgbò"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-egboogi",
+   "yo": "egbòogi",
+   "en": "medicinal herbs",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Egbòogi ni wọ́n fi ṣe oògùn yìí.",
+    "en": "This medicine is made from herbs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-gbe-mi",
+   "yo": "gbé … mì",
+   "en": "swallow",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbé oògùn yìí mì pẹ̀lú omi.",
+    "en": "Swallow this medicine with water."
+   },
+   "register": null,
+   "notes": "A split verb: the object goes between gbé and mì.",
+   "related": [],
+   "verify": false,
+   "tones": "H L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-sinmi",
+   "yo": "sinmi",
+   "en": "rest",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dókítà ní kí n sinmi fún ọjọ́ mẹ́ta.",
+    "en": "The doctor told me to rest for three days."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-san",
+   "yo": "sàn",
+   "en": "heal, get better",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀sẹ̀ kan lẹ́yìn náà, ẹsẹ̀ rẹ̀ sàn.",
+    "en": "A week later, his leg had healed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-iwosan",
+   "yo": "ìwòsàn",
+   "en": "healing, cure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwòsàn wà fún ibà, ẹ má fi falẹ̀.",
+    "en": "There's a cure for malaria; don't delay."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ilé ìwòsàn"
+   ],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-farapa",
+   "yo": "farapa",
+   "en": "get hurt, be injured",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó farapa nínú ìjàǹbá ọkọ̀.",
+    "en": "He was hurt in a car accident."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ijanba",
+   "yo": "ìjàǹbá",
+   "en": "accident",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìjàǹbá ọkọ̀ pọ̀ lójú ọ̀nà yìí.",
+    "en": "There are many car accidents on this road."
+   },
+   "register": null,
+   "notes": "Also spelt ìjàm̀bá.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ìjàm̀bá"
+   ],
+   "tones": "L-L-L-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-loyun",
+   "yo": "lóyún",
+   "en": "be pregnant",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyàwó mi ti lóyún!",
+    "en": "My wife is pregnant!"
+   },
+   "register": null,
+   "notes": "From ní oyún (have a pregnancy).",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-bimo",
+   "yo": "bímọ",
+   "en": "give birth",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó bímọ ọkùnrin lánàá.",
+    "en": "She had a baby boy yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-agbebi",
+   "yo": "agbẹ̀bí",
+   "en": "midwife",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Agbẹ̀bí ló ràn án lọ́wọ́ nígbà tó ń bímọ.",
+    "en": "A midwife helped her when she was giving birth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-imototo",
+   "yo": "ìmọ́tótó",
+   "en": "cleanliness, hygiene",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmọ́tótó ṣe pàtàkì fún ìlera.",
+    "en": "Cleanliness is important for health."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "health",
+   "audio": null
+  },
+  {
+   "id": "voc-health-ara-lile",
+   "yo": "ara líle",
+   "en": "good health, fitness",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ń ṣe eré ìdárayá kí n lè ní ara líle.",
+    "en": "I exercise to stay healthy."
+   },
+   "register": null,
+   "notes": "Literally \"a strong body\".",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-M",
+   "topic": "health",
+   "audio": null
+  }
+ ]
+}

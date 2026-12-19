@@ -1,0 +1,482 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs4",
+  "title": "Verbs for people and decisions",
+  "titleYo": "Ọ̀rọ̀-ìṣe ìbáṣepọ̀",
+  "level": "B1",
+  "order": 55,
+  "desc": "Refuse, decide, try, admit, deny, praise, scold, advise, comfort, compare, apologise, take part, oppose: the verbs of dealing with people.",
+  "notes": "Several of these are split verbs, with the object in the middle: gbà … níyànjú “advise”, tù … nínú “comfort”, bá … wí “scold”, fi … wé “compare”."
+ },
+ "words": [
+  {
+   "id": "voc-verbs4-ko",
+   "yo": "kọ̀",
+   "en": "refuse",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó kọ̀ láti jẹun.",
+    "en": "He refused to eat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-gbiyanju",
+   "yo": "gbìyànjú",
+   "en": "try",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbìyànjú lẹ́ẹ̀kan sí i.",
+    "en": "Try once more."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-puro",
+   "yo": "purọ́",
+   "en": "tell a lie",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Má purọ́ fún mi.",
+    "en": "Don't lie to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-da-pada",
+   "yo": "dá … padà",
+   "en": "give back, return",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dá ìwé mi padà lọ́la.",
+    "en": "Give my book back tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-pinnu",
+   "yo": "pinnu",
+   "en": "decide",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ti pinnu láti lọ.",
+    "en": "I've decided to go."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-jewo",
+   "yo": "jẹ́wọ́",
+   "en": "confess, admit",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó jẹ́wọ́ pé òun ló ṣe é.",
+    "en": "He admitted that he did it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-se",
+   "yo": "sẹ́",
+   "en": "deny",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó sẹ́ pé òun kò mọ̀ nǹkan kan nípa rẹ̀.",
+    "en": "She denied knowing anything about it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-yin",
+   "yo": "yìn",
+   "en": "praise",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Olùkọ́ yìn mí.",
+    "en": "The teacher praised me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-ba-wi",
+   "yo": "bá … wí",
+   "en": "scold, tell off",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá rẹ̀ bá a wí.",
+    "en": "His mother told him off."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-gba-niyanju",
+   "yo": "gbà … níyànjú",
+   "en": "advise, encourage",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gbà mí níyànjú láti padà sí ilé-ìwé.",
+    "en": "She encouraged me to go back to school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-L-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-tu-ninu",
+   "yo": "tù … nínú",
+   "en": "comfort, console",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "A lọ tù ú nínú lẹ́yìn ikú bàbá rẹ̀.",
+    "en": "We went to comfort him after his father's death."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-kedun",
+   "yo": "kẹ́dùn",
+   "en": "sympathise, offer condolences",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A kẹ́dùn pẹ̀lú ìdílé náà.",
+    "en": "We offer our condolences to the family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-fi-we",
+   "yo": "fi … wé",
+   "en": "compare",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Má fi ara rẹ wé ẹlòmíràn.",
+    "en": "Don't compare yourself with others."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-kopa",
+   "yo": "kópa",
+   "en": "take part",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo kópa nínú ìdíje náà.",
+    "en": "I took part in the competition."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-fara-mo",
+   "yo": "fara mọ́",
+   "en": "agree with, go along with",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mi ò fara mọ́ ìpinnu yẹn.",
+    "en": "I don't agree with that decision."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-fowo-si",
+   "yo": "fọwọ́ sí",
+   "en": "sign; approve",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Fọwọ́ sí ibí, ẹ jọ̀ọ́.",
+    "en": "Sign here, please."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-saniyan",
+   "yo": "ṣàníyàn",
+   "en": "worry",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Má ṣàníyàn, gbogbo rẹ̀ á dára.",
+    "en": "Don't worry, it'll all be fine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-moomo",
+   "yo": "mọ̀ọ́mọ̀",
+   "en": "do deliberately",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó mọ̀ọ́mọ̀ ṣe é.",
+    "en": "He did it on purpose."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-seesi",
+   "yo": "ṣèèṣì",
+   "en": "do by accident",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ṣèèṣì tẹ̀ ẹ́ mọ́lẹ̀.",
+    "en": "I stepped on it by accident."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-gba-la",
+   "yo": "gbà … là",
+   "en": "save, rescue",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Dókítà gbà á là.",
+    "en": "The doctor saved his life."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L L",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-gboriyin-fun",
+   "yo": "gbóríyìn fún",
+   "en": "commend, congratulate",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba gbóríyìn fún àwọn akọni náà.",
+    "en": "The government commended the heroes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-sariwisi",
+   "yo": "ṣàríwísí",
+   "en": "criticise",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn aráàlú ń ṣàríwísí ìpinnu náà.",
+    "en": "The public are criticising the decision."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-tako",
+   "yo": "tako",
+   "en": "oppose, contradict",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ alátakò tako àbá náà.",
+    "en": "The opposition opposed the proposal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-sewadii",
+   "yo": "ṣèwádìí",
+   "en": "investigate, research",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ọlọ́pàá ń ṣèwádìí ọ̀rọ̀ náà.",
+    "en": "The police are investigating the matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-satunse",
+   "yo": "ṣàtúnṣe",
+   "en": "correct, amend, repair",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ ṣàtúnṣe àṣìṣe yìí.",
+    "en": "Please correct this mistake."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "verbs4",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs4-da-si",
+   "yo": "dá sí",
+   "en": "intervene, get involved",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn àgbà dá sí ọ̀rọ̀ náà.",
+    "en": "The elders intervened in the matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "verbs4",
+   "audio": null
+  }
+ ]
+}

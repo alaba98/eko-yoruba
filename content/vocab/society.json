@@ -1,0 +1,554 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "society",
+  "title": "Law, rights and society",
+  "titleYo": "Òfin, ẹ̀tọ́ àti àwùjọ",
+  "level": "B2",
+  "order": 35,
+  "desc": "Courts and the police, crime and punishment, rights and duties, and the words for talking about society. Government and elections are in the Politics topic.",
+  "notes": "Many legal phrases are built with dá (judge, decide): dá … láre (acquit, find in favour of), dá … lẹ́bi (convict, find guilty). Keeping a law is pa òfin mọ́; breaking it is rú òfin."
+ },
+ "words": [
+  {
+   "id": "voc-society-awujo",
+   "yo": "àwùjọ",
+   "en": "society, community",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo wa la ní ojúṣe sí àwùjọ.",
+    "en": "We all have a duty to society."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-araalu",
+   "yo": "aráàlú",
+   "en": "citizens, the public",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Aráàlú ń bínú sí ìjọba.",
+    "en": "The public are angry with the government."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ilana",
+   "yo": "ìlànà",
+   "en": "rule, principle, procedure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ tẹ̀lé ìlànà náà.",
+    "en": "Follow the procedure."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-pa-ofin-mo",
+   "yo": "pa òfin mọ́",
+   "en": "keep the law, obey the rules",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ó yẹ kí gbogbo èèyàn pa òfin mọ́.",
+    "en": "Everyone should obey the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-M H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ru-ofin",
+   "yo": "rú òfin",
+   "en": "break the law",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹni tó bá rú òfin yóò jìyà.",
+    "en": "Whoever breaks the law will be punished."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-eto-omoniyan",
+   "yo": "ẹ̀tọ́ ọmọnìyàn",
+   "en": "human rights",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ náà ń jà fún ẹ̀tọ́ ọmọnìyàn.",
+    "en": "The organisation fights for human rights."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-M-L-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-idajo-ododo",
+   "yo": "ìdájọ́ òdodo",
+   "en": "justice",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ará ilé rẹ̀ ń béèrè fún ìdájọ́ òdodo.",
+    "en": "His family are demanding justice."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H L-M-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ile-ejo",
+   "yo": "ilé-ẹjọ́",
+   "en": "court",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹjọ́ náà wà ní ilé-ẹjọ́ báyìí.",
+    "en": "The case is in court now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ejo",
+   "yo": "ẹjọ́",
+   "en": "case, lawsuit",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó pe ẹjọ́ mọ́ ilé-iṣẹ́ náà.",
+    "en": "He sued the company."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-adajo",
+   "yo": "adájọ́",
+   "en": "judge",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Adájọ́ sún ẹjọ́ náà síwájú.",
+    "en": "The judge adjourned the case."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-agbejoro",
+   "yo": "agbẹjọ́rò",
+   "en": "lawyer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́ bá agbẹjọ́rò mi sọ̀rọ̀.",
+    "en": "I want to speak to my lawyer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-olujejo",
+   "yo": "olùjẹ́jọ́",
+   "en": "defendant, accused",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olùjẹ́jọ́ sọ pé òun kò jẹ̀bi.",
+    "en": "The defendant said he was not guilty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-elerii",
+   "yo": "ẹlẹ́rìí",
+   "en": "witness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹlẹ́rìí méjì sọ ohun tí wọ́n rí.",
+    "en": "Two witnesses said what they saw."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-eri",
+   "yo": "ẹ̀rí",
+   "en": "evidence, proof",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò sí ẹ̀rí pé ó jalè.",
+    "en": "There's no evidence that he stole."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-fi-esun-kan",
+   "yo": "fi ẹ̀sùn … kàn",
+   "en": "accuse, charge",
+   "pos": "phrase",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fi ẹ̀sùn ìwà ìbàjẹ́ kan gómìnà tẹ́lẹ̀.",
+    "en": "The former governor was charged with corruption."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-da-lare",
+   "yo": "dá … láre",
+   "en": "acquit, find in favour of",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Adájọ́ dá a láre.",
+    "en": "The judge acquitted him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-da-lebi",
+   "yo": "dá … lẹ́bi",
+   "en": "convict, find guilty",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé-ẹjọ́ dá wọn lẹ́bi.",
+    "en": "The court found them guilty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-jebi",
+   "yo": "jẹ̀bi",
+   "en": "be guilty",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ṣé ó jẹ̀bi?",
+    "en": "Is he guilty?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ewon",
+   "yo": "ẹ̀wọ̀n",
+   "en": "prison, jail",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n rán an lọ sí ẹ̀wọ̀n ọdún márùn-ún.",
+    "en": "He was sent to prison for five years."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-atimole",
+   "yo": "àtìmọ́lé",
+   "en": "custody, detention",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọlọ́pàá fi í sí àtìmọ́lé.",
+    "en": "The police took him into custody."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ti-mole",
+   "yo": "tì … mọ́lé",
+   "en": "lock up, detain",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n tì í mọ́lé fún ọjọ́ mẹ́ta.",
+    "en": "They locked him up for three days."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-da-sile",
+   "yo": "dá … sílẹ̀",
+   "en": "release, set free",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n dá a sílẹ̀ lánàá.",
+    "en": "He was released yesterday."
+   },
+   "register": null,
+   "notes": "Also “found, set up”: wọ́n dá ilé-iṣẹ́ náà sílẹ̀ “they founded the company”.",
+   "related": [],
+   "verify": false,
+   "tones": "H H-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-owo-itanran",
+   "yo": "owó ìtanràn",
+   "en": "fine (penalty)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó san owó ìtanràn ẹgbẹ̀rún mẹ́wàá.",
+    "en": "He paid a ten-thousand fine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ijiya",
+   "yo": "ìjìyà",
+   "en": "punishment",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjìyà ẹ̀ṣẹ̀ náà le gan-an.",
+    "en": "The punishment for that crime is very severe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-odaran",
+   "yo": "ọ̀daràn",
+   "en": "criminal",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọlọ́pàá mú ọ̀daràn náà.",
+    "en": "The police caught the criminal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ole",
+   "yo": "olè",
+   "en": "thief; theft",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olè wọ ilé wa lálẹ́ àná.",
+    "en": "A thief broke into our house last night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-jale",
+   "yo": "jalè",
+   "en": "steal",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ta ló jalè owó náà?",
+    "en": "Who stole the money?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-iwa-ipa",
+   "yo": "ìwà ipá",
+   "en": "violence",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà ipá kò lè yanjú ìṣòro.",
+    "en": "Violence can't solve problems."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-H",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-aabo",
+   "yo": "ààbò",
+   "en": "safety, security, protection",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ààbò ẹ̀mí àti dúkìá ṣe pàtàkì.",
+    "en": "Security of life and property is important."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "society",
+   "audio": null
+  },
+  {
+   "id": "voc-society-ase",
+   "yo": "àṣẹ",
+   "en": "order, command; authority",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ta ló pa àṣẹ yìí?",
+    "en": "Who gave this order?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "society",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "sport",
+  "title": "Sport and games",
+  "titleYo": "Eré ìdárayá",
+  "level": "A2",
+  "order": 64,
+  "desc": "Football matches, teams, coaches, stadiums, races, wrestling and boxing, medals, finals, winners and losers.",
+  "notes": "Football dominates conversation in Nigeria. “Score a goal” is gbá bọ́ọ̀lù sí àwọ̀n, literally “kick the ball into the net”."
+ },
+ "words": [
+  {
+   "id": "voc-sport-ifesewonse",
+   "yo": "ìfẹsẹ̀wọnsẹ̀",
+   "en": "(football) match",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìfẹsẹ̀wọnsẹ̀ náà máa bẹ̀rẹ̀ ní aago mẹ́ta.",
+    "en": "The match starts at three o'clock."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-M-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-egbe-agbaboolu",
+   "yo": "ẹgbẹ́ agbábọ́ọ̀lù",
+   "en": "football team",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹgbẹ́ agbábọ́ọ̀lù wo lo fẹ́ràn?",
+    "en": "Which football team do you support?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H-H-L-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-awon",
+   "yo": "àwọ̀n",
+   "en": "net",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó gbá bọ́ọ̀lù sí àwọ̀n.",
+    "en": "He scored a goal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-olukoni",
+   "yo": "olùkọ́ni",
+   "en": "coach, trainer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olùkọ́ni wa le gan-an.",
+    "en": "Our coach is very strict."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-M",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-papa-isere",
+   "yo": "pápá ìṣeré",
+   "en": "stadium, sports field",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Pápá ìṣeré náà kún fọ́fọ́.",
+    "en": "The stadium was packed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H L-M-H",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-ere-sisa",
+   "yo": "eré sísá",
+   "en": "race, running",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó gba ipò kìíní nínú eré sísá.",
+    "en": "She came first in the race."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-H",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-eni-to-bori",
+   "yo": "ẹni tó borí",
+   "en": "winner",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ta ni ẹni tó borí?",
+    "en": "Who won?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H M-H",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-ijakadi",
+   "yo": "ìjàkadì",
+   "en": "wrestling",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjàkadì jẹ́ eré ìbílẹ̀ àtijọ́.",
+    "en": "Wrestling is an old traditional sport."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-ese-jija",
+   "yo": "ẹ̀ṣẹ́ jíjà",
+   "en": "boxing",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fẹ́ràn wíwo ẹ̀ṣẹ́ jíjà.",
+    "en": "He loves watching boxing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H H-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-ami-eye",
+   "yo": "àmì ẹ̀yẹ",
+   "en": "medal, award",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gba àmì ẹ̀yẹ wúrà.",
+    "en": "She won a gold medal."
+   },
+   "register": null,
+   "notes": "Literally “sign of honour”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-M",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-asekagba",
+   "yo": "àṣekágbá",
+   "en": "final (of a competition)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n dé àṣekágbá ìdíje náà.",
+    "en": "They reached the final."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-omi",
+   "yo": "ọ̀mì",
+   "en": "draw (in a game)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìfẹsẹ̀wọnsẹ̀ náà parí sí ọ̀mì.",
+    "en": "The match ended in a draw."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-fidi-remi",
+   "yo": "fìdí rẹmi",
+   "en": "lose, be defeated",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹgbẹ́ wa fìdí rẹmi lánàá.",
+    "en": "Our team lost yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-M",
+   "topic": "sport",
+   "audio": null
+  },
+  {
+   "id": "voc-sport-ifokansin",
+   "yo": "ìfọkànsìn",
+   "en": "dedication, commitment",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ṣe àṣeyọrí nítorí ìfọkànsìn rẹ̀.",
+    "en": "She succeeded because of her dedication."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-L",
+   "topic": "sport",
+   "audio": null
+  }
+ ]
+}

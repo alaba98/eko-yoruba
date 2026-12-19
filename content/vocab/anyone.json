@@ -1,0 +1,256 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "anyone",
+  "title": "Someone, anyone, something, anything",
+  "titleYo": "Ẹnìkan, ẹnikẹ́ni, nǹkankan, ohunkóhun",
+  "level": "A2",
+  "order": 89,
+  "desc": "Someone and anyone, something and anything, somewhere, anywhere, any time, each one, someone else, many, little by little.",
+  "notes": "With kò, “anyone” becomes “no one” and “anything” becomes “nothing”: Kò sí ẹnikẹ́ni = there's no one. The any- words repeat the noun: ẹni → ẹnikẹ́ni, ohun → ohunkóhun, ibi → ibikíbi, ìgbà → ìgbàkígbà."
+ },
+ "words": [
+  {
+   "id": "voc-anyone-enikan",
+   "yo": "ẹnìkan",
+   "en": "someone, somebody",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹnìkan ń kan ilẹ̀kùn.",
+    "en": "Someone is knocking at the door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-enikeni",
+   "yo": "ẹnikẹ́ni",
+   "en": "anyone; (with not) no one",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò rí ẹnikẹ́ni níbẹ̀.",
+    "en": "I didn't see anyone there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-nnkankan",
+   "yo": "nǹkankan",
+   "en": "something; (with not) nothing",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o fẹ́ jẹ nǹkankan?",
+    "en": "Do you want to eat something?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-ohunkohun",
+   "yo": "ohunkóhun",
+   "en": "anything; (with not) nothing",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Kò sọ ohunkóhun.",
+    "en": "He didn't say anything."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-ibikan",
+   "yo": "ibìkan",
+   "en": "somewhere",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fi kọ́kọ́rọ́ sí ibìkan, mi ò rántí ibẹ̀.",
+    "en": "I put the key somewhere; I can't remember where."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-nibikibi",
+   "yo": "níbikíbi",
+   "en": "anywhere",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "O lè jókòó níbikíbi.",
+    "en": "You can sit anywhere."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ibikíbi"
+   ],
+   "tones": "H-M-H-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-elomiran",
+   "yo": "ẹlòmíràn",
+   "en": "someone else; other people",
+   "pos": "pronoun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹlòmíràn ló ṣe é, kì í ṣe èmi.",
+    "en": "Someone else did it, not me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ẹlòmíì"
+   ],
+   "tones": "M-L-H-L",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-opolopo",
+   "yo": "ọ̀pọ̀lọpọ̀",
+   "en": "a great many, lots of",
+   "pos": "determiner",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀pọ̀lọpọ̀ ènìyàn ló wá síbi ìsìnkú náà.",
+    "en": "A great many people came to the funeral."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-diedie",
+   "yo": "díẹ̀díẹ̀",
+   "en": "little by little, gradually",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Díẹ̀díẹ̀ ni mò ń kọ́ Yorùbá.",
+    "en": "I'm learning Yoruba little by little."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-igbakigba",
+   "yo": "ìgbàkígbà",
+   "en": "any time, whenever",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ lè pè mí ìgbàkígbà.",
+    "en": "You can call me any time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-eyikeyii",
+   "yo": "èyíkéyìí",
+   "en": "any (one), whichever",
+   "pos": "determiner",
+   "level": "B1",
+   "example": {
+    "yo": "Mú èyíkéyìí tí o fẹ́.",
+    "en": "Take whichever one you like."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L-H",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-enikookan",
+   "yo": "ẹnìkọ̀ọ̀kan",
+   "en": "each person, one by one",
+   "pos": "pronoun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹnìkọ̀ọ̀kan yín máa sọ̀rọ̀ fún ìṣẹ́jú méjì.",
+    "en": "Each of you will speak for two minutes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-L-M",
+   "topic": "anyone",
+   "audio": null
+  },
+  {
+   "id": "voc-anyone-kookan",
+   "yo": "kọ̀ọ̀kan",
+   "en": "each, one at a time",
+   "pos": "determiner",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ kọ̀ọ̀kan gba ìwé kan.",
+    "en": "Each child got a book."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọ̀kọ̀ọ̀kan"
+   ],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "anyone",
+   "audio": null
+  }
+ ]
+}

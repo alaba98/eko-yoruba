@@ -1,0 +1,555 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "media",
+  "title": "News and media",
+  "titleYo": "Ìròyìn àti ìgbéròyìnjáde",
+  "level": "B1",
+  "order": 34,
+  "desc": "Newspapers, radio and TV, journalists and interviews, adverts, online news, rumours and fake news — enough to follow Yoruba news and talk about it. Basic words (ìròyìn, rédíò, tẹlifíṣọ̀n, ìwé ìròyìn, oníròyìn) are in the Tech and Politics topics.",
+  "notes": "Yoruba radio and TV are among the best places to hear rich, formal Yoruba. BBC News Yorùbá writes many of the newer terms used here."
+ },
+ "words": [
+  {
+   "id": "voc-media-akoroyin",
+   "yo": "akọ̀ròyìn",
+   "en": "journalist, reporter",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Akọ̀ròyìn náà béèrè ìbéèrè púpọ̀.",
+    "en": "The journalist asked a lot of questions."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-olootu",
+   "yo": "olóòtú",
+   "en": "editor; presenter",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olóòtú ìwé ìròyìn náà kọ àpilẹ̀kọ kan.",
+    "en": "The newspaper's editor wrote an article."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-atokun-eto",
+   "yo": "atọ́kùn ètò",
+   "en": "(programme) presenter, host",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Atọ́kùn ètò náà kí àwọn olùgbọ́.",
+    "en": "The presenter greeted the listeners."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L L-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-agbohunsafefe",
+   "yo": "agbóhùnsáfẹ́fẹ́",
+   "en": "radio station, broadcaster",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé-iṣẹ́ agbóhùnsáfẹ́fẹ́ ìjọba ló gbé ìròyìn náà jáde.",
+    "en": "It was the state broadcaster that put out the news."
+   },
+   "register": null,
+   "notes": "Literally “one who carries the voice on the wind”.",
+   "related": [],
+   "verify": true,
+   "tones": "M-H-L-H-H-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-eto",
+   "yo": "ètò",
+   "en": "programme; arrangement, plan",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ètò wo lò ń wò?",
+    "en": "Which programme are you watching?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-olugbo",
+   "yo": "olùgbọ́",
+   "en": "listener; audience",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ètò náà ní olùgbọ́ púpọ̀.",
+    "en": "The programme has a lot of listeners."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-iforowanilenuwo",
+   "yo": "ìfọ̀rọ̀wánilẹ́nuwò",
+   "en": "interview",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ààrẹ ṣe ìfọ̀rọ̀wánilẹ́nuwò pẹ̀lú akọ̀ròyìn kan.",
+    "en": "The president gave an interview to a journalist."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H-M-H-M-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-apileko",
+   "yo": "àpilẹ̀kọ",
+   "en": "article, essay",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ka àpilẹ̀kọ kan nípa ọ̀rọ̀ ajé.",
+    "en": "I read an article about the economy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-akole",
+   "yo": "àkọlé",
+   "en": "headline; title",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni àkọlé ìròyìn òní?",
+    "en": "What's today's headline?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-atejade",
+   "yo": "àtẹ̀jáde",
+   "en": "publication; press release",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Nínú àtẹ̀jáde kan, ilé-iṣẹ́ náà tọrọ àforíjì.",
+    "en": "In a press release, the company apologised."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-te-jade",
+   "yo": "tẹ̀ … jáde",
+   "en": "print, publish",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n tẹ ìwé náà jáde lọ́dún tó kọjá.",
+    "en": "They published the book last year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-gbe-jade",
+   "yo": "gbé … jáde",
+   "en": "broadcast, put out (news)",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n gbé ìròyìn náà jáde lórí tẹlifíṣọ̀n.",
+    "en": "They broadcast the news on television."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-kede",
+   "yo": "kéde",
+   "en": "announce",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjọba kéde ìsinmi ọjọ́ kan.",
+    "en": "The government announced a one-day holiday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-ipolowo",
+   "yo": "ìpolówó",
+   "en": "advert, advertising",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìpolówó pọ̀ jù lórí tẹlifíṣọ̀n.",
+    "en": "There are too many adverts on TV."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-polowo",
+   "yo": "polówó",
+   "en": "advertise",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń polówó ọjà rẹ̀ lórí ayélujára.",
+    "en": "She's advertising her goods online."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-itakun-ayelujara",
+   "yo": "ìtàkùn ayélujára",
+   "en": "website",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ka ìròyìn náà lórí ìtàkùn ayélujára wa.",
+    "en": "Read the story on our website."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L M-H-M-H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-ikanni",
+   "yo": "ìkànnì",
+   "en": "channel; platform",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkànnì wo ni bọ́ọ̀lù wà?",
+    "en": "Which channel is the football on?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-foto",
+   "yo": "fọ́tò",
+   "en": "photo",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ wo fọ́tò ìgbéyàwó wa!",
+    "en": "Look at our wedding photos!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-isele",
+   "yo": "ìṣẹ̀lẹ̀",
+   "en": "event, incident",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìṣẹ̀lẹ̀ náà ṣẹlẹ̀ lánàá.",
+    "en": "The incident happened yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-sele",
+   "yo": "ṣẹlẹ̀",
+   "en": "happen",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ló ṣẹlẹ̀?",
+    "en": "What happened?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-iroyin-eke",
+   "yo": "ìròyìn èké",
+   "en": "fake news",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Má ṣe tan ìròyìn èké kálẹ̀.",
+    "en": "Don't spread fake news."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L L-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-aheso",
+   "yo": "àhesọ",
+   "en": "rumour, hearsay",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àhesọ lásán ni ọ̀rọ̀ yẹn.",
+    "en": "That story is just a rumour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-otito",
+   "yo": "òtítọ́",
+   "en": "truth",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Sọ òtítọ́ fún mi.",
+    "en": "Tell me the truth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-iro",
+   "yo": "irọ́",
+   "en": "lie",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Irọ́ ni!",
+    "en": "It's a lie!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-orisun",
+   "yo": "orísun",
+   "en": "source, origin",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kí ni orísun ìròyìn yìí?",
+    "en": "What is the source of this story?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-iwadii",
+   "yo": "ìwádìí",
+   "en": "investigation, research",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá ń ṣe ìwádìí.",
+    "en": "The police are investigating."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-asoye",
+   "yo": "àsọyé",
+   "en": "speech, talk, lecture",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gómìnà ṣe àsọyé ní ìpàdé náà.",
+    "en": "The governor gave a speech at the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-ifitonileti",
+   "yo": "ìfitónilétí",
+   "en": "notice, announcement",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fi ìfitónilétí ránṣẹ́ sí gbogbo òṣìṣẹ́.",
+    "en": "They sent a notice to all staff."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M-H-H",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-atako",
+   "yo": "àtakò",
+   "en": "opposition, criticism",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìpinnu náà dojú kọ àtakò púpọ̀.",
+    "en": "The decision faced a lot of opposition."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "media",
+   "audio": null
+  },
+  {
+   "id": "voc-media-itumo",
+   "yo": "ìtumọ̀",
+   "en": "meaning; translation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni ìtumọ̀ ọ̀rọ̀ yìí?",
+    "en": "What does this word mean?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "media",
+   "audio": null
+  }
+ ]
+}

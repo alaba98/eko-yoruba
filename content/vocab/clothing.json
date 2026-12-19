@@ -1,0 +1,572 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "clothing",
+  "title": "Clothing and dress",
+  "titleYo": "Aṣọ àti ìmúra",
+  "level": "A2",
+  "order": 7,
+  "desc": "Everyday and traditional clothes, fabrics, and getting dressed for an occasion.",
+  "notes": "Dress is a language of its own: agbádá and fìlà for men, ìró, bùbá and gèlè for women, handwoven aṣọ òkè for big occasions. At weddings and parties, family and friends wear matching aṣọ ẹbí."
+ },
+ "words": [
+  {
+   "id": "voc-clothing-aso",
+   "yo": "aṣọ",
+   "en": "cloth; clothes",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ ra aṣọ tuntun.",
+    "en": "I want to buy new clothes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-wo",
+   "yo": "wọ̀",
+   "en": "wear, put on",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó wọ aṣọ àdìrẹ.",
+    "en": "She wore an adire outfit."
+   },
+   "register": null,
+   "notes": "Becomes wọ before a noun: wọ aṣọ. Also means “enter”.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-bo",
+   "yo": "bọ́",
+   "en": "take off (clothes, shoes)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bọ́ bàtà rẹ kí o tó wọlé.",
+    "en": "Take off your shoes before you come in."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-agbada",
+   "yo": "agbádá",
+   "en": "agbada (men's flowing robe)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá wọ agbádá síbi ayẹyẹ náà.",
+    "en": "Father wore an agbada to the celebration."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-buba",
+   "yo": "bùbá",
+   "en": "buba (loose top)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó wọ bùbá àti ṣòkòtò.",
+    "en": "He wore a buba and trousers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-sokoto",
+   "yo": "ṣòkòtò",
+   "en": "trousers",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣòkòtò yìí ti kéré jù fún mi.",
+    "en": "These trousers are too small for me now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-iro",
+   "yo": "ìró",
+   "en": "iro (women's wrapper)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá mi wọ ìró àti bùbá.",
+    "en": "My mother wore an iro and buba."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-gele",
+   "yo": "gèlè",
+   "en": "head-tie",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gèlè rẹ̀ dára gan-an!",
+    "en": "Her head-tie is beautiful!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-fila",
+   "yo": "fìlà",
+   "en": "cap (men's)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dé fìlà.",
+    "en": "He put on a cap."
+   },
+   "register": null,
+   "notes": "Headwear is “put on” with dé, not wọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-iborun",
+   "yo": "ìborùn",
+   "en": "shawl, stole",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi ìborùn bo èjìká rẹ̀.",
+    "en": "She covered her shoulders with a shawl."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-adire",
+   "yo": "àdìrẹ",
+   "en": "adire (indigo tie-dye cloth)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àdìrẹ Abẹ́òkúta gbajúmọ̀.",
+    "en": "Abeokuta adire is famous."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-aso-oke",
+   "yo": "aṣọ òkè",
+   "en": "aso oke (handwoven cloth)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n wọ aṣọ òkè síbi ìgbéyàwó.",
+    "en": "They wore aso oke to the wedding."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-aso-ebi",
+   "yo": "aṣọ ẹbí",
+   "en": "matching outfits for a celebration",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o ti ra aṣọ ẹbí?",
+    "en": "Have you bought the party fabric?"
+   },
+   "register": null,
+   "notes": "Family and friends wear the same fabric at weddings, birthdays and funerals.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-aso-ibile",
+   "yo": "aṣọ ìbílẹ̀",
+   "en": "traditional clothes",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọjọ́ Ẹtì ni a máa ń wọ aṣọ ìbílẹ̀ níbi iṣẹ́.",
+    "en": "On Fridays we wear traditional clothes at work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-bata",
+   "yo": "bàtà",
+   "en": "shoes",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Bàtà mi ti gbó.",
+    "en": "My shoes are worn out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-salubata",
+   "yo": "sálúbàtà",
+   "en": "sandals, slippers",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo wọ sálúbàtà lọ sọ́jà.",
+    "en": "I wore slippers to the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-ewu",
+   "yo": "ẹ̀wù",
+   "en": "top, shirt (native word)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀wù yìí ti dọ̀tí.",
+    "en": "This top is dirty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-seeti",
+   "yo": "ṣẹ́ẹ̀tì",
+   "en": "shirt",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣẹ́ẹ̀tì funfun ni mo fẹ́.",
+    "en": "I want a white shirt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-kootu",
+   "yo": "kóòtù",
+   "en": "coat, jacket",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ kóòtù, òtútù ń mú.",
+    "en": "Wear a coat; it's cold."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-ibose",
+   "yo": "ìbọ̀sẹ̀",
+   "en": "socks",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbọ̀sẹ̀ mi ti ya.",
+    "en": "My socks are torn."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-ileke",
+   "yo": "ìlẹ̀kẹ̀",
+   "en": "beads",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìlẹ̀kẹ̀ ọrùn rẹ̀ dára.",
+    "en": "Her necklace is lovely."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-oruka",
+   "yo": "òrùka",
+   "en": "ring",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó fún un ní òrùka.",
+    "en": "He gave her a ring."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-aago-owo",
+   "yo": "aago ọwọ́",
+   "en": "wristwatch",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aago ọwọ́ mi ti dúró.",
+    "en": "My watch has stopped."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M M-H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-aranso",
+   "yo": "aránṣọ",
+   "en": "tailor",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aránṣọ máa rán aṣọ náà fún mi.",
+    "en": "The tailor will sew the outfit for me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-ran",
+   "yo": "rán",
+   "en": "sew",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ta ló rán aṣọ yìí?",
+    "en": "Who sewed this outfit?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-fo",
+   "yo": "fọ",
+   "en": "wash",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Fọ aṣọ rẹ.",
+    "en": "Wash your clothes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-lo",
+   "yo": "lọ̀",
+   "en": "iron (clothes)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ní láti lọ aṣọ mi.",
+    "en": "I have to iron my clothes."
+   },
+   "register": null,
+   "notes": "lọ̀ becomes lọ before a noun.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-imura",
+   "yo": "ìmúra",
+   "en": "getting dressed; how someone dresses",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmúra rẹ̀ bójú mu.",
+    "en": "She's dressed just right for the occasion."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-tobi-ju",
+   "yo": "tóbi jù",
+   "en": "be too big",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣòkòtò yìí tóbi jù.",
+    "en": "These trousers are too big."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-kere-ju",
+   "yo": "kéré jù",
+   "en": "be too small",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Bàtà yìí kéré jù fún mi.",
+    "en": "These shoes are too small for me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H L",
+   "topic": "clothing",
+   "audio": null
+  },
+  {
+   "id": "voc-clothing-ankara",
+   "yo": "ankara",
+   "en": "ankara (wax-print cloth)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fi ankara rán aṣọ ẹbí.",
+    "en": "They used ankara for the party outfits."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "M-M-M",
+   "topic": "clothing",
+   "audio": null
+  }
+ ]
+}

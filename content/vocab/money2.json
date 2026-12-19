@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "money2",
+  "title": "Paying and banking",
+  "titleYo": "Owó sísan àti ilé ìfowópamọ́",
+  "level": "A2",
+  "order": 70,
+  "desc": "Cheap and dear, change and receipts, bank cards, savings, deposits and withdrawals, school fees and bribes.",
+  "notes": "pọ́ọ́kú “cheap” is everyday and a little informal; ó dín owó “it's low in price” is the neutral way."
+ },
+ "words": [
+  {
+   "id": "voc-money2-pooku",
+   "yo": "pọ́ọ́kú",
+   "en": "cheap",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ọjà yìí pọ́ọ́kú.",
+    "en": "These goods are cheap."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-owo-to-ku",
+   "yo": "owó tó kù",
+   "en": "change, balance",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ fún mi ní owó tó kù.",
+    "en": "Please give me my change."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H L",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-isanwo",
+   "yo": "ìsanwó",
+   "en": "payment",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìsanwó gbọ́dọ̀ wáyé kí ẹ tó gbé ọjà.",
+    "en": "Payment must be made before you take the goods."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-iye-owo",
+   "yo": "iye owó",
+   "en": "price, cost",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Iye owó búrẹ́dì ti lọ sókè.",
+    "en": "The price of bread has gone up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-kaadi-banki",
+   "yo": "káàdì báǹkì",
+   "en": "bank card",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé mo lè fi káàdì báǹkì sanwó?",
+    "en": "Can I pay by card?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L H-L-L",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-owo-iwe",
+   "yo": "owó ìwé",
+   "en": "school fees",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń ṣiṣẹ́ kára láti san owó ìwé àwọn ọmọ rẹ̀.",
+    "en": "He works hard to pay his children's school fees."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-iwe-isanwo",
+   "yo": "ìwé ìsanwó",
+   "en": "receipt",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ fún mi ní ìwé ìsanwó.",
+    "en": "Please give me a receipt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-M-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-owo-ipamo",
+   "yo": "owó ìpamọ́",
+   "en": "savings",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo owó ìpamọ́ mi ni mo ná.",
+    "en": "I spent all my savings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-fi-owo-si-banki",
+   "yo": "fi owó sí báǹkì",
+   "en": "deposit money",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́ fi owó sí báǹkì lónìí.",
+    "en": "I want to deposit some money today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H H H-L-L",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-gba-owo",
+   "yo": "gba owó",
+   "en": "withdraw money; get paid",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Mo lọ gba owó ní báǹkì.",
+    "en": "I went to withdraw money at the bank."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H",
+   "topic": "money2",
+   "audio": null
+  },
+  {
+   "id": "voc-money2-abetele",
+   "yo": "àbẹ̀tẹ́lẹ̀",
+   "en": "bribe",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò gba àbẹ̀tẹ́lẹ̀ rí.",
+    "en": "He has never taken a bribe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "money2",
+   "audio": null
+  }
+ ]
+}

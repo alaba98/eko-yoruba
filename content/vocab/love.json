@@ -1,0 +1,134 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "love",
+  "title": "Love and relationships",
+  "titleYo": "Ìfẹ́ àti ìbáṣepọ̀",
+  "level": "A2",
+  "order": 78,
+  "desc": "I love you, I miss you, will you marry me, going out together, first love, getting engaged, a broken heart.",
+  "notes": "Mo nífẹ̀ẹ́ rẹ is the direct “I love you”; Mo fẹ́ràn rẹ is warmer “I like you / I love you” in everyday speech. Marriage involves both families: the introduction (ìfihàn), the engagement and the traditional wedding (ìgbéyàwó ìbílẹ̀)."
+ },
+ "words": [
+  {
+   "id": "voc-love-mo-nifee-re",
+   "yo": "Mo nífẹ̀ẹ́ rẹ.",
+   "en": "I love you.",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L-H M",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-se-o-maa-fe-mi",
+   "yo": "Ṣé o máa fẹ́ mi?",
+   "en": "Will you marry me?",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M H-M H M",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-jade-pelu",
+   "yo": "jáde pẹ̀lú",
+   "en": "go out with (on a date)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o fẹ́ jáde pẹ̀lú mi lálẹ́ ọjọ́ Ẹtì?",
+    "en": "Would you like to go out with me on Friday evening?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M L-H",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-ife-akoko",
+   "yo": "ìfẹ́ àkọ́kọ́",
+   "en": "first love",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òun ni ìfẹ́ àkọ́kọ́ mi.",
+    "en": "She was my first love."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H-H",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-ifihan",
+   "yo": "ìfihàn",
+   "en": "introduction (of a couple to the families)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìfihàn ọkọ ìyàwó máa wáyé ní ọ̀sẹ̀ tó ń bọ̀.",
+    "en": "The groom's introduction will take place next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-okan-mi-n-fa-si",
+   "yo": "ọkàn mi ń fà sí ọ",
+   "en": "I'm drawn to you, I fancy you",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Láti ọjọ́ tí mo ti rí ọ, ọkàn mi ń fà sí ọ.",
+    "en": "Since the day I saw you, I've been drawn to you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M H L H M",
+   "topic": "love",
+   "audio": null
+  },
+  {
+   "id": "voc-love-oko-ati-aya",
+   "yo": "ọkọ àti aya",
+   "en": "husband and wife",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ àti aya ni wọ́n báyìí.",
+    "en": "They're husband and wife now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M M-M",
+   "topic": "love",
+   "audio": null
+  }
+ ]
+}

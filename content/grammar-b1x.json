@@ -1,0 +1,930 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-time",
+   "level": "B1",
+   "title": "When, after, until, since — time clauses",
+   "titleYo": "Nígbà tí, lẹ́yìn tí, títí",
+   "summary": "Most English time words are a Yoruba time noun plus tí — nígbà tí “when”, lẹ́yìn tí “after”, láti ìgbà tí “since” — and “until” is títí … fi.",
+   "after": [
+    "g-relative",
+    "g-connectors"
+   ],
+   "related": [
+    "g-conditional"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Ọ̀pọ̀ ọ̀rọ̀ àsìkò ní Yorùbá jẹ́ ọ̀rọ̀-orúkọ + {tí}: {nígbà tí} túmọ̀ sí “ní ìgbà tí”.",
+      "en": "Most Yoruba time words are a noun plus {tí}, the same {tí} as in relative clauses: {nígbà tí} is literally “at the time that”."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Yoruba",
+       "Example"
+      ],
+      "rows": [
+       [
+        "when (past, or in general)",
+        "{nígbà tí}",
+        "{Nígbà tí mo dé, wọ́n ti lọ.}"
+       ],
+       [
+        "when (future), if",
+        "{tí … bá}, {nígbà tí … bá}",
+        "{Tí o bá dé, pè mí.}"
+       ],
+       [
+        "whenever",
+        "{ìgbàkígbà tí … bá}",
+        "{Ìgbàkígbà tí mo bá rí i…}"
+       ],
+       [
+        "before",
+        "{kí … tó}",
+        "{Kí n tó dé, wọ́n ti jẹun.}"
+       ],
+       [
+        "after",
+        "{lẹ́yìn tí}",
+        "{Lẹ́yìn tí mo jẹun tán…}"
+       ],
+       [
+        "the moment that, as soon as",
+        "{bí … ṣe … ni}",
+        "{Bí mo ṣe dé ni òjò bẹ̀rẹ̀ sí í rọ̀.}"
+       ],
+       [
+        "until",
+        "{títí … fi}",
+        "{A dúró títí ó fi dé.}"
+       ],
+       [
+        "since",
+        "{láti ìgbà tí … ti}",
+        "{Láti ìgbà tí ó ti lọ…}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "With a noun instead of a whole clause: {ṣáájú} before ({ṣáájú ìpàdé} before the meeting), {lẹ́yìn} after ({lẹ́yìn iṣẹ́} after work), {títí di} until ({títí di ọ̀la} until tomorrow). {Lẹ́yìn náà} on its own means “after that, then” — very useful when telling a story."
+    },
+    {
+     "note": "Two little helpers. {tán} after a verb means “finish, completely”: {Mo jẹun tán} “I've finished eating”. {mọ́} at the end of a negative means “any more”: {Kò sí níbẹ̀ mọ́} “He isn't there any more.” After {kí}, “I” is {n}, not {mo}: {kí n tó lọ} “before I go”."
+    }
+   ],
+   "formula": [
+    "Nígbà tí + clause, main clause",
+    "Tí + Subject + bá + Verb …, main clause   (when, in the future)",
+    "Lẹ́yìn tí + clause (+ tán), main clause",
+    "Main clause + títí + Subject + fi + Verb   (until)"
+   ],
+   "examples": [
+    {
+     "yo": "Nígbà tí mo wà lọ́mọdé, mo máa ń gbé ní Ìbàdàn.",
+     "gloss": "time REL I be at.child I HAB PROG live in Ìbàdàn",
+     "en": "When I was a child, I used to live in Ibadan.",
+     "id": "g-time-ex1"
+    },
+    {
+     "yo": "Tí o bá dé, pè mí.",
+     "gloss": "REL you COND arrive call me",
+     "en": "When you arrive, call me.",
+     "id": "g-time-ex2"
+    },
+    {
+     "yo": "Kí n tó dé, wọ́n ti jẹun.",
+     "gloss": "that I reach arrive 3PL PERF eat",
+     "en": "Before I arrived, they had eaten.",
+     "id": "g-time-ex3"
+    },
+    {
+     "yo": "Mo lọ sùn lẹ́yìn tí mo jẹun tán.",
+     "gloss": "I go sleep after REL I eat finish",
+     "en": "I went to bed after I'd finished eating.",
+     "id": "g-time-ex4"
+    },
+    {
+     "yo": "A dúró títí ó fi dé.",
+     "gloss": "we wait until 3SG FI arrive",
+     "en": "We waited until he arrived.",
+     "id": "g-time-ex5"
+    },
+    {
+     "yo": "Ó ṣiṣẹ́ títí ilẹ̀ fi ṣú.",
+     "gloss": "3SG work until land FI darken",
+     "en": "She worked until it got dark.",
+     "id": "g-time-ex6"
+    },
+    {
+     "yo": "Bí mo ṣe dé ni òjò bẹ̀rẹ̀ sí í rọ̀.",
+     "gloss": "as I MANNER arrive FOC rain start to INF fall",
+     "en": "The moment I arrived, it started to rain.",
+     "id": "g-time-ex7"
+    },
+    {
+     "yo": "Láti ìgbà tí ó ti lọ, a kò gbọ́ nǹkan kan nípa rẹ̀.",
+     "gloss": "from time REL 3SG PERF go we NEG hear thing one about him",
+     "en": "Since he left, we haven't heard anything about him.",
+     "id": "g-time-ex8"
+    },
+    {
+     "yo": "Ìgbàkígbà tí mo bá rí i, inú mi máa ń dùn.",
+     "gloss": "whenever REL I COND see 3SG inside my HAB PROG be.sweet",
+     "en": "Whenever I see her, I'm happy.",
+     "id": "g-time-ex9"
+    },
+    {
+     "yo": "Kò sí níbẹ̀ mọ́.",
+     "gloss": "3SG.NEG be.at there anymore",
+     "en": "He isn't there any more.",
+     "id": "g-time-ex10"
+    },
+    {
+     "yo": "Ẹ dúró títí di ọ̀la.",
+     "gloss": "you.HON wait until reach tomorrow",
+     "en": "Please wait until tomorrow.",
+     "register": "respectful",
+     "id": "g-time-ex11"
+    },
+    {
+     "yo": "Lẹ́yìn iṣẹ́, a lọ jẹun.",
+     "gloss": "after work we go eat",
+     "en": "After work, we went to eat.",
+     "id": "g-time-ex12"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Nígbà mo dé, wọ́n ti lọ.",
+     "right": "Nígbà tí mo dé, wọ́n ti lọ.",
+     "why": "Don't drop tí: nígbà tí is “the time that”."
+    },
+    {
+     "wrong": "Kí mo tó dé…",
+     "right": "Kí n tó dé…",
+     "why": "After kí, “I” is n, not mo."
+    },
+    {
+     "wrong": "A dúró títí ó dé.",
+     "right": "A dúró títí ó fi dé.",
+     "why": "With a clause, títí takes fi before the verb."
+    },
+    {
+     "wrong": "Tí o dé, pè mí.",
+     "right": "Tí o bá dé, pè mí.",
+     "why": "For a future “when”, add bá."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“When I arrived, they had gone.”",
+     "o": [
+      "Nígbà tí mo dé, wọ́n ti lọ.",
+      "Nígbà mo dé, wọ́n ti lọ.",
+      "Títí mo dé, wọ́n ti lọ."
+     ],
+     "a": "Nígbà tí mo dé, wọ́n ti lọ."
+    },
+    {
+     "t": "cloze",
+     "q": "Kí ___ tó dé, wọ́n ti jẹun.",
+     "en": "Before I arrived, they had eaten.",
+     "o": [
+      "n",
+      "mo",
+      "mi"
+     ],
+     "a": "n"
+    },
+    {
+     "t": "cloze",
+     "q": "A dúró títí ó ___ dé.",
+     "en": "We waited until he arrived.",
+     "o": [
+      "fi",
+      "bá",
+      "tó"
+     ],
+     "a": "fi"
+    },
+    {
+     "t": "choice",
+     "q": "“Tí o bá dé, pè mí” means…",
+     "o": [
+      "When you arrive, call me.",
+      "Before you arrive, call me.",
+      "Since you arrived, you've called me."
+     ],
+     "a": "When you arrive, call me."
+    },
+    {
+     "t": "tiles",
+     "en": "I went to bed after I'd finished eating.",
+     "a": "Mo lọ sùn lẹ́yìn tí mo jẹun tán.",
+     "d": [
+      "títí"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Kò sí níbẹ̀ mọ́” means…",
+     "o": [
+      "He isn't there any more.",
+      "He isn't there yet.",
+      "He's still there."
+     ],
+     "a": "He isn't there any more."
+    },
+    {
+     "t": "type",
+     "q": "Translate: Wait until tomorrow. (to one friend)",
+     "a": [
+      "Dúró títí di ọ̀la."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 1
+  },
+  {
+   "id": "g-purpose",
+   "level": "B1",
+   "title": "To, so that, so I can — láti, kí, kí … lè",
+   "titleYo": "Láti, kí … lè",
+   "summary": "Use láti for “(in order) to”, kí for “so that” with a new subject, kí … lè for “so (that) … can”, and láti after “easy” and “hard”.",
+   "after": [
+    "g-connectors",
+    "g-modals"
+   ],
+   "related": [
+    "g-nominal"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Tí a bá fẹ́ sọ ìdí tí a fi ń ṣe nǹkan, a lè lo {láti} tàbí {kí}.",
+      "en": "To say why you do something, use {láti} or {kí}."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Pattern",
+       "Example"
+      ],
+      "rows": [
+       [
+        "(in order) to — same subject",
+        "{láti} + verb",
+        "{Mo lọ sí ọjà láti ra ẹja.}"
+       ],
+       [
+        "so that — another subject",
+        "{kí} + subject + verb",
+        "{Pè é kó wá jẹun.}"
+       ],
+       [
+        "so (that) … can",
+        "{kí} + subject + {lè} + verb",
+        "{… kí n lè bá wọn sọ̀rọ̀.}"
+       ],
+       [
+        "it's easy / hard to …",
+        "{Ó rọrùn láti…}, {Ó ṣòro láti…}",
+        "{Ó ṣòro láti kọ́ èdè tuntun.}"
+       ],
+       [
+        "let me / let us …",
+        "{jẹ́ kí} + subject + verb",
+        "{Ẹ jẹ́ kí n rí i.}"
+       ],
+       [
+        "…-ing as a subject",
+        "high-tone copy + verb",
+        "{Kíkọ́ èdè gba sùúrù.}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "The pronoun after {kí} changes shape: {kí n} (I), {kí o} (you), {kó} or {kí ó} (he, she, it), {kí a} (we), {kí ẹ} (you, plural or respectful), {kí wọ́n} (they)."
+    },
+    {
+     "note": "After {fẹ́} “want” you don't need {láti}: {Mo fẹ́ lọ} “I want to go”. {Mo fẹ́ láti lọ} is also heard, but it sounds more formal."
+    }
+   ],
+   "formula": [
+    "Subject + Verb … + láti + Verb …",
+    "… + kí + Subject + (lè) + Verb …",
+    "Ó rọrùn / Ó ṣòro + láti + Verb …"
+   ],
+   "examples": [
+    {
+     "yo": "Mo lọ sí ọjà láti ra ẹja.",
+     "gloss": "I go to market to buy fish",
+     "en": "I went to the market to buy fish.",
+     "id": "g-purpose-ex1"
+    },
+    {
+     "yo": "Mo ń kọ́ Yorùbá kí n lè bá àwọn òbí mi sọ̀rọ̀.",
+     "gloss": "I PROG learn Yoruba that I can with PL parent my talk",
+     "en": "I'm learning Yoruba so I can talk to my parents.",
+     "id": "g-purpose-ex2"
+    },
+    {
+     "yo": "Sọ̀rọ̀ sókè kí gbogbo ènìyàn lè gbọ́.",
+     "gloss": "speak to.up that all person can hear",
+     "en": "Speak up so everyone can hear.",
+     "id": "g-purpose-ex3"
+    },
+    {
+     "yo": "Pè é kó wá jẹun.",
+     "gloss": "call 3SG that.3SG come eat",
+     "en": "Call him to come and eat.",
+     "id": "g-purpose-ex4"
+    },
+    {
+     "yo": "Ó ṣòro láti kọ́ èdè tuntun.",
+     "gloss": "3SG be.hard to learn language new",
+     "en": "It's hard to learn a new language.",
+     "id": "g-purpose-ex5"
+    },
+    {
+     "yo": "Ó rọrùn láti ṣe.",
+     "gloss": "3SG be.easy to do",
+     "en": "It's easy to do.",
+     "id": "g-purpose-ex6"
+    },
+    {
+     "yo": "Mo ń gbìyànjú láti sọ Yorùbá dáadáa.",
+     "gloss": "I PROG try to speak Yoruba well",
+     "en": "I'm trying to speak Yoruba well.",
+     "id": "g-purpose-ex7"
+    },
+    {
+     "yo": "Kíkọ́ èdè gba sùúrù.",
+     "gloss": "learning language take patience",
+     "en": "Learning a language takes patience.",
+     "id": "g-purpose-ex8"
+    },
+    {
+     "yo": "Ẹ jẹ́ kí n rí i.",
+     "gloss": "you.HON let that I see 3SG",
+     "en": "Let me see it, please.",
+     "register": "respectful",
+     "id": "g-purpose-ex9"
+    },
+    {
+     "yo": "Mo ń fi owó pamọ́ kí n lè ra ọkọ̀.",
+     "gloss": "I PROG put money keep that I can buy car",
+     "en": "I'm saving money so I can buy a car.",
+     "id": "g-purpose-ex10"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo ń kẹ́kọ̀ọ́ kí mo lè sọ Yorùbá.",
+     "right": "Mo ń kẹ́kọ̀ọ́ kí n lè sọ Yorùbá.",
+     "why": "After kí, “I” is n."
+    },
+    {
+     "wrong": "Ó ṣòro kọ́ èdè tuntun.",
+     "right": "Ó ṣòro láti kọ́ èdè tuntun.",
+     "why": "After rọrùn or ṣòro, put láti before the verb."
+    },
+    {
+     "wrong": "Mo pè é láti ó wá.",
+     "right": "Mo pè é kó wá.",
+     "why": "With a new subject, use kí, not láti."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Mo lọ sí ọjà ___ ra ẹja.",
+     "en": "I went to the market to buy fish.",
+     "o": [
+      "láti",
+      "kí",
+      "tó"
+     ],
+     "a": "láti"
+    },
+    {
+     "t": "cloze",
+     "q": "Mo ń kọ́ Yorùbá kí ___ lè sọ ọ́ dáadáa.",
+     "en": "I'm learning Yoruba so I can speak it well.",
+     "o": [
+      "n",
+      "mo",
+      "mi"
+     ],
+     "a": "n"
+    },
+    {
+     "t": "choice",
+     "q": "“Speak up so everyone can hear.”",
+     "o": [
+      "Sọ̀rọ̀ sókè kí gbogbo ènìyàn lè gbọ́.",
+      "Sọ̀rọ̀ sókè láti gbogbo ènìyàn gbọ́.",
+      "Sọ̀rọ̀ sókè tí gbogbo ènìyàn lè gbọ́."
+     ],
+     "a": "Sọ̀rọ̀ sókè kí gbogbo ènìyàn lè gbọ́."
+    },
+    {
+     "t": "choice",
+     "q": "“Kíkọ́ èdè gba sùúrù” means…",
+     "o": [
+      "Learning a language takes patience.",
+      "I learned the language patiently.",
+      "Teach me the language patiently."
+     ],
+     "a": "Learning a language takes patience."
+    },
+    {
+     "t": "tiles",
+     "en": "It's hard to learn a new language.",
+     "a": "Ó ṣòro láti kọ́ èdè tuntun.",
+     "d": [
+      "kí"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Let me see it. (to an elder)",
+     "a": [
+      "Ẹ jẹ́ kí n rí i."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 2
+  },
+  {
+   "id": "g-embedded",
+   "level": "B1",
+   "title": "Questions inside sentences — where, who, how, why, whether",
+   "titleYo": "Ibi tí, bí … ṣe, bóyá",
+   "summary": "“I don't know where he went” uses ibi tí, not ibo; “how” always brings ṣe, “why” brings fi, and “whether” is bóyá.",
+   "after": [
+    "g-relative",
+    "g-reported"
+   ],
+   "related": [
+    "g-questions-2"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Tí ìbéèrè bá wà nínú gbólóhùn mìíràn, a máa ń lo ọ̀rọ̀-orúkọ + {tí}: {ibi tí}, {ìgbà tí}, {ohun tí}, {ẹni tí}.",
+      "en": "When a question sits inside another sentence, Yoruba uses a noun + {tí}, as in relative clauses: {ibi tí} (the place that), {ìgbà tí}, {ohun tí}, {ẹni tí}."
+     }
+    },
+    {
+     "table": {
+      "head": [
+       "Direct question",
+       "Inside a sentence"
+      ],
+      "rows": [
+       [
+        "{Ibo ni ó lọ?} Where did he go?",
+        "{Mi ò mọ ibi tí ó lọ.} I don't know where he went."
+       ],
+       [
+        "{Ìgbà wo ni ọkọ̀ máa dé?}",
+        "{Ṣé o mọ ìgbà tí ọkọ̀ máa dé?}"
+       ],
+       [
+        "{Kí ni o fẹ́?}",
+        "{Sọ fún mi ohun tí o fẹ́.}"
+       ],
+       [
+        "{Ta ló ṣe é?}",
+        "{Mi ò mọ ẹni tó ṣe é.}"
+       ],
+       [
+        "{Báwo lo ṣe ṣe é?}",
+        "{Ṣàlàyé fún mi bí o ṣe ṣe é.}"
+       ],
+       [
+        "{Kí ló dé tí ó fi bínú?}",
+        "{Mo mọ ìdí tí ó fi bínú.}"
+       ],
+       [
+        "{Ṣé ó máa wá?}",
+        "{Mi ò mọ̀ bóyá ó máa wá.}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Two small words to listen for. {ṣe} comes in every “how” with a verb: {Báwo lo ṣe mọ̀?} “How do you know?”, {bí ó ṣe ń ṣe é} “how he does it”. {fi} comes in “why” and “the reason”: {Kí ló dé tí o fi pẹ́?} “Why are you late?”, {ìdí tí ó fi lọ} “the reason he left”. You will also hear “why” without {fi}, especially with a negative: {Kí ló dé tí o kò wá?}"
+    },
+    {
+     "note": "The verb “know” is {mọ̀} at the end of a sentence or before {pé} and {bóyá} ({Mo mọ̀ pé…}), but {mọ} (no low tone) before a noun object: {Mo mọ ibi tí ó ń gbé}, {Ṣé o mọ Túndé?}"
+    }
+   ],
+   "formula": [
+    "Mi ò mọ / Ṣé o mọ + ibi / ìgbà / ohun / ẹni + tí + clause",
+    "… + bí + Subject + ṣe + Verb   (how)",
+    "… + ìdí tí + Subject + fi + Verb   (why)",
+    "Mi ò mọ̀ + bóyá + clause   (whether)"
+   ],
+   "examples": [
+    {
+     "yo": "Mi ò mọ ibi tí ó lọ.",
+     "gloss": "I NEG know place REL 3SG go",
+     "en": "I don't know where he went.",
+     "id": "g-embedded-ex1"
+    },
+    {
+     "yo": "Ṣé o mọ ìgbà tí ọkọ̀ máa dé?",
+     "gloss": "Q you know time REL vehicle will arrive",
+     "en": "Do you know when the bus will come?",
+     "notes": "ọkọ̀ is any vehicle: bus, car, boat.",
+     "id": "g-embedded-ex2"
+    },
+    {
+     "yo": "Sọ fún mi ohun tí o fẹ́.",
+     "gloss": "say to me thing REL you want",
+     "en": "Tell me what you want.",
+     "id": "g-embedded-ex3"
+    },
+    {
+     "yo": "Mi ò mọ ẹni tó ṣe é.",
+     "gloss": "I NEG know person REL.3SG do 3SG",
+     "en": "I don't know who did it.",
+     "id": "g-embedded-ex4"
+    },
+    {
+     "yo": "Ṣàlàyé fún mi bí o ṣe ṣe é.",
+     "gloss": "explain to me how you MANNER do 3SG",
+     "en": "Explain to me how you did it.",
+     "id": "g-embedded-ex5"
+    },
+    {
+     "yo": "Báwo lo ṣe mọ̀?",
+     "gloss": "how FOC.you MANNER know",
+     "en": "How do you know?",
+     "id": "g-embedded-ex6"
+    },
+    {
+     "yo": "Kí ló dé tí o fi pẹ́?",
+     "gloss": "what FOC.3SG happen REL you FI be.late",
+     "en": "Why are you late?",
+     "id": "g-embedded-ex7"
+    },
+    {
+     "yo": "Mo mọ ìdí tí ó fi bínú.",
+     "gloss": "I know reason REL 3SG FI be.angry",
+     "en": "I know why she's angry.",
+     "id": "g-embedded-ex8"
+    },
+    {
+     "yo": "Mi ò mọ̀ bóyá ó máa wá.",
+     "gloss": "I NEG know whether 3SG will come",
+     "en": "I don't know whether he'll come.",
+     "id": "g-embedded-ex9"
+    },
+    {
+     "yo": "Ṣé o rántí ibi tí a ti pàdé?",
+     "gloss": "Q you remember place REL we PERF meet",
+     "en": "Do you remember where we met?",
+     "id": "g-embedded-ex10"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Báwo lo mọ̀?",
+     "right": "Báwo lo ṣe mọ̀?",
+     "why": "“How” with a verb needs ṣe."
+    },
+    {
+     "wrong": "Mo mọ̀ ibi tí ó lọ.",
+     "right": "Mo mọ ibi tí ó lọ.",
+     "why": "Before a noun object, mọ̀ loses its low tone: mọ."
+    },
+    {
+     "wrong": "Mi ò mọ̀ pé ó máa wá. (for “whether”)",
+     "right": "Mi ò mọ̀ bóyá ó máa wá.",
+     "why": "pé is “that”; bóyá is “whether”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“I don't know where he went.”",
+     "o": [
+      "Mi ò mọ ibi tí ó lọ.",
+      "Mi ò mọ ibi ó lọ.",
+      "Mi ò mọ̀ pé ó lọ."
+     ],
+     "a": "Mi ò mọ ibi tí ó lọ."
+    },
+    {
+     "t": "cloze",
+     "q": "Báwo lo ___ mọ̀?",
+     "en": "How do you know?",
+     "o": [
+      "ṣe",
+      "fi",
+      "tí"
+     ],
+     "a": "ṣe"
+    },
+    {
+     "t": "cloze",
+     "q": "Kí ló dé tí o ___ pẹ́?",
+     "en": "Why are you late?",
+     "o": [
+      "fi",
+      "ṣe",
+      "bá"
+     ],
+     "a": "fi"
+    },
+    {
+     "t": "cloze",
+     "q": "Mi ò mọ̀ ___ ó máa wá.",
+     "en": "I don't know whether he'll come.",
+     "o": [
+      "bóyá",
+      "pé",
+      "kí"
+     ],
+     "a": "bóyá"
+    },
+    {
+     "t": "tiles",
+     "en": "Tell me what you want.",
+     "a": "Sọ fún mi ohun tí o fẹ́.",
+     "d": [
+      "ibi"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: I don't know who did it.",
+     "a": [
+      "Mi ò mọ ẹni tó ṣe é.",
+      "Mi ò mọ ẹni tí ó ṣe é."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 3
+  },
+  {
+   "id": "g-speech",
+   "level": "B1",
+   "title": "How people really talk — the contractions you'll hear",
+   "titleYo": "Bí èèyàn ṣe ń sọ̀rọ̀ lójoojúmọ́",
+   "summary": "In everyday speech small words melt together — ni ó → ló, tí ó → tó, kí ó → kó, mi kò → mi ò. Learn the patterns and fast speech gets much easier to follow.",
+   "after": [
+    "g-focus",
+    "g-relative"
+   ],
+   "related": [
+    "g-negation-2",
+    "g-particles"
+   ],
+   "blocks": [
+    {
+     "p": "Native speakers join small words together all the time, and most of these short forms are normal in writing too. If you know the patterns, real conversation (and the **Real speakers** recordings) becomes much easier to follow, and you will sound natural."
+    },
+    {
+     "table": {
+      "head": [
+       "Full form",
+       "What you hear",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{ni ó}",
+        "{ló}",
+        "{Ta ló wá?} Who came?"
+       ],
+       [
+        "{ni o}, {ni a}, {ni ẹ}",
+        "{lo}, {la}, {lẹ}",
+        "{Kí lẹ ń ṣe?} What are you all doing?"
+       ],
+       [
+        "{tí ó}",
+        "{tó}",
+        "{ọkùnrin tó wá} the man who came"
+       ],
+       [
+        "{kí ó}",
+        "{kó}",
+        "{Sọ fún un kó wá.} Tell him to come."
+       ],
+       [
+        "{tí ó bá}, {bí ó bá}",
+        "{tó bá}, {bó bá}",
+        "{Tó bá dé, sọ fún mi.}"
+       ],
+       [
+        "{mi kò}, {a kò}, {wọ́n kò}",
+        "{mi ò}, {a ò}, {wọn ò}",
+        "{Wọn ò sí nílé.}"
+       ],
+       [
+        "{kò ní} after a pronoun",
+        "{ò ní}",
+        "{Mi ò ní lọ.} I won't go."
+       ],
+       [
+        "{mo á}, {o á}",
+        "{màá}, {wàá}",
+        "{Màá lọ.} I'll go."
+       ],
+       [
+        "{ní} + a word starting with a vowel",
+        "{l…}",
+        "{ní ọ̀la} → {lọ́la}, {ní òde} → {lóde}"
+       ],
+       [
+        "verb + noun starting with a vowel",
+        "the vowels merge",
+        "{rí ara} → {ríra}: {A máa ríra.}"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "{wọ́n} (they) loses its high tone before the negative: {Wọn ò sí nílé} “They're not at home.”"
+    },
+    {
+     "p": "In towns, especially Lagos, people also mix English words into Yoruba all the time, so you may hear {Mo wà ní office} as often as {Mo wà ní ọ́fíìsì}. Mixing is normal; you don't need to avoid it, but learn the Yoruba word too."
+    },
+    {
+     "p": "When it's too fast, ask. {Ẹ jọ̀ọ́, ẹ tún un sọ} “Sorry, could you say that again?” and {Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀} “Please speak slowly” are the two most useful sentences for a learner."
+    }
+   ],
+   "formula": [
+    "ni + ó → ló · tí + ó → tó · kí + ó → kó",
+    "Pronoun + kò → mi ò / o ò / a ò / ẹ ò / wọn ò"
+   ],
+   "examples": [
+    {
+     "yo": "Kí lẹ ń ṣe?",
+     "gloss": "what FOC.you.PL PROG do",
+     "en": "What are you all doing?",
+     "id": "g-speech-ex1"
+    },
+    {
+     "yo": "Ọkùnrin tó wá lánàá ni bàbá Túndé.",
+     "gloss": "man REL.3SG come yesterday FOC father Túndé",
+     "en": "The man who came yesterday is Túndé's father.",
+     "id": "g-speech-ex2"
+    },
+    {
+     "yo": "Sọ fún un kó wá.",
+     "gloss": "tell to 3SG that.3SG come",
+     "en": "Tell him to come.",
+     "id": "g-speech-ex3"
+    },
+    {
+     "yo": "Tó bá dé, sọ fún mi.",
+     "gloss": "REL.3SG COND arrive tell to me",
+     "en": "When he arrives, tell me.",
+     "id": "g-speech-ex4"
+    },
+    {
+     "yo": "A ò mọ̀.",
+     "gloss": "we NEG know",
+     "en": "We don't know.",
+     "id": "g-speech-ex5"
+    },
+    {
+     "yo": "Wọn ò sí nílé.",
+     "gloss": "they NEG be.at at.home",
+     "en": "They're not at home.",
+     "id": "g-speech-ex6"
+    },
+    {
+     "yo": "Mi ò ní lọ.",
+     "gloss": "I NEG FUT go",
+     "en": "I won't go.",
+     "id": "g-speech-ex7"
+    },
+    {
+     "yo": "A máa ríra lọ́la.",
+     "gloss": "we will see.body tomorrow",
+     "en": "See you tomorrow.",
+     "id": "g-speech-ex8"
+    },
+    {
+     "yo": "Mo wà lóde.",
+     "gloss": "I be.at at.outside",
+     "en": "I'm outside.",
+     "id": "g-speech-ex9"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ tún un sọ.",
+     "gloss": "you.HON please you.HON again 3SG say",
+     "en": "Sorry, could you say that again?",
+     "register": "respectful",
+     "id": "g-speech-ex10"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀.",
+     "gloss": "you.HON please you.HON gently speak",
+     "en": "Please speak slowly.",
+     "register": "respectful",
+     "id": "g-speech-ex11"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Wọ́n ò sí nílé.",
+     "right": "Wọn ò sí nílé.",
+     "why": "Before ò, wọ́n loses its high tone: wọn ò."
+    },
+    {
+     "wrong": "Ọkùnrin tí wá lánàá…",
+     "right": "Ọkùnrin tó wá lánàá…",
+     "why": "When the noun is the subject, tí needs ó: tí ó → tó."
+    },
+    {
+     "wrong": "Mo ò mọ̀.",
+     "right": "Mi ò mọ̀.",
+     "why": "“I” before the negative is mi: mi ò, mi kò."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“Ta ló wá?” is short for…",
+     "o": [
+      "Ta ni ó wá?",
+      "Ta lo ó wá?",
+      "Ta ni o wá?"
+     ],
+     "a": "Ta ni ó wá?"
+    },
+    {
+     "t": "cloze",
+     "q": "Kí ___ ń ṣe?",
+     "en": "What are you all doing?",
+     "o": [
+      "lẹ",
+      "ló",
+      "la"
+     ],
+     "a": "lẹ"
+    },
+    {
+     "t": "cloze",
+     "q": "Sọ fún un ___ wá.",
+     "en": "Tell him to come.",
+     "o": [
+      "kó",
+      "tó",
+      "ló"
+     ],
+     "a": "kó"
+    },
+    {
+     "t": "choice",
+     "q": "“They're not at home.”",
+     "o": [
+      "Wọn ò sí nílé.",
+      "Wọ́n ò sí nílé.",
+      "Wọn ò wà nílé."
+     ],
+     "a": "Wọn ò sí nílé."
+    },
+    {
+     "t": "tiles",
+     "en": "See you tomorrow.",
+     "a": "A máa ríra lọ́la.",
+     "d": [
+      "ní"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Please speak slowly. (to an elder)",
+     "a": [
+      "Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "order": 4
+  }
+ ]
+}

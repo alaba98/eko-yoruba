@@ -1,0 +1,383 @@
+{
+ "kind": "readings",
+ "readings": [
+  {
+   "id": "r-b2-prices",
+   "level": "B2",
+   "title": "The price of food",
+   "titleYo": "Owó oúnjẹ ń gòkè",
+   "summary": "A made-up news report from Ibadan: why food prices are rising, how traders and buyers are coping, and what people want the government to do.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-prices-s1",
+      "yo": "Owó oúnjẹ ti tún gòkè ní àwọn ọjà ìlú Ìbàdàn lóṣù yìí.",
+      "en": "Food prices have gone up again in Ibadan's markets this month."
+     },
+     {
+      "id": "r-b2-prices-s2",
+      "yo": "Àwọn oníṣòwò sọ pé ọ̀wọ́ngógó epo ló fà á, nítorí pé owó ọkọ̀ tí wọ́n fi ń kó ọjà wá láti oko ti fẹ́rẹ̀ẹ́ di ìlọ́po méjì.",
+      "en": "Traders say the fuel scarcity is to blame, because the cost of the vehicles that bring goods in from the farms has almost doubled."
+     },
+     {
+      "id": "r-b2-prices-s3",
+      "yo": "Àpò ìrẹsì kan tí ó jẹ́ ẹgbẹ̀rún lọ́nà ọgọ́ta náírà lóṣù tó kọjá ti di ẹgbẹ̀rún lọ́nà àádọ́rin báyìí.",
+      "en": "A bag of rice that cost sixty thousand naira last month is now seventy thousand."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-prices-s4",
+      "yo": "Ìyá Àlàkẹ́, tó ń ta ẹ̀wà ní ọjà Bódìjà, sọ pé àwọn oníbàárà òun ti dín kù.",
+      "en": "Ìyá Àlàkẹ́, who sells beans at Bódìjà market, says she has fewer customers."
+     },
+     {
+      "id": "r-b2-prices-s5",
+      "yo": "“Àwọn tó ń ra àpò kan tẹ́lẹ̀ ti ń ra ìdajì báyìí,” ó ní.",
+      "en": "“People who used to buy a whole bag are buying half now,” she said."
+     },
+     {
+      "id": "r-b2-prices-s6",
+      "yo": "Ọ̀dọ́mọkùnrin kan tí kò níṣẹ́ lọ́wọ́ sọ pé ẹ̀ẹ̀kan lòun ń jẹun lójúmọ́ báyìí.",
+      "en": "A young man who is out of work said he now eats only once a day."
+     },
+     {
+      "id": "r-b2-prices-s7",
+      "yo": "Àwọn onímọ̀ nípa ọrọ̀ ajé sọ pé àìníṣẹ́lọ́wọ́ àti owó oṣù tí kò gòkè ló jẹ́ kí ìṣòro náà burú sí i.",
+      "en": "Economists say unemployment and pay that hasn't risen have made the problem worse."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-prices-s8",
+      "yo": "Ìjọba ìpínlẹ̀ ti kéde pé àwọn yóò pín oúnjẹ fún àwọn aláìní ní ìjọba ìbílẹ̀ kọ̀ọ̀kan.",
+      "en": "The state government has announced that it will hand out food to the needy in every local government area."
+     },
+     {
+      "id": "r-b2-prices-s9",
+      "yo": "Ṣùgbọ́n ọ̀pọ̀ ènìyàn gbà pé ojútùú ìgbà díẹ̀ ni èyí.",
+      "en": "But many people believe this is only a short-term fix."
+     },
+     {
+      "id": "r-b2-prices-s10",
+      "yo": "Wọ́n ní ìjọba gbọ́dọ̀ tún àwọn ọ̀nà oko ṣe, kí ó sì pèsè àwọn nǹkan amáyédẹrùn, kí owó ọjà lè dín kù fún ìgbà pípẹ́.",
+      "en": "They say the government must repair the farm roads and provide basic amenities so that prices come down for good."
+     },
+     {
+      "id": "r-b2-prices-s11",
+      "yo": "Títí di ìgbà náà, àwọn ará ìlú ń retí ìdẹ̀rùn.",
+      "en": "Until then, ordinary people are waiting for relief."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "gòkè",
+     "en": "go up, rise",
+     "id": "r-b2-prices-g1"
+    },
+    {
+     "yo": "oníṣòwò",
+     "en": "trader",
+     "id": "r-b2-prices-g2"
+    },
+    {
+     "yo": "ọ̀wọ́ngógó",
+     "en": "scarcity",
+     "id": "r-b2-prices-g3"
+    },
+    {
+     "yo": "ìlọ́po méjì",
+     "en": "double",
+     "id": "r-b2-prices-g4"
+    },
+    {
+     "yo": "ìdajì",
+     "en": "half",
+     "id": "r-b2-prices-g5"
+    },
+    {
+     "yo": "dín kù",
+     "en": "go down, decrease",
+     "id": "r-b2-prices-g6"
+    },
+    {
+     "yo": "onímọ̀ nípa ọrọ̀ ajé",
+     "en": "economist",
+     "id": "r-b2-prices-g7"
+    },
+    {
+     "yo": "pín",
+     "en": "share out, distribute",
+     "id": "r-b2-prices-g8"
+    },
+    {
+     "yo": "aláìní",
+     "en": "the needy",
+     "id": "r-b2-prices-g9"
+    },
+    {
+     "yo": "ojútùú",
+     "en": "solution",
+     "id": "r-b2-prices-g10"
+    },
+    {
+     "yo": "ìgbà díẹ̀",
+     "en": "a short time",
+     "id": "r-b2-prices-g11"
+    },
+    {
+     "yo": "pèsè",
+     "en": "provide",
+     "id": "r-b2-prices-g12"
+    },
+    {
+     "yo": "retí",
+     "en": "wait for, expect",
+     "id": "r-b2-prices-g13"
+    },
+    {
+     "yo": "ìdẹ̀rùn",
+     "en": "relief",
+     "id": "r-b2-prices-g14"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What has happened to food prices?",
+     "o": [
+      "They've gone up again",
+      "They've gone down",
+      "They've stayed the same"
+     ],
+     "a": "They've gone up again"
+    },
+    {
+     "t": "choice",
+     "q": "What do traders blame?",
+     "o": [
+      "The fuel scarcity and transport costs",
+      "Bad weather",
+      "Too many traders"
+     ],
+     "a": "The fuel scarcity and transport costs"
+    },
+    {
+     "t": "choice",
+     "q": "How has Ìyá Àlàkẹ́'s business changed?",
+     "o": [
+      "Customers buy half as much",
+      "She has more customers",
+      "She has stopped selling beans"
+     ],
+     "a": "Customers buy half as much"
+    },
+    {
+     "t": "choice",
+     "q": "What has the state government promised?",
+     "o": [
+      "Food for the needy",
+      "Lower taxes",
+      "Free transport"
+     ],
+     "a": "Food for the needy"
+    },
+    {
+     "t": "choice",
+     "q": "What do many people say the government should really do?",
+     "o": [
+      "Repair farm roads and provide amenities",
+      "Close the markets",
+      "Import more rice"
+     ],
+     "a": "Repair farm roads and provide amenities"
+    }
+   ]
+  },
+  {
+   "id": "r-b2-scams",
+   "level": "B2",
+   "title": "How to spot a scam",
+   "titleYo": "Bí o ṣe lè dá jìbìtì mọ̀",
+   "summary": "A short public-information piece: how online scammers work, three warning signs, and what to do if it happens to you.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-scams-s1",
+      "yo": "Lóde òní, jìbìtì orí ayélujára ti di ìṣòro ńlá káàkiri ayé.",
+      "en": "These days, online fraud has become a big problem all over the world."
+     },
+     {
+      "id": "r-b2-scams-s2",
+      "yo": "Àwọn oníjìbìtì máa ń díbọ́n bí ẹni pé báńkì ni wọ́n, tàbí ilé iṣẹ́ ìjọba, tàbí ọ̀rẹ́ rẹ pàápàá.",
+      "en": "Scammers pretend to be a bank, a government office, or even your friend."
+     },
+     {
+      "id": "r-b2-scams-s3",
+      "yo": "Wọ́n fẹ́ kí o fi owó ránṣẹ́ sí wọn, tàbí kí o sọ nọ́ńbà ìkọ̀kọ̀ rẹ fún wọn.",
+      "en": "They want you to send them money or tell them your PIN."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-scams-s4",
+      "yo": "Àwọn àmì kan wà tí ó lè jẹ́ kí o mọ̀ pé jìbìtì ni.",
+      "en": "There are some signs that can tell you it's a scam."
+     },
+     {
+      "id": "r-b2-scams-s5",
+      "yo": "Àkọ́kọ́, tí nǹkan kan bá dára jù láti jẹ́ òótọ́, ó ṣeé ṣe kí ó má jẹ́ òótọ́.",
+      "en": "First, if something seems too good to be true, it probably isn't true."
+     },
+     {
+      "id": "r-b2-scams-s6",
+      "yo": "Èkejì, wọ́n máa ń sọ pé kí o ṣe é kíákíá, kí o má baà ní àkókò láti ronú.",
+      "en": "Second, they tell you to act right away, so that you won't have time to think."
+     },
+     {
+      "id": "r-b2-scams-s7",
+      "yo": "Ẹ̀kẹta, ojúlówó báńkì kì í béèrè nọ́ńbà ìkọ̀kọ̀ rẹ lórí fóònù.",
+      "en": "Third, a genuine bank never asks for your PIN over the phone."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-scams-s8",
+      "yo": "Tí o bá rò pé wọ́n ti lù ọ́ ní jìbìtì, má ṣe tijú.",
+      "en": "If you think you've been scammed, don't be ashamed."
+     },
+     {
+      "id": "r-b2-scams-s9",
+      "yo": "Pe báńkì rẹ lẹ́sẹ̀kẹsẹ̀, kí o sì fẹjọ́ sùn ní ọ́fíìsì ọlọ́pàá tó sún mọ́ ọ jù.",
+      "en": "Call your bank straight away, and report it at the nearest police station."
+     },
+     {
+      "id": "r-b2-scams-s10",
+      "yo": "Tí o bá tètè sọ̀rọ̀, ó ṣeé ṣe kí wọ́n tọpa owó rẹ.",
+      "en": "If you speak up quickly, they may be able to trace your money."
+     },
+     {
+      "id": "r-b2-scams-s11",
+      "yo": "Rántí pé ẹnikẹ́ni ló lè kó sí ọwọ́ oníjìbìtì, kì í ṣe àwọn òpè nìkan.",
+      "en": "Remember that anyone can fall into a scammer's hands, not just the gullible."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "oníjìbìtì",
+     "en": "scammer, fraudster",
+     "id": "r-b2-scams-g1"
+    },
+    {
+     "yo": "díbọ́n",
+     "en": "pretend",
+     "id": "r-b2-scams-g2"
+    },
+    {
+     "yo": "nọ́ńbà ìkọ̀kọ̀",
+     "en": "PIN, secret number",
+     "id": "r-b2-scams-g3"
+    },
+    {
+     "yo": "àmì",
+     "en": "sign",
+     "id": "r-b2-scams-g4"
+    },
+    {
+     "yo": "ó ṣeé ṣe",
+     "en": "it's possible, probably",
+     "id": "r-b2-scams-g5"
+    },
+    {
+     "yo": "kí o má baà",
+     "en": "so that you don't",
+     "id": "r-b2-scams-g6"
+    },
+    {
+     "yo": "ojúlówó",
+     "en": "genuine",
+     "id": "r-b2-scams-g7"
+    },
+    {
+     "yo": "tijú",
+     "en": "be ashamed, be shy",
+     "id": "r-b2-scams-g8"
+    },
+    {
+     "yo": "fẹjọ́ sùn",
+     "en": "report, file a complaint",
+     "id": "r-b2-scams-g9"
+    },
+    {
+     "yo": "lẹ́sẹ̀kẹsẹ̀",
+     "en": "immediately",
+     "id": "r-b2-scams-g10"
+    },
+    {
+     "yo": "tọpa",
+     "en": "trace",
+     "id": "r-b2-scams-g11"
+    },
+    {
+     "yo": "òpè",
+     "en": "fool, gullible person",
+     "id": "r-b2-scams-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Who do scammers pretend to be?",
+     "o": [
+      "A bank, a government office or a friend",
+      "Only famous people",
+      "Police officers only"
+     ],
+     "a": "A bank, a government office or a friend"
+    },
+    {
+     "t": "choice",
+     "q": "What is the first warning sign?",
+     "o": [
+      "It seems too good to be true",
+      "It comes by post",
+      "It's in English"
+     ],
+     "a": "It seems too good to be true"
+    },
+    {
+     "t": "choice",
+     "q": "Why do scammers rush you?",
+     "o": [
+      "So you don't have time to think",
+      "Because the offer ends today",
+      "Because they're busy"
+     ],
+     "a": "So you don't have time to think"
+    },
+    {
+     "t": "choice",
+     "q": "What does a genuine bank never do?",
+     "o": [
+      "Ask for your PIN over the phone",
+      "Send you letters",
+      "Call you about your account"
+     ],
+     "a": "Ask for your PIN over the phone"
+    },
+    {
+     "t": "choice",
+     "q": "What should you do first if you're scammed?",
+     "o": [
+      "Call your bank straight away",
+      "Wait a week",
+      "Send more money"
+     ],
+     "a": "Call your bank straight away"
+    }
+   ]
+  }
+ ]
+}

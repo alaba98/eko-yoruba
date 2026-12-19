@@ -1,0 +1,374 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "character",
+  "title": "Character and behaviour",
+  "titleYo": "Ìwà ọmọlúàbí",
+  "level": "B1",
+  "order": 54,
+  "desc": "Honest or lying, generous or greedy, humble or proud, patient, brave, grateful: how Yorubas talk about character, and the ideal of the ọmọlúàbí.",
+  "notes": "Character (ìwà) is central in Yoruba thought: the ọmọlúàbí is the person of good character, respectful, honest, hard-working and considerate. Many words for people start with oní- “one who has”: onísùúrù “one who has patience”."
+ },
+ "words": [
+  {
+   "id": "voc-character-oloooto",
+   "yo": "olóòótọ́",
+   "en": "honest person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olóòótọ́ ni, kò ní tàn ọ́ jẹ.",
+    "en": "He's honest; he won't cheat you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-opuro",
+   "yo": "òpùrọ́",
+   "en": "liar",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Má gbà á gbọ́, òpùrọ́ ni.",
+    "en": "Don't believe him, he's a liar."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-onirele",
+   "yo": "onírẹ̀lẹ̀",
+   "en": "humble person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bí ó tilẹ̀ jẹ́ olówó, onírẹ̀lẹ̀ ni.",
+    "en": "Even though he's rich, he's humble."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-agberaga",
+   "yo": "agbéraga",
+   "en": "arrogant person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Agbéraga ni, kò gbọ́ ti ẹnikẹ́ni.",
+    "en": "He's arrogant; he listens to no one."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-onisuuru",
+   "yo": "onísùúrù",
+   "en": "patient person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olùkọ́ wa jẹ́ onísùúrù.",
+    "en": "Our teacher is patient."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-onigboran",
+   "yo": "onígbọràn",
+   "en": "obedient person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ onígbọràn ni.",
+    "en": "He's an obedient child."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-alaigboran",
+   "yo": "aláìgbọràn",
+   "en": "disobedient person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ aláìgbọràn kì í gbọ́ ìkìlọ̀.",
+    "en": "A disobedient child doesn't heed warnings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-olawo",
+   "yo": "ọ̀làwọ́",
+   "en": "generous person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀làwọ́ ni ẹ̀gbọ́n mi.",
+    "en": "My older brother is generous."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-oniwora",
+   "yo": "oníwọra",
+   "en": "greedy person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má ṣe oníwọra, pín in fún àwọn yòókù.",
+    "en": "Don't be greedy; share it with the others."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-ahun",
+   "yo": "ahun",
+   "en": "miser, stingy person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ahun ni, kò ní fún ọ ní nǹkan kan.",
+    "en": "He's stingy; he won't give you anything."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-igboya",
+   "yo": "ìgboyà",
+   "en": "courage",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ní ìgboyà láti sọ òtítọ́.",
+    "en": "She had the courage to tell the truth."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-ojo",
+   "yo": "ojo",
+   "en": "coward",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ojo ni, ó sá lọ.",
+    "en": "He's a coward; he ran away."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-akoni",
+   "yo": "akọni",
+   "en": "hero",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Akọni ni àwọn panápaná náà.",
+    "en": "The firefighters are heroes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-imoore",
+   "yo": "ìmoore",
+   "en": "gratitude",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi ìmoore hàn.",
+    "en": "She showed gratitude."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-alaimoore",
+   "yo": "aláìmoore",
+   "en": "ungrateful person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má ṣe aláìmoore.",
+    "en": "Don't be ungrateful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M-M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-olofoofo",
+   "yo": "olófòófó",
+   "en": "gossip, telltale",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olófòófó ni, ó máa sọ ọ́ fún gbogbo ènìyàn.",
+    "en": "She's a gossip; she'll tell everyone."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-iwa-rere",
+   "yo": "ìwà rere",
+   "en": "good character",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwà rere ló ṣe pàtàkì jùlọ.",
+    "en": "Good character is what matters most."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-M",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-iwakiwa",
+   "yo": "ìwàkiwà",
+   "en": "bad behaviour, misconduct",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n bá a wí nítorí ìwàkiwà rẹ̀.",
+    "en": "They scolded him for his bad behaviour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-ifarada",
+   "yo": "ìfaradà",
+   "en": "endurance, tolerance",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìgbéyàwó nílò ìfaradà.",
+    "en": "Marriage needs patience and tolerance."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-L",
+   "topic": "character",
+   "audio": null
+  },
+  {
+   "id": "voc-character-onijagidijagan",
+   "yo": "oníjàgídíjàgan",
+   "en": "thug, violent person",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn oníjàgídíjàgan da ìpàdé náà rú.",
+    "en": "Thugs disrupted the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H-L-M",
+   "topic": "character",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,556 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "hobbies",
+  "title": "Sport and free time",
+  "titleYo": "Eré ìdárayá àti fàájì",
+  "level": "A2",
+  "order": 30,
+  "desc": "Football and other sports, music, dancing, films, reading, games like ayò, and talking about what you enjoy doing.",
+  "notes": "To say what you like doing, use fẹ́ràn + verb phrase: Mo fẹ́ràn láti kàwé or simply Mo fẹ́ràn kíkàwé (I like reading). Football is everywhere: gbá bọ́ọ̀lù “kick ball” is “play football”."
+ },
+ "words": [
+  {
+   "id": "voc-hobbies-faaji",
+   "yo": "fàájì",
+   "en": "fun, leisure, enjoyment",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A lọ ṣe fàájì ní etíkun.",
+    "en": "We went to have fun at the beach."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-gbadun",
+   "yo": "gbádùn",
+   "en": "enjoy",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o gbádùn fíìmù náà?",
+    "en": "Did you enjoy the film?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-igbadun",
+   "yo": "ìgbádùn",
+   "en": "enjoyment, pleasure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Orin yìí fún mi ní ìgbádùn.",
+    "en": "This music gives me pleasure."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ofe",
+   "yo": "ọ̀fẹ́",
+   "en": "free (no cost); free time",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o ní àkókò ọ̀fẹ́ lọ́la?",
+    "en": "Do you have free time tomorrow?"
+   },
+   "register": null,
+   "notes": "lọ́fẹ̀ẹ́ = for free.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ere-idaraya",
+   "yo": "eré ìdárayá",
+   "en": "sport, exercise",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Eré ìdárayá dára fún ara.",
+    "en": "Sport is good for the body."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H-M-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-boolu",
+   "yo": "bọ́ọ̀lù",
+   "en": "ball; football",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọdé ń gbá bọ́ọ̀lù níta.",
+    "en": "The children are playing football outside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-gba-boolu",
+   "yo": "gbá bọ́ọ̀lù",
+   "en": "play football",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń gbá bọ́ọ̀lù lọ́jọ́ Àbámẹ́ta.",
+    "en": "I play football on Saturdays."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-agbaboolu",
+   "yo": "agbábọ́ọ̀lù",
+   "en": "footballer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Agbábọ́ọ̀lù tó dára ni.",
+    "en": "He's a good footballer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-papa",
+   "yo": "pápá",
+   "en": "field, pitch",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n ń ṣeré ní pápá ìṣeré.",
+    "en": "They're playing on the sports field."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-idije",
+   "yo": "ìdíje",
+   "en": "competition, match",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ta ló borí nínú ìdíje náà?",
+    "en": "Who won the competition?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-bori",
+   "yo": "borí",
+   "en": "win, beat",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹgbẹ́ wa ló borí.",
+    "en": "Our team won."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-luwee",
+   "yo": "lúwẹ̀ẹ́",
+   "en": "swim",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o lè lúwẹ̀ẹ́?",
+    "en": "Can you swim?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ayo",
+   "yo": "ayò",
+   "en": "ayo (Yoruba board game with seeds)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá àgbà mi mọ ayò ta gan-an.",
+    "en": "My grandfather is very good at ayo."
+   },
+   "register": null,
+   "notes": "ta ayò = play ayo.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-akorin",
+   "yo": "akọrin",
+   "en": "singer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Akọrin olókìkí ni.",
+    "en": "He's a famous singer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-lu",
+   "yo": "lu",
+   "en": "beat, play (a drum)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi ń kọ́ bí wọ́n ṣe ń lu ìlù.",
+    "en": "My child is learning how to drum."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-fiimu",
+   "yo": "fíìmù",
+   "en": "film",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká wo fíìmù lálẹ́ òní.",
+    "en": "Let's watch a film tonight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ere-ori-itage",
+   "yo": "eré orí ìtàgé",
+   "en": "stage play, theatre",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Eré orí ìtàgé Yorùbá gbajúmọ̀ láyé àtijọ́.",
+    "en": "Yoruba stage plays were very popular in the past."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H L-L-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-rinrin-ajo",
+   "yo": "rìnrìn-àjò",
+   "en": "travel",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́ràn láti rìnrìn-àjò.",
+    "en": "I love travelling."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ero-orin",
+   "yo": "ẹ̀rọ orin",
+   "en": "music player, stereo",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Tan ẹ̀rọ orin.",
+    "en": "Turn on the music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-oluworan",
+   "yo": "olùwòran",
+   "en": "spectator, viewer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olùwòran pọ̀ ní pápá ìṣeré lónìí.",
+    "en": "There were lots of spectators at the stadium today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-keke",
+   "yo": "kẹ̀kẹ́",
+   "en": "bicycle",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo máa ń gun kẹ̀kẹ́ lọ síbi iṣẹ́.",
+    "en": "I ride a bicycle to work."
+   },
+   "register": null,
+   "notes": "gun kẹ̀kẹ́ = ride a bike.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-wo-boolu",
+   "yo": "wo bọ́ọ̀lù",
+   "en": "watch football",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "A jọ wo bọ́ọ̀lù lánàá.",
+    "en": "We watched football together yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-gbo-orin",
+   "yo": "gbọ́ orin",
+   "en": "listen to music",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ràn láti gbọ́ orin.",
+    "en": "I like listening to music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-awada",
+   "yo": "àwàdà",
+   "en": "joke",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwàdà rẹ̀ pa wá lẹ́rìn-ín.",
+    "en": "His joke made us laugh."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-sawada",
+   "yo": "ṣàwàdà",
+   "en": "joke, make jokes",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fẹ́ràn láti máa ṣàwàdà.",
+    "en": "He loves joking."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-peja",
+   "yo": "pẹja",
+   "en": "fish (go fishing)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá mi máa ń lọ pẹja lódò.",
+    "en": "My father goes fishing at the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ogba",
+   "yo": "ọgbà",
+   "en": "garden; compound",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá mi ń ṣiṣẹ́ nínú ọgbà rẹ̀.",
+    "en": "My mother is working in her garden."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-itan-aroso",
+   "yo": "ìtàn àròsọ",
+   "en": "novel, fiction",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ń ka ìtàn àròsọ kan tó dùn.",
+    "en": "I'm reading a good novel."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L-M",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-ere",
+   "yo": "eré",
+   "en": "game, play",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Eré wo ni ẹ fẹ́ ṣe?",
+    "en": "What game do you want to play?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "hobbies",
+   "audio": null
+  },
+  {
+   "id": "voc-hobbies-irawo",
+   "yo": "ìràwọ̀",
+   "en": "star (also a famous person)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìràwọ̀ bọ́ọ̀lù ni.",
+    "en": "He's a football star."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "hobbies",
+   "audio": null
+  }
+ ]
+}

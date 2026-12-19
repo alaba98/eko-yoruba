@@ -1,0 +1,153 @@
+{
+ "kind": "listening",
+ "source": "Google OpenSLR 86, “Crowdsourced high-quality Yoruba speech” (Gutkin et al. 2020), CC BY-SA 4.0",
+ "sets": [
+  {
+   "id": "ls-b2-4",
+   "level": "B2",
+   "title": "Real voices 19 — money, people and public life",
+   "titleYo": "Ohùn gidi 19",
+   "intro": "Spending, inheritance, hospitals, football and friendship, in longer sentences at natural speed. One speaker says Nìjíríà, a common pronunciation of Nàìjíríà.",
+   "lines": [
+    {
+     "id": "ls-b2-4-1",
+     "rec": "yof_04310_01178909646",
+     "yo": "Bíọ́dún kì í ṣọ́ owó ná rárá; ó lè ná gbogbo owó oṣù rẹ̀ tán ní ọjọ́ kan.",
+     "en": "Bíọ́dún is hopeless with money: a whole month's pay can be gone in a day.",
+     "speaker": "woman",
+     "note": "ṣọ́ owó ná = spend carefully; ná … tán = spend all of."
+    },
+    {
+     "id": "ls-b2-4-2",
+     "rec": "yof_09697_00431930794",
+     "yo": "Ilé alájà méjì mẹ́ta, ọkọ̀ mẹ́rin àti oko kòkó kan ni gbogbo dúkìá tí ó fi sílẹ̀ lọ.",
+     "en": "Three two-storey houses, four cars and a cocoa farm: that's all the property he left when he died.",
+     "speaker": "woman",
+     "note": "alájà méjì = two-storey; dúkìá = property, estate; fi … sílẹ̀ lọ = leave behind (on dying)."
+    },
+    {
+     "id": "ls-b2-4-3",
+     "rec": "yof_09697_01448984055",
+     "yo": "Ìjọba ti ní kí wọ́n ti ilé náà pa nítorí wàhálà tó ń ṣẹlẹ̀ lọ́wọ́.",
+     "en": "The government has ordered the building closed because of the trouble going on.",
+     "speaker": "woman",
+     "note": "ní kí = order that; ti … pa = shut, close down."
+    },
+    {
+     "id": "ls-b2-4-4",
+     "rec": "yof_09334_00945584178",
+     "yo": "Nínú gbogbo ilé ìwòsàn agbègbè yìí, ti ọ̀nà òpópónà Òkìtìpupa ni ó dára díẹ̀.",
+     "en": "Of all the hospitals in this area, the one on the Òkìtìpupa road is a bit better.",
+     "speaker": "woman",
+     "note": "ti … = the one of …; òpópónà = road, highway."
+    },
+    {
+     "id": "ls-b2-4-5",
+     "rec": "yof_09697_01666849818",
+     "yo": "Àwọn ẹgbẹ́ agbábọ́ọ̀lù Nìjíríà ní àfojúsùn láti gba ife ẹ̀yẹ ti ilẹ̀ aláwọ̀ dúdú tó ń lọ lọ́wọ́.",
+     "en": "The Nigerian football team aims to win the African cup that's under way.",
+     "speaker": "woman",
+     "note": "àfojúsùn = aim; ife ẹ̀yẹ = trophy (lit. cup of honour); ilẹ̀ aláwọ̀ dúdú = Africa."
+    },
+    {
+     "id": "ls-b2-4-6",
+     "rec": "yof_08421_00541566668",
+     "yo": "Ẹnikẹ́ni tí ìwọ́ bá ní ipá láti ṣe ìrànlọ́wọ́ fún, òun ni ẹnìkejì rẹ.",
+     "en": "Anyone you have the means to help is your neighbour.",
+     "speaker": "woman",
+     "note": "ipá = strength, means; ẹnìkejì = fellow human, neighbour (lit. the second person)."
+    },
+    {
+     "id": "ls-b2-4-7",
+     "rec": "yom_02121_00424840599",
+     "yo": "Ọ̀rẹ́ kì í ṣe ẹnì kan tí ó kàn ń ṣe alábàápín ìgbà tí nǹkan rọ̀ dẹ̀dẹ̀.",
+     "en": "A friend isn't someone who only shares the times when things are easy.",
+     "speaker": "man",
+     "note": "alábàápín = sharer; rọ̀ dẹ̀dẹ̀ = go smoothly, be easy."
+    },
+    {
+     "id": "ls-b2-4-8",
+     "rec": "yom_07505_00449231923",
+     "yo": "Tí a bá ń sọ àṣìṣe ara wa, èyí kò ní jẹ́ kí okùn ìfẹ́ wa gùn.",
+     "en": "If we keep pointing out each other's mistakes, the cord of our love won't last.",
+     "speaker": "man",
+     "note": "okùn ìfẹ́ = the bond (lit. cord) of love; gùn = be long."
+    }
+   ]
+  },
+  {
+   "id": "ls-c1-4",
+   "level": "C1",
+   "title": "Real voices 20 — history, society and belief",
+   "titleYo": "Ohùn gidi 20",
+   "intro": "Formal and reflective speech: how Yoruba came to be written, a town's history, a chieftaincy title, the meaning of names, and two sharp observations about life.",
+   "lines": [
+    {
+     "id": "ls-c1-4-1",
+     "rec": "yof_00295_01761208648",
+     "yo": "Akitiyan àwọn ajíhìnrere tí wọ́n ṣe àkọsílẹ̀ àkọtọ́ èdè Yorùbá kò ṣe é fọwọ́ rọ́ sẹ́yìn.",
+     "en": "The efforts of the missionaries who first wrote down Yoruba spelling cannot be brushed aside.",
+     "speaker": "woman",
+     "note": "akitiyan = effort; ajíhìnrere = missionary; àkọtọ́ = spelling, orthography; fọwọ́ rọ́ sẹ́yìn = brush aside."
+    },
+    {
+     "id": "ls-c1-4-2",
+     "rec": "yof_00295_01567518085",
+     "yo": "Bàbá mi sọ ìtàn ìlú wa fún mi, pé láti Ìkọ̀tún la ti wá tẹ̀dó sí Ìrẹ́pọ̀ọ́dùn.",
+     "en": "My father told me our town's history: that we came from Ìkọ̀tún and settled at Ìrẹ́pọ̀ọ́dùn.",
+     "speaker": "woman",
+     "note": "tẹ̀dó = settle, found a settlement; la = ni a."
+    },
+    {
+     "id": "ls-c1-4-3",
+     "rec": "yof_02121_00038358953",
+     "yo": "Ajírọ́ba l’orúkọ oyè tó jẹ lọ́dún tó kọjá, l’ásìkò ọ̀gbẹlẹ̀ tí ebi ń pa gbogbo ìlú.",
+     "en": "Ajírọ́ba is the title he took last year, in the drought when the whole town was going hungry.",
+     "speaker": "woman",
+     "note": "jẹ oyè = take a chieftaincy title; l’ = ni; ọ̀gbẹlẹ̀ = drought."
+    },
+    {
+     "id": "ls-c1-4-4",
+     "rec": "yom_07049_01127285005",
+     "yo": "Wọ́n gbàgbọ́ pé iṣẹ́ tí àwọn fi orúkọ náà rán sí ọmọ bẹ́ẹ̀ yóò kó ipa ribiribi.",
+     "en": "They believe the message they send a child through its name will play a great part in its life.",
+     "speaker": "man",
+     "note": "kó ipa = play a role; ribiribi = great, remarkable. Yoruba names carry messages from the family."
+    },
+    {
+     "id": "ls-c1-4-5",
+     "rec": "yof_00610_02132168238",
+     "yo": "Bí ó tilẹ̀ jẹ́ pé n ò fẹ́ràn ọmọ náà, n ò rò pé ó lè pààyàn.",
+     "en": "Even though I don't like that boy, I don't think he could kill anyone.",
+     "speaker": "woman",
+     "note": "bí ó tilẹ̀ jẹ́ pé = even though; n ò = mi ò; pààyàn = pa èèyàn."
+    },
+    {
+     "id": "ls-c1-4-6",
+     "rec": "yom_02436_02039529359",
+     "yo": "Báwo ni ò bá ṣe dùn tó kí àwọn alágbára má fi agbára da èèyàn láàmú.",
+     "en": "How good it would be if the powerful didn't use their power to harass people.",
+     "speaker": "man",
+     "note": "ò bá = “would” (spoken form); da … láàmú = harass, trouble.",
+     "verify": true
+    },
+    {
+     "id": "ls-c1-4-7",
+     "rec": "yom_00295_01009533577",
+     "yo": "Gángan ni ọ̀rọ̀ ilé ayé; bí ó ti kọjú sẹ́nìkan, ẹ̀yìn ló kọ sí ẹlòmíràn.",
+     "en": "Life in this world is like the gángan drum: as it faces one person, it turns its back on another.",
+     "speaker": "man",
+     "note": "gángan = a talking drum, played facing one way; kọjú sí = face; kọ ẹ̀yìn sí = turn your back on."
+    },
+    {
+     "id": "ls-c1-4-8",
+     "rec": "yof_00610_00056340371",
+     "yo": "Kí gbogbo ayé ó wá bá wa dá sí ọ̀rọ̀ yìí, kó tó polúkúrúmuṣu.",
+     "en": "Let everyone come and help us step in before this matter turns into a complete mess.",
+     "speaker": "woman",
+     "note": "dá sí = intervene; polúkúrúmuṣu = become a total mess (an expressive word)."
+    }
+   ]
+  }
+ ]
+}

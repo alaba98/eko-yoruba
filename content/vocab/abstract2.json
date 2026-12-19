@@ -1,0 +1,392 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "abstract2",
+  "title": "Ideas, measures and senses",
+  "titleYo": "Èrò, ìwọ̀n àti ìmọ̀lára",
+  "level": "B1",
+  "order": 46,
+  "desc": "Death, hope, dreams, kinds and pieces, smell and sound, height, distance and speed.",
+  "notes": "Measure words are often made from describing verbs with a copied first syllable: ga “be tall” → gíga “height”, gùn “be long” → gígùn “length”."
+ },
+ "words": [
+  {
+   "id": "voc-abstract2-iru",
+   "yo": "irú",
+   "en": "kind, type, sort",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Irú orin wo lo fẹ́ràn?",
+    "en": "What kind of music do you like?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-eyo",
+   "yo": "ẹyọ",
+   "en": "piece, single one",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹyọ kan péré ni mo fẹ́.",
+    "en": "I only want one."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ege",
+   "yo": "ègé",
+   "en": "slice, piece",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fún mi ní ègé búrẹ́dì kan.",
+    "en": "Give me a slice of bread."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-iku",
+   "yo": "ikú",
+   "en": "death",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ikú rẹ̀ ba gbogbo wa nínú jẹ́.",
+    "en": "His death saddened all of us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ala",
+   "yo": "àlá",
+   "en": "dream",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo lá àlá burúkú lóru àná.",
+    "en": "I had a bad dream last night."
+   },
+   "register": null,
+   "notes": "lá àlá = to dream.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-oorun",
+   "yo": "òórùn",
+   "en": "smell",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òórùn oúnjẹ yìí dùn.",
+    "en": "This food smells good."
+   },
+   "register": null,
+   "notes": "Three different words: òórùn “smell”, oorun “sleep”, oòrùn “sun”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ojo-ori",
+   "yo": "ọjọ́ orí",
+   "en": "age",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọjọ́ orí kò ṣe pàtàkì.",
+    "en": "Age doesn't matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-agbara",
+   "yo": "agbára",
+   "en": "power, strength, ability",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò ní agbára láti ṣe é.",
+    "en": "He doesn't have the power to do it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ipo",
+   "yo": "ipò",
+   "en": "position, rank; state",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ipò wo ló wà nínú ìdíje náà?",
+    "en": "What position is he in the competition?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-aye",
+   "yo": "àyè",
+   "en": "room, space; chance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò sí àyè nínú ọkọ̀ mọ́.",
+    "en": "There's no more room in the bus."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ipele",
+   "yo": "ìpele",
+   "en": "level, stage",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìpele wo lo wà nínú ẹ̀kọ́ Yorùbá?",
+    "en": "What level are you at in Yoruba?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ise-akanse",
+   "yo": "iṣẹ́ àkànṣe",
+   "en": "project",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ń ṣe iṣẹ́ àkànṣe kan ní ilé-ìwé.",
+    "en": "We're doing a project at school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-idakejee",
+   "yo": "ìdákẹ́jẹ́ẹ́",
+   "en": "silence",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdákẹ́jẹ́ẹ́ wà nínú yàrá náà.",
+    "en": "There was silence in the room."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-giga",
+   "yo": "gíga",
+   "en": "height",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gíga rẹ̀ yà mí lẹ́nu.",
+    "en": "His height surprised me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-gigun",
+   "yo": "gígùn",
+   "en": "length",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gígùn aṣọ yìí kò tó.",
+    "en": "This cloth isn't long enough."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-ijinna",
+   "yo": "ìjìnnà",
+   "en": "distance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjìnnà láti ibí dé Ìbàdàn pọ̀.",
+    "en": "It's a long way from here to Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-iyara",
+   "yo": "ìyára",
+   "en": "speed",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyára ọkọ̀ náà pọ̀ jù.",
+    "en": "The car was going far too fast."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-iwuwo",
+   "yo": "ìwúwo",
+   "en": "weight",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwúwo rẹ̀ ti dínkù.",
+    "en": "His weight has gone down."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-igba-ewe",
+   "yo": "ìgbà èwe",
+   "en": "childhood",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo máa ń rántí ìgbà èwe mi.",
+    "en": "I often remember my childhood."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-M",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-asaaju",
+   "yo": "aṣáájú",
+   "en": "leader, pioneer",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Aṣáájú ni nínú iṣẹ́ ọ̀hún.",
+    "en": "He's a pioneer in that field."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-H",
+   "topic": "abstract2",
+   "audio": null
+  },
+  {
+   "id": "voc-abstract2-idagbasoke",
+   "yo": "ìdàgbàsókè",
+   "en": "development, growth",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìdàgbàsókè ìlú yìí ti yára.",
+    "en": "This town has developed quickly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H-L",
+   "topic": "abstract2",
+   "audio": null
+  }
+ ]
+}

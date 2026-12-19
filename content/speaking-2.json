@@ -1,0 +1,193 @@
+{
+ "kind": "speaking",
+ "tasks": [
+  {
+   "id": "sp-a2-4",
+   "level": "A2",
+   "title": "Jobs around the house",
+   "titleYo": "Iṣẹ́ ilé",
+   "task": "Say which chores you do, when you do them, and which one you like least.",
+   "tip": "Use máa ń for habits (Mo máa ń fọṣọ lọ́jọ́ Àbámẹ́ta) and Èmi ni mo máa ń … for “I'm the one who …”.",
+   "phrases": [
+    {
+     "id": "sp-a2-4-p1",
+     "yo": "Mo máa ń … lọ́jọ́ …",
+     "en": "I usually … on …"
+    },
+    {
+     "id": "sp-a2-4-p2",
+     "yo": "Èmi ni mo máa ń …",
+     "en": "I'm the one who …"
+    },
+    {
+     "id": "sp-a2-4-p3",
+     "yo": "Mi ò fẹ́ràn kí n máa …",
+     "en": "I don't like having to …"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-a2-4-m1",
+     "yo": "Lọ́jọ́ Àbámẹ́ta, mo máa ń fọṣọ, mo sì máa ń sá a sí oòrùn.",
+     "en": "On Saturdays I do the washing and hang it out in the sun."
+    },
+    {
+     "id": "sp-a2-4-m2",
+     "yo": "Èmi ni mo máa ń palẹ̀mọ́ ilé ìdáná lẹ́yìn oúnjẹ alẹ́.",
+     "en": "I'm the one who tidies the kitchen after dinner."
+    },
+    {
+     "id": "sp-a2-4-m3",
+     "yo": "Àbúrò mi máa ń gbálẹ̀ ní gbogbo àárọ̀.",
+     "en": "My younger brother sweeps every morning."
+    },
+    {
+     "id": "sp-a2-4-m4",
+     "yo": "Mi ò fẹ́ràn kí n máa fọ àwo rárá!",
+     "en": "I really don't like washing the dishes!"
+    }
+   ]
+  },
+  {
+   "id": "sp-b2-3",
+   "level": "B2",
+   "title": "The cost of living",
+   "titleYo": "Owó ọjà àti ìgbé ayé",
+   "task": "Talk about prices where you live: what has become more expensive, how people are coping, and one thing you think should change.",
+   "tip": "Compare then and now with tẹ́lẹ̀ … báyìí, and give your view with Lójú tèmi, …",
+   "phrases": [
+    {
+     "id": "sp-b2-3-p1",
+     "yo": "… ti gòkè ju ti tẹ́lẹ̀ lọ.",
+     "en": "… has gone up compared with before."
+    },
+    {
+     "id": "sp-b2-3-p2",
+     "yo": "Ohun tí mo máa ń rà tẹ́lẹ̀ ní … ti di … báyìí.",
+     "en": "What I used to buy for … is now …"
+    },
+    {
+     "id": "sp-b2-3-p3",
+     "yo": "Lójú tèmi, …",
+     "en": "In my view, …"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b2-3-m1",
+     "yo": "Owó oúnjẹ ti gòkè gan-an lọ́dún yìí.",
+     "en": "Food has got much more expensive this year."
+    },
+    {
+     "id": "sp-b2-3-m2",
+     "yo": "Búrẹ́dì tí mo máa ń rà ní ẹgbẹ̀rún kan tẹ́lẹ̀ ti di ẹgbẹ̀rún méjì báyìí.",
+     "en": "Bread I used to buy for a thousand is now two thousand."
+    },
+    {
+     "id": "sp-b2-3-m3",
+     "yo": "Ọ̀pọ̀ ènìyàn ti ń dín ohun tí wọ́n ń rà kù.",
+     "en": "Lots of people are cutting down on what they buy."
+    },
+    {
+     "id": "sp-b2-3-m4",
+     "yo": "Lójú tèmi, ìjọba gbọ́dọ̀ ran àwọn aláìní lọ́wọ́, kí ó sì pèsè iṣẹ́ fún àwọn ọ̀dọ́.",
+     "en": "In my view, the government must help the needy and create jobs for young people."
+    }
+   ]
+  },
+  {
+   "id": "sp-b2-4",
+   "level": "B2",
+   "title": "Report what happened",
+   "titleYo": "Ṣíṣàlàyé ohun tó ṣẹlẹ̀",
+   "task": "Report an incident (a theft, a scam or an accident) as if to the police: when and where it happened, what was taken or damaged, and what you need now.",
+   "tip": "Keep events in order with Lẹ́yìn náà … and Nígbà tí … . Use wọ́n for “someone” when you don't know who did it: Wọ́n jí fóònù mi.",
+   "phrases": [
+    {
+     "id": "sp-b2-4-p1",
+     "yo": "Mo fẹ́ fẹjọ́ sùn.",
+     "en": "I'd like to make a report."
+    },
+    {
+     "id": "sp-b2-4-p2",
+     "yo": "Ó ṣẹlẹ̀ ní nǹkan bí aago …",
+     "en": "It happened at about … o'clock."
+    },
+    {
+     "id": "sp-b2-4-p3",
+     "yo": "Wọ́n jí … mi.",
+     "en": "My … was stolen."
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b2-4-m1",
+     "yo": "Mo fẹ́ fẹjọ́ sùn. Wọ́n jí fóònù mi lánàá.",
+     "en": "I'd like to make a report. My phone was stolen yesterday."
+    },
+    {
+     "id": "sp-b2-4-m2",
+     "yo": "Ó ṣẹlẹ̀ ní nǹkan bí aago mẹ́fà ìrọ̀lẹ́, nígbà tí mo wà nínú ọkọ̀ èrò.",
+     "en": "It happened at about six in the evening, while I was on the bus."
+    },
+    {
+     "id": "sp-b2-4-m3",
+     "yo": "Ọkùnrin kan fara kàn mí, lẹ́yìn náà ni mo rí i pé fóònù mi ti lọ.",
+     "en": "A man brushed against me, and after that I noticed my phone had gone."
+    },
+    {
+     "id": "sp-b2-4-m4",
+     "yo": "Ṣé ẹ lè kọ ìwé ẹ̀rí fún mi? Ilé iṣẹ́ fóònù mi ń béèrè rẹ̀.",
+     "en": "Could you write me a report? My phone company is asking for one."
+    }
+   ]
+  },
+  {
+   "id": "sp-b2-5",
+   "level": "B2",
+   "title": "Chair a short meeting",
+   "titleYo": "Ṣíṣe alága ìpàdé",
+   "task": "Open a short meeting (of a club, a family or your neighbours), say what it's about, invite views, and sum up what was agreed.",
+   "tip": "Open with Ẹ káàbọ̀ and the matter (Ọ̀rọ̀ … ló gbé wa dé ibí), invite people with Kí ni èrò yín?, and close with Ní àkópọ̀, …",
+   "phrases": [
+    {
+     "id": "sp-b2-5-p1",
+     "yo": "Ọ̀rọ̀ … ló gbé wa dé ibí.",
+     "en": "It's the matter of … that brings us here."
+    },
+    {
+     "id": "sp-b2-5-p2",
+     "yo": "Kí ni èrò yín lórí èyí?",
+     "en": "What do you think about this?"
+    },
+    {
+     "id": "sp-b2-5-p3",
+     "yo": "Ní àkópọ̀, …",
+     "en": "To sum up, …"
+    }
+   ],
+   "model": [
+    {
+     "id": "sp-b2-5-m1",
+     "yo": "Ẹ káàbọ̀ gbogbo yín. Ọ̀rọ̀ ayẹyẹ ọdún ẹgbẹ́ wa ló gbé wa dé ibí.",
+     "en": "Welcome, everyone. It's our club's annual celebration that brings us here."
+    },
+    {
+     "id": "sp-b2-5-m2",
+     "yo": "Ẹ jẹ́ ká kọ́kọ́ pinnu ọjọ́ tí a máa ṣe é.",
+     "en": "Let's first decide on the date."
+    },
+    {
+     "id": "sp-b2-5-m3",
+     "yo": "Kí ni èrò yín? Ẹnìkọ̀ọ̀kan lè sọ̀rọ̀.",
+     "en": "What do you think? Each of you can speak."
+    },
+    {
+     "id": "sp-b2-5-m4",
+     "yo": "Ní àkópọ̀: a fẹnukò lórí Àbámẹ́ta tó ń bọ̀, Ìyá Túndé ni yóò sì ṣe àmójútó owó.",
+     "en": "To sum up: we've agreed on next Saturday, and Ìyá Túndé will look after the money."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,554 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "ceremonies",
+  "title": "Ceremonies and celebrations",
+  "titleYo": "Ayẹyẹ àti ọdún",
+  "level": "B1",
+  "order": 31,
+  "desc": "Naming ceremonies, weddings, funerals, chieftaincy and festivals, and the well-wishing formulas people say at each.",
+  "notes": "Almost every occasion has its own Ẹ kú … greeting. At a party, guests say Ẹ kú ìnáwó (well done for the expense) to the hosts; at a festival, Ẹ kú ọdún; after a death, Ẹ kú ọ̀fọ̀ or Ẹ pẹ̀lẹ́ o. The usual reply is Ẹ ṣé or Àṣẹ / Àmín to a prayer."
+ },
+ "words": [
+  {
+   "id": "voc-ceremonies-ariya",
+   "yo": "àríyá",
+   "en": "party",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àríyá ńlá wà nílé wọn lọ́jọ́ Àbámẹ́ta.",
+    "en": "There's a big party at their house on Saturday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-e-ku-ayeye-o",
+   "yo": "Ẹ kú ayẹyẹ o!",
+   "en": "congratulations on the celebration",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú ayẹyẹ o, ìyá!",
+    "en": "Congratulations, ma'am!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-M-M M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-e-ku-inawo-o",
+   "yo": "Ẹ kú ìnáwó o!",
+   "en": "well done for hosting (said to hosts)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú ìnáwó o, ẹ ṣé gan-an fún oúnjẹ.",
+    "en": "Well done for hosting, thank you so much for the food."
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H L-H-H M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-e-ku-ori-ire",
+   "yo": "Ẹ kú orí ire!",
+   "en": "congratulations (on good fortune)",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú orí ire o! Ọmọ tuntun dé!",
+    "en": "Congratulations! A new baby has arrived!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H M-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-iwure",
+   "yo": "ìwúre",
+   "en": "blessing, prayers for good fortune",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn àgbà ṣe ìwúre fún ọmọ tuntun náà.",
+    "en": "The elders said blessings over the new baby."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-isomoloruko",
+   "yo": "ìsọmọlórúkọ",
+   "en": "naming ceremony",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìsọmọlórúkọ ọmọ náà máa wáyé lọ́jọ́ kẹjọ.",
+    "en": "The baby's naming ceremony will take place on the eighth day."
+   },
+   "register": null,
+   "notes": "Traditionally on the seventh day for a girl and the ninth for a boy (eighth for twins); today many families simply hold it on the eighth day.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-H-H-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-oruko-amutorunwa",
+   "yo": "orúkọ àmútọ̀runwá",
+   "en": "name given by circumstances of birth (e.g. Táíwò, Kẹ́hìndé, Ìdòwú)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Táíwò jẹ́ orúkọ àmútọ̀runwá.",
+    "en": "Táíwò is a name that comes with the child from heaven."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "M-H-M L-H-L-M-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-idana",
+   "yo": "ìdána",
+   "en": "(traditional) engagement, bride-price ceremony",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdána wọn ni ọjọ́ Ẹtì.",
+    "en": "Their engagement ceremony is on Friday."
+   },
+   "register": null,
+   "notes": "Not ìdáná (cooking).",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-tokotaya",
+   "yo": "tọkọtaya",
+   "en": "married couple",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Tọkọtaya náà ń gbé ní Èkó.",
+    "en": "The couple live in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-oku",
+   "yo": "òkú",
+   "en": "corpse; the deceased",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n sin òkú náà ní ilé rẹ̀.",
+    "en": "They buried the deceased at his house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-sin",
+   "yo": "sin",
+   "en": "bury",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀la ni wọ́n máa sin ín.",
+    "en": "They'll bury him tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-ofo",
+   "yo": "ọ̀fọ̀",
+   "en": "mourning, bereavement",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé wọn wà ní ọ̀fọ̀.",
+    "en": "Their household is in mourning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-iranti",
+   "yo": "ìrántí",
+   "en": "remembrance, memorial",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A ṣe ìrántí ọdún kan fún ìyá wa.",
+    "en": "We held a one-year memorial for our mother."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-ijoye",
+   "yo": "ìjòyè",
+   "en": "chief",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjòyè náà wọ agbádá ńlá.",
+    "en": "The chief wore a big agbada."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-e-ku-odun-o",
+   "yo": "Ẹ kú ọdún o!",
+   "en": "happy festival / happy holidays",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọdún o, bàbá!",
+    "en": "Happy holidays, sir!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-H M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-eegun",
+   "yo": "eégún",
+   "en": "masquerade (egúngún)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn eégún jáde lónìí.",
+    "en": "The masquerades came out today."
+   },
+   "register": null,
+   "notes": "Also written egúngún.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-eye",
+   "yo": "ẹ̀yẹ",
+   "en": "honour, tribute",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ṣe ẹ̀yẹ ìkẹyìn fún un.",
+    "en": "They paid him a last tribute."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-sajoyo",
+   "yo": "ṣàjọyọ̀",
+   "en": "celebrate (together)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣàjọyọ̀ ọjọ́ ìbí rẹ̀.",
+    "en": "We celebrated her birthday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-ikini",
+   "yo": "ìkíni",
+   "en": "greeting; congratulation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ gba ìkíni wa.",
+    "en": "Accept our greetings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-igbeyawo-ibile",
+   "yo": "ìgbéyàwó ìbílẹ̀",
+   "en": "traditional wedding",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbéyàwó ìbílẹ̀ wọn ni ọjọ́ Àbámẹ́ta.",
+    "en": "Their traditional wedding is on Saturday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H L-H-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-iyawo-tuntun",
+   "yo": "ìyàwó tuntun",
+   "en": "bride",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyàwó tuntun wọ aṣọ funfun.",
+    "en": "The bride wore white."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H M-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-oko-iyawo",
+   "yo": "ọkọ ìyàwó",
+   "en": "bridegroom",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ ìyàwó dọ̀bálẹ̀ fún àwọn àna rẹ̀.",
+    "en": "The groom prostrated before his in-laws."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-ebi",
+   "yo": "ẹbí",
+   "en": "extended family, relatives",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo ẹbí ló pésẹ̀ síbi ayẹyẹ náà.",
+    "en": "The whole family turned up for the celebration."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-alejo-pataki",
+   "yo": "àlejò pàtàkì",
+   "en": "guest of honour",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gómìnà ni àlejò pàtàkì níbi ayẹyẹ náà.",
+    "en": "The governor was the guest of honour at the ceremony."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L L-L-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-omo-tuntun",
+   "yo": "ọmọ tuntun",
+   "en": "newborn baby",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ kú àbọ̀ ọmọ tuntun!",
+    "en": "Welcome to the new baby!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "M-M M-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-oye-jije",
+   "yo": "oyè jíjẹ",
+   "en": "installation as chief",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Oyè jíjẹ rẹ̀ máa wáyé lọ́dún tó ń bọ̀.",
+    "en": "His installation as chief will take place next year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L H-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-oba",
+   "yo": "ọba",
+   "en": "king, traditional ruler",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọba ìlú náà wà níbi ayẹyẹ.",
+    "en": "The town's king was at the celebration."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-odun-keresimesi",
+   "yo": "ọdún Kérésìmesì",
+   "en": "Christmas",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A lọ sí abúlé fún ọdún Kérésìmesì.",
+    "en": "We went to the village for Christmas."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-H-L-M-L",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-odun-ileya",
+   "yo": "ọdún Ìléyá",
+   "en": "Eid al-Adha (festival of the ram)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n pa àgbò fún ọdún Ìléyá.",
+    "en": "They slaughtered a ram for Eid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "M-H L-H-H",
+   "topic": "ceremonies",
+   "audio": null
+  },
+  {
+   "id": "voc-ceremonies-ase",
+   "yo": "Àṣẹ",
+   "en": "Amen, so be it (reply to a prayer)",
+   "pos": "interjection",
+   "level": "A2",
+   "example": {
+    "yo": "“Ọlọ́run á bù kún yín.” “Àṣẹ!”",
+    "en": "“God will bless you.” “Amen!”"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "ceremonies",
+   "audio": null
+  }
+ ]
+}

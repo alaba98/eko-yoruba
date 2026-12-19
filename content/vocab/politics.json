@@ -1,0 +1,590 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "politics",
+  "title": "News and politics",
+  "titleYo": "Ìròyìn àti òṣèlú",
+  "level": "B2",
+  "order": 18,
+  "desc": "Government, elections, law and the language of the news.",
+  "notes": "Yoruba radio and TV news use formal coinages like these. In conversation people often switch to English for political terms; both are worth knowing."
+ },
+ "words": [
+  {
+   "id": "voc-politics-oselu",
+   "yo": "òṣèlú",
+   "en": "politics",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Mi ò fẹ́ràn ọ̀rọ̀ òṣèlú.",
+    "en": "I don't like talking politics."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-oloselu",
+   "yo": "olóṣèlú",
+   "en": "politician",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn olóṣèlú ṣèlérí púpọ̀.",
+    "en": "The politicians made many promises."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ijoba",
+   "yo": "ìjọba",
+   "en": "government",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjọba ti kéde òfin tuntun.",
+    "en": "The government has announced a new law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-idibo",
+   "yo": "ìdìbò",
+   "en": "election",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìdìbò máa wáyé lóṣù tó ń bọ̀.",
+    "en": "The election will be held next month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-dibo",
+   "yo": "dìbò",
+   "en": "vote",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ṣé o ti dìbò?",
+    "en": "Have you voted?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-egbe-oselu",
+   "yo": "ẹgbẹ́ òṣèlú",
+   "en": "political party",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ òṣèlú mélòó ló ń kópa?",
+    "en": "How many parties are taking part?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-aare",
+   "yo": "ààrẹ",
+   "en": "president",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ààrẹ ṣe ìbẹ̀wò sí ìlú náà.",
+    "en": "The president visited the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-gomina",
+   "yo": "gómìnà",
+   "en": "governor",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gómìnà ìpínlẹ̀ Ọ̀yọ́ bá àwọn oníròyìn sọ̀rọ̀.",
+    "en": "The governor of Oyo State spoke to journalists."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ipinle",
+   "yo": "ìpínlẹ̀",
+   "en": "state",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìpínlẹ̀ mẹ́rìndínlógójì ló wà ní Nàìjíríà.",
+    "en": "There are thirty-six states in Nigeria."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-orile-ede",
+   "yo": "orílẹ̀-èdè",
+   "en": "country, nation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Orílẹ̀-èdè wa ní àṣà púpọ̀.",
+    "en": "Our country has many cultures."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ofin",
+   "yo": "òfin",
+   "en": "law",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó rú òfin.",
+    "en": "He broke the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ile-asofin",
+   "yo": "ilé aṣòfin",
+   "en": "legislature, parliament",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé aṣòfin fọwọ́ sí àbá náà.",
+    "en": "The legislature passed the bill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-iwe-iroyin",
+   "yo": "ìwé ìròyìn",
+   "en": "newspaper",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ka ìwé ìròyìn láàárọ̀.",
+    "en": "I read the newspaper this morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-oniroyin",
+   "yo": "oníròyìn",
+   "en": "journalist",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Oníròyìn náà béèrè ìbéèrè pàtàkì.",
+    "en": "The journalist asked an important question."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ikede",
+   "yo": "ìkéde",
+   "en": "announcement",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkéde pàtàkì kan wà lórí rédíò.",
+    "en": "There's an important announcement on the radio."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ifehonuhan",
+   "yo": "ìfẹ̀hónúhàn",
+   "en": "protest",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìfẹ̀hónúhàn wáyé ní Èkó.",
+    "en": "A protest took place in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-iwa-ibaje",
+   "yo": "ìwà ìbàjẹ́",
+   "en": "corruption",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà ìbàjẹ́ ń ba orílẹ̀-èdè jẹ́.",
+    "en": "Corruption is ruining the country."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-oro-aje",
+   "yo": "ọ̀rọ̀ ajé",
+   "en": "the economy",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rọ̀ ajé ń le sí i.",
+    "en": "The economy is getting harder."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-owon-gogo",
+   "yo": "ọ̀wọ́n gógó",
+   "en": "high prices, scarcity",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀wọ́n gógó ọjà ń ni àwọn ará ìlú lára.",
+    "en": "High prices are hurting ordinary people."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-H H-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ominira",
+   "yo": "òmìnira",
+   "en": "freedom; independence",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Nàìjíríà gba òmìnira ní ọdún 1960.",
+    "en": "Nigeria gained independence in 1960."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-eto",
+   "yo": "ẹ̀tọ́",
+   "en": "right (entitlement)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ̀tọ́ wa ni láti dìbò.",
+    "en": "It's our right to vote."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-alaafia",
+   "yo": "àlàáfíà",
+   "en": "peace; wellbeing",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A fẹ́ àlàáfíà.",
+    "en": "We want peace."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ogun",
+   "yo": "ogun",
+   "en": "war",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ogun kò dára fún ẹnikẹ́ni.",
+    "en": "War is good for no one."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ijiroro",
+   "yo": "ìjíròrò",
+   "en": "discussion, debate",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjíròrò náà gbóná.",
+    "en": "The debate was heated."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ipinnu",
+   "yo": "ìpinnu",
+   "en": "decision",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba ti ṣe ìpinnu.",
+    "en": "The government has made a decision."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ojuse",
+   "yo": "ojúṣe",
+   "en": "duty, responsibility",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ojúṣe ìjọba ni láti dáàbò bo àwọn ará ìlú.",
+    "en": "It is the government's duty to protect citizens."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ilosiwaju",
+   "yo": "ìlọsíwájú",
+   "en": "progress, development",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo wa la fẹ́ ìlọsíwájú.",
+    "en": "We all want progress."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-isoro",
+   "yo": "ìṣòro",
+   "en": "problem",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni ìṣòro náà?",
+    "en": "What's the problem?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-ojutuu",
+   "yo": "ojútùú",
+   "en": "solution",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A gbọ́dọ̀ wá ojútùú.",
+    "en": "We must find a solution."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-abajade",
+   "yo": "àbájáde",
+   "en": "result, outcome",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àbájáde ìdìbò ti jáde.",
+    "en": "The election results are out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-M",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-esun",
+   "yo": "ẹ̀sùn",
+   "en": "accusation, charge",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fi ẹ̀sùn kàn án.",
+    "en": "They accused him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "politics",
+   "audio": null
+  },
+  {
+   "id": "voc-politics-gbajumo",
+   "yo": "gbajúmọ̀",
+   "en": "famous, popular",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Olórin náà gbajúmọ̀ gan-an.",
+    "en": "The singer is very popular."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "politics",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,1035 @@
+{
+ "kind": "readings",
+ "readings": [
+  {
+   "id": "r-a2-train",
+   "level": "A2",
+   "title": "Yoruba on the train",
+   "titleYo": "Yorùbá lórí ọkọ̀ ojú irin",
+   "summary": "Dàpọ̀ grew up abroad speaking English. Now he learns his parents' language on the train to work, and one morning someone answers him.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-train-s1",
+      "yo": "Dàpọ̀ ń gbé ní ìlú ńlá kan ní Yúróòpù.",
+      "en": "Dàpọ̀ lives in a big city in Europe."
+     },
+     {
+      "id": "r-a2-train-s2",
+      "yo": "Ó máa ń wọ ọkọ̀ ojú irin lọ síbi iṣẹ́ lójoojúmọ́.",
+      "en": "He takes the train to work every day."
+     },
+     {
+      "id": "r-a2-train-s3",
+      "yo": "Ìrìn àjò náà máa ń gba wákàtí kan.",
+      "en": "The journey takes an hour."
+     }
+    ],
+    [
+     {
+      "id": "r-a2-train-s4",
+      "yo": "Dípò kí ó máa sùn, ó máa ń kọ́ Yorùbá lórí fóònù rẹ̀.",
+      "en": "Instead of sleeping, he learns Yoruba on his phone."
+     },
+     {
+      "id": "r-a2-train-s5",
+      "yo": "Ọmọ Yorùbá ni bàbá àti ìyá rẹ̀, ṣùgbọ́n Gẹ̀ẹ́sì ni wọ́n máa ń bá a sọ nílé.",
+      "en": "His father and mother are Yoruba, but they spoke English with him at home."
+     },
+     {
+      "id": "r-a2-train-s6",
+      "yo": "Ní báyìí, ó fẹ́ gbọ́ èdè àwọn òbí rẹ̀.",
+      "en": "Now he wants to understand his parents' language."
+     },
+     {
+      "id": "r-a2-train-s7",
+      "yo": "Ó máa ń tẹ́tí sí àwọn ọ̀rọ̀, ó sì máa ń sọ wọ́n jáde jẹ́jẹ́.",
+      "en": "He listens to the words and says them out quietly."
+     }
+    ],
+    [
+     {
+      "id": "r-a2-train-s8",
+      "yo": "Lọ́jọ́ kan, obìnrin kan tó jókòó lẹ́gbẹ̀ẹ́ rẹ̀ gbọ́ ohun tó ń sọ.",
+      "en": "One day, a woman sitting next to him heard what he was saying."
+     },
+     {
+      "id": "r-a2-train-s9",
+      "yo": "Ó rẹ́rìn-ín, ó sì kí i pé, “Ẹ káàárọ̀! Ṣé Yorùbá lẹ ń kọ́?”",
+      "en": "She smiled and greeted him: “Good morning! Are you learning Yoruba?”"
+     },
+     {
+      "id": "r-a2-train-s10",
+      "yo": "Inú Dàpọ̀ dùn gan-an. Ó dáhùn pé, “Bẹ́ẹ̀ ni, mo ṣì ń kọ́ ọ.”",
+      "en": "Dàpọ̀ was delighted. He answered: “Yes, I'm still learning it.”"
+     },
+     {
+      "id": "r-a2-train-s11",
+      "yo": "Láti ọjọ́ náà, wọ́n máa ń sọ Yorùbá díẹ̀ lórí ọkọ̀ ní gbogbo àárọ̀.",
+      "en": "Since that day, they speak a little Yoruba on the train every morning."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọkọ̀ ojú irin",
+     "en": "train",
+     "id": "r-a2-train-g1"
+    },
+    {
+     "yo": "lójoojúmọ́",
+     "en": "every day",
+     "id": "r-a2-train-g2"
+    },
+    {
+     "yo": "dípò",
+     "en": "instead of",
+     "id": "r-a2-train-g3"
+    },
+    {
+     "yo": "òbí",
+     "en": "parent",
+     "id": "r-a2-train-g4"
+    },
+    {
+     "yo": "jẹ́jẹ́",
+     "en": "quietly, gently",
+     "id": "r-a2-train-g5"
+    },
+    {
+     "yo": "lẹ́gbẹ̀ẹ́",
+     "en": "beside, next to",
+     "id": "r-a2-train-g6"
+    },
+    {
+     "yo": "kí",
+     "en": "greet",
+     "id": "r-a2-train-g7"
+    },
+    {
+     "yo": "dáhùn",
+     "en": "answer",
+     "id": "r-a2-train-g8"
+    },
+    {
+     "yo": "ṣì",
+     "en": "still",
+     "id": "r-a2-train-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "How does Dàpọ̀ get to work?",
+     "o": [
+      "By train",
+      "By bus",
+      "On foot"
+     ],
+     "a": "By train"
+    },
+    {
+     "t": "choice",
+     "q": "What does he do on the journey?",
+     "o": [
+      "He learns Yoruba on his phone",
+      "He sleeps",
+      "He reads the news"
+     ],
+     "a": "He learns Yoruba on his phone"
+    },
+    {
+     "t": "choice",
+     "q": "Which language did his parents speak with him at home?",
+     "o": [
+      "English",
+      "Yoruba",
+      "French"
+     ],
+     "a": "English"
+    },
+    {
+     "t": "choice",
+     "q": "Who spoke to him one morning?",
+     "o": [
+      "A woman sitting next to him",
+      "The driver",
+      "His boss"
+     ],
+     "a": "A woman sitting next to him"
+    },
+    {
+     "t": "choice",
+     "q": "What happens every morning now?",
+     "o": [
+      "They speak a little Yoruba together",
+      "They read books together",
+      "They sleep on the train"
+     ],
+     "a": "They speak a little Yoruba together"
+    }
+   ]
+  },
+  {
+   "id": "r-a2-wedding",
+   "level": "A2",
+   "title": "A wedding in the family",
+   "titleYo": "Ìgbéyàwó nínú ìdílé",
+   "summary": "The writer's sister is getting married: how the couple met, the family cloth, the preparations and what happens at the traditional wedding.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-wedding-s1",
+      "yo": "Ẹ̀gbọ́n mi obìnrin, Bùkọ́lá, máa ṣe ìgbéyàwó ní oṣù tó ń bọ̀.",
+      "en": "My older sister, Bùkọ́lá, is getting married next month."
+     },
+     {
+      "id": "r-a2-wedding-s2",
+      "yo": "Ọkọ rẹ̀ ọjọ́ iwájú ń jẹ́ Ṣẹ́gun.",
+      "en": "Her husband-to-be is called Ṣẹ́gun."
+     },
+     {
+      "id": "r-a2-wedding-s3",
+      "yo": "Wọ́n pàdé ní yunifásítì ní ọdún márùn-ún sẹ́yìn.",
+      "en": "They met at university five years ago."
+     }
+    ],
+    [
+     {
+      "id": "r-a2-wedding-s4",
+      "yo": "Ìdílé méjèèjì ti yan aṣọ ẹbí: aṣọ òkè aláwọ̀ ewé àti góòlù.",
+      "en": "Both families have chosen the family cloth: green and gold aṣọ òkè."
+     },
+     {
+      "id": "r-a2-wedding-s5",
+      "yo": "Gbogbo wa máa wọ aṣọ kan náà ní ọjọ́ náà.",
+      "en": "We'll all wear the same cloth on the day."
+     },
+     {
+      "id": "r-a2-wedding-s6",
+      "yo": "Ìyá mi ti ń ra oúnjẹ àti ohun mímu fún ọ̀pọ̀lọpọ̀ àlejò.",
+      "en": "My mother has been buying food and drinks for lots of guests."
+     }
+    ],
+    [
+     {
+      "id": "r-a2-wedding-s7",
+      "yo": "Ní ọjọ́ ìgbéyàwó ìbílẹ̀, ìdílé ọkọ yóò wá sí ilé wa.",
+      "en": "On the day of the traditional wedding, the groom's family will come to our house."
+     },
+     {
+      "id": "r-a2-wedding-s8",
+      "yo": "Ṣẹ́gun àti àwọn ọ̀rẹ́ rẹ̀ máa dọ̀bálẹ̀ fún àwọn òbí wa.",
+      "en": "Ṣẹ́gun and his friends will prostrate before our parents."
+     },
+     {
+      "id": "r-a2-wedding-s9",
+      "yo": "Lẹ́yìn náà, a máa jẹun, a máa jó, a sì máa gbàdúrà fún wọn.",
+      "en": "After that, we'll eat, dance and pray for them."
+     },
+     {
+      "id": "r-a2-wedding-s10",
+      "yo": "Mo ti ń kọ́ ijó tuntun kan fún ọjọ́ náà!",
+      "en": "I've been learning a new dance for the day!"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ìgbéyàwó",
+     "en": "wedding, marriage",
+     "id": "r-a2-wedding-g1"
+    },
+    {
+     "yo": "ọjọ́ iwájú",
+     "en": "the future",
+     "id": "r-a2-wedding-g2"
+    },
+    {
+     "yo": "sẹ́yìn",
+     "en": "ago",
+     "id": "r-a2-wedding-g3"
+    },
+    {
+     "yo": "aṣọ ẹbí",
+     "en": "family cloth worn by a group at an event",
+     "id": "r-a2-wedding-g4"
+    },
+    {
+     "yo": "aláwọ̀ ewé",
+     "en": "green",
+     "id": "r-a2-wedding-g5"
+    },
+    {
+     "yo": "àlejò",
+     "en": "guest",
+     "id": "r-a2-wedding-g6"
+    },
+    {
+     "yo": "ìgbéyàwó ìbílẹ̀",
+     "en": "traditional wedding",
+     "id": "r-a2-wedding-g7"
+    },
+    {
+     "yo": "dọ̀bálẹ̀",
+     "en": "prostrate (to greet)",
+     "id": "r-a2-wedding-g8"
+    },
+    {
+     "yo": "ijó",
+     "en": "dance",
+     "id": "r-a2-wedding-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Who is getting married?",
+     "o": [
+      "The writer's older sister",
+      "The writer's mother",
+      "The writer"
+     ],
+     "a": "The writer's older sister"
+    },
+    {
+     "t": "choice",
+     "q": "Where did the couple meet?",
+     "o": [
+      "At university",
+      "At the market",
+      "At a wedding"
+     ],
+     "a": "At university"
+    },
+    {
+     "t": "choice",
+     "q": "What colour is the family cloth?",
+     "o": [
+      "Green and gold",
+      "Red and white",
+      "Blue"
+     ],
+     "a": "Green and gold"
+    },
+    {
+     "t": "choice",
+     "q": "What will Ṣẹ́gun and his friends do?",
+     "o": [
+      "Prostrate before the bride's parents",
+      "Sing a song",
+      "Cook the food"
+     ],
+     "a": "Prostrate before the bride's parents"
+    },
+    {
+     "t": "choice",
+     "q": "What has the writer been learning?",
+     "o": [
+      "A new dance",
+      "To cook",
+      "A song"
+     ],
+     "a": "A new dance"
+    }
+   ]
+  },
+  {
+   "id": "r-b1-folktales",
+   "level": "B1",
+   "title": "Stories by moonlight",
+   "titleYo": "Àlọ́ lábẹ́ òṣùpá",
+   "summary": "The writer remembers village holidays: no electricity, children gathering in the moonlight, and a grandmother's tales of the cunning Tortoise.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-b1-folktales-s1",
+      "yo": "Nígbà tí mo wà lọ́mọdé, mo máa ń lo ìsinmi ilé-ìwé ní abúlé ìyá ìyá mi.",
+      "en": "When I was a child, I used to spend the school holidays in my grandmother's village."
+     },
+     {
+      "id": "r-b1-folktales-s2",
+      "yo": "Kò sí iná mànàmáná níbẹ̀, nítorí náà alẹ́ máa ń ṣókùnkùn biribiri.",
+      "en": "There was no electricity there, so the nights were pitch dark."
+     },
+     {
+      "id": "r-b1-folktales-s3",
+      "yo": "Ṣùgbọ́n tí òṣùpá bá yọ, gbogbo àwọn ọmọdé máa ń péjọ sí àgbàlá.",
+      "en": "But when the moon came out, all the children would gather in the courtyard."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-folktales-s4",
+      "yo": "Ìyá ìyá mi máa ń jókòó sórí àga kékeré kan, ó sì máa ń bẹ̀rẹ̀ àlọ́.",
+      "en": "My grandmother would sit on a little stool and begin a story."
+     },
+     {
+      "id": "r-b1-folktales-s5",
+      "yo": "Ó máa ń sọ pé, “Ààlọ́ o!” àwa náà sì máa ń dáhùn pé, “Ààlọ̀!”",
+      "en": "She would say “Ààlọ́ o!” and we would answer “Ààlọ̀!”",
+      "verify": true
+     },
+     {
+      "id": "r-b1-folktales-s6",
+      "yo": "Ọ̀pọ̀ àlọ́ rẹ̀ jẹ́ nípa Ìjàpá, ẹranko ọlọ́gbọ́n àrékérekè tó máa ń tan àwọn ẹranko yòókù jẹ.",
+      "en": "Many of her stories were about Tortoise, a cunning animal who tricked the other animals."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-folktales-s7",
+      "yo": "Ní òpin gbogbo àlọ́, ẹ̀kọ́ kan máa ń wà.",
+      "en": "At the end of every story there was a lesson."
+     },
+     {
+      "id": "r-b1-folktales-s8",
+      "yo": "Bí àpẹẹrẹ, ìwọra Ìjàpá máa ń kó o sínú wàhálà.",
+      "en": "For example, Tortoise's greed always got him into trouble."
+     },
+     {
+      "id": "r-b1-folktales-s9",
+      "yo": "Ní báyìí tí mo ti dàgbà, mo mọ̀ pé àwọn àlọ́ yẹn kọ́ mi ní ìwà rere.",
+      "en": "Now that I'm grown up, I know those stories taught me good character."
+     },
+     {
+      "id": "r-b1-folktales-s10",
+      "yo": "Mo fẹ́ sọ wọ́n fún àwọn ọmọ tèmi náà.",
+      "en": "I want to tell them to my own children too."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "àlọ́",
+     "en": "folktale, story told for children",
+     "id": "r-b1-folktales-g1"
+    },
+    {
+     "yo": "òṣùpá",
+     "en": "moon",
+     "id": "r-b1-folktales-g2"
+    },
+    {
+     "yo": "iná mànàmáná",
+     "en": "electricity",
+     "id": "r-b1-folktales-g3"
+    },
+    {
+     "yo": "biribiri",
+     "en": "pitch dark (ideophone)",
+     "id": "r-b1-folktales-g4"
+    },
+    {
+     "yo": "péjọ",
+     "en": "gather",
+     "id": "r-b1-folktales-g5"
+    },
+    {
+     "yo": "àgbàlá",
+     "en": "courtyard, yard",
+     "id": "r-b1-folktales-g6"
+    },
+    {
+     "yo": "ọlọ́gbọ́n àrékérekè",
+     "en": "cunning, crafty",
+     "id": "r-b1-folktales-g7"
+    },
+    {
+     "yo": "ìwọra",
+     "en": "greed",
+     "id": "r-b1-folktales-g8"
+    },
+    {
+     "yo": "ẹ̀kọ́",
+     "en": "lesson",
+     "id": "r-b1-folktales-g9"
+    },
+    {
+     "yo": "ìwà rere",
+     "en": "good character",
+     "id": "r-b1-folktales-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Where did the writer spend the school holidays?",
+     "o": [
+      "In the grandmother's village",
+      "In Lagos",
+      "At a boarding school"
+     ],
+     "a": "In the grandmother's village"
+    },
+    {
+     "t": "choice",
+     "q": "When did the children gather?",
+     "o": [
+      "When the moon came out",
+      "At midday",
+      "On Sunday mornings"
+     ],
+     "a": "When the moon came out"
+    },
+    {
+     "t": "choice",
+     "q": "Who were many of the stories about?",
+     "o": [
+      "Tortoise",
+      "A king",
+      "A hunter"
+     ],
+     "a": "Tortoise"
+    },
+    {
+     "t": "choice",
+     "q": "What usually got Tortoise into trouble?",
+     "o": [
+      "His greed",
+      "His laziness",
+      "His friends"
+     ],
+     "a": "His greed"
+    },
+    {
+     "t": "choice",
+     "q": "What does the writer want to do now?",
+     "o": [
+      "Tell the stories to their own children",
+      "Write a book about Tortoise",
+      "Move to the village"
+     ],
+     "a": "Tell the stories to their own children"
+    }
+   ]
+  },
+  {
+   "id": "r-b1-call-home",
+   "level": "B1",
+   "title": "A call from home",
+   "titleYo": "Ìpè láti ilé",
+   "summary": "An uncle calls from Ibadan. For the first time the writer answers in Yoruba, and the conversation that follows changes their plans.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-b1-call-home-s1",
+      "yo": "Ní àná, ẹ̀gbọ́n bàbá mi pè mí láti Ìbàdàn.",
+      "en": "Yesterday my father's older brother called me from Ibadan."
+     },
+     {
+      "id": "r-b1-call-home-s2",
+      "yo": "Bí ó ṣe máa ń ṣe tẹ́lẹ̀, ó bẹ̀rẹ̀ sí í sọ Yorùbá; ní gbogbo ìgbà, Gẹ̀ẹ́sì ni mo fi ń dá a lóhùn.",
+      "en": "As he always does, he started speaking Yoruba; every time before, I had answered him in English."
+     },
+     {
+      "id": "r-b1-call-home-s3",
+      "yo": "Ṣùgbọ́n lọ́tẹ̀ yìí, mo pinnu láti gbìyànjú.",
+      "en": "But this time, I decided to try."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-call-home-s4",
+      "yo": "Mo ní, “Ẹ káàsán sà. Ṣé dáadáa lẹ wà?”",
+      "en": "I said: “Good afternoon, sir. Are you well?”"
+     },
+     {
+      "id": "r-b1-call-home-s5",
+      "yo": "Ẹnu yà á gan-an. Ó rẹ́rìn-ín, ó sì ní, “Háà! Ọmọ wa ti ń gbọ́ Yorùbá!”",
+      "en": "He was amazed. He laughed and said: “Oh! Our child understands Yoruba now!”"
+     },
+     {
+      "id": "r-b1-call-home-s6",
+      "yo": "A sọ̀rọ̀ fún ìṣẹ́jú mẹ́wàá.",
+      "en": "We talked for ten minutes."
+     },
+     {
+      "id": "r-b1-call-home-s7",
+      "yo": "Mi ò gbọ́ gbogbo ohun tó sọ, ṣùgbọ́n mo gbọ́ èyí tó pọ̀ jù.",
+      "en": "I didn't understand everything he said, but I understood most of it."
+     }
+    ],
+    [
+     {
+      "id": "r-b1-call-home-s8",
+      "yo": "Nígbà tí mi ò bá gbọ́ nǹkan, mo máa ń sọ pé, “Ẹ jọ̀ọ́, ẹ rọra sọ̀rọ̀.”",
+      "en": "Whenever I didn't understand something, I said: “Please speak slowly.”"
+     },
+     {
+      "id": "r-b1-call-home-s9",
+      "yo": "Ó ṣe sùúrù fún mi, ó sì ń tún àwọn ọ̀rọ̀ kan sọ.",
+      "en": "He was patient with me and repeated some words."
+     },
+     {
+      "id": "r-b1-call-home-s10",
+      "yo": "Kí ó tó gbé fóònù sílẹ̀, ó ní, “Ìgbà tí o bá wá sílé, Yorùbá nìkan la máa sọ!”",
+      "en": "Before he hung up, he said: “When you come home, we'll speak nothing but Yoruba!”"
+     },
+     {
+      "id": "r-b1-call-home-s11",
+      "yo": "Mo ti bẹ̀rẹ̀ sí í múra sílẹ̀.",
+      "en": "I've started getting ready."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ẹ̀gbọ́n bàbá",
+     "en": "father's older brother (uncle)",
+     "id": "r-b1-call-home-g1"
+    },
+    {
+     "yo": "dá … lóhùn",
+     "en": "answer (someone)",
+     "id": "r-b1-call-home-g2"
+    },
+    {
+     "yo": "lọ́tẹ̀ yìí",
+     "en": "this time",
+     "id": "r-b1-call-home-g3"
+    },
+    {
+     "yo": "pinnu",
+     "en": "decide",
+     "id": "r-b1-call-home-g4"
+    },
+    {
+     "yo": "ẹnu yà á",
+     "en": "he was amazed",
+     "id": "r-b1-call-home-g5"
+    },
+    {
+     "yo": "èyí tó pọ̀ jù",
+     "en": "most of it",
+     "id": "r-b1-call-home-g6"
+    },
+    {
+     "yo": "ṣe sùúrù",
+     "en": "be patient",
+     "id": "r-b1-call-home-g7"
+    },
+    {
+     "yo": "gbé fóònù sílẹ̀",
+     "en": "hang up the phone",
+     "id": "r-b1-call-home-g8"
+    },
+    {
+     "yo": "múra sílẹ̀",
+     "en": "get ready, prepare",
+     "id": "r-b1-call-home-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Who called the writer?",
+     "o": [
+      "The father's older brother",
+      "An old school friend",
+      "The writer's boss"
+     ],
+     "a": "The father's older brother"
+    },
+    {
+     "t": "choice",
+     "q": "How had the writer always answered before?",
+     "o": [
+      "In English",
+      "In Yoruba",
+      "They never answered"
+     ],
+     "a": "In English"
+    },
+    {
+     "t": "choice",
+     "q": "How did the uncle react this time?",
+     "o": [
+      "He was amazed and delighted",
+      "He was angry",
+      "He hung up"
+     ],
+     "a": "He was amazed and delighted"
+    },
+    {
+     "t": "choice",
+     "q": "What did the writer say when they didn't understand?",
+     "o": [
+      "Please speak slowly",
+      "Goodbye",
+      "Thank you"
+     ],
+     "a": "Please speak slowly"
+    },
+    {
+     "t": "choice",
+     "q": "What did the uncle say about the writer's next visit?",
+     "o": [
+      "They'll speak nothing but Yoruba",
+      "He'll send money for the ticket",
+      "He'll call every day"
+     ],
+     "a": "They'll speak nothing but Yoruba"
+    }
+   ]
+  },
+  {
+   "id": "r-b2-omoluabi",
+   "level": "B2",
+   "title": "Who is an ọmọlúàbí?",
+   "titleYo": "Ta ni ọmọlúàbí?",
+   "summary": "What the ideal of the ọmọlúàbí means, why character counts for more than wealth, and whether the ideal is fading in today's cities.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-b2-omoluabi-s1",
+      "yo": "Ní àwùjọ Yorùbá, ọ̀kan lára oríyìn tó ga jùlọ tí a lè fún ènìyàn ni pé ó jẹ́ ọmọlúàbí.",
+      "en": "In Yoruba society, one of the highest compliments you can pay someone is to say they are an ọmọlúàbí."
+     },
+     {
+      "id": "r-b2-omoluabi-s2",
+      "yo": "Ọ̀rọ̀ náà kò túmọ̀ sí ọrọ̀ tàbí ìmọ̀ ìwé; ìwà ló túmọ̀ sí.",
+      "en": "The word doesn't mean wealth or schooling; it means character."
+     },
+     {
+      "id": "r-b2-omoluabi-s3",
+      "yo": "Ọmọlúàbí máa ń bọ̀wọ̀ fún àgbà, ó máa ń sọ òtítọ́, ó sì máa ń ṣiṣẹ́ kára.",
+      "en": "An ọmọlúàbí respects elders, tells the truth and works hard."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-omoluabi-s4",
+      "yo": "Àwọn àgbà máa ń sọ pé ìwà ṣe pàtàkì ju ẹwà lọ.",
+      "en": "The elders say that character matters more than beauty."
+     },
+     {
+      "id": "r-b2-omoluabi-s5",
+      "yo": "Ẹni tí ó lówó ṣùgbọ́n tí kò níwà kì í ní iyì láwùjọ.",
+      "en": "Someone who is rich but has no character has no standing in the community."
+     },
+     {
+      "id": "r-b2-omoluabi-s6",
+      "yo": "Ní ọ̀nà kejì, tálákà tó jẹ́ olóòótọ́ àti onírẹ̀lẹ̀ máa ń gba ọ̀wọ̀ gbogbo ènìyàn.",
+      "en": "On the other hand, a poor person who is honest and humble earns everyone's respect."
+     }
+    ],
+    [
+     {
+      "id": "r-b2-omoluabi-s7",
+      "yo": "Lóde òní, àwọn kan ń ṣàníyàn pé ìlànà ọmọlúàbí ti ń parẹ́ ní àwọn ìlú ńlá.",
+      "en": "Nowadays, some people worry that the ọmọlúàbí ideal is disappearing in the big cities."
+     },
+     {
+      "id": "r-b2-omoluabi-s8",
+      "yo": "Wọ́n tọ́ka sí ìwà ìbàjẹ́ àti ìfẹ́ owó gẹ́gẹ́ bí ẹ̀rí.",
+      "en": "They point to corruption and the love of money as evidence."
+     },
+     {
+      "id": "r-b2-omoluabi-s9",
+      "yo": "Àwọn mìíràn gbà pé ọmọlúàbí ṣì pọ̀, ṣùgbọ́n ìròyìn kì í sọ̀rọ̀ nípa wọn.",
+      "en": "Others believe there are still plenty of ọmọlúàbí, but the news never talks about them."
+     },
+     {
+      "id": "r-b2-omoluabi-s10",
+      "yo": "Èrò wo lo ní?",
+      "en": "What do you think?"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "àwùjọ",
+     "en": "society, community",
+     "id": "r-b2-omoluabi-g1"
+    },
+    {
+     "yo": "oríyìn",
+     "en": "praise, compliment",
+     "id": "r-b2-omoluabi-g2"
+    },
+    {
+     "yo": "ọrọ̀",
+     "en": "wealth",
+     "id": "r-b2-omoluabi-g3"
+    },
+    {
+     "yo": "ìmọ̀ ìwé",
+     "en": "formal education",
+     "id": "r-b2-omoluabi-g4"
+    },
+    {
+     "yo": "ẹwà",
+     "en": "beauty",
+     "id": "r-b2-omoluabi-g5"
+    },
+    {
+     "yo": "níwà",
+     "en": "have (good) character",
+     "id": "r-b2-omoluabi-g6"
+    },
+    {
+     "yo": "iyì",
+     "en": "honour, standing",
+     "id": "r-b2-omoluabi-g7"
+    },
+    {
+     "yo": "ọ̀wọ̀",
+     "en": "respect",
+     "id": "r-b2-omoluabi-g8"
+    },
+    {
+     "yo": "lóde òní",
+     "en": "nowadays",
+     "id": "r-b2-omoluabi-g9"
+    },
+    {
+     "yo": "parẹ́",
+     "en": "disappear",
+     "id": "r-b2-omoluabi-g10"
+    },
+    {
+     "yo": "tọ́ka sí",
+     "en": "point to",
+     "id": "r-b2-omoluabi-g11"
+    },
+    {
+     "yo": "ẹ̀rí",
+     "en": "evidence",
+     "id": "r-b2-omoluabi-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What does calling someone an ọmọlúàbí praise?",
+     "o": [
+      "Their character",
+      "Their wealth",
+      "Their education"
+     ],
+     "a": "Their character"
+    },
+    {
+     "t": "choice",
+     "q": "Which of these is NOT given as a mark of an ọmọlúàbí?",
+     "o": [
+      "Being rich",
+      "Respecting elders",
+      "Telling the truth"
+     ],
+     "a": "Being rich"
+    },
+    {
+     "t": "choice",
+     "q": "According to the elders, what matters more than beauty?",
+     "o": [
+      "Character",
+      "Money",
+      "Schooling"
+     ],
+     "a": "Character"
+    },
+    {
+     "t": "choice",
+     "q": "What do some people worry about?",
+     "o": [
+      "The ideal is fading in big cities",
+      "Children aren't going to school",
+      "Prices keep rising"
+     ],
+     "a": "The ideal is fading in big cities"
+    },
+    {
+     "t": "choice",
+     "q": "What do others believe?",
+     "o": [
+      "There are still many ọmọlúàbí, but the news ignores them",
+      "The ideal never existed",
+      "Only elders can be ọmọlúàbí"
+     ],
+     "a": "There are still many ọmọlúàbí, but the news ignores them"
+    }
+   ]
+  },
+  {
+   "id": "r-c1-future-yoruba",
+   "level": "C1",
+   "title": "The future of Yoruba",
+   "titleYo": "Ọjọ́ iwájú èdè Yorùbá",
+   "summary": "Is Yoruba under threat? An essay on language shift in Nigerian cities and the diaspora, the signs of hope, and whose job it is to keep a language alive.",
+   "paragraphs": [
+    [
+     {
+      "id": "r-c1-future-yoruba-s1",
+      "yo": "Ọ̀pọ̀ mílíọ́nù ènìyàn ló ń sọ Yorùbá ní Nàìjíríà, ní àwọn orílẹ̀-èdè tó yí i ká, àti káàkiri àgbáyé.",
+      "en": "Many millions of people speak Yoruba in Nigeria, in the neighbouring countries and around the world."
+     },
+     {
+      "id": "r-c1-future-yoruba-s2",
+      "yo": "Síbẹ̀, àwọn onímọ̀ kan ń kìlọ̀ pé èdè náà wà nínú ewu ní àwọn ìlú ńlá.",
+      "en": "Yet some experts warn that the language is under threat in the big cities."
+     },
+     {
+      "id": "r-c1-future-yoruba-s3",
+      "yo": "Ọ̀pọ̀ òbí ló ń bá ọmọ wọn sọ Gẹ̀ẹ́sì nílé, nítorí wọ́n rò pé yóò ràn wọ́n lọ́wọ́ nílé-ìwé.",
+      "en": "Many parents speak English to their children at home, because they believe it will help them at school."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-future-yoruba-s4",
+      "yo": "Ní ilẹ̀ òkèèrè, ìṣòro náà tún le jù bẹ́ẹ̀ lọ.",
+      "en": "Abroad, the problem is more serious still."
+     },
+     {
+      "id": "r-c1-future-yoruba-s5",
+      "yo": "Ọ̀pọ̀ ọmọ tí wọ́n bí sí ilẹ̀ òkèèrè ló ń gbọ́ èdè òbí wọn díẹ̀, ṣùgbọ́n wọn kò lè sọ ọ́.",
+      "en": "Many children born abroad understand a little of their parents' language, but they can't speak it."
+     },
+     {
+      "id": "r-c1-future-yoruba-s6",
+      "yo": "Tí ìran kan bá pàdánù èdè, ó ṣòro láti dá a padà.",
+      "en": "Once a generation loses a language, it is hard to bring it back."
+     }
+    ],
+    [
+     {
+      "id": "r-c1-future-yoruba-s7",
+      "yo": "Ṣùgbọ́n àwọn àmì ìrètí wà.",
+      "en": "But there are signs of hope."
+     },
+     {
+      "id": "r-c1-future-yoruba-s8",
+      "yo": "Àwọn ilé-iṣẹ́ ìròyìn ń gbé ìròyìn jáde ní Yorùbá lójoojúmọ́, àwọn fíìmù Yorùbá sì gbajúmọ̀ káàkiri àgbáyé.",
+      "en": "News organisations publish news in Yoruba every day, and Yoruba films are popular all over the world."
+     },
+     {
+      "id": "r-c1-future-yoruba-s9",
+      "yo": "Lórí ayélujára, àwọn ọ̀dọ́ ń kọ́ èdè náà, wọ́n sì ń kọ̀wé ní Yorùbá pẹ̀lú àmì ohùn.",
+      "en": "Online, young people are learning the language and writing Yoruba with tone marks."
+     },
+     {
+      "id": "r-c1-future-yoruba-s10",
+      "yo": "Ọjọ́ iwájú èdè Yorùbá kò sí lọ́wọ́ ìjọba nìkan; ó wà lọ́wọ́ gbogbo ẹni tó bá ń sọ ọ́.",
+      "en": "The future of Yoruba isn't in the government's hands alone; it's in the hands of everyone who speaks it."
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "onímọ̀",
+     "en": "expert, scholar",
+     "id": "r-c1-future-yoruba-g1"
+    },
+    {
+     "yo": "síbẹ̀",
+     "en": "yet, even so",
+     "id": "r-c1-future-yoruba-g2"
+    },
+    {
+     "yo": "nínú ewu",
+     "en": "in danger",
+     "id": "r-c1-future-yoruba-g3"
+    },
+    {
+     "yo": "ilẹ̀ òkèèrè",
+     "en": "abroad",
+     "id": "r-c1-future-yoruba-g4"
+    },
+    {
+     "yo": "ìran",
+     "en": "generation",
+     "id": "r-c1-future-yoruba-g5"
+    },
+    {
+     "yo": "pàdánù",
+     "en": "lose",
+     "id": "r-c1-future-yoruba-g6"
+    },
+    {
+     "yo": "dá … padà",
+     "en": "bring back",
+     "id": "r-c1-future-yoruba-g7"
+    },
+    {
+     "yo": "àmì ìrètí",
+     "en": "sign of hope",
+     "id": "r-c1-future-yoruba-g8"
+    },
+    {
+     "yo": "gbajúmọ̀",
+     "en": "be popular",
+     "id": "r-c1-future-yoruba-g9"
+    },
+    {
+     "yo": "lórí ayélujára",
+     "en": "online",
+     "id": "r-c1-future-yoruba-g10"
+    },
+    {
+     "yo": "àmì ohùn",
+     "en": "tone mark",
+     "id": "r-c1-future-yoruba-g11"
+    },
+    {
+     "yo": "lọ́wọ́",
+     "en": "in the hands of",
+     "id": "r-c1-future-yoruba-g12"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What do some experts warn?",
+     "o": [
+      "Yoruba is under threat in big cities",
+      "Yoruba is spreading fast in schools",
+      "Nobody writes Yoruba any more"
+     ],
+     "a": "Yoruba is under threat in big cities"
+    },
+    {
+     "t": "choice",
+     "q": "Why do many parents speak English at home?",
+     "o": [
+      "They think it will help at school",
+      "They don't speak Yoruba",
+      "Their children ask them to"
+     ],
+     "a": "They think it will help at school"
+    },
+    {
+     "t": "choice",
+     "q": "What is said about many children born abroad?",
+     "o": [
+      "They understand a little but can't speak it",
+      "They speak it fluently",
+      "They never hear it"
+     ],
+     "a": "They understand a little but can't speak it"
+    },
+    {
+     "t": "choice",
+     "q": "Which of these is given as a sign of hope?",
+     "o": [
+      "Yoruba films are popular worldwide",
+      "English has been banned in schools",
+      "Every school teaches Yoruba"
+     ],
+     "a": "Yoruba films are popular worldwide"
+    },
+    {
+     "t": "choice",
+     "q": "Whose hands is the future of Yoruba in, according to the writer?",
+     "o": [
+      "Everyone who speaks it",
+      "The government's alone",
+      "Teachers' alone"
+     ],
+     "a": "Everyone who speaks it"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "health2",
+  "title": "At the clinic",
+  "titleYo": "Ní ilé ìwòsàn",
+  "level": "B1",
+  "order": 58,
+  "desc": "Coughs, sore throats, breathing, wounds, nurses, prescriptions, doses and blood pressure.",
+  "notes": "Pains are “eating” or “hurting” you in Yoruba: Ọ̀fun ń dùn mí “my throat hurts (me)”. Illnesses often “do” you: Ikọ́ ń ṣe mí “I have a cough”."
+ },
+ "words": [
+  {
+   "id": "voc-health2-ofun",
+   "yo": "ọ̀fun",
+   "en": "throat",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀fun ń dùn mí.",
+    "en": "My throat hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-eemi",
+   "yo": "èémí",
+   "en": "breath",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èémí kò tó mi.",
+    "en": "I'm short of breath."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-mi",
+   "yo": "mí",
+   "en": "breathe",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mí sínú, mí síta.",
+    "en": "Breathe in, breathe out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-egbo",
+   "yo": "egbò",
+   "en": "sore, ulcer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Egbò wà lẹ́nu mi.",
+    "en": "I have a mouth ulcer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-iwe-oogun",
+   "yo": "ìwé oògùn",
+   "en": "prescription",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Dókítà kọ ìwé oògùn fún mi.",
+    "en": "The doctor wrote me a prescription."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-L-L",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-iwon-oogun",
+   "yo": "ìwọ̀n oògùn",
+   "en": "dose",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má ṣe kọjá ìwọ̀n oògùn tí wọ́n sọ.",
+    "en": "Don't go over the dose they told you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L-L",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-ifunpa",
+   "yo": "ìfúnpá",
+   "en": "blood pressure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìfúnpá rẹ̀ ga.",
+    "en": "His blood pressure is high."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-ailera",
+   "yo": "àìlera",
+   "en": "ill health, weakness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àìlera ló mú kí ó fẹ̀yìntì.",
+    "en": "Ill health made him retire."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-M",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-aisun",
+   "yo": "àìsùn",
+   "en": "sleeplessness, insomnia",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àìsùn ti ń bá mi fínra.",
+    "en": "I've been struggling with sleeplessness."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-ara-riro",
+   "yo": "ara ríro",
+   "en": "body aches",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ní ara ríro àti ibà.",
+    "en": "I have body aches and a fever."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-M",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-itajesile",
+   "yo": "ìtàjẹ̀sílẹ̀",
+   "en": "bleeding",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìtàjẹ̀sílẹ̀ náà ti dúró.",
+    "en": "The bleeding has stopped."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H-L",
+   "topic": "health2",
+   "audio": null
+  },
+  {
+   "id": "voc-health2-arun-okan",
+   "yo": "àrùn ọkàn",
+   "en": "heart disease",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àrùn ọkàn wọ́pọ̀ láàrin àwọn àgbàlagbà.",
+    "en": "Heart disease is common among older people."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-L",
+   "topic": "health2",
+   "audio": null
+  }
+ ]
+}

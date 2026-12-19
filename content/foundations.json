@@ -1,0 +1,2505 @@
+{
+ "kind": "foundations",
+ "lessons": [
+  {
+   "id": "f-welcome",
+   "level": "A1",
+   "title": "How Yoruba works",
+   "titleYo": "Bí èdè Yorùbá ṣe ń ṣiṣẹ́",
+   "summary": "What Standard Yoruba is, the three things that make it different from English, and how to use this app.",
+   "blocks": [
+    {
+     "p": "Yoruba ({Yorùbá}) is spoken by more than 40 million people, mainly in south-west Nigeria and in parts of Benin and Togo, and by a large diaspora. It is the language of a huge film industry and of a great deal of Nigerian music, and Yoruba-derived liturgical language survives in the Americas, in Lucumí in Cuba and Candomblé in Brazil."
+    },
+    {
+     "p": "This app teaches **Standard Yoruba**, {Yorùbá Àjùmọ̀lò}: the shared written and broadcast language, based mainly on the speech of Ọ̀yọ́ and Ìbàdàn and fixed in writing in the 19th century. Regional varieties ({Èkìtì}, {Ìjẹ̀bú}, {Ẹ̀gbá} and many more) differ in sounds and words, but everyone understands the standard."
+    },
+    {
+     "h": "Three things that are different from English"
+    },
+    {
+     "olist": [
+      "**Tone.** Every syllable is said on a high, mid or low pitch, and pitch changes meaning: {ọkọ} is “husband”, {ọkọ̀} “vehicle”, {ọkọ́} “hoe”. Tone is part of the word, just like its vowels.",
+      "**Verbs never change.** {Mo lọ} “I went”, {Ó lọ} “he/she went”, {Wọ́n lọ} “they went”. Time and aspect are shown by small words placed before the verb ({ń}, {ti}, {máa}).",
+      "**Respect is built into the grammar.** The plural words {ẹ} (you) and {wọ́n} (they) are used for one older person. Greeting an elder correctly is the first social skill in the language, so this app teaches it from day one."
+     ]
+    },
+    {
+     "h": "How Yoruba is written"
+    },
+    {
+     "p": "Yoruba uses the Latin alphabet with a few extra marks. An acute accent shows high tone ({á}), a grave accent shows low tone ({à}), and no mark means mid tone ({a}). The dots under {ẹ}, {ọ} and {ṣ} make them different letters, not decorations: {ẹ} and {e} are as different as the vowels in English *bed* and *bay*."
+    },
+    {
+     "note": "Under Yoruba words in this app you will see a small line: the **tone contour**. Each short bar is one syllable, drawn high, middle or low. Use it to see the tones even when there is no audio. You can turn it off in Settings."
+    },
+    {
+     "h": "How to use this app"
+    },
+    {
+     "list": [
+      "Every section is open. Follow **Start here** through the first ten Foundations lessons, or jump to whatever you need.",
+      "Lessons show “easier after” suggestions instead of locks.",
+      "Tap the star on any word, sentence or proverb to add it to your **Review** queue. Review brings items back just before you would forget them.",
+      "Items marked **needs checking** are probably right, but a tone mark or usage detail has not been confirmed by a fluent speaker. Fewer items are marked than not; check those with a teacher.",
+      "Audio: browsers rarely have a Yoruba voice. If yours does, speaker buttons appear. If not, they stay hidden, because an English voice reading Yoruba teaches the wrong tones. Native recordings can be added to any item later."
+     ]
+    },
+    {
+     "words": [
+      {
+       "yo": "Yorùbá",
+       "en": "the Yoruba language; the Yoruba people",
+       "id": "f-welcome-w1"
+      },
+      {
+       "yo": "èdè",
+       "en": "language",
+       "id": "f-welcome-w2"
+      },
+      {
+       "yo": "ẹ̀kọ́",
+       "en": "lesson; education",
+       "id": "f-welcome-w3"
+      },
+      {
+       "yo": "Ẹ káàbọ̀",
+       "en": "welcome (to one elder, or to several people)",
+       "id": "f-welcome-w4"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which word means “vehicle”?",
+     "o": [
+      "ọkọ",
+      "ọkọ̀",
+      "ọkọ́"
+     ],
+     "a": "ọkọ̀",
+     "x": "ọkọ (mid-mid) husband · ọkọ̀ (mid-low) vehicle · ọkọ́ (mid-high) hoe."
+    },
+    {
+     "t": "choice",
+     "q": "How does a Yoruba verb change when the subject changes from “I” to “she”?",
+     "o": [
+      "It doesn't change",
+      "It adds -s",
+      "Its tone changes"
+     ],
+     "a": "It doesn't change",
+     "x": "Mo lọ, Ó lọ, Wọ́n lọ: the verb lọ stays the same."
+    },
+    {
+     "t": "choice",
+     "q": "A vowel with no tone mark, like the first o in owó, has which tone?",
+     "o": [
+      "mid",
+      "high",
+      "low"
+     ],
+     "a": "mid"
+    },
+    {
+     "t": "choice",
+     "q": "Which pronoun do you use to say “you” to one older person?",
+     "o": [
+      "ẹ",
+      "o",
+      "ó"
+     ],
+     "a": "ẹ",
+     "x": "ẹ is plural “you”, also used for one elder."
+    },
+    {
+     "t": "tone",
+     "yo": "ẹ̀kọ́"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-alphabet",
+   "level": "A1",
+   "title": "The alphabet",
+   "titleYo": "Álífábẹ́ẹ̀tì Yorùbá",
+   "summary": "Twenty-five letters, one sound each. Seven vowels, eighteen consonants, and one letter written with two symbols.",
+   "after": [
+    "f-welcome"
+   ],
+   "blocks": [
+    {
+     "p": "The Yoruba alphabet has 25 letters. Each letter always stands for the same sound, so once you know the letters you can read any word aloud. {gb} counts as one letter."
+    },
+    {
+     "formula": "a b d e ẹ f g gb h i j k l m n o ọ p r s ṣ t u w y"
+    },
+    {
+     "table": {
+      "head": [
+       "Letter",
+       "Example",
+       "Meaning",
+       "Sound"
+      ],
+      "rows": [
+       [
+        "a",
+        "{ajá}",
+        "dog",
+        "like *a* in *father*, short"
+       ],
+       [
+        "b",
+        "{bàbá}",
+        "father",
+        "as in English"
+       ],
+       [
+        "d",
+        "{dúdú}",
+        "black",
+        "as in English"
+       ],
+       [
+        "e",
+        "{ewé}",
+        "leaf",
+        "like French *é*; *ay* in *day* without the y-glide"
+       ],
+       [
+        "ẹ",
+        "{ẹja}",
+        "fish",
+        "like *e* in *bed*"
+       ],
+       [
+        "f",
+        "{fìlà}",
+        "cap",
+        "as in English"
+       ],
+       [
+        "g",
+        "{ọ̀gẹ̀dẹ̀}",
+        "plantain, banana",
+        "always hard, as in *go*"
+       ],
+       [
+        "gb",
+        "{gbogbo}",
+        "all",
+        "g and b said at the same moment"
+       ],
+       [
+        "h",
+        "{ahọ́n}",
+        "tongue",
+        "as in English"
+       ],
+       [
+        "i",
+        "{ilé}",
+        "house",
+        "like *ee* in *see*, short"
+       ],
+       [
+        "j",
+        "{ojú}",
+        "eye",
+        "like *j* in *jam*, lighter"
+       ],
+       [
+        "k",
+        "{kékeré}",
+        "small",
+        "as in English"
+       ],
+       [
+        "l",
+        "{lọ}",
+        "go",
+        "as in English"
+       ],
+       [
+        "m",
+        "{omi}",
+        "water",
+        "as in English"
+       ],
+       [
+        "n",
+        "{ọ̀nà}",
+        "road, way",
+        "as in English"
+       ],
+       [
+        "o",
+        "{owó}",
+        "money",
+        "like French *eau*; *o* in *go* without the w-glide"
+       ],
+       [
+        "ọ",
+        "{ọmọ}",
+        "child",
+        "like *o* in British *hot* or *thought*"
+       ],
+       [
+        "p",
+        "{àpò}",
+        "bag",
+        "k and p said at the same moment, never English p"
+       ],
+       [
+        "r",
+        "{rárá}",
+        "not at all",
+        "a single tap, like Spanish *pero*"
+       ],
+       [
+        "s",
+        "{sùn}",
+        "sleep",
+        "as in English *see*"
+       ],
+       [
+        "ṣ",
+        "{ṣe}",
+        "do",
+        "like *sh* in *shoe*"
+       ],
+       [
+        "t",
+        "{tà}",
+        "sell",
+        "as in English"
+       ],
+       [
+        "u",
+        "{ìlú}",
+        "town",
+        "like *oo* in *food*, short"
+       ],
+       [
+        "w",
+        "{wá}",
+        "come",
+        "as in English"
+       ],
+       [
+        "y",
+        "{yàrá}",
+        "room",
+        "like *y* in *yes*"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Seven letters are vowels (a, e, ẹ, i, o, ọ, u) and eighteen are consonants. English letters that Yoruba does not use are covered in [[f-consonants]]."
+    },
+    {
+     "h": "Capitals"
+    },
+    {
+     "p": "Capitals keep their dots and tone marks: {Ẹ}, {Ọ}, {Ṣ}, {Èkó}, {Ọ̀yọ́}. Names of people and places are capitalised as in English."
+    },
+    {
+     "words": [
+      {
+       "yo": "ajá",
+       "en": "dog",
+       "id": "f-alphabet-w1"
+      },
+      {
+       "yo": "ẹja",
+       "en": "fish",
+       "id": "f-alphabet-w2"
+      },
+      {
+       "yo": "owó",
+       "en": "money",
+       "id": "f-alphabet-w3"
+      },
+      {
+       "yo": "ọmọ",
+       "en": "child",
+       "id": "f-alphabet-w4"
+      },
+      {
+       "yo": "àpò",
+       "en": "bag, pocket",
+       "id": "f-alphabet-w5"
+      },
+      {
+       "yo": "gbogbo",
+       "en": "all, every",
+       "id": "f-alphabet-w6"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "How many letters are in the Yoruba alphabet?",
+     "o": [
+      "25",
+      "26",
+      "18",
+      "7"
+     ],
+     "a": "25"
+    },
+    {
+     "t": "choice",
+     "q": "Which of these is NOT a letter of the Yoruba alphabet?",
+     "o": [
+      "c",
+      "gb",
+      "ṣ",
+      "ẹ"
+     ],
+     "a": "c"
+    },
+    {
+     "t": "choice",
+     "q": "How is Yoruba p pronounced?",
+     "o": [
+      "k and p together",
+      "like English p",
+      "like f"
+     ],
+     "a": "k and p together",
+     "x": "àpò, pupa, pápá: close the back of the tongue and the lips at once."
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “child”?",
+     "o": [
+      "ọmọ",
+      "omi",
+      "owó"
+     ],
+     "a": "ọmọ"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “money”?",
+     "o": [
+      "owó",
+      "ọwọ́",
+      "ọmọ"
+     ],
+     "a": "owó",
+     "x": "owó (money) and ọwọ́ (hand) differ only in their vowels: o versus ọ."
+    },
+    {
+     "t": "type",
+     "q": "Type the Yoruba word for “fish” (remember the underdot).",
+     "a": [
+      "ẹja"
+     ]
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-vowels",
+   "level": "A1",
+   "title": "The seven oral vowels",
+   "titleYo": "Fáwẹ̀lì àìránmúpè",
+   "summary": "a, e, ẹ, i, o, ọ, u. The two pairs English speakers mix up, and a spelling tip from vowel harmony.",
+   "after": [
+    "f-alphabet"
+   ],
+   "blocks": [
+    {
+     "p": "Yoruba has seven ordinary (oral) vowels. Each is short and pure: it does not glide into another sound the way English *day* glides into a y or *go* glides into a w."
+    },
+    {
+     "table": {
+      "head": [
+       "Vowel",
+       "Sounds like",
+       "Example"
+      ],
+      "rows": [
+       [
+        "a",
+        "*a* in *father*",
+        "{àga} chair"
+       ],
+       [
+        "e",
+        "French *é*, *ay* in *day* without the glide",
+        "{ewé} leaf"
+       ],
+       [
+        "ẹ",
+        "*e* in *bed*",
+        "{ẹsẹ̀} foot, leg"
+       ],
+       [
+        "i",
+        "*ee* in *see*",
+        "{ilé} house"
+       ],
+       [
+        "o",
+        "French *eau*, *o* in *go* without the glide",
+        "{oko} farm"
+       ],
+       [
+        "ọ",
+        "*o* in British *hot*, *aw* in *law*",
+        "{ọkọ̀} vehicle"
+       ],
+       [
+        "u",
+        "*oo* in *food*",
+        "{ìlú} town"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "The two pairs to get right"
+    },
+    {
+     "p": "**e / ẹ** and **o / ọ** are the pairs English speakers blur. With the underdot, the mouth is more open. These are different vowels that change meaning, so the underdot must always be written."
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "owó",
+        "en": "money",
+        "id": "f-vowels-w1"
+       },
+       {
+        "yo": "ọwọ́",
+        "en": "hand",
+        "id": "f-vowels-w2"
+       }
+      ],
+      [
+       {
+        "yo": "òwò",
+        "en": "trade, business",
+        "id": "f-vowels-w3"
+       },
+       {
+        "yo": "ọ̀wọ̀",
+        "en": "respect",
+        "id": "f-vowels-w4"
+       }
+      ],
+      [
+       {
+        "yo": "Èkó",
+        "en": "Lagos",
+        "id": "f-vowels-w5"
+       },
+       {
+        "yo": "ẹ̀kọ́",
+        "en": "lesson, education",
+        "id": "f-vowels-w6"
+       }
+      ]
+     ]
+    },
+    {
+     "note": "Each pair above has exactly the same tones; only the vowels differ. Say them slowly: {owó} has the closed *o* of French *eau*; {ọwọ́} has the open *o* of *hot*."
+    },
+    {
+     "h": "A spelling tip — vowel harmony"
+    },
+    {
+     "p": "In most simple native words, the closed vowels **e, o** and the open vowels **ẹ, ọ** do not mix. Words like {owó}, {ewé}, {oko} have only closed ones; {ọwọ́}, {ẹsẹ̀}, {ọ̀bẹ} have only open ones. So if you hear one open vowel in a short word, the other mid vowels in it are probably open too. (Compounds and loans break the rule.)"
+    },
+    {
+     "words": [
+      {
+       "yo": "àga",
+       "en": "chair",
+       "id": "f-vowels-w7"
+      },
+      {
+       "yo": "ẹsẹ̀",
+       "en": "foot, leg",
+       "id": "f-vowels-w8"
+      },
+      {
+       "yo": "oko",
+       "en": "farm",
+       "id": "f-vowels-w9"
+      },
+      {
+       "yo": "ọ̀bẹ",
+       "en": "knife",
+       "id": "f-vowels-w10"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which word means “hand”?",
+     "o": [
+      "ọwọ́",
+      "owó"
+     ],
+     "a": "ọwọ́"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “respect”?",
+     "o": [
+      "ọ̀wọ̀",
+      "òwò"
+     ],
+     "a": "ọ̀wọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "Which word is “Lagos”?",
+     "o": [
+      "Èkó",
+      "ẹ̀kọ́"
+     ],
+     "a": "Èkó"
+    },
+    {
+     "t": "choice",
+     "q": "Which vowel sounds like the e in English “bed”?",
+     "o": [
+      "ẹ",
+      "e",
+      "i"
+     ],
+     "a": "ẹ"
+    },
+    {
+     "t": "choice",
+     "q": "By vowel harmony, which spelling looks right for “farm”?",
+     "o": [
+      "oko",
+      "okọ",
+      "ọko"
+     ],
+     "a": "oko",
+     "x": "Short native words don't mix o with ọ."
+    },
+    {
+     "t": "type",
+     "q": "Type the word for “foot, leg”.",
+     "a": [
+      "ẹsẹ̀"
+     ]
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-nasals",
+   "level": "A1",
+   "title": "Nasal vowels",
+   "titleYo": "Fáwẹ̀lì àránmúpè",
+   "summary": "an/ọn, ẹn, in and un are single vowels said through the nose. The n is not a consonant.",
+   "after": [
+    "f-vowels"
+   ],
+   "blocks": [
+    {
+     "p": "Yoruba has nasal vowels: the air goes out through the nose as well as the mouth, as in French *vin* or *bon*. They are written as a vowel followed by **n**, but the n is *not* pronounced as a separate consonant. {ìgbín} (snail) has two syllables, {ì} and {gbín}, and ends in a nasal *i*, not in a crisp English n."
+    },
+    {
+     "table": {
+      "head": [
+       "Spelling",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "an / ọn",
+        "{ọkàn}, {ìbọn}",
+        "heart; gun"
+       ],
+       [
+        "ẹn",
+        "{ìyẹn}",
+        "that one"
+       ],
+       [
+        "in",
+        "{ìgbín}, {ẹ̀yìn}",
+        "snail; back"
+       ],
+       [
+        "un",
+        "{fún}, {irun}",
+        "give, for; hair"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "{an} and {ọn} are the same sound. Standard spelling uses {ọn} mostly after b, f and w ({ìbọn}, {wọn}) and {an} elsewhere ({kan}, {tán})."
+    },
+    {
+     "p": "After **m** and **n** a vowel is nasal automatically, so no extra n is written: {mọ} (know), {ná} (spend)."
+    },
+    {
+     "h": "Oral versus nasal"
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "ìrì",
+        "en": "dew",
+        "id": "f-nasals-w1"
+       },
+       {
+        "yo": "ìrìn",
+        "en": "walk, journey",
+        "id": "f-nasals-w2"
+       }
+      ],
+      [
+       {
+        "yo": "oorun",
+        "en": "sleep",
+        "id": "f-nasals-w3"
+       },
+       {
+        "yo": "oòrùn",
+        "en": "sun",
+        "id": "f-nasals-w4"
+       }
+      ]
+     ]
+    },
+    {
+     "note": "{oorun} and {oòrùn} have the same vowels, including the nasal *un*; only the tones differ. You will meet many pairs like this in [[f-minimal]]."
+    },
+    {
+     "words": [
+      {
+       "yo": "ọkàn",
+       "en": "heart",
+       "id": "f-nasals-w5"
+      },
+      {
+       "yo": "ìgbín",
+       "en": "snail",
+       "id": "f-nasals-w6"
+      },
+      {
+       "yo": "ẹ̀yìn",
+       "en": "back; behind",
+       "id": "f-nasals-w7"
+      },
+      {
+       "yo": "fún",
+       "en": "give; for",
+       "id": "f-nasals-w8"
+      },
+      {
+       "yo": "ìbọn",
+       "en": "gun",
+       "id": "f-nasals-w9"
+      },
+      {
+       "yo": "wọn",
+       "en": "them; their",
+       "id": "f-nasals-w10"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "How many syllables are in ìgbín?",
+     "o": [
+      "2",
+      "3",
+      "1"
+     ],
+     "a": "2",
+     "x": "ì · gbín. The n only makes the i nasal."
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “walk, journey”?",
+     "o": [
+      "ìrìn",
+      "ìrì"
+     ],
+     "a": "ìrìn"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “sun”?",
+     "o": [
+      "oòrùn",
+      "oorun"
+     ],
+     "a": "oòrùn"
+    },
+    {
+     "t": "choice",
+     "q": "In ọkàn (heart), what does the final n do?",
+     "o": [
+      "It makes the vowel nasal",
+      "It is a separate n sound",
+      "It marks a plural"
+     ],
+     "a": "It makes the vowel nasal"
+    },
+    {
+     "t": "type",
+     "q": "Type the word for “give; for”.",
+     "a": [
+      "fún"
+     ]
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-consonants",
+   "level": "A1",
+   "title": "Consonants, gb and p",
+   "titleYo": "Kọ́ńsónáǹtì",
+   "summary": "Eighteen consonants. The two double sounds gb and p, the tapped r, ṣ versus s, and what happens to c, q, v, x and z.",
+   "after": [
+    "f-alphabet"
+   ],
+   "blocks": [
+    {
+     "p": "Most Yoruba consonants sound much as in English. Four need attention."
+    },
+    {
+     "h": "gb and p — two places at once"
+    },
+    {
+     "p": "{gb} and {p} are made by closing the back of the tongue against the soft palate *and* closing the lips at the same moment, then releasing both together. {gb} is voiced (like g + b at once); {p} is voiceless (like k + p at once, written [k͡p]). Yoruba has no English-style p, so {àpò} (bag) must not sound like English *a-poe*."
+    },
+    {
+     "words": [
+      {
+       "yo": "àpò",
+       "en": "bag, pocket",
+       "id": "f-consonants-w1"
+      },
+      {
+       "yo": "pupa",
+       "en": "red",
+       "id": "f-consonants-w2"
+      },
+      {
+       "yo": "pápá",
+       "en": "field",
+       "id": "f-consonants-w3"
+      },
+      {
+       "yo": "gbọ́",
+       "en": "hear; understand",
+       "id": "f-consonants-w4"
+      },
+      {
+       "yo": "ìgbà",
+       "en": "time, period",
+       "id": "f-consonants-w5"
+      }
+     ]
+    },
+    {
+     "note": "To find the sound: say *k* and hold it. Now, keeping the tongue there, close your lips. Release both at once. That is {p}. Do the same with *g* for {gb}."
+    },
+    {
+     "h": "r, ṣ and s"
+    },
+    {
+     "list": [
+      "{r} is a single quick tap of the tongue, as in Spanish *pero*: {rárá}, {ara} (body).",
+      "{ṣ} is like English *sh*; {s} is like English *s*. They are different letters."
+     ]
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "se",
+        "en": "cook",
+        "id": "f-consonants-w6"
+       },
+       {
+        "yo": "ṣe",
+        "en": "do, make",
+        "id": "f-consonants-w7"
+       }
+      ]
+     ]
+    },
+    {
+     "h": "Letters Yoruba does not use"
+    },
+    {
+     "p": "**c, q, v, x, z** are not part of the alphabet. In borrowed words they are replaced by the nearest Yoruba sounds: *v* usually becomes {f}, *z* becomes {s}, *c* becomes {k} or {s}. You will see this in [[f-syllables]]."
+    },
+    {
+     "table": {
+      "head": [
+       "Consonant",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "b",
+        "{bàtà}",
+        "shoe"
+       ],
+       [
+        "d",
+        "{dára}",
+        "be good"
+       ],
+       [
+        "f",
+        "{fẹ́}",
+        "want, love"
+       ],
+       [
+        "g",
+        "{gùn}",
+        "climb; be long"
+       ],
+       [
+        "gb",
+        "{gbé}",
+        "carry; live"
+       ],
+       [
+        "h",
+        "{ahọ́n}",
+        "tongue"
+       ],
+       [
+        "j",
+        "{jẹ}",
+        "eat"
+       ],
+       [
+        "k",
+        "{kà}",
+        "read, count"
+       ],
+       [
+        "l",
+        "{lọ}",
+        "go"
+       ],
+       [
+        "m",
+        "{mu}",
+        "drink"
+       ],
+       [
+        "n",
+        "{ná}",
+        "spend"
+       ],
+       [
+        "p",
+        "{pè}",
+        "call"
+       ],
+       [
+        "r",
+        "{rí}",
+        "see"
+       ],
+       [
+        "s",
+        "{sùn}",
+        "sleep"
+       ],
+       [
+        "ṣ",
+        "{ṣé}",
+        "question word; also “thank”"
+       ],
+       [
+        "t",
+        "{tà}",
+        "sell"
+       ],
+       [
+        "w",
+        "{wá}",
+        "come"
+       ],
+       [
+        "y",
+        "{yàrá}",
+        "room"
+       ]
+      ]
+     }
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which word means “cook”?",
+     "o": [
+      "se",
+      "ṣe"
+     ],
+     "a": "se",
+     "x": "se oúnjẹ = cook food; ṣe iṣẹ́ = do work."
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “do, make”?",
+     "o": [
+      "ṣe",
+      "se"
+     ],
+     "a": "ṣe"
+    },
+    {
+     "t": "choice",
+     "q": "Yoruba p is pronounced like…",
+     "o": [
+      "k and p at the same moment",
+      "English p",
+      "b"
+     ],
+     "a": "k and p at the same moment"
+    },
+    {
+     "t": "choice",
+     "q": "Which letter is not used in Yoruba?",
+     "o": [
+      "v",
+      "f",
+      "y",
+      "h"
+     ],
+     "a": "v"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “red”?",
+     "o": [
+      "pupa",
+      "pápá",
+      "àpò"
+     ],
+     "a": "pupa"
+    },
+    {
+     "t": "type",
+     "q": "Type the word for “hear; understand”.",
+     "a": [
+      "gbọ́"
+     ]
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-tones",
+   "level": "A1",
+   "title": "The three tones",
+   "titleYo": "Ohùn mẹ́ta",
+   "summary": "High, mid and low; how they are written; and why tone is as much part of a word as its letters.",
+   "after": [
+    "f-vowels"
+   ],
+   "blocks": [
+    {
+     "p": "Every Yoruba syllable carries one of three level tones. They are not stress or emotion; they are part of the word. Change the tone and you change the word."
+    },
+    {
+     "table": {
+      "head": [
+       "Tone",
+       "Mark",
+       "Example",
+       "Contour"
+      ],
+      "rows": [
+       [
+        "High",
+        "acute: á é ẹ́ í ó ọ́ ú ń",
+        "{wá} come",
+        "top line"
+       ],
+       [
+        "Mid",
+        "no mark: a e ẹ i o ọ u",
+        "{wa} us, our",
+        "middle line"
+       ],
+       [
+        "Low",
+        "grave: à è ẹ̀ ì ò ọ̀ ù ǹ",
+        "{wà} be (in a place)",
+        "bottom line"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Tones are relative to your own voice. Mid is your ordinary speaking pitch; high is a step up; low is a step down (and often drops a little more at the end of a phrase). In a long sentence the whole pitch tends to sink slightly, so a late high tone can be lower than an early one; what matters is each tone compared with its neighbours."
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "wá",
+        "en": "come",
+        "id": "f-tones-w1"
+       },
+       {
+        "yo": "wa",
+        "en": "us; our",
+        "id": "f-tones-w2"
+       },
+       {
+        "yo": "wà",
+        "en": "be (in a place); exist",
+        "id": "f-tones-w3"
+       }
+      ]
+     ]
+    },
+    {
+     "h": "Read the marks"
+    },
+    {
+     "p": "Read these words syllable by syllable and watch the contour. Then say them, stepping your voice between the three levels."
+    },
+    {
+     "words": [
+      {
+       "yo": "owó",
+       "en": "money",
+       "id": "f-tones-w4"
+      },
+      {
+       "yo": "ọkọ̀",
+       "en": "vehicle",
+       "id": "f-tones-w5"
+      },
+      {
+       "yo": "àpò",
+       "en": "bag",
+       "id": "f-tones-w6"
+      },
+      {
+       "yo": "ọmọ",
+       "en": "child",
+       "id": "f-tones-w7"
+      },
+      {
+       "yo": "bàbá",
+       "en": "father",
+       "id": "f-tones-w8"
+      },
+      {
+       "yo": "ìyá",
+       "en": "mother",
+       "id": "f-tones-w9"
+      },
+      {
+       "yo": "ọjà",
+       "en": "market",
+       "id": "f-tones-w10"
+      },
+      {
+       "yo": "rárá",
+       "en": "not at all; no",
+       "id": "f-tones-w11"
+      },
+      {
+       "yo": "kékeré",
+       "en": "small",
+       "id": "f-tones-w12"
+      },
+      {
+       "yo": "àlàáfíà",
+       "en": "peace, wellbeing",
+       "id": "f-tones-w13"
+      }
+     ]
+    },
+    {
+     "note": "A good habit: when you learn a word, learn its tone pattern too. {owó} is M-H, {ọjà} is M-L, {àlàáfíà} is L-L-H-H-L. The patterns are shown next to every word in Vocabulary."
+    },
+    {
+     "warn": "The most common beginner mistake is to drop the tones in your head and keep only the letters. Every exercise in this app marks tones strictly by default, because a word with the wrong tones is a different word, or no word at all."
+    }
+   ],
+   "drills": [
+    {
+     "t": "tone",
+     "yo": "owó"
+    },
+    {
+     "t": "tone",
+     "yo": "àpò"
+    },
+    {
+     "t": "tone",
+     "yo": "ọjà"
+    },
+    {
+     "t": "tone",
+     "yo": "kékeré"
+    },
+    {
+     "t": "tone",
+     "yo": "àlàáfíà"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “come”?",
+     "o": [
+      "wá",
+      "wa",
+      "wà"
+     ],
+     "a": "wá"
+    },
+    {
+     "t": "choice",
+     "q": "What tone does an unmarked vowel have?",
+     "o": [
+      "mid",
+      "high",
+      "low"
+     ],
+     "a": "mid"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-minimal",
+   "level": "A1",
+   "title": "Tone minimal sets",
+   "titleYo": "Ìdánrawò ohùn",
+   "summary": "Words with the same letters that differ only in tone. The fastest way to train your ear and your eye.",
+   "after": [
+    "f-tones"
+   ],
+   "blocks": [
+    {
+     "p": "Each group below has identical letters. Only the tones are different, and the meanings are unrelated. Read each set aloud, exaggerating the steps between high, mid and low. Then use the drills, which mix the sets up."
+    },
+    {
+     "h": "Sets of three and four"
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "ọkọ",
+        "en": "husband",
+        "id": "f-minimal-w1"
+       },
+       {
+        "yo": "ọkọ̀",
+        "en": "vehicle (car, boat)",
+        "id": "f-minimal-w2"
+       },
+       {
+        "yo": "ọkọ́",
+        "en": "hoe",
+        "id": "f-minimal-w3"
+       },
+       {
+        "yo": "ọ̀kọ̀",
+        "en": "spear",
+        "id": "f-minimal-w4"
+       }
+      ],
+      [
+       {
+        "yo": "igba",
+        "en": "two hundred",
+        "id": "f-minimal-w5"
+       },
+       {
+        "yo": "igbá",
+        "en": "calabash",
+        "id": "f-minimal-w6"
+       },
+       {
+        "yo": "ìgbà",
+        "en": "time, period",
+        "id": "f-minimal-w7"
+       },
+       {
+        "yo": "ìgbá",
+        "en": "garden egg",
+        "id": "f-minimal-w8"
+       }
+      ],
+      [
+       {
+        "yo": "bí",
+        "en": "give birth",
+        "id": "f-minimal-w9"
+       },
+       {
+        "yo": "bi",
+        "en": "ask",
+        "id": "f-minimal-w10"
+       },
+       {
+        "yo": "bì",
+        "en": "vomit",
+        "id": "f-minimal-w11"
+       }
+      ],
+      [
+       {
+        "yo": "kọ́",
+        "en": "learn; teach; build",
+        "id": "f-minimal-w12"
+       },
+       {
+        "yo": "kọ",
+        "en": "write; sing",
+        "id": "f-minimal-w13"
+       },
+       {
+        "yo": "kọ̀",
+        "en": "refuse",
+        "id": "f-minimal-w14"
+       }
+      ]
+     ]
+    },
+    {
+     "h": "Pairs"
+    },
+    {
+     "sets": [
+      [
+       {
+        "yo": "ọ̀rọ̀",
+        "en": "word, speech",
+        "id": "f-minimal-w15"
+       },
+       {
+        "yo": "ọrọ̀",
+        "en": "wealth",
+        "id": "f-minimal-w16"
+       }
+      ],
+      [
+       {
+        "yo": "ìlú",
+        "en": "town",
+        "id": "f-minimal-w17"
+       },
+       {
+        "yo": "ìlù",
+        "en": "drum",
+        "id": "f-minimal-w18"
+       }
+      ],
+      [
+       {
+        "yo": "ẹ̀rù",
+        "en": "fear",
+        "id": "f-minimal-w19"
+       },
+       {
+        "yo": "ẹrù",
+        "en": "load, luggage",
+        "id": "f-minimal-w20"
+       }
+      ],
+      [
+       {
+        "yo": "ọ̀bẹ",
+        "en": "knife",
+        "id": "f-minimal-w21"
+       },
+       {
+        "yo": "ọbẹ̀",
+        "en": "soup, stew",
+        "id": "f-minimal-w22"
+       }
+      ],
+      [
+       {
+        "yo": "ìyá",
+        "en": "mother",
+        "id": "f-minimal-w23"
+       },
+       {
+        "yo": "ìyà",
+        "en": "suffering",
+        "id": "f-minimal-w24"
+       }
+      ],
+      [
+       {
+        "yo": "ẹ̀kọ́",
+        "en": "lesson, education",
+        "id": "f-minimal-w25"
+       },
+       {
+        "yo": "ẹ̀kọ",
+        "en": "pap; corn-starch meal",
+        "id": "f-minimal-w26"
+       }
+      ],
+      [
+       {
+        "yo": "ọ̀la",
+        "en": "tomorrow",
+        "id": "f-minimal-w27"
+       },
+       {
+        "yo": "ọlá",
+        "en": "honour, prosperity",
+        "id": "f-minimal-w28"
+       }
+      ],
+      [
+       {
+        "yo": "òkun",
+        "en": "sea, ocean",
+        "id": "f-minimal-w29"
+       },
+       {
+        "yo": "okùn",
+        "en": "rope",
+        "id": "f-minimal-w30"
+       }
+      ],
+      [
+       {
+        "yo": "ilá",
+        "en": "okra",
+        "id": "f-minimal-w31"
+       },
+       {
+        "yo": "ìlà",
+        "en": "line; facial marks",
+        "id": "f-minimal-w32"
+       }
+      ],
+      [
+       {
+        "yo": "irin",
+        "en": "iron",
+        "id": "f-minimal-w33"
+       },
+       {
+        "yo": "ìrìn",
+        "en": "walk, journey",
+        "id": "f-minimal-w34"
+       }
+      ],
+      [
+       {
+        "yo": "ọ̀pẹ",
+        "en": "palm tree",
+        "id": "f-minimal-w35"
+       },
+       {
+        "yo": "ọpẹ́",
+        "en": "thanks, gratitude",
+        "id": "f-minimal-w36"
+       }
+      ],
+      [
+       {
+        "yo": "ewé",
+        "en": "leaf",
+        "id": "f-minimal-w37"
+       },
+       {
+        "yo": "èwe",
+        "en": "young people",
+        "id": "f-minimal-w38"
+       }
+      ],
+      [
+       {
+        "yo": "àgbà",
+        "en": "elder",
+        "id": "f-minimal-w39"
+       },
+       {
+        "yo": "àgbá",
+        "en": "barrel",
+        "id": "f-minimal-w40"
+       }
+      ],
+      [
+       {
+        "yo": "ẹ̀gbẹ́",
+        "en": "side",
+        "id": "f-minimal-w41"
+       },
+       {
+        "yo": "ẹgbẹ́",
+        "en": "club, society, age-group",
+        "id": "f-minimal-w42"
+       }
+      ],
+      [
+       {
+        "yo": "jẹ",
+        "en": "eat",
+        "id": "f-minimal-w43"
+       },
+       {
+        "yo": "jẹ́",
+        "en": "be; answer to (a name); agree",
+        "id": "f-minimal-w44"
+       }
+      ],
+      [
+       {
+        "yo": "sùn",
+        "en": "sleep",
+        "id": "f-minimal-w45"
+       },
+       {
+        "yo": "sun",
+        "en": "roast",
+        "id": "f-minimal-w46"
+       }
+      ],
+      [
+       {
+        "yo": "ọkàn",
+        "en": "heart",
+        "id": "f-minimal-w47"
+       },
+       {
+        "yo": "ọ̀kan",
+        "en": "one",
+        "id": "f-minimal-w48"
+       }
+      ],
+      [
+       {
+        "yo": "ẹ̀wà",
+        "en": "beans",
+        "id": "f-minimal-w49"
+       },
+       {
+        "yo": "ẹwà",
+        "en": "beauty",
+        "id": "f-minimal-w50"
+       }
+      ],
+      [
+       {
+        "yo": "àwọ̀",
+        "en": "colour",
+        "id": "f-minimal-w51"
+       },
+       {
+        "yo": "awọ",
+        "en": "skin, leather",
+        "id": "f-minimal-w52"
+       }
+      ],
+      [
+       {
+        "yo": "oyè",
+        "en": "title, chieftaincy",
+        "id": "f-minimal-w53"
+       },
+       {
+        "yo": "òye",
+        "en": "understanding",
+        "id": "f-minimal-w54"
+       }
+      ]
+     ]
+    },
+    {
+     "note": "The talking drum ({dùndún}) can “speak” because of sets like these: it copies the tones of a phrase, and listeners who know the language fill in the words. See the culture lesson [[c-drum]]."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "You want to say “I bought a vehicle”. Which word do you need?",
+     "o": [
+      "ọkọ̀",
+      "ọkọ",
+      "ọkọ́"
+     ],
+     "a": "ọkọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "Which word is the drum?",
+     "o": [
+      "ìlù",
+      "ìlú"
+     ],
+     "a": "ìlù"
+    },
+    {
+     "t": "choice",
+     "q": "ọbẹ̀ or ọ̀bẹ: which one do you eat?",
+     "o": [
+      "ọbẹ̀",
+      "ọ̀bẹ"
+     ],
+     "a": "ọbẹ̀",
+     "x": "ọbẹ̀ (mid-low) is stew; ọ̀bẹ (low-mid) is the knife you cut it with."
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “wealth”?",
+     "o": [
+      "ọrọ̀",
+      "ọ̀rọ̀"
+     ],
+     "a": "ọrọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "Which word means “time, period”?",
+     "o": [
+      "ìgbà",
+      "igbá",
+      "igba",
+      "ìgbá"
+     ],
+     "a": "ìgbà"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-nasal-tones",
+   "level": "A1",
+   "title": "Syllabic nasals and gliding tones",
+   "titleYo": "Ohùn lórí n àti fáwẹ̀lì méjì",
+   "summary": "When n or m is a whole syllable (ń, ǹ), and what happens when two vowels with different tones meet.",
+   "after": [
+    "f-tones",
+    "f-nasals"
+   ],
+   "blocks": [
+    {
+     "h": "Syllabic nasals"
+    },
+    {
+     "p": "Sometimes **n** (or **m**) is a syllable on its own, with its own tone, and the tone mark is written on it: {ń} (high), {ǹ} (low). The most important one is the progressive marker {ń} “is …ing”: {Mo ń lọ} “I am going”."
+    },
+    {
+     "words": [
+      {
+       "yo": "ń",
+       "en": "is …ing (progressive marker)",
+       "id": "f-nasal-tones-w1"
+      },
+      {
+       "yo": "ńlá",
+       "en": "big, great",
+       "id": "f-nasal-tones-w2"
+      },
+      {
+       "yo": "ǹjẹ́",
+       "en": "question marker (formal)",
+       "id": "f-nasal-tones-w3"
+      },
+      {
+       "yo": "nǹkan",
+       "en": "thing",
+       "id": "f-nasal-tones-w4"
+      },
+      {
+       "yo": "kọ̀ǹpútà",
+       "en": "computer",
+       "id": "f-nasal-tones-w5"
+      }
+     ]
+    },
+    {
+     "p": "A syllabic nasal takes the shape of the consonant after it. {Ó ń bọ̀} (he is coming) is said *ó m bọ̀*; {Ó ń kọ} (she is writing) is said with the *ng* of *sing*. The spelling stays {ń}."
+    },
+    {
+     "h": "Two vowels, two syllables"
+    },
+    {
+     "p": "Yoruba has no diphthongs. When vowels stand side by side, each is its own syllable with its own tone. A doubled vowel with two different tones is heard as a glide: rising if it goes low to high, falling if high to low."
+    },
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Syllables",
+       "Tones",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{àárọ̀}",
+        "à · á · rọ̀",
+        "L-H-L (rising glide on the a)",
+        "morning"
+       ],
+       [
+        "{Ẹ káàbọ̀}",
+        "ká · à · bọ̀",
+        "H-L-L (falling glide)",
+        "welcome"
+       ],
+       [
+        "{oòrùn}",
+        "o · ò · rùn",
+        "M-L-L",
+        "sun"
+       ],
+       [
+        "{dáadáa}",
+        "dá · a · dá · a",
+        "H-M-H-M",
+        "well, fine"
+       ],
+       [
+        "{báyìí}",
+        "bá · yì · í",
+        "H-L-H",
+        "now"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "The glides y and w"
+    },
+    {
+     "p": "{y} and {w} are consonants in Yoruba, just like b or t: {ìyá} is {ì} + {yá}, {ọ̀wọ̀} is {ọ̀} + {wọ̀}. They always begin a syllable and never end one."
+    },
+    {
+     "words": [
+      {
+       "yo": "àárọ̀",
+       "en": "morning",
+       "id": "f-nasal-tones-w6"
+      },
+      {
+       "yo": "dáadáa",
+       "en": "well, fine",
+       "id": "f-nasal-tones-w7"
+      },
+      {
+       "yo": "báyìí",
+       "en": "now",
+       "id": "f-nasal-tones-w8"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "tone",
+     "yo": "ńlá"
+    },
+    {
+     "t": "tone",
+     "yo": "àárọ̀"
+    },
+    {
+     "t": "tone",
+     "yo": "báyìí"
+    },
+    {
+     "t": "choice",
+     "q": "In “Mo ń lọ”, what does ń mean?",
+     "o": [
+      "is …ing",
+      "not",
+      "will"
+     ],
+     "a": "is …ing"
+    },
+    {
+     "t": "choice",
+     "q": "How many syllables are in dáadáa?",
+     "o": [
+      "4",
+      "2",
+      "3"
+     ],
+     "a": "4"
+    },
+    {
+     "t": "choice",
+     "q": "How is ń pronounced in “Ó ń bọ̀”?",
+     "o": [
+      "like m, because b follows",
+      "like n always",
+      "it is silent"
+     ],
+     "a": "like m, because b follows"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-syllables",
+   "level": "A1",
+   "title": "Syllables and borrowed words",
+   "titleYo": "Sílébù àti ọ̀rọ̀ àyálò",
+   "summary": "Every syllable ends in a vowel or is a nasal. That is why English words gain extra vowels in Yoruba.",
+   "after": [
+    "f-nasal-tones"
+   ],
+   "blocks": [
+    {
+     "p": "A Yoruba syllable has one of three shapes: a vowel ({a}), a consonant plus a vowel ({ba}, {gbọ́}), or a syllabic nasal ({ń}). There are no consonant clusters and no syllable ends in a consonant (a final n only makes the vowel nasal)."
+    },
+    {
+     "formula": "V  ·  CV  ·  N"
+    },
+    {
+     "p": "So when Yoruba borrows a word like *bread*, it breaks up the cluster *br* and adds a vowel at the end: {búrẹ́dì}. The stressed English syllable usually becomes high, and the added final vowel is often low. The added vowels tend to copy their neighbours ({bọ́ọ̀lù} from *ball*)."
+    },
+    {
+     "table": {
+      "head": [
+       "English",
+       "Yoruba",
+       "Syllables"
+      ],
+      "rows": [
+       [
+        "bread",
+        "{búrẹ́dì}",
+        "bú · rẹ́ · dì"
+       ],
+       [
+        "ball, football",
+        "{bọ́ọ̀lù}",
+        "bọ́ · ọ̀ · lù"
+       ],
+       [
+        "class",
+        "{kíláàsì}",
+        "kí · lá · à · sì"
+       ],
+       [
+        "computer",
+        "{kọ̀ǹpútà}",
+        "kọ̀ · ǹ · pú · tà"
+       ],
+       [
+        "doctor",
+        "{dókítà}",
+        "dó · kí · tà"
+       ],
+       [
+        "teacher",
+        "{tíṣà}",
+        "tí · ṣà"
+       ],
+       [
+        "phone",
+        "{fóònù}",
+        "fó · ò · nù"
+       ],
+       [
+        "church",
+        "{ṣọ́ọ̀ṣì}",
+        "ṣọ́ · ọ̀ · ṣì"
+       ],
+       [
+        "motor car",
+        "{mọ́tò}",
+        "mọ́ · tò"
+       ],
+       [
+        "bus",
+        "{bọ́ọ̀sì}",
+        "bọ́ · ọ̀ · sì"
+       ],
+       [
+        "tea",
+        "{tíì}",
+        "tí · ì"
+       ],
+       [
+        "London",
+        "{Lọ́ńdọ̀nù}",
+        "Lọ́ · ń · dọ̀ · nù"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Many everyday things have native words as well as loans: a school is {ilé ìwé} (house of books), a car is also {ọkọ̀ ayọ́kẹ́lẹ́}. You will hear both. Loanword spellings vary between writers; the ones here are common."
+    },
+    {
+     "words": [
+      {
+       "yo": "búrẹ́dì",
+       "en": "bread",
+       "verify": true,
+       "id": "f-syllables-w1"
+      },
+      {
+       "yo": "bọ́ọ̀lù",
+       "en": "ball; football",
+       "id": "f-syllables-w2"
+      },
+      {
+       "yo": "kíláàsì",
+       "en": "class, classroom",
+       "id": "f-syllables-w3"
+      },
+      {
+       "yo": "dókítà",
+       "en": "doctor",
+       "id": "f-syllables-w4"
+      },
+      {
+       "yo": "tíṣà",
+       "en": "teacher",
+       "id": "f-syllables-w5"
+      },
+      {
+       "yo": "fóònù",
+       "en": "phone",
+       "id": "f-syllables-w6"
+      },
+      {
+       "yo": "ṣọ́ọ̀ṣì",
+       "en": "church",
+       "id": "f-syllables-w7"
+      },
+      {
+       "yo": "mọ́tò",
+       "en": "car",
+       "id": "f-syllables-w8"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "How many syllables are in kọ̀ǹpútà?",
+     "o": [
+      "4",
+      "3",
+      "2"
+     ],
+     "a": "4",
+     "x": "kọ̀ · ǹ · pú · tà — the ǹ is a syllable of its own."
+    },
+    {
+     "t": "choice",
+     "q": "Why does “bread” become búrẹ́dì?",
+     "o": [
+      "Yoruba has no consonant clusters or closed syllables",
+      "To make it plural",
+      "Because b is always followed by u"
+     ],
+     "a": "Yoruba has no consonant clusters or closed syllables"
+    },
+    {
+     "t": "choice",
+     "q": "Which of these could be a Yoruba syllable?",
+     "o": [
+      "gbọ́",
+      "kla",
+      "bat"
+     ],
+     "a": "gbọ́"
+    },
+    {
+     "t": "tone",
+     "yo": "dókítà"
+    },
+    {
+     "t": "tone",
+     "yo": "fóònù"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-elision",
+   "level": "A1",
+   "title": "Elision and contraction",
+   "titleYo": "Ìpajẹ àti ìsúnkì",
+   "summary": "Why native speech sounds faster than the words on the page. Vowels drop, tones stay behind, and common phrases shrink.",
+   "after": [
+    "f-syllables"
+   ],
+   "blocks": [
+    {
+     "p": "When one word ends in a vowel and the next begins with one, Yoruba speakers usually drop one of the two vowels. This is the main reason beginners cannot follow native speakers: the words they learned one by one run together. Many of these short forms are also written."
+    },
+    {
+     "h": "Verb + object"
+    },
+    {
+     "elision": [
+      {
+       "full": "ra ẹja",
+       "short": "rẹja",
+       "en": "buy fish",
+       "id": "f-elision-e1"
+      },
+      {
+       "full": "jẹ oúnjẹ",
+       "short": "jẹun",
+       "en": "eat (food)",
+       "id": "f-elision-e2"
+      },
+      {
+       "full": "ṣe iṣẹ́",
+       "short": "ṣiṣẹ́",
+       "en": "work (do work)",
+       "id": "f-elision-e3"
+      },
+      {
+       "full": "mu omi",
+       "short": "mumi",
+       "en": "drink water",
+       "id": "f-elision-e4"
+      },
+      {
+       "full": "ra aṣọ",
+       "short": "raṣọ",
+       "en": "buy clothes",
+       "id": "f-elision-e5"
+      },
+      {
+       "full": "kà ìwé",
+       "short": "kàwé",
+       "en": "read; study",
+       "id": "f-elision-e6"
+      }
+     ]
+    },
+    {
+     "p": "Notice that the **tone of a lost vowel can stay behind**. {kọ} + {ìwé} becomes {kọ̀wé} (write): the i disappears but its low tone lands on {kọ̀}."
+    },
+    {
+     "elision": [
+      {
+       "full": "kọ ìwé",
+       "short": "kọ̀wé",
+       "en": "write",
+       "id": "f-elision-e7"
+      }
+     ]
+    },
+    {
+     "h": "ní (at, in) and sí (to)"
+    },
+    {
+     "p": "{ní} becomes {l} before any vowel except i, and its high tone moves onto that vowel. Before i, the i simply joins {ní}."
+    },
+    {
+     "elision": [
+      {
+       "full": "ní ilé",
+       "short": "nílé",
+       "en": "at home",
+       "id": "f-elision-e8"
+      },
+      {
+       "full": "ní ọjà",
+       "short": "lọ́jà",
+       "en": "at the market",
+       "id": "f-elision-e9"
+      },
+      {
+       "full": "ní àárọ̀",
+       "short": "láàárọ̀",
+       "en": "in the morning",
+       "id": "f-elision-e10"
+      },
+      {
+       "full": "ní alẹ́",
+       "short": "lálẹ́",
+       "en": "at night",
+       "id": "f-elision-e11"
+      },
+      {
+       "full": "sí ilé",
+       "short": "sílé",
+       "en": "to the house, home",
+       "id": "f-elision-e12"
+      },
+      {
+       "full": "sí ọjà",
+       "short": "sọ́jà",
+       "en": "to the market",
+       "id": "f-elision-e13"
+      }
+     ]
+    },
+    {
+     "h": "Questions and focus"
+    },
+    {
+     "elision": [
+      {
+       "full": "Kí ni ó dé?",
+       "short": "Kí ló dé?",
+       "en": "What happened? Why?",
+       "id": "f-elision-e14"
+      },
+      {
+       "full": "Ibo ni o ń lọ?",
+       "short": "Ibo lo ń lọ?",
+       "en": "Where are you going?",
+       "id": "f-elision-e15"
+      },
+      {
+       "full": "Ta ni ó wá?",
+       "short": "Ta ló wá?",
+       "en": "Who came?",
+       "id": "f-elision-e16"
+      }
+     ]
+    },
+    {
+     "h": "Greetings"
+    },
+    {
+     "elision": [
+      {
+       "full": "Ẹ kú àárọ̀",
+       "short": "Ẹ káàárọ̀",
+       "en": "Good morning",
+       "id": "f-elision-e17"
+      },
+      {
+       "full": "Ẹ kú ilé",
+       "short": "Ẹ kúlé",
+       "en": "Hello, people of the house",
+       "id": "f-elision-e18"
+      },
+      {
+       "full": "Ẹ kú iṣẹ́",
+       "short": "Ẹ kúṣẹ́",
+       "en": "Well done (greeting someone at work)",
+       "id": "f-elision-e19"
+      },
+      {
+       "full": "Ẹ kú àbọ̀",
+       "short": "Ẹ káàbọ̀",
+       "en": "Welcome",
+       "id": "f-elision-e20"
+      }
+     ]
+    },
+    {
+     "h": "Pronouns with the future and the negative"
+    },
+    {
+     "elision": [
+      {
+       "full": "Mo á lọ",
+       "short": "Màá lọ",
+       "en": "I will go",
+       "id": "f-elision-e21"
+      },
+      {
+       "full": "O á lọ",
+       "short": "Wàá lọ",
+       "en": "You will go",
+       "id": "f-elision-e22"
+      },
+      {
+       "full": "Mi kò mọ̀",
+       "short": "Mi ò mọ̀",
+       "en": "I don't know",
+       "id": "f-elision-e23"
+      }
+     ]
+    },
+    {
+     "real": "In conversation you will hear even more: {Mo fẹ́ ra ẹja} said as *mo fẹ́ rẹja*, {ọmọ ọba} as {ọmọọba}, {ilé ìwé} as {iléèwé}. The dialogues in this app mark lines with elision so you can listen for it."
+    },
+    {
+     "note": "You don't have to contract in your own speech at first; full forms are always correct. But you must learn to *hear* the short forms, so the review queue includes them."
+    }
+   ],
+   "drills": [
+    {
+     "t": "contract",
+     "q": "ra ẹja",
+     "a": [
+      "rẹja"
+     ]
+    },
+    {
+     "t": "contract",
+     "q": "ní ilé",
+     "a": [
+      "nílé"
+     ]
+    },
+    {
+     "t": "contract",
+     "q": "ní ọjà",
+     "a": [
+      "lọ́jà"
+     ],
+     "x": "ní → l, and its high tone moves onto ọ."
+    },
+    {
+     "t": "contract",
+     "q": "kọ ìwé",
+     "a": [
+      "kọ̀wé"
+     ],
+     "x": "The low tone of ì stays behind on kọ̀."
+    },
+    {
+     "t": "contract",
+     "q": "Kí ni ó dé?",
+     "a": [
+      "Kí ló dé?"
+     ]
+    },
+    {
+     "t": "contract",
+     "q": "ṣe iṣẹ́",
+     "a": [
+      "ṣiṣẹ́"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "What is lálẹ́ in full?",
+     "o": [
+      "ní alẹ́",
+      "ní ilé",
+      "ní àárọ̀"
+     ],
+     "a": "ní alẹ́"
+    },
+    {
+     "t": "choice",
+     "q": "“Ibo lo ń lọ?” comes from…",
+     "o": [
+      "Ibo ni o ń lọ?",
+      "Ibo lọ ni o?",
+      "Ibo ló ń lọ?"
+     ],
+     "a": "Ibo ni o ń lọ?"
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-typing",
+   "level": "A1",
+   "title": "How to type Yoruba",
+   "titleYo": "Kíkọ Yorùbá lórí ẹ̀rọ",
+   "summary": "The on-screen keys in this app, phone and computer keyboards, and why “one letter, several marks” matters.",
+   "after": [
+    "f-tones"
+   ],
+   "blocks": [
+    {
+     "h": "In this app"
+    },
+    {
+     "p": "Every answer box has a row of keys: {ẹ} {ọ} {ṣ} {ń}, then three tone keys. The tone keys work on the **last vowel you typed**: type {e}, tap ´ and you get {é}; type {ẹ}, tap ` and you get {ẹ̀}. Tap the same tone again to remove it. The dot key adds or removes the underdot on the last e, o or s."
+    },
+    {
+     "table": {
+      "head": [
+       "To type",
+       "Keys",
+       "On a computer keyboard"
+      ],
+      "rows": [
+       [
+        "{é}",
+        "e then ´",
+        "e then ["
+       ],
+       [
+        "{è}",
+        "e then `",
+        "e then ]"
+       ],
+       [
+        "{ẹ̀}",
+        "e, dot, then `",
+        "e = ]"
+       ],
+       [
+        "{ṣ}",
+        "s then dot (or the ṣ key)",
+        "s ="
+       ],
+       [
+        "{ń}",
+        "the ń key, or n then ´",
+        "n ["
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Phone keyboards"
+    },
+    {
+     "list": [
+      "**Android (Gboard):** Settings → Languages → Add keyboard → Yorùbá. Long-press a vowel to choose its marks.",
+      "**iPhone:** look for Yorùbá under Settings → General → Keyboard → Keyboards → Add New Keyboard. If your iOS version doesn't list it, a keyboard app that supports Yoruba (Gboard is one) does the job."
+     ]
+    },
+    {
+     "h": "Computers"
+    },
+    {
+     "list": [
+      "**Windows** includes a Yoruba keyboard layout: Settings → Time & language → Language & region → add Yoruba.",
+      "**Mac:** the *ABC – Extended* input source has dead keys for accents and the underdot, or you can install a Yoruba layout."
+     ]
+    },
+    {
+     "h": "One letter, several marks"
+    },
+    {
+     "p": "A letter like {ẹ̀} is stored as a base letter plus combining marks. Different keyboards can produce the same-looking letter in different ways. This app converts everything to one standard form (Unicode NFC) before comparing, so if it looks right, it will be marked right."
+    },
+    {
+     "note": "Typing order that always works: base letter, then the underdot, then the tone mark."
+    },
+    {
+     "p": "In [[settings|Settings]] there is a font check. Each of {ẹ̀} {ọ́} {ń} {ṣ} should look like one clean letter with its marks neatly stacked."
+    }
+   ],
+   "drills": [
+    {
+     "t": "type",
+     "q": "Type “vehicle” (mid-low): o with a dot, k, o with a dot and a low tone.",
+     "a": [
+      "ọkọ̀"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type “older sibling”: ẹ̀gbọ́n.",
+     "a": [
+      "ẹ̀gbọ́n"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type “big”: ńlá.",
+     "a": [
+      "ńlá"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type “thank you” (respectful): Ẹ ṣé.",
+     "a": [
+      "Ẹ ṣé"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Type “peace, wellbeing”: àlàáfíà.",
+     "a": [
+      "àlàáfíà"
+     ]
+    }
+   ],
+   "section": "foundations"
+  },
+  {
+   "id": "f-reading",
+   "level": "A1",
+   "title": "Reading practice",
+   "titleYo": "Ìdánrawò ìkàwé",
+   "summary": "Put it together. Place names, personal names and a first greeting, read syllable by syllable.",
+   "after": [
+    "f-elision"
+   ],
+   "blocks": [
+    {
+     "p": "Read each word slowly, one syllable at a time, following the contour. Then read it at normal speed. Place names and personal names are good practice because you will hear them constantly."
+    },
+    {
+     "h": "Places"
+    },
+    {
+     "words": [
+      {
+       "yo": "Èkó",
+       "en": "Lagos",
+       "id": "f-reading-w1"
+      },
+      {
+       "yo": "Ìbàdàn",
+       "en": "Ibadan",
+       "id": "f-reading-w2"
+      },
+      {
+       "yo": "Ọ̀yọ́",
+       "en": "Oyo",
+       "id": "f-reading-w3"
+      },
+      {
+       "yo": "Abẹ́òkúta",
+       "en": "Abeokuta",
+       "id": "f-reading-w4"
+      },
+      {
+       "yo": "Òṣogbo",
+       "en": "Osogbo",
+       "id": "f-reading-w5"
+      },
+      {
+       "yo": "Ilé-Ifẹ̀",
+       "en": "Ile-Ife",
+       "id": "f-reading-w6"
+      },
+      {
+       "yo": "Àkúrẹ́",
+       "en": "Akure",
+       "id": "f-reading-w7"
+      },
+      {
+       "yo": "Ìlọrin",
+       "en": "Ilorin",
+       "id": "f-reading-w8"
+      }
+     ]
+    },
+    {
+     "note": "Nigerian place names usually appear in English writing without marks (Abeokuta, Osogbo). In Yoruba they always have them, and the tones are part of how they are said."
+    },
+    {
+     "h": "Names"
+    },
+    {
+     "words": [
+      {
+       "yo": "Adé",
+       "en": "Adé (a name: “crown”)",
+       "id": "f-reading-w9"
+      },
+      {
+       "yo": "Túndé",
+       "en": "Túndé (“[the father] has returned”)",
+       "id": "f-reading-w10"
+      },
+      {
+       "yo": "Fúnmiláyọ̀",
+       "en": "Fúnmiláyọ̀ (“give me joy”)",
+       "id": "f-reading-w11"
+      },
+      {
+       "yo": "Olúwaṣeun",
+       "en": "Olúwaṣeun (“God has done it”, “thank God”)",
+       "id": "f-reading-w12"
+      },
+      {
+       "yo": "Ayọ̀",
+       "en": "Ayọ̀ (“joy”)",
+       "id": "f-reading-w13"
+      }
+     ]
+    },
+    {
+     "h": "A first exchange"
+    },
+    {
+     "dialogue": [
+      {
+       "who": "Túndé",
+       "yo": "Ẹ káàárọ̀ mà.",
+       "en": "Good morning, ma'am."
+      },
+      {
+       "who": "Ìyá Bọ́lá",
+       "yo": "Káàárọ̀, ọmọ mi. Ṣé dáadáa ni?",
+       "en": "Good morning, my child. Are you well?"
+      },
+      {
+       "who": "Túndé",
+       "yo": "Dáadáa ni mà. Ẹ ṣé.",
+       "en": "I'm well, ma'am. Thank you."
+      }
+     ]
+    },
+    {
+     "note": "{mà} (ma'am) and {sà} (sir) come from English and are used all the time with elders and superiors. Túndé uses {Ẹ} and {mà} because she is older; she answers with plain {Káàárọ̀} because he is young. Full greetings are in Vocabulary → Greetings and in the first dialogue."
+    }
+   ],
+   "drills": [
+    {
+     "t": "tone",
+     "yo": "Ìbàdàn"
+    },
+    {
+     "t": "tone",
+     "yo": "Abẹ́òkúta"
+    },
+    {
+     "t": "tone",
+     "yo": "Fúnmiláyọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Túndé say “Ẹ káàárọ̀” and not “Káàárọ̀”?",
+     "o": [
+      "She is older than him",
+      "It is the afternoon",
+      "She is his sister"
+     ],
+     "a": "She is older than him"
+    },
+    {
+     "t": "choice",
+     "q": "What does “mà” mean?",
+     "o": [
+      "ma'am",
+      "mother",
+      "and"
+     ],
+     "a": "ma'am"
+    }
+   ],
+   "section": "foundations"
+  }
+ ]
+}

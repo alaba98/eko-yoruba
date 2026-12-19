@@ -1,0 +1,726 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-debate",
+   "level": "B2",
+   "title": "Should young people leave?",
+   "titleYo": "Ṣé kí àwọn ọ̀dọ́ kúrò nílùú?",
+   "scenario": "Two cousins, Túnjí and Fọlá, argue about emigrating (“japa”). Their uncle, Bàbá Kúnlé, steps in.",
+   "after": [
+    "g-discourse",
+    "g-conditional",
+    "g-reported"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Túnjí",
+     "role": "wants to emigrate",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Fọlá",
+     "role": "wants to stay",
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Bàbá Kúnlé",
+     "role": "their uncle",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Mo ti pinnu: mo máa «japa» lọ sí Kánádà lọ́dún tó ń bọ̀.",
+     "en": "I've made up my mind: I'm going to japa to Canada next year.",
+     "gloss": "I PERF decide I FUT japa go to Canada in.year REL PROG come",
+     "key": true,
+     "notes": "«japa», from Yoruba já pá “run off”, is the slang for emigrating.",
+     "real": [
+      "slang",
+      "code-switch"
+     ],
+     "id": "d-debate-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kí ló dé? Ṣé o rò pé nǹkan máa rọrùn níbẹ̀ ju ibí lọ?",
+     "en": "Why? Do you think things will be easier there than here?",
+     "gloss": "what FOC.3SG happen Q you think that thing FUT be.easy there exceed here go",
+     "grammar": [
+      "g-reported",
+      "g-comparison"
+     ],
+     "id": "d-debate-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ní àkọ́kọ́, iṣẹ́ kò sí níbí. Ìkejì, owó tí mo ń gbà kò tó nǹkan.",
+     "en": "Firstly, there are no jobs here. Secondly, what I earn is next to nothing.",
+     "gloss": "at first work NEG be.there here second money REL I PROG receive NEG reach thing",
+     "key": true,
+     "grammar": [
+      "g-discourse",
+      "g-relative"
+     ],
+     "id": "d-debate-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Òótọ́ ni, ṣùgbọ́n tí gbogbo wa bá lọ, ta ló máa tún orílẹ̀-èdè yìí ṣe?",
+     "en": "True, but if we all leave, who's going to fix this country?",
+     "gloss": "truth FOC but if all we COND go who FOC.3SG FUT repair country this make",
+     "key": true,
+     "grammar": [
+      "g-conditional",
+      "g-split-verbs"
+     ],
+     "id": "d-debate-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kì í ṣe ojúṣe mi nìkan. Ìjọba ló yẹ kí ó ṣe é.",
+     "en": "It isn't my responsibility alone. It's the government that should do it.",
+     "gloss": "NEG - be duty my alone government FOC.3SG be.fitting that 3SG do 3SG",
+     "grammar": [
+      "g-focus",
+      "g-modals"
+     ],
+     "id": "d-debate-l5",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ jẹ́ kí n dá sí ọ̀rọ̀ yìí díẹ̀.",
+     "en": "Let me come in on this for a moment.",
+     "gloss": "you.PL let that I cut to matter this little",
+     "key": true,
+     "notes": "dá sí ọ̀rọ̀: “cut into the matter”. An elder joins politely.",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-debate-l6",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Àwọn àgbà máa ń sọ pé àjò ò lè dà bí ilé. Ṣùgbọ́n wọ́n tún sọ pé ọ̀nà kan ò wọjà.",
+     "en": "The elders say that being away is never like home. But they also say there's more than one road into the market.",
+     "gloss": "PL elder HAB PROG say that journey NEG can become like home but 3PL also say that road one NEG enter.market",
+     "key": true,
+     "notes": "Two proverbs that pull in different directions: he acknowledges both sides.",
+     "real": [
+      "proverb"
+     ],
+     "grammar": [
+      "g-reported",
+      "g-rhetoric"
+     ],
+     "id": "d-debate-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bàbá, kí lẹ ń sọ gan-an?",
+     "en": "Uncle, what are you really saying?",
+     "gloss": "father what FOC.you.HON PROG say really",
+     "id": "d-debate-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Mo ń sọ pé tí o bá lọ, má gbàgbé ilé. Kọ́ ẹ̀kọ́, kó owó jọ, kí o sì padà wá ràn wá lọ́wọ́.",
+     "en": "I'm saying: if you go, don't forget home. Learn, save, and then come back and help us.",
+     "gloss": "I PROG say that if you COND go don't forget home learn lesson gather money together that you and return come help us at.hand",
+     "key": true,
+     "grammar": [
+      "g-conditional",
+      "g-split-verbs",
+      "g-connectors"
+     ],
+     "id": "d-debate-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo fara mọ́ ọ̀rọ̀ yín, Bàbá. Síbẹ̀síbẹ̀, èmi kò ní lọ; mo fẹ́ dá iṣẹ́ ti ara mi sílẹ̀ níbí.",
+     "en": "I agree with you, Uncle. Even so, I'm not going; I want to start my own business here.",
+     "gloss": "I body stick.to word your.HON father nevertheless me NEG FUT go I want create work of body my down here",
+     "key": true,
+     "grammar": [
+      "g-discourse",
+      "g-future"
+     ],
+     "id": "d-debate-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Ìbáà jẹ́ Kánádà tàbí Èkó, iṣẹ́ kára ló máa gbé wa dé ibi tí a ń lọ.",
+     "en": "Fine. Whether it's Canada or Lagos, hard work is what will get us where we're going.",
+     "gloss": "it good whether be Canada or Lagos work hard FOC.3SG FUT carry us reach place REL we PROG go",
+     "grammar": [
+      "g-concessive",
+      "g-focus",
+      "g-relative"
+     ],
+     "id": "d-debate-l11",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ̀yin méjèèjì gbọ́n. Ọlọ́run á ṣe ọ̀nà yín ní rere.",
+     "en": "You're both wise. God will make your paths good.",
+     "gloss": "you.PL both be.wise God FUT make road your.PL OBJ good",
+     "id": "d-debate-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àmín!",
+     "en": "Amen!",
+     "gloss": "amen",
+     "id": "d-debate-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "A family elder can step into a heated discussion between younger relatives; it would be rude for them to talk over him.",
+    "Rather than ruling, Bàbá Kúnlé uses two proverbs that pull in opposite directions, acknowledging both cousins before giving advice.",
+    "{Mo fara mọ́ ọ̀rọ̀ yín, …, síbẹ̀síbẹ̀ …} is how a younger person disagrees with an elder: agree first, then differ."
+   ],
+   "real": [
+    "«japa» comes from Yoruba (já pá, “run off swiftly”) and became the word for emigrating in the 2020s, used even in English-language Nigerian news."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Where does Túnjí want to go?",
+     "o": [
+      "Canada",
+      "Lagos",
+      "London"
+     ],
+     "a": "Canada"
+    },
+    {
+     "t": "choice",
+     "q": "What are Túnjí's two reasons?",
+     "o": [
+      "No jobs, and low pay",
+      "Bad weather, and bad food",
+      "Family, and friends abroad"
+     ],
+     "a": "No jobs, and low pay"
+    },
+    {
+     "t": "choice",
+     "q": "What does Bàbá Kúnlé advise?",
+     "o": [
+      "If you go, learn, save and come back to help",
+      "Never leave home",
+      "Go and forget about Nigeria"
+     ],
+     "a": "If you go, learn, save and come back to help"
+    },
+    {
+     "t": "choice",
+     "q": "What will Fọlá do?",
+     "o": [
+      "Start her own business at home",
+      "Go to Canada too",
+      "Go back to university"
+     ],
+     "a": "Start her own business at home"
+    },
+    {
+     "t": "choice",
+     "q": "Which discourse marker does Fọlá use to disagree politely?",
+     "o": [
+      "Síbẹ̀síbẹ̀",
+      "Nítorí náà",
+      "Ní àkọ́kọ́"
+     ],
+     "a": "Síbẹ̀síbẹ̀"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-family-meeting",
+   "level": "C1",
+   "title": "A family meeting",
+   "titleYo": "Ìpàdé ẹbí",
+   "scenario": "Two brothers have fallen out over their late father's house. Their uncle, Bàbá Akin, calls them together and settles the matter with proverbs.",
+   "after": [
+    "d-debate",
+    "c-proverb-use",
+    "g-rhetoric"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bàbá Akin",
+     "role": "the brothers' uncle",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Kúnlé",
+     "role": "the older brother",
+     "register": "respectful"
+    },
+    {
+     "id": "C",
+     "name": "Dàpọ̀",
+     "role": "the younger brother",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kú ìjókòó o. Mo pè yín jọ nítorí ọ̀rọ̀ ilé bàbá yín.",
+     "en": "Greetings, all. I've called you together because of the matter of your father's house.",
+     "gloss": "you.PL greet sitting PART I call you.PL together because matter house father your.PL",
+     "key": true,
+     "grammar": [
+      "g-split-verbs",
+      "g-connectors"
+     ],
+     "id": "d-family-meeting-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bàbá, ẹ jẹ́ kí n sọ tèmi. Èmi ni ẹ̀gbọ́n, nítorí náà ilé náà tọ́ sí mi.",
+     "en": "Uncle, let me say my piece. I'm the elder brother, so the house is mine by right.",
+     "gloss": "father you.HON let that I say mine me FOC older.sibling therefore house the be.due to me",
+     "grammar": [
+      "g-focus",
+      "g-discourse"
+     ],
+     "id": "d-family-meeting-l2",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ṣùgbọ́n èmi ni mo tọ́jú Bàbá nígbà tí ara wọn kò yá!",
+     "en": "But I'm the one who looked after Father when he was ill!",
+     "gloss": "but me FOC I care.for father time REL body their.HON NEG be.well",
+     "grammar": [
+      "g-focus",
+      "g-relative"
+     ],
+     "id": "d-family-meeting-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ fara balẹ̀. Ẹyin lọ̀rọ̀; bí ó bá bọ́, fífọ́ ní ń fọ́.",
+     "en": "Calm down, both of you. Words are eggs: once one falls, it breaks.",
+     "gloss": "you.PL body land egg FOC.word if 3SG COND fall breaking FOC PROG break",
+     "key": true,
+     "notes": "He opens with a warning about hurtful words before anything else.",
+     "real": [
+      "proverb"
+     ],
+     "id": "d-family-meeting-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Kúnlé, òótọ́ ni pé ìwọ ni ẹ̀gbọ́n. Dàpọ̀, òótọ́ ni pé o tọ́jú bàbá yín dáadáa.",
+     "en": "Kúnlé, it's true you're the elder. Dàpọ̀, it's true you looked after your father well.",
+     "gloss": "Kúnlé truth FOC that you.EMPH FOC older.sibling Dàpọ̀ truth FOC that you care.for father your.PL well",
+     "key": true,
+     "notes": "He acknowledges each brother before giving his view.",
+     "grammar": [
+      "g-focus"
+     ],
+     "id": "d-family-meeting-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bàbá, kí wá ni ẹ fẹ́ kí a ṣe?",
+     "en": "So what do you want us to do, Uncle?",
+     "gloss": "father what then FOC you.HON want that we do",
+     "grammar": [
+      "g-connectors"
+     ],
+     "id": "d-family-meeting-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àgbájọ ọwọ́ la fi ń sọ̀yà. Ilé yìí kì í ṣe ti ẹnìkan; ti ìdílé ni.",
+     "en": "It's with joined hands that we beat the chest. This house doesn't belong to one person; it belongs to the family.",
+     "gloss": "gathering hand FOC.we use PROG beat.chest house this NEG - be of person.one of family FOC",
+     "key": true,
+     "real": [
+      "proverb"
+     ],
+     "grammar": [
+      "g-possession",
+      "g-negation-2"
+     ],
+     "id": "d-family-meeting-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Dàpọ̀ á máa gbé ibẹ̀, nítorí pé ibẹ̀ ló ti ń tọ́jú bàbá yín. Ṣùgbọ́n gbogbo ìpinnu nípa ilé náà, ẹ̀yin méjèèjì ni ẹ ó jọ ṣe é.",
+     "en": "Dàpọ̀ will live there, since that's where he cared for your father. But every decision about the house, the two of you will make together.",
+     "gloss": "Dàpọ̀ FUT HAB live there because that there FOC.3SG PERF PROG care.for father your.PL but all decision about house the you.PL both FOC you.PL FUT together make 3SG",
+     "key": true,
+     "grammar": [
+      "g-focus",
+      "g-future",
+      "g-connectors"
+     ],
+     "id": "d-family-meeting-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ẹ ṣé, Bàbá. Ẹ̀gbọ́n mi, ẹ má bínú sí mi.",
+     "en": "Thank you, Uncle. Brother, please don't be angry with me.",
+     "gloss": "you.HON thank father older.sibling my you.HON don't be.angry to me",
+     "key": true,
+     "notes": "The younger brother apologises first, and uses ẹ to his older brother.",
+     "id": "d-family-meeting-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí nǹkan. Ọmọ ìyá kan náà ni wá.",
+     "en": "It's nothing. We're children of the same mother.",
+     "gloss": "NEG be.there thing child mother one same FOC us",
+     "key": true,
+     "notes": "ọmọ ìyá (children of one mother) expresses the closest family bond.",
+     "id": "d-family-meeting-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí; tó bá dénú rẹ̀, á di odidi.",
+     "en": "Good. Half a word is enough for well-raised people; inside them it becomes whole.",
+     "gloss": "it good word half FOC.we PROG say for well.raised.person if.3SG COND reach.inside his FUT become whole",
+     "key": true,
+     "notes": "A compliment: they understood without being told twice.",
+     "real": [
+      "proverb"
+     ],
+     "id": "d-family-meeting-l11",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Elders mediate family disputes, especially over inheritance. Their decision carries weight, but they work to save everyone's face.",
+    "Bàbá Akin uses proverbs at three moments: to calm the brothers, to state the principle, and to praise them at the end. Each proverb fits its moment.",
+    "The younger brother apologises first and the older forgives graciously. Order matters.",
+    "{Ọmọ ìyá} (children of one mother) is the closest bond; in large or polygamous families, half-siblings may be distinguished as {ọmọ bàbá} (children of one father)."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Kí ni ìjà àwọn ọmọ náà dá lé lórí?",
+     "o": [
+      "Ilé bàbá wọn",
+      "Owó ìyá wọn",
+      "Ọkọ̀ ẹ̀gbọ́n wọn"
+     ],
+     "a": "Ilé bàbá wọn",
+     "x": "What was the brothers' quarrel about? Their father's house."
+    },
+    {
+     "t": "choice",
+     "q": "Ta ló máa gbé inú ilé náà?",
+     "o": [
+      "Dàpọ̀",
+      "Kúnlé",
+      "Bàbá Akin"
+     ],
+     "a": "Dàpọ̀",
+     "x": "Who will live in the house? Dàpọ̀."
+    },
+    {
+     "t": "choice",
+     "q": "Ta ló kọ́kọ́ tọrọ àforíjì?",
+     "o": [
+      "Dàpọ̀, àbúrò",
+      "Kúnlé, ẹ̀gbọ́n",
+      "Bàbá Akin"
+     ],
+     "a": "Dàpọ̀, àbúrò",
+     "x": "Who apologised first? Dàpọ̀, the younger brother."
+    },
+    {
+     "t": "choice",
+     "q": "Òwe wo ni Bàbá Akin fi parí ọ̀rọ̀ rẹ̀?",
+     "o": [
+      "Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí…",
+      "Àgbájọ ọwọ́ la fi ń sọ̀yà…",
+      "Ẹyin lọ̀rọ̀…"
+     ],
+     "a": "Ọ̀rọ̀ àbọ̀ là ń sọ fún ọmọlúàbí…",
+     "x": "Which proverb did he end with? “Half a word for the well-raised…”"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-story",
+   "level": "C1",
+   "title": "A folktale: Ìjàpá goes to the feast in the sky",
+   "titleYo": "Àlọ́ Ìjàpá",
+   "scenario": "In the evening, Ìyá Àgbà tells her grandchildren the story of how the tortoise got his cracked shell. This tale is told in many versions across West Africa; this is one of them.",
+   "after": [
+    "g-reported",
+    "g-ideophones",
+    "g-rhetoric"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ìyá Àgbà",
+     "role": "the storyteller",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Àwọn ọmọ",
+     "role": "the grandchildren",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ààlọ́ o!",
+     "en": "Here's a story!",
+     "gloss": "story PART",
+     "key": true,
+     "notes": "The storyteller's opening call.",
+     "real": [
+      "filler"
+     ],
+     "verify": true,
+     "id": "d-story-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ààlọ̀!",
+     "en": "Let it come!",
+     "gloss": "story",
+     "notes": "The audience's traditional answer.",
+     "verify": true,
+     "id": "d-story-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ní ìgbà kan, ìyàn mú ní ilẹ̀ ayé. Àwọn ẹyẹ gbọ́ pé àsè ńlá kan máa wáyé ní ọ̀run.",
+     "en": "Once upon a time there was a famine on earth. The birds heard that a great feast would be held in the sky.",
+     "gloss": "at time one famine take at land world PL bird hear that feast big one FUT take.place at sky",
+     "key": true,
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-story-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìjàpá bẹ̀ wọ́n pé kí wọ́n yá òun ní ìyẹ́ díẹ̀ kí òun lè bá wọn lọ.",
+     "en": "Tortoise begged them to lend him a few feathers so that he could go with them.",
+     "gloss": "tortoise beg them that that 3PL lend LOG OBJ feather little that LOG can with them go",
+     "key": true,
+     "notes": "òun refers back to Ìjàpá, the one doing the begging.",
+     "grammar": [
+      "g-reported",
+      "g-connectors"
+     ],
+     "id": "d-story-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Nígbà tí wọ́n dé ọ̀run, Ìjàpá sọ pé orúkọ òun ni “Gbogbo yín”.",
+     "en": "When they reached the sky, Tortoise announced that his name was “All of you”.",
+     "gloss": "time REL 3PL reach sky tortoise say that name LOG FOC all you.PL",
+     "grammar": [
+      "g-reported",
+      "g-relative"
+     ],
+     "id": "d-story-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà! Kí ló dé tí ó fi sọ bẹ́ẹ̀?",
+     "en": "Ha! Why did he say that?",
+     "gloss": "ah what FOC.3SG happen REL 3SG use say so",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-story-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ dúró ná! Nígbà tí wọ́n gbé oúnjẹ wá, wọ́n ní, “Ti gbogbo yín ni.” Ìjàpá ní, “Èmi ni Gbogbo yín!” Ó sì jẹ gbogbo rẹ̀ tán.",
+     "en": "Wait for it! When they brought the food, they said, “This is for all of you.” Tortoise said, “I am All of you!” And he ate the lot.",
+     "gloss": "you.PL wait first time REL 3PL carry food come 3PL say of all you.PL FOC tortoise say me FOC all you.PL 3SG and eat all it finish",
+     "key": true,
+     "grammar": [
+      "g-focus",
+      "g-serial"
+     ],
+     "id": "d-story-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Inú bí àwọn ẹyẹ gidigidi. Olúkúlùkù gba ìyẹ́ rẹ̀ padà.",
+     "en": "The birds were furious. Each one took its feathers back.",
+     "gloss": "inside anger PL bird greatly each.one take feather its return",
+     "grammar": [
+      "g-ideophones"
+     ],
+     "id": "d-story-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìjàpá ní kí wọ́n bá òun sọ fún ìyàwó òun pé kí ó kó àwọn nǹkan rírọ̀ jáde sí àgbàlá.",
+     "en": "Tortoise asked them to tell his wife to bring soft things out into the yard.",
+     "gloss": "tortoise say that 3PL with LOG say to wife LOG that she gather PL thing soft out to yard",
+     "grammar": [
+      "g-reported",
+      "g-nominal"
+     ],
+     "id": "d-story-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣùgbọ́n wọ́n sọ fún un pé kí ó kó òkúta àti irin jáde! Ìjàpá bẹ́ sílẹ̀ láti òkè…",
+     "en": "But they told her to bring out stones and iron! Tortoise jumped down from the sky…",
+     "gloss": "but 3PL say to her that she gather stone and iron out tortoise jump down from top",
+     "key": true,
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-story-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìkarahun rẹ̀ fọ́ sí wẹ́wẹ́. Ìdí nìyí tí ìkarahun ìjàpá fi rí bí ó ṣe rí títí di òní.",
+     "en": "His shell smashed to pieces. And that's why the tortoise's shell looks the way it does to this day.",
+     "gloss": "shell his break to pieces reason this.is REL shell tortoise use look how 3SG do look until become today",
+     "key": true,
+     "grammar": [
+      "g-relative"
+     ],
+     "id": "d-story-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ̀kọ́ wo ló wà nínú ìtàn yìí?",
+     "en": "What's the lesson in this story?",
+     "gloss": "lesson which FOC.3SG be.at inside story this",
+     "id": "d-story-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àṣejù, baba àṣetẹ́. Ìwọra kò dára rárá.",
+     "en": "Excess is the father of disgrace. Greed does no good at all.",
+     "gloss": "excess father disgrace greed NEG be.good at.all",
+     "key": true,
+     "real": [
+      "proverb"
+     ],
+     "id": "d-story-l13",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìdí àlọ́ mi nìyí.",
+     "en": "And that is the end of my tale.",
+     "gloss": "bottom tale my this.is",
+     "notes": "A simple closing; storytellers have many traditional endings.",
+     "verify": true,
+     "id": "d-story-l14",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Folktales ({àlọ́}) are told in the evening, usually by older relatives, with call-and-response openings, songs the listeners join in, and a moral at the end.",
+    "{Ìjàpá} the tortoise is the great trickster: clever, greedy, often punished. This story, about his cracked shell, is told in many versions across West Africa.",
+    "Storytelling is a showcase for C1 grammar: reported speech with the self pronoun {òun}, focus, and ideophones for drama.",
+    "Morals are often sealed with a proverb, as here with {Àṣejù, baba àṣetẹ́}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Kí ni Ìjàpá yá lọ́wọ́ àwọn ẹyẹ?",
+     "o": [
+      "Ìyẹ́",
+      "Owó",
+      "Oúnjẹ"
+     ],
+     "a": "Ìyẹ́",
+     "x": "What did Tortoise borrow from the birds? Feathers."
+    },
+    {
+     "t": "choice",
+     "q": "Orúkọ wo ni Ìjàpá pe ara rẹ̀ ní ọ̀run?",
+     "o": [
+      "“Gbogbo yín”",
+      "“Ọba ẹyẹ”",
+      "“Àlejò”"
+     ],
+     "a": "“Gbogbo yín”",
+     "x": "What did he call himself in the sky? “All of you”."
+    },
+    {
+     "t": "choice",
+     "q": "Kí ni àwọn ẹyẹ sọ fún ìyàwó Ìjàpá pé kí ó kó jáde?",
+     "o": [
+      "Òkúta àti irin",
+      "Aṣọ rírọ̀",
+      "Omi"
+     ],
+     "a": "Òkúta àti irin",
+     "x": "What did the birds tell his wife to bring out? Stones and iron."
+    },
+    {
+     "t": "choice",
+     "q": "Kí ni ẹ̀kọ́ inú ìtàn náà?",
+     "o": [
+      "Ìwọra kò dára",
+      "Ẹyẹ kò ní ọgbọ́n",
+      "Ọ̀run jìnnà"
+     ],
+     "a": "Ìwọra kò dára",
+     "x": "What's the moral? Greed is bad."
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs3",
+  "title": "Everyday actions",
+  "titleYo": "Ìṣe ojoojúmọ́",
+  "level": "A2",
+  "order": 47,
+  "desc": "Throw, pull, tie, fall, kneel, hide, believe, fear, break, tear, shake, pass: the action words of daily life.",
+  "notes": "Remember: a low-tone verb becomes mid before a noun object (jù → ju òkúta, fà → fa ilẹ̀kùn, dì → di irun), but keeps its low tone before a pronoun (jù ú, fà á)."
+ },
+ "words": [
+  {
+   "id": "voc-verbs3-kunle",
+   "yo": "kúnlẹ̀",
+   "en": "kneel",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn obìnrin máa ń kúnlẹ̀ kí àwọn àgbà.",
+    "en": "Women kneel to greet elders."
+   },
+   "register": null,
+   "notes": "The traditional greeting from a girl or woman to an elder.",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-dobale",
+   "yo": "dọ̀bálẹ̀",
+   "en": "prostrate (to greet)",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dọ̀bálẹ̀ fún bàbá rẹ̀.",
+    "en": "He prostrated to greet his father."
+   },
+   "register": null,
+   "notes": "The traditional greeting from a boy or man to an elder: lying flat, or bending low and touching the ground.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-wole",
+   "yo": "wọlé",
+   "en": "come in, go in",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ wọlé, ẹ jókòó.",
+    "en": "Come in and sit down."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-jade",
+   "yo": "jáde",
+   "en": "go out, come out",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ti jáde.",
+    "en": "She's gone out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fo-eyin",
+   "yo": "fọ eyín",
+   "en": "brush one's teeth",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń fọ eyín láàárọ̀ àti lálẹ́.",
+    "en": "I brush my teeth morning and night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ku",
+   "yo": "kú",
+   "en": "die",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ajá wa kú lánàá.",
+    "en": "Our dog died yesterday."
+   },
+   "register": null,
+   "notes": "Of a person, people usually soften it: ó ti papòdà “he has passed on”.",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ju",
+   "yo": "jù",
+   "en": "throw",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Má ju ìdọ̀tí sílẹ̀.",
+    "en": "Don't throw rubbish on the ground."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fa",
+   "yo": "fà",
+   "en": "pull",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fa ilẹ̀kùn, má tì í.",
+    "en": "Pull the door, don't push it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-so",
+   "yo": "so",
+   "en": "tie",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "So okùn náà dáadáa.",
+    "en": "Tie the rope tightly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-tu",
+   "yo": "tú",
+   "en": "untie, undo, loosen",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Tú okùn náà.",
+    "en": "Untie the rope."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-subu",
+   "yo": "ṣubú",
+   "en": "fall (down)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà ṣubú, ó sì farapa.",
+    "en": "The child fell and got hurt."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-dubule",
+   "yo": "dùbúlẹ̀",
+   "en": "lie down",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Dùbúlẹ̀ díẹ̀, wàá sàn.",
+    "en": "Lie down for a bit; you'll feel better."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-sonu",
+   "yo": "sọnù",
+   "en": "get lost, go missing",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Kọ́kọ́rọ́ mi ti sọnù.",
+    "en": "I've lost my key."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-beru",
+   "yo": "bẹ̀rù",
+   "en": "be afraid of, fear",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo bẹ̀rù ajá.",
+    "en": "I'm afraid of dogs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fi-sile",
+   "yo": "fi … sílẹ̀",
+   "en": "leave (something, someone)",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fi í sílẹ̀!",
+    "en": "Leave it!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fo",
+   "yo": "fọ́",
+   "en": "break, smash",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ta ló fọ́ fèrèsé?",
+    "en": "Who broke the window?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ya",
+   "yo": "ya",
+   "en": "tear, rip",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Aṣọ mi ya.",
+    "en": "My clothes are torn."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-koja",
+   "yo": "kọjá",
+   "en": "pass, go past",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ náà ti kọjá.",
+    "en": "The bus has gone past."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ko",
+   "yo": "kó",
+   "en": "gather; pack",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Kó ẹrù rẹ, a ti fẹ́ lọ.",
+    "en": "Pack your things, we're about to leave."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ka",
+   "yo": "ká",
+   "en": "pick (fruit); fold",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ká ọsàn lórí igi.",
+    "en": "He picked oranges from the tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-goke",
+   "yo": "gòkè",
+   "en": "go up, climb up",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A gòkè lọ sí orí òkè náà.",
+    "en": "We climbed to the top of the hill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fa-2",
+   "yo": "fá",
+   "en": "shave",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó fá irùngbọ̀n rẹ̀.",
+    "en": "He shaved off his beard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-di",
+   "yo": "dì",
+   "en": "plait (hair); tie up, wrap",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó di irun rẹ̀ lánàá.",
+    "en": "She had her hair plaited yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-gba",
+   "yo": "gbá",
+   "en": "kick; hit (a ball)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbá bọ́ọ̀lù sí mi!",
+    "en": "Kick the ball to me!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-kigbe",
+   "yo": "kígbe",
+   "en": "shout, scream",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó kígbe nígbà tí ó rí ejò.",
+    "en": "She screamed when she saw a snake."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-pin",
+   "yo": "pín",
+   "en": "share, divide",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ pín oúnjẹ náà láàrin ara yín.",
+    "en": "Share the food among yourselves."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-kun",
+   "yo": "kún",
+   "en": "be full; fill",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ọkọ̀ náà ti kún.",
+    "en": "The bus is full."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-sofo",
+   "yo": "ṣófo",
+   "en": "be empty",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgò náà ṣófo.",
+    "en": "The bottle is empty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-fowo-kan",
+   "yo": "fọwọ́ kàn",
+   "en": "touch",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Má fọwọ́ kàn án!",
+    "en": "Don't touch it!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-sasise",
+   "yo": "ṣàṣìṣe",
+   "en": "make a mistake",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ṣàṣìṣe, ẹ má bínú.",
+    "en": "I made a mistake, sorry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-gbo-oorun",
+   "yo": "gbọ́ òórùn",
+   "en": "smell (something)",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o gbọ́ òórùn yẹn?",
+    "en": "Can you smell that?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L-H-L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-tele",
+   "yo": "tẹ̀lé",
+   "en": "follow",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Tẹ̀lé mi, màá fi ọ̀nà hàn ọ́.",
+    "en": "Follow me, I'll show you the way."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-sa-pamo",
+   "yo": "sá pamọ́",
+   "en": "hide",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ológbò náà sá pamọ́ sábẹ́ ibùsùn.",
+    "en": "The cat hid under the bed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-reti",
+   "yo": "retí",
+   "en": "expect, wait for",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ń retí ìpè rẹ.",
+    "en": "I'm expecting your call."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-gbagbo",
+   "yo": "gbàgbọ́",
+   "en": "believe",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo gbàgbọ́ pé ó máa ṣeé ṣe.",
+    "en": "I believe it'll be possible."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-be",
+   "yo": "bẹ̀",
+   "en": "beg, plead with",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo bẹ̀ ọ́, dúró dè mí.",
+    "en": "I beg you, wait for me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-toro",
+   "yo": "tọrọ",
+   "en": "ask for, request",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó tọrọ owó lọ́wọ́ mi.",
+    "en": "He asked me for money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-te",
+   "yo": "tẹ̀",
+   "en": "press; bend",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Tẹ bọ́tìnnì yìí.",
+    "en": "Press this button."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-mi",
+   "yo": "mì",
+   "en": "shake",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mi ìgò náà kí o tó ṣí i.",
+    "en": "Shake the bottle before you open it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-ja",
+   "yo": "já",
+   "en": "snap, break off",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Okùn náà já.",
+    "en": "The rope snapped."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-so-2",
+   "yo": "ṣọ́",
+   "en": "watch over, guard",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣọ́ ilé fún mi títí màá fi dé.",
+    "en": "Mind the house for me until I get back."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-daabo-bo",
+   "yo": "dáàbò bò",
+   "en": "protect",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá máa ń dáàbò bo ọmọ rẹ̀.",
+    "en": "A mother protects her child."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L L",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-segun",
+   "yo": "ṣẹ́gun",
+   "en": "defeat, win against",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣẹ́gun wọn ní ìdíje náà.",
+    "en": "We beat them in the competition."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-da-duro",
+   "yo": "dá … dúró",
+   "en": "stop (someone, something)",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọlọ́pàá dá ọkọ̀ wa dúró.",
+    "en": "The police stopped our car."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-daruko",
+   "yo": "dárúkọ",
+   "en": "mention, name",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Má dárúkọ mi fún un.",
+    "en": "Don't mention my name to him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-M",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-sufee",
+   "yo": "súfèé",
+   "en": "whistle",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó máa ń súfèé bí ó ti ń ṣiṣẹ́.",
+    "en": "He whistles as he works."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "verbs3",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs3-to",
+   "yo": "tò",
+   "en": "line up; arrange",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ tò sí ìlà.",
+    "en": "Line up, please."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs3",
+   "audio": null
+  }
+ ]
+}

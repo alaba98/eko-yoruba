@@ -1,0 +1,176 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "culture2",
+  "title": "Tradition and belief",
+  "titleYo": "Àṣà àti ìgbàgbọ́",
+  "level": "B1",
+  "order": 60,
+  "desc": "Culture, tradition, ancestors, praise poetry, kola nut, the palace, chiefs, masquerades and festivals: the vocabulary of Yoruba tradition.",
+  "notes": "Yoruba life mixes Christianity, Islam and the traditional religion (ìṣẹ̀ṣe). Speak about all of them with respect; many families include all three."
+ },
+ "words": [
+  {
+   "id": "voc-culture2-isese",
+   "yo": "ìṣẹ̀ṣe",
+   "en": "traditional (indigenous) religion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdílé wọn ṣì ń ṣe ìṣẹ̀ṣe.",
+    "en": "Their family still practises the traditional religion."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-awon-baba-nla",
+   "yo": "àwọn baba ńlá",
+   "en": "ancestors",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn baba ńlá wa ló tẹ ìlú yìí dó.",
+    "en": "Our ancestors founded this town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-M H-H",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-obi",
+   "yo": "obì",
+   "en": "kola nut",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fi obì kí àwọn àlejò.",
+    "en": "They welcomed the guests with kola nuts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-aafin",
+   "yo": "ààfin",
+   "en": "palace",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọba ń gbé inú ààfin.",
+    "en": "The king lives in the palace."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-asa-ibile",
+   "yo": "àṣà ìbílẹ̀",
+   "en": "traditional culture",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àjọ̀dún náà fi àṣà ìbílẹ̀ hàn.",
+    "en": "The festival showcased traditional culture."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-H-L",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-ika",
+   "yo": "ìkà",
+   "en": "wickedness, cruelty",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkà kò dára.",
+    "en": "Wickedness is not good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-ese",
+   "yo": "ẹ̀ṣẹ̀",
+   "en": "sin, offence",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó tọrọ ìdáríjì ẹ̀ṣẹ̀ rẹ̀.",
+    "en": "He asked forgiveness for his sin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-ayanmo",
+   "yo": "àyànmọ́",
+   "en": "destiny, fate",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn kan gbà pé àyànmọ́ ni gbogbo nǹkan.",
+    "en": "Some believe everything is destiny."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "culture2",
+   "audio": null
+  },
+  {
+   "id": "voc-culture2-eewo",
+   "yo": "èèwọ̀",
+   "en": "taboo",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Èèwọ̀ ni láti fi ọwọ́ òsì kí àgbà.",
+    "en": "It's taboo to greet an elder with your left hand."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "culture2",
+   "audio": null
+  }
+ ]
+}

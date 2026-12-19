@@ -1,0 +1,556 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "colours",
+  "title": "Colours and appearance",
+  "titleYo": "Àwọ̀ àti ìrísí",
+  "level": "A1",
+  "order": 13,
+  "desc": "Colour words, how things look, light and dark.",
+  "notes": "Yoruba has three basic colour words: funfun (white, pale), dúdú (black, dark) and pupa (red, orange, brown, light-skinned). Other colours are described as aláwọ̀ … “having the colour of …”: aláwọ̀ ewé (leaf-coloured, green), aláwọ̀ ojú ọ̀run (sky-coloured, blue). English colour names are also very common."
+ },
+ "words": [
+  {
+   "id": "voc-colours-awo",
+   "yo": "àwọ̀",
+   "en": "colour",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọ̀ wo lo fẹ́?",
+    "en": "Which colour do you want?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "awọ"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-funfun",
+   "yo": "funfun",
+   "en": "white; pale",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Ó wọ aṣọ funfun.",
+    "en": "She wore white."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-dudu",
+   "yo": "dúdú",
+   "en": "black; dark",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Ajá dúdú kan wà níta.",
+    "en": "There's a black dog outside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-pupa",
+   "yo": "pupa",
+   "en": "red; brown; light-skinned",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Ó ra fìlà pupa.",
+    "en": "He bought a red cap."
+   },
+   "register": null,
+   "notes": "Covers red, orange and reddish-brown.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-alawo-ewe",
+   "yo": "aláwọ̀ ewé",
+   "en": "green",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fẹ́ aṣọ aláwọ̀ ewé.",
+    "en": "I want a green outfit."
+   },
+   "register": null,
+   "notes": "Literally “having the colour of leaves”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L M-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-alawo-oju-orun",
+   "yo": "aláwọ̀ ojú ọ̀run",
+   "en": "sky blue",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ilẹ̀kùn náà jẹ́ aláwọ̀ ojú ọ̀run.",
+    "en": "The door is sky blue."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L M-H L-M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-buluu",
+   "yo": "búlúù",
+   "en": "blue",
+   "pos": "adjective",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkọ̀ rẹ̀ jẹ́ búlúù.",
+    "en": "His car is blue."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-aro",
+   "yo": "aró",
+   "en": "indigo dye; deep blue",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fi aró pa aṣọ náà láró.",
+    "en": "They dyed the cloth with indigo."
+   },
+   "register": null,
+   "notes": "Indigo dyeing is the craft behind àdìrẹ cloth.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-alawo-ile",
+   "yo": "aláwọ̀ ilẹ̀",
+   "en": "brown",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Bàtà aláwọ̀ ilẹ̀ ni mo ní.",
+    "en": "I have brown shoes."
+   },
+   "register": null,
+   "notes": "Literally “earth-coloured”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L M-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-eeru",
+   "yo": "eérú",
+   "en": "ash; grey",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aṣọ aláwọ̀ eérú ni ó wọ̀.",
+    "en": "He wore grey clothes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-alawo-ofeefe",
+   "yo": "aláwọ̀ òféèfé",
+   "en": "yellow",
+   "pos": "adjective",
+   "level": "A2",
+   "example": {
+    "yo": "Ó wọ gèlè aláwọ̀ òféèfé.",
+    "en": "She wore a yellow head-tie."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "M-H-L L-H-L-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-wura",
+   "yo": "wúrà",
+   "en": "gold",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òrùka wúrà ni.",
+    "en": "It's a gold ring."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-fadaka",
+   "yo": "fàdákà",
+   "en": "silver",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fún mi ní ẹ̀gbà fàdákà.",
+    "en": "She gave me a silver bracelet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-alarabara",
+   "yo": "aláràbarà",
+   "en": "multicoloured, patterned",
+   "pos": "adjective",
+   "level": "B1",
+   "example": {
+    "yo": "Aṣọ aláràbarà ni ó wọ̀.",
+    "en": "She wore a colourful patterned outfit."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-pupa-foo",
+   "yo": "pupa fòò",
+   "en": "bright red",
+   "pos": "ideophone",
+   "level": "B1",
+   "example": {
+    "yo": "Ètè rẹ̀ pupa fòò.",
+    "en": "Her lips are bright red."
+   },
+   "register": null,
+   "notes": "Ideophones (sound-pictures) intensify colours.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-funfun-balau",
+   "yo": "funfun báláú",
+   "en": "brilliant white",
+   "pos": "ideophone",
+   "level": "B1",
+   "example": {
+    "yo": "Aṣọ rẹ̀ funfun báláú.",
+    "en": "His clothes are dazzling white."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H-H-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-dudu-kirikiri",
+   "yo": "dúdú kirikiri",
+   "en": "pitch black",
+   "pos": "ideophone",
+   "level": "B1",
+   "example": {
+    "yo": "Òru náà dúdú kirikiri.",
+    "en": "The night was pitch black."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "H-H M-M-M-M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-imole",
+   "yo": "ìmọ́lẹ̀",
+   "en": "light",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìmọ́lẹ̀ pọ̀ nínú yàrá yìí.",
+    "en": "This room gets lots of light."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-mole",
+   "yo": "mọ́lẹ̀",
+   "en": "be bright",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Iná yìí mọ́lẹ̀ gan-an.",
+    "en": "This light is very bright."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-sokunkun",
+   "yo": "ṣókùnkùn",
+   "en": "be dark",
+   "pos": "stative verb (describes a quality)",
+   "level": "A2",
+   "example": {
+    "yo": "Yàrá náà ṣókùnkùn.",
+    "en": "The room is dark."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-dan",
+   "yo": "dán",
+   "en": "shine, gleam",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bàtà rẹ̀ ń dán.",
+    "en": "His shoes are shining."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-kun",
+   "yo": "kun",
+   "en": "paint",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n kun ilé náà ní funfun.",
+    "en": "They painted the house white."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-oda",
+   "yo": "ọ̀dà",
+   "en": "paint",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀dà pupa ni wọ́n fi kun ilẹ̀kùn.",
+    "en": "They painted the door red."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-aworan",
+   "yo": "àwòrán",
+   "en": "picture, image",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwòrán yìí lẹ́wà.",
+    "en": "This picture is beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-ya-aworan",
+   "yo": "ya àwòrán",
+   "en": "draw; take a photo",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ mi ya àwòrán ilé wa.",
+    "en": "My child drew our house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-irisi",
+   "yo": "ìrísí",
+   "en": "appearance",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrísí rẹ̀ ti yí padà.",
+    "en": "His appearance has changed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-ri",
+   "yo": "rí",
+   "en": "look (like), seem",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Báwo ló ṣe rí?",
+    "en": "What does it look like?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-jo",
+   "yo": "jọ",
+   "en": "resemble",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó jọ bàbá rẹ̀.",
+    "en": "He looks like his father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-ami",
+   "yo": "àmì",
+   "en": "mark, sign",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àmì pupa wà lára ìwé náà.",
+    "en": "There's a red mark on the paper."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "colours",
+   "audio": null
+  },
+  {
+   "id": "voc-colours-awo-ara",
+   "yo": "àwọ̀ ara",
+   "en": "complexion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọ̀ ara rẹ̀ pupa.",
+    "en": "She is light-skinned."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-M",
+   "topic": "colours",
+   "audio": null
+  }
+ ]
+}

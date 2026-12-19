@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "work2",
+  "title": "Work, business and money 2",
+  "titleYo": "Iṣẹ́ àti okòwò",
+  "level": "B1",
+  "order": 53,
+  "desc": "Hiring and firing, colleagues, promotions, contracts, forms, profit and loss, strikes, goals and responsibilities.",
+  "notes": "Many work words are built with ìṣe-type prefixes: gbà … síṣẹ́ “employ”, ìgbaniṣíṣẹ́ “employment”, ìfọ̀rọ̀wánilẹ́nuwò “interview” (literally “putting words to someone's mouth to look”)."
+ },
+ "words": [
+  {
+   "id": "voc-work2-alabaasise",
+   "yo": "alábàáṣiṣẹ́",
+   "en": "colleague",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Alábàáṣiṣẹ́ mi ni.",
+    "en": "She's my colleague."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-M-H",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-foomu",
+   "yo": "fọ́ọ̀mù",
+   "en": "form (to fill in)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kún fọ́ọ̀mù yìí, ẹ jọ̀ọ́.",
+    "en": "Please fill in this form."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-gba-sise",
+   "yo": "gbà … síṣẹ́",
+   "en": "employ, hire",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n gbà mí síṣẹ́ lánàá.",
+    "en": "They hired me yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H-H",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-le-kuro-lenu-ise",
+   "yo": "lé … kúrò lẹ́nu iṣẹ́",
+   "en": "sack, dismiss",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n lé e kúrò lẹ́nu iṣẹ́.",
+    "en": "He was sacked."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-L H-M M-H",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-igbega",
+   "yo": "ìgbéga",
+   "en": "promotion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gba ìgbéga lẹ́nu iṣẹ́.",
+    "en": "She got a promotion at work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-okowo",
+   "yo": "okòwò",
+   "en": "business, trade",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń ṣe okòwò aṣọ.",
+    "en": "She runs a clothes business."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-aseyori",
+   "yo": "àṣeyọrí",
+   "en": "success",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àṣeyọrí rẹ dùn mọ́ mi.",
+    "en": "I'm happy about your success."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-H",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-ikuna",
+   "yo": "ìkùnà",
+   "en": "failure",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkùnà kì í ṣe òpin.",
+    "en": "Failure isn't the end."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-iyanselodi",
+   "yo": "ìyanṣẹ́lódì",
+   "en": "strike (industrial action)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn olùkọ́ ń ṣe ìyanṣẹ́lódì.",
+    "en": "The teachers are on strike."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H-L",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-egbe-osise",
+   "yo": "ẹgbẹ́ òṣìṣẹ́",
+   "en": "trade union",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ òṣìṣẹ́ ń bá ìjọba sọ̀rọ̀.",
+    "en": "The union is negotiating with the government."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-H",
+   "topic": "work2",
+   "audio": null
+  },
+  {
+   "id": "voc-work2-owo-ifeyinti",
+   "yo": "owó ìfẹ̀yìntì",
+   "en": "pension",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kò tíì gba owó ìfẹ̀yìntì rẹ̀.",
+    "en": "He hasn't received his pension yet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-L-L",
+   "topic": "work2",
+   "audio": null
+  }
+ ]
+}

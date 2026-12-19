@@ -1,0 +1,684 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "kitchen",
+  "title": "Cooking and the kitchen",
+  "titleYo": "Ilé ìdáná",
+  "level": "A2",
+  "order": 28,
+  "desc": "Kitchen things, cooking verbs and everyday ingredients, so you can follow a recipe or help in a Yoruba kitchen. Basic foods and the commonest utensils (pot, plate, spoon, cup, knife) are in the Food and Home topics.",
+  "notes": "Cooking verbs are short and tone matters: se (cook), dín (fry), sun (roast over a fire), yan (bake, roast), gún (pound), lọ̀ (grind), rò (stir), bù (dish out), dà (pour). Don't mix up ọ̀bẹ (knife) and ọbẹ̀ (soup, stew)."
+ },
+ "words": [
+  {
+   "id": "voc-kitchen-odo",
+   "yo": "odó",
+   "en": "mortar (for pounding)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n gún iyán nínú odó.",
+    "en": "They pounded yam in the mortar."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-omo-odo",
+   "yo": "ọmọ odó",
+   "en": "pestle",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ odó náà wúwo gan-an.",
+    "en": "The pestle is very heavy."
+   },
+   "register": null,
+   "notes": "Literally “child of the mortar”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-aaro",
+   "yo": "ààrò",
+   "en": "hearth, cooking fire",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkòkò wà lórí ààrò.",
+    "en": "The pot is on the fire."
+   },
+   "register": null,
+   "notes": "Not àárọ̀ (morning).",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-sitoofu",
+   "yo": "sítóòfù",
+   "en": "stove, cooker",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Tan sítóòfù, kí o gbé ìkòkò lé e.",
+    "en": "Light the stove and put the pot on it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-H-L-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-gaasi",
+   "yo": "gáàsì",
+   "en": "gas (for cooking)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gáàsì ti tán.",
+    "en": "The gas has run out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-firiiji",
+   "yo": "fìríìjì",
+   "en": "fridge",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi ẹja náà sínú fìríìjì.",
+    "en": "Put the fish in the fridge."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "L-H-L-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-abo",
+   "yo": "abọ́",
+   "en": "bowl",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bu ọbẹ̀ sínú abọ́ yìí.",
+    "en": "Dish the stew into this bowl."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-igo",
+   "yo": "ìgò",
+   "en": "bottle",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fún mi ní ìgò omi kan.",
+    "en": "Give me a bottle of water."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ideri",
+   "yo": "ìdérí",
+   "en": "lid",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fi ìdérí bo ìkòkò náà.",
+    "en": "Cover the pot with the lid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ike",
+   "yo": "ike",
+   "en": "plastic",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n kó omi sínú ike.",
+    "en": "They put the water in a plastic container."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-iyefun",
+   "yo": "ìyẹ̀fun",
+   "en": "flour",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A fi ìyẹ̀fun ṣe búrẹ́dì.",
+    "en": "Bread is made from flour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ororo",
+   "yo": "òróró",
+   "en": "(vegetable) oil",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Da òróró sínú páànù.",
+    "en": "Pour oil into the pan."
+   },
+   "register": null,
+   "notes": "Palm oil is epo pupa.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-suga",
+   "yo": "ṣúgà",
+   "en": "sugar",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o fẹ́ ṣúgà nínú tíì rẹ?",
+    "en": "Do you want sugar in your tea?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "loan": true,
+   "tones": "H-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-agbado",
+   "yo": "àgbàdo",
+   "en": "maize, corn",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A sun àgbàdo, a sì jẹ ẹ́ pẹ̀lú àgbọn.",
+    "en": "We roasted corn and ate it with coconut."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-agbon",
+   "yo": "àgbọn",
+   "en": "coconut",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Omi àgbọn dùn.",
+    "en": "Coconut water is sweet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-gaari",
+   "yo": "gàárì",
+   "en": "garri (cassava granules)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo fi omi tútù mu gàárì.",
+    "en": "I soaked garri in cold water and drank it."
+   },
+   "register": null,
+   "notes": "Drinking garri soaked in cold water with sugar is a cheap, filling snack.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-lafun",
+   "yo": "láfún",
+   "en": "lafun (white cassava flour)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Láfún ni wọ́n fi ṣe àmàlà funfun.",
+    "en": "White amala is made from lafun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-iru",
+   "yo": "ìrú",
+   "en": "locust beans (iru)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìrú máa ń jẹ́ kí ẹ̀fọ́ rírò dùn.",
+    "en": "Locust beans make efo riro tasty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-asaro",
+   "yo": "àsáró",
+   "en": "yam porridge",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá mi se àsáró fún wa lánàá.",
+    "en": "My mother made yam porridge for us yesterday."
+   },
+   "register": null,
+   "notes": "Not àṣàrò (meditation).",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-dana",
+   "yo": "dáná",
+   "en": "cook; make a fire",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ta ló ń dáná lónìí?",
+    "en": "Who is cooking today?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-gun",
+   "yo": "gún",
+   "en": "pound",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "A gún iyán fún àlejò.",
+    "en": "We pounded yam for the guests."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-lo",
+   "yo": "lọ̀",
+   "en": "grind, blend",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Lọ tòmátì àti ata pọ̀.",
+    "en": "Grind the tomatoes and peppers together."
+   },
+   "register": null,
+   "notes": "Like other low-tone verbs, lọ̀ becomes lọ before a noun object.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ge",
+   "yo": "gé",
+   "en": "cut",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Gé àlùbọ́sà náà kékeré.",
+    "en": "Cut the onion small."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-bo",
+   "yo": "bó",
+   "en": "peel",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bó iṣu náà kí o tó sè é.",
+    "en": "Peel the yam before you cook it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-fo",
+   "yo": "fọ",
+   "en": "wash (things, dishes, clothes)",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ta ló máa fọ àwo?",
+    "en": "Who's going to wash the plates?"
+   },
+   "register": null,
+   "notes": "Washing yourself is wẹ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ro",
+   "yo": "rò",
+   "en": "stir",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Máa ro ọbẹ̀ náà kí ó má baà jóná.",
+    "en": "Keep stirring the stew so it doesn't burn."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-bu",
+   "yo": "bù",
+   "en": "dish out, serve",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bu oúnjẹ fún bàbá rẹ.",
+    "en": "Dish out food for your father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-da",
+   "yo": "dà",
+   "en": "pour",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Da omi sínú ìkòkò.",
+    "en": "Pour water into the pot."
+   },
+   "register": null,
+   "notes": "Before a noun the low tone often drops: da omi.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-yan",
+   "yo": "yan",
+   "en": "bake, roast",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n yan búrẹ́dì lónìí.",
+    "en": "They baked bread today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-sun",
+   "yo": "sun",
+   "en": "roast (over a fire)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó sun ẹja lórí iná.",
+    "en": "He roasted fish over the fire."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-po-po",
+   "yo": "pò … pọ̀",
+   "en": "mix together",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Po ìyẹ̀fun àti ẹyin pọ̀.",
+    "en": "Mix the flour and eggs together."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-to-wo",
+   "yo": "tọ́ … wò",
+   "en": "taste",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Tọ́ ọbẹ̀ yìí wò.",
+    "en": "Taste this stew."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-ho",
+   "yo": "hó",
+   "en": "boil (of water)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Omi náà ti ń hó.",
+    "en": "The water is boiling."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-jona",
+   "yo": "jóná",
+   "en": "burn, get burnt",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrẹsì náà jóná!",
+    "en": "The rice got burnt!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-gbona",
+   "yo": "gbóná",
+   "en": "be hot",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Ọbẹ̀ yìí gbóná gan-an.",
+    "en": "This soup is very hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-tutu",
+   "yo": "tutù",
+   "en": "be cold",
+   "pos": "stative verb (describes a quality)",
+   "level": "A1",
+   "example": {
+    "yo": "Oúnjẹ náà ti tutù.",
+    "en": "The food has gone cold."
+   },
+   "register": null,
+   "notes": "tútù (with high tones) is the adjective “cool, fresh”: omi tútù.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "kitchen",
+   "audio": null
+  },
+  {
+   "id": "voc-kitchen-pon-omi",
+   "yo": "pọn omi",
+   "en": "fetch water",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Mo lọ pọn omi ní kànga.",
+    "en": "I went to fetch water at the well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-M",
+   "topic": "kitchen",
+   "audio": null
+  }
+ ]
+}

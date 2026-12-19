@@ -1,0 +1,396 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "government",
+  "title": "Government and elections",
+  "titleYo": "Ìjọba àti ìdìbò",
+  "level": "B2",
+  "order": 82,
+  "desc": "Candidates and winners, appointments and resignations, federal and state government, social media and the press.",
+  "notes": "ìjọba àpapọ̀ is the federal government, ìjọba ìpínlẹ̀ a state government, ìjọba ìbílẹ̀ a local government."
+ },
+ "words": [
+  {
+   "id": "voc-government-foruko-sile",
+   "yo": "forúkọ sílẹ̀",
+   "en": "register, sign up",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ti forúkọ sílẹ̀ fún ẹ̀kọ́ náà.",
+    "en": "I've signed up for the course."
+   },
+   "register": null,
+   "notes": "From fi orúkọ sílẹ̀, “put your name down”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M H-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-oluyonda",
+   "yo": "olùyọ̀ǹda",
+   "en": "volunteer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn olùyọ̀ǹda ló ṣètò ìpàdé náà.",
+    "en": "Volunteers organised the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-L-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-aba",
+   "yo": "àbá",
+   "en": "proposal, suggestion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká gbọ́ àbá yín.",
+    "en": "Let's hear your suggestion."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "dábàá"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-ondije",
+   "yo": "òǹdíje",
+   "en": "candidate, contestant",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Òǹdíje mẹ́rin ló ń du ipò gómìnà.",
+    "en": "Four candidates are running for governor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-du-ipo",
+   "yo": "du ipò",
+   "en": "run for office, compete for a position",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó fẹ́ du ipò ààrẹ.",
+    "en": "He wants to run for president."
+   },
+   "register": null,
+   "notes": "Often run together as dupò.",
+   "related": [],
+   "verify": false,
+   "tones": "M M-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-olubori",
+   "yo": "olúborí",
+   "en": "winner",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ni olúborí ìdìbò náà?",
+    "en": "Who won the election?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-jawe-olubori",
+   "yo": "jáwé olúborí",
+   "en": "win",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ wa ló jáwé olúborí nínú ìdíje náà.",
+    "en": "Our team won the competition."
+   },
+   "register": null,
+   "notes": "Literally “pick the winner's leaf”.",
+   "related": [],
+   "verify": false,
+   "tones": "H-H M-H-M-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-iforukosile",
+   "yo": "ìforúkọsílẹ̀",
+   "en": "registration",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìforúkọsílẹ̀ fún ìdìbò máa parí lọ́la.",
+    "en": "Registration for the election ends tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M-H-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-ijoba-apapo",
+   "yo": "ìjọba àpapọ̀",
+   "en": "the federal government",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba àpapọ̀ àti ìjọba ìpínlẹ̀ kò fohùn ṣọ̀kan.",
+    "en": "The federal and state governments don't agree."
+   },
+   "register": null,
+   "notes": "fohùn ṣọ̀kan = agree (lit. make voices one).",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M L-M-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-isejoba",
+   "yo": "ìṣèjọba",
+   "en": "administration, time in government",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ní àsìkò ìṣèjọba rẹ̀, wọ́n kọ́ ọ̀pọ̀ ọ̀nà.",
+    "en": "During his administration many roads were built."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-adele",
+   "yo": "adelé",
+   "en": "acting (in a post)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Igbákejì ààrẹ ni adelé ààrẹ báyìí.",
+    "en": "The vice-president is now acting president."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-iyansipo",
+   "yo": "ìyànsípò",
+   "en": "appointment (to a post)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n kéde ìyànsípò mínísítà tuntun.",
+    "en": "They announced the appointment of a new minister."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-fipo-sile",
+   "yo": "fipò sílẹ̀",
+   "en": "resign",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mínísítà náà ti fipò sílẹ̀.",
+    "en": "The minister has resigned."
+   },
+   "register": null,
+   "notes": "From fi ipò sílẹ̀, “leave the position”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L H-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-alakooso",
+   "yo": "alákòóso",
+   "en": "administrator, person in charge",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Alákòóso ilé ìwòsàn náà bá wa sọ̀rọ̀.",
+    "en": "The hospital administrator spoke to us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-akoso",
+   "yo": "àkóso",
+   "en": "control, administration",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìlú náà wà lábẹ́ àkóso ológun.",
+    "en": "The town is under military control."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-olugbe",
+   "yo": "olùgbé",
+   "en": "resident, inhabitant",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn olùgbé àdúgbò náà ń bínú.",
+    "en": "The residents of the area are angry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-ipese",
+   "yo": "ìpèsè",
+   "en": "supply, provision",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìpèsè omi kò tó nílùú yìí.",
+    "en": "The water supply isn't enough in this town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "pèsè"
+   ],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-fowosi",
+   "yo": "fọwọ́sí",
+   "en": "approve, sign off",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ààrẹ ti fọwọ́sí òfin tuntun náà.",
+    "en": "The president has signed the new law."
+   },
+   "register": null,
+   "notes": "From fi ọwọ́ sí, “put your hand to it”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-ero-alatagba",
+   "yo": "ẹ̀rọ alátagbà",
+   "en": "social media",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìròyìn náà ti tàn ká orí ẹ̀rọ alátagbà.",
+    "en": "The story has spread across social media."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-H-M-L",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-itejade",
+   "yo": "ìtẹ̀jáde",
+   "en": "press release; publication",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá fi ìtẹ̀jáde kan síta.",
+    "en": "The police issued a press release."
+   },
+   "register": null,
+   "notes": "From tẹ̀ jáde, “print, publish”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "government",
+   "audio": null
+  },
+  {
+   "id": "voc-government-igbohunsafefe",
+   "yo": "ìgbóhùnsáfẹ́fẹ́",
+   "en": "(radio) broadcasting",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé iṣẹ́ ìgbóhùnsáfẹ́fẹ́ ni bàbá mi ti ń ṣiṣẹ́.",
+    "en": "My father works at a radio station."
+   },
+   "register": null,
+   "notes": "Literally “taking a voice into the air”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H-H-H",
+   "topic": "government",
+   "audio": null
+  }
+ ]
+}

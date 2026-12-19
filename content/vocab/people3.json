@@ -1,0 +1,361 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "people3",
+  "title": "What people are like",
+  "titleYo": "Irú ènìyàn tí ẹnì kan jẹ́",
+  "level": "B1",
+  "order": 85,
+  "desc": "Liars and the greedy, the neat and the clever, experts, founders, peers, married men and women, the famous.",
+  "notes": "Many describe a person with oní- (“owner of”) or a- (“one who”): irọ́ (lie) → onírọ́ (liar), ọpọlọ (brain) → ọlọ́pọlọ (clever person). Say “X ni” for “he/she is X”: Onírọ́ ni."
+ },
+ "words": [
+  {
+   "id": "voc-people3-osika",
+   "yo": "òṣìkà",
+   "en": "wicked, cruel person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òṣìkà ni ọkùnrin yẹn.",
+    "en": "That man is wicked."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-oniro",
+   "yo": "onírọ́",
+   "en": "liar",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Onírọ́ ni, má gbà á gbọ́.",
+    "en": "He's a liar, don't believe him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-okanjuwa",
+   "yo": "ọ̀kánjúwà",
+   "en": "greedy person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀kánjúwà ni, kì í fún ẹnikẹ́ni ní nǹkan.",
+    "en": "He's greedy; he never gives anyone anything."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ọ̀kánjúà"
+   ],
+   "tones": "L-H-H-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-afinju",
+   "yo": "afínjú",
+   "en": "neat, well-groomed person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Afínjú ni Bùsọ́lá, ilé rẹ̀ máa ń mọ́ tónítóní.",
+    "en": "Bùsọ́lá is very neat; her house is always spotless."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-olopolo",
+   "yo": "ọlọ́pọlọ",
+   "en": "clever, brainy person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọlọ́pọlọ ni ọmọ yìí.",
+    "en": "This child is very bright."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-alaseyori",
+   "yo": "aláṣeyọrí",
+   "en": "successful person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo òbí ló fẹ́ kí ọmọ wọn jẹ́ aláṣeyọrí.",
+    "en": "Every parent wants their child to succeed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-were",
+   "yo": "wèrè",
+   "en": "madman; madness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń ṣe bí wèrè.",
+    "en": "He's acting like a madman."
+   },
+   "register": "rude",
+   "notes": "Rude if said about someone; asínwín is a gentler word.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-alawodudu",
+   "yo": "aláwọ̀dúdú",
+   "en": "Black person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀pọ̀ aláwọ̀dúdú ló ń gbé ní Lọ́ńdọ́ọ̀nù.",
+    "en": "Many Black people live in London."
+   },
+   "register": null,
+   "notes": "Literally “one with dark skin”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-alawofunfun",
+   "yo": "aláwọ̀funfun",
+   "en": "white person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Aláwọ̀funfun kan ń sọ Yorùbá dáadáa.",
+    "en": "A white man was speaking Yoruba well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "òyìnbó"
+   ],
+   "verify": false,
+   "tones": "M-H-L-M-M",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-abileko",
+   "yo": "abilékọ",
+   "en": "married woman; Mrs",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Abilékọ Adébáyọ̀ ni olùkọ́ wa.",
+    "en": "Mrs Adébáyọ̀ is our teacher."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-oniyawo",
+   "yo": "oníyàwó",
+   "en": "married man",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oníyàwó ni, ó sì ní ọmọ mẹ́ta.",
+    "en": "He's married, with three children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-olokiki",
+   "yo": "olókìkí",
+   "en": "famous person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó di olókìkí lẹ́yìn fíìmù náà.",
+    "en": "He became famous after that film."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-alaseju",
+   "yo": "aláṣejù",
+   "en": "someone who overdoes things",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Aláṣejù ni, kì í mọ ìgbà tí ó yẹ kó dúró.",
+    "en": "She overdoes things; she never knows when to stop."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-obayeje",
+   "yo": "ọ̀bàyéjẹ́",
+   "en": "troublemaker, wrecker",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọ̀bàyéjẹ́ ló dá rògbòdìyàn náà sílẹ̀.",
+    "en": "Troublemakers started the unrest."
+   },
+   "register": null,
+   "notes": "Literally “one who spoils the world”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-ogbontarigi",
+   "yo": "ògbóǹtarìgì",
+   "en": "expert, master",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ògbóǹtarìgì ni nínú iṣẹ́ kọ̀ǹpútà.",
+    "en": "He's an expert in computing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M-L-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-akegbe",
+   "yo": "akẹgbẹ́",
+   "en": "peer, contemporary",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ti ṣe ju àwọn akẹgbẹ́ rẹ̀ lọ.",
+    "en": "He has done better than his peers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-amugbalegbee",
+   "yo": "amúgbálẹ́gbẹ̀ẹ́",
+   "en": "aide, assistant",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Amúgbálẹ́gbẹ̀ẹ́ gómìnà ló ka ọ̀rọ̀ náà.",
+    "en": "The governor's aide read the statement."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-H-L-H",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-olupilese",
+   "yo": "olùpilẹ̀ṣẹ̀",
+   "en": "founder, originator",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ni olùpilẹ̀ṣẹ̀ ilé iṣẹ́ yìí?",
+    "en": "Who founded this company?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-L-L",
+   "topic": "people3",
+   "audio": null
+  },
+  {
+   "id": "voc-people3-ilumooka",
+   "yo": "ìlúmọ̀ọ́ká",
+   "en": "celebrity, household name",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìlúmọ̀ọ́ká òṣèré ni ìyá rẹ̀.",
+    "en": "Her mother is a famous actress."
+   },
+   "register": null,
+   "notes": "Literally “one the town knows all over”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H-H",
+   "topic": "people3",
+   "audio": null
+  }
+ ]
+}

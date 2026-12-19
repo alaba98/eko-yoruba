@@ -1,0 +1,590 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "public",
+  "title": "Public life and the news",
+  "titleYo": "Ọ̀rọ̀ ìlú àti ìròyìn",
+  "level": "B2",
+  "order": 38,
+  "desc": "The words that fill news reports: government, courts, elections, protests, crises and the economy.",
+  "notes": "Chosen from the most frequent words in Yoruba news text that the course did not yet teach. News Yoruba uses many long compound words; most are built from parts you already know (olù- “one who”, ìṣe “doing”, àtún- “re-”)."
+ },
+ "words": [
+  {
+   "id": "voc-public-igbimo",
+   "yo": "ìgbìmọ̀",
+   "en": "committee, council, board",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìgbìmọ̀ náà ti ṣèpàdé lónìí.",
+    "en": "The committee met today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-asoju",
+   "yo": "aṣojú",
+   "en": "representative; ambassador",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Aṣojú wa ní ilé aṣòfin ti sọ̀rọ̀.",
+    "en": "Our representative in parliament has spoken."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-asofin",
+   "yo": "aṣòfin",
+   "en": "lawmaker, member of parliament",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn aṣòfin ń jiyàn lórí òfin tuntun náà.",
+    "en": "The lawmakers are arguing over the new law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-alase",
+   "yo": "aláṣẹ",
+   "en": "the authorities, person in charge",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn aláṣẹ ti ti ọ̀nà náà pa.",
+    "en": "The authorities have closed the road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-minisita",
+   "yo": "mínísítà",
+   "en": "(government) minister",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Mínísítà ètò ìlera bá àwọn akọ̀ròyìn sọ̀rọ̀.",
+    "en": "The health minister spoke to journalists."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ibo",
+   "yo": "ìbò",
+   "en": "vote; election",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbà wo ni ìbò máa wáyé?",
+    "en": "When will the election take place?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ipolongo",
+   "yo": "ìpolongo",
+   "en": "campaign; public announcement",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìpolongo ìbò ti bẹ̀rẹ̀.",
+    "en": "The election campaign has begun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-oludari",
+   "yo": "olùdarí",
+   "en": "director, head (of an organisation)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Olùdarí ilé-iṣẹ́ náà ti kọ̀wé fipò sílẹ̀.",
+    "en": "The company's director has resigned."
+   },
+   "register": null,
+   "notes": "kọ̀wé fipò sílẹ̀ “write to leave the position” = resign.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-igbakeji",
+   "yo": "igbákejì",
+   "en": "deputy, vice-",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Igbákejì ààrẹ ló ṣojú rẹ̀.",
+    "en": "The vice-president represented him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-isakoso",
+   "yo": "ìṣàkóso",
+   "en": "administration, rule, government",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Lábẹ́ ìṣàkóso tuntun, owó-orí ti lọ sókè.",
+    "en": "Under the new administration, taxes have gone up."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-agbofinro",
+   "yo": "agbófinró",
+   "en": "police, law enforcement",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn agbófinró ti mú afurasí náà.",
+    "en": "The police have arrested the suspect."
+   },
+   "register": null,
+   "notes": "Literally “one who holds up the law”. In conversation people say ọlọ́pàá.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-afurasi",
+   "yo": "afurasí",
+   "en": "suspect",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Afurasí náà sá lọ.",
+    "en": "The suspect ran away."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-agbenuso",
+   "yo": "agbẹnusọ",
+   "en": "spokesperson",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Agbẹnusọ ọlọ́pàá sọ pé ìwádìí ń lọ lọ́wọ́.",
+    "en": "The police spokesperson said an investigation is under way."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-iwode",
+   "yo": "ìwọ́de",
+   "en": "protest march, procession",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn akẹ́kọ̀ọ́ ṣe ìwọ́de lánàá.",
+    "en": "The students held a protest march yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-alatako",
+   "yo": "alátakò",
+   "en": "the opposition; opponent",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ alátakò kò fara mọ́ òfin náà.",
+    "en": "The opposition party doesn't accept the law."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ikolu",
+   "yo": "ìkọlù",
+   "en": "attack",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìkọlù náà ṣẹlẹ̀ ní òru.",
+    "en": "The attack happened in the middle of the night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ajalu",
+   "yo": "àjálù",
+   "en": "disaster, catastrophe",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Omíyalé náà jẹ́ àjálù ńlá fún ìlú.",
+    "en": "The flood was a great disaster for the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-omiyale",
+   "yo": "omíyalé",
+   "en": "flood",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Omíyalé ba ọ̀pọ̀ ilé jẹ́.",
+    "en": "The flood destroyed many houses."
+   },
+   "register": null,
+   "notes": "Literally “water came to the house”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ewu",
+   "yo": "ewu",
+   "en": "danger",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀nà yìí léwu ní alẹ́.",
+    "en": "This road is dangerous at night."
+   },
+   "register": null,
+   "notes": "léwu = ní ewu “has danger”, i.e. dangerous.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-oro-aje",
+   "yo": "ọrọ̀-ajé",
+   "en": "the economy",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọrọ̀-ajé orílẹ̀-èdè náà ń dàgbà.",
+    "en": "The country's economy is growing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ipenija",
+   "yo": "ìpèníjà",
+   "en": "challenge",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àìsí iná mànàmáná jẹ́ ìpèníjà ńlá.",
+    "en": "The lack of electricity is a big challenge."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-atunse",
+   "yo": "àtúnṣe",
+   "en": "reform; correction; repair",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba ṣèlérí láti ṣe àtúnṣe sí ètò ẹ̀kọ́.",
+    "en": "The government promised to reform the education system."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-adinku",
+   "yo": "àdínkù",
+   "en": "reduction, cut",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àdínkù ti bá owó epo.",
+    "en": "The price of fuel has come down."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-afikun",
+   "yo": "àfikún",
+   "en": "addition, increase",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn òṣìṣẹ́ ń bèèrè fún àfikún owó oṣù.",
+    "en": "The workers are asking for a pay rise."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-asikiri",
+   "yo": "aṣíkiri",
+   "en": "migrant; refugee",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀pọ̀ aṣíkiri ló ń wá iṣẹ́.",
+    "en": "Many migrants are looking for work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-oloye",
+   "yo": "olóyè",
+   "en": "chief, titled person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olóyè ìlú náà kí wa káàbọ̀.",
+    "en": "The town's chief welcomed us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-idasile",
+   "yo": "ìdásílẹ̀",
+   "en": "release (from custody); founding",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ń bèèrè fún ìdásílẹ̀ rẹ̀.",
+    "en": "They are demanding his release."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-iwa-ibaje",
+   "yo": "ìwà-ìbàjẹ́",
+   "en": "corruption",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìwà-ìbàjẹ́ ń ba orílẹ̀-èdè jẹ́.",
+    "en": "Corruption is ruining the country."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-ikilo",
+   "yo": "ìkìlọ̀",
+   "en": "warning",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìjọba ti fún wa ní ìkìlọ̀.",
+    "en": "The government has given us a warning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-abadofin",
+   "yo": "àbádòfin",
+   "en": "bill (draft law)",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ilé aṣòfin ti fọwọ́ sí àbádòfin náà.",
+    "en": "Parliament has approved the bill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-olu-ilu",
+   "yo": "olú-ìlú",
+   "en": "capital city",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àbújá ni olú-ìlú Nàìjíríà.",
+    "en": "Abuja is the capital of Nigeria."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "public",
+   "audio": null
+  },
+  {
+   "id": "voc-public-itankale",
+   "yo": "ìtànkálẹ̀",
+   "en": "spread",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ń gbìyànjú láti dènà ìtànkálẹ̀ àrùn náà.",
+    "en": "They're trying to stop the spread of the disease."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "public",
+   "audio": null
+  }
+ ]
+}

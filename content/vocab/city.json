@@ -1,0 +1,556 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "city",
+  "title": "City life",
+  "titleYo": "Ìgbésí ayé ìlú ńlá",
+  "level": "B1",
+  "order": 16,
+  "desc": "Towns and villages, people, noise, banks, and getting around a big city.",
+  "notes": "Lagos (Èkó) is Nigeria's biggest city and its Yoruba is fast, full of English and Pidgin, and proud of it. Ọ̀gbẹ́ni (Mr) and Ìyáàfin (Mrs) are the formal titles."
+ },
+ "words": [
+  {
+   "id": "voc-city-ilu",
+   "yo": "ìlú",
+   "en": "town, city",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Èkó jẹ́ ìlú ńlá.",
+    "en": "Lagos is a big city."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìlù"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ilu-nla",
+   "yo": "ìlú ńlá",
+   "en": "big city",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbésí ayé ìlú ńlá le.",
+    "en": "Life in a big city is hard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H H-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-abule",
+   "yo": "abúlé",
+   "en": "village",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n bí mi ní abúlé kan.",
+    "en": "I was born in a village."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-agbegbe",
+   "yo": "agbègbè",
+   "en": "area, district",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Agbègbè wo lo ń gbé?",
+    "en": "Which area do you live in?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-adugbo",
+   "yo": "àdúgbò",
+   "en": "neighbourhood",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àdúgbò wa dákẹ́ jẹ́ẹ́.",
+    "en": "Our neighbourhood is nice and quiet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-eeyan",
+   "yo": "èèyàn",
+   "en": "person, people",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Èèyàn pọ̀ ní Èkó.",
+    "en": "There are lots of people in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-eniyan",
+   "yo": "ènìyàn",
+   "en": "person, human being",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ènìyàn dáadáa ni.",
+    "en": "He's a good person."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ara-ilu",
+   "yo": "ará ìlú",
+   "en": "townspeople, citizens",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn ará ìlú kò fẹ́ àyípadà náà.",
+    "en": "The townspeople don't want the change."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ara-oko",
+   "yo": "ará oko",
+   "en": "villager; country bumpkin",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ń pè é ní ará oko.",
+    "en": "They call him a country bumpkin."
+   },
+   "register": "informal",
+   "notes": "Can be an insult.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-omo-eko",
+   "yo": "ọmọ Èkó",
+   "en": "Lagosian",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ Èkó ni mí.",
+    "en": "I'm a Lagos native."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-banki",
+   "yo": "báǹkì",
+   "en": "bank",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fẹ́ lọ sí báǹkì.",
+    "en": "I want to go to the bank."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-ifowopamo",
+   "yo": "ilé ìfowópamọ́",
+   "en": "bank (formal word)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé ìfowópamọ́ náà ti ti.",
+    "en": "The bank has closed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-H-M-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-itaja",
+   "yo": "ilé ìtajà",
+   "en": "store, shop",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé ìtajà ńlá kan ṣí ní Ìkẹjà.",
+    "en": "A big store opened in Ikeja."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-ikawe",
+   "yo": "ilé ìkàwé",
+   "en": "library",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo máa ń kàwé ní ilé ìkàwé.",
+    "en": "I study at the library."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-sinima",
+   "yo": "ilé sinimá",
+   "en": "cinema",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká lọ sí ilé sinimá.",
+    "en": "Let's go to the cinema."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-M-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-oti",
+   "yo": "ilé ọtí",
+   "en": "bar",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n wà ní ilé ọtí.",
+    "en": "They're at the bar."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ile-giga",
+   "yo": "ilé gíga",
+   "en": "tall building",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé gíga pọ̀ ní Erékùṣù Èkó.",
+    "en": "There are many tall buildings on Lagos Island."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-afara",
+   "yo": "afárá",
+   "en": "bridge",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Afárá náà gùn gan-an.",
+    "en": "The bridge is very long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ona-marose",
+   "yo": "ọ̀nà márosẹ̀",
+   "en": "expressway",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A gba ọ̀nà márosẹ̀ lọ sí Ìbàdàn.",
+    "en": "We took the expressway to Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H-M-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ogba",
+   "yo": "ọgbà",
+   "en": "garden; compound; campus",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọgbà yunifásítì náà tóbi.",
+    "en": "The university campus is big."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ariwo",
+   "yo": "ariwo",
+   "en": "noise",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ariwo pọ̀ jù níbí.",
+    "en": "It's too noisy here."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ero",
+   "yo": "èrò",
+   "en": "passengers; crowd; thought",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èrò pọ̀ nínú bọ́ọ̀sì.",
+    "en": "The bus is packed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-kanju",
+   "yo": "kánjú",
+   "en": "hurry",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ má kánjú.",
+    "en": "Don't rush."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-yara",
+   "yo": "yára",
+   "en": "be quick, hurry",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Yára!",
+    "en": "Hurry up!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ole",
+   "yo": "olè",
+   "en": "thief",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olè jí fóònù mi.",
+    "en": "A thief stole my phone."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-sora",
+   "yo": "ṣọ́ra",
+   "en": "be careful",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣọ́ra fún olè!",
+    "en": "Watch out for thieves!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-ogbeni",
+   "yo": "ọ̀gbẹ́ni",
+   "en": "Mr",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀gbẹ́ni Adéyẹmí ti dé.",
+    "en": "Mr Adéyẹmí has arrived."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-iyaafin",
+   "yo": "ìyáàfin",
+   "en": "Mrs",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyáàfin Ọlálérè ni olùkọ́ wa.",
+    "en": "Mrs Ọlálérè is our teacher."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-odo",
+   "yo": "ọ̀dọ́",
+   "en": "youth, young person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀dọ́ pọ̀ ní ìlú yìí.",
+    "en": "There are many young people in this town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "city",
+   "audio": null
+  },
+  {
+   "id": "voc-city-igbesi-aye",
+   "yo": "ìgbésí ayé",
+   "en": "way of life",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbésí ayé Èkó yá kánkán.",
+    "en": "Life in Lagos moves fast."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H M-H",
+   "topic": "city",
+   "audio": null
+  }
+ ]
+}

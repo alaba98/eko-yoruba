@@ -1,0 +1,608 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "ideas",
+  "title": "Ideas, opinions and abstract words",
+  "titleYo": "Èrò àti ìjíròrò",
+  "level": "B2",
+  "order": 36,
+  "desc": "The abstract nouns and verbs you need to give opinions, compare, explain and argue: idea, reason, advantage, difference, evidence, to agree, to doubt.",
+  "notes": "Many abstract nouns are made from verbs with ì- or à-: rí (see) → ìrírí (experience), yàtọ̀ (differ) → ìyàtọ̀ (difference), wòye (perceive) → ìwòye (viewpoint). See the grammar point on building words."
+ },
+ "words": [
+  {
+   "id": "voc-ideas-ero",
+   "yo": "èrò",
+   "en": "idea, thought; opinion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Èrò tó dára nìyẹn!",
+    "en": "That's a good idea!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ero-mi-ni-pe",
+   "yo": "Èrò mi ni pé …",
+   "en": "In my opinion, …",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Èrò mi ni pé ó yẹ kí wọ́n dín owó kù.",
+    "en": "In my opinion they should reduce the price."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M M H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-iwoye",
+   "yo": "ìwòye",
+   "en": "point of view, perspective",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Láti ìwòye tèmi, kò tọ̀nà.",
+    "en": "From my point of view, it isn't right."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-imo",
+   "yo": "ìmọ̀",
+   "en": "knowledge",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmọ̀ ni agbára.",
+    "en": "Knowledge is power."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-oye",
+   "yo": "òye",
+   "en": "understanding",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò ní òye ọ̀rọ̀ náà.",
+    "en": "He doesn't understand the matter."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ogbon",
+   "yo": "ọgbọ́n",
+   "en": "wisdom; cleverness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọgbọ́n ju agbára lọ.",
+    "en": "Wisdom is greater than strength."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-iriri",
+   "yo": "ìrírí",
+   "en": "experience",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ní ìrírí púpọ̀ nínú iṣẹ́ yìí.",
+    "en": "She has a lot of experience in this work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-igbagbo",
+   "yo": "ìgbàgbọ́",
+   "en": "belief, faith",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbàgbọ́ àwọn èèyàn yàtọ̀ síra.",
+    "en": "People's beliefs differ."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-idi",
+   "yo": "ìdí",
+   "en": "reason, cause",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni ìdí tí o fi ṣe bẹ́ẹ̀?",
+    "en": "What's the reason you did that?"
+   },
+   "register": null,
+   "notes": "Kí nìdí? = Why?",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-eredi",
+   "yo": "èrèdí",
+   "en": "purpose, reason",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Èrèdí ìpàdé yìí ni láti wá ojútùú.",
+    "en": "The purpose of this meeting is to find a solution."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ete",
+   "yo": "ète",
+   "en": "aim, intention; plot",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ète wa ni láti ran àwọn ọmọdé lọ́wọ́.",
+    "en": "Our aim is to help children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-afojusun",
+   "yo": "àfojúsùn",
+   "en": "goal, target",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kí ni àfojúsùn rẹ fún ọdún yìí?",
+    "en": "What's your goal for this year?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-anfaani",
+   "yo": "àǹfààní",
+   "en": "advantage, benefit; opportunity",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àǹfààní ńlá ni èyí.",
+    "en": "This is a great opportunity."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-aleebu",
+   "yo": "àléébù",
+   "en": "disadvantage, fault, flaw",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo ètò ló ní àléébù tirẹ̀.",
+    "en": "Every plan has its flaws."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-iyato",
+   "yo": "ìyàtọ̀",
+   "en": "difference",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kí ni ìyàtọ̀ tó wà láàárín méjèèjì?",
+    "en": "What's the difference between the two?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-yato",
+   "yo": "yàtọ̀",
+   "en": "differ, be different",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Èdè Yorùbá yàtọ̀ sí èdè Gẹ̀ẹ́sì.",
+    "en": "Yoruba is different from English."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ijora",
+   "yo": "ìjọra",
+   "en": "similarity",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọra wà láàárín àṣà wa àti tiwọn.",
+    "en": "There are similarities between our culture and theirs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-afiwe",
+   "yo": "àfiwé",
+   "en": "comparison",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká ṣe àfiwé àwọn ìlú méjèèjì.",
+    "en": "Let's compare the two towns."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-apeere",
+   "yo": "àpẹẹrẹ",
+   "en": "example",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fún àpẹẹrẹ, …",
+    "en": "For example, …"
+   },
+   "register": null,
+   "notes": "Fún àpẹẹrẹ is how you start an example.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-alaye",
+   "yo": "àlàyé",
+   "en": "explanation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àlàyé rẹ yé mi.",
+    "en": "I understood your explanation."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-salaye",
+   "yo": "ṣàlàyé",
+   "en": "explain",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o lè ṣàlàyé rẹ̀ fún mi?",
+    "en": "Can you explain it to me?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-akiyesi",
+   "yo": "àkíyèsí",
+   "en": "observation, remark; attention",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Mo ṣe àkíyèsí pé ó ti yí padà.",
+    "en": "I noticed that he has changed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ariyanjiyan",
+   "yo": "àríyànjiyàn",
+   "en": "argument, controversy",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rọ̀ náà dá àríyànjiyàn sílẹ̀.",
+    "en": "The issue caused controversy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-M-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-iyipada",
+   "yo": "ìyípadà",
+   "en": "change",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyípadà ńlá ti dé bá ìlú yìí.",
+    "en": "Great change has come to this town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-yi-pada",
+   "yo": "yí padà",
+   "en": "change (v.)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ayé ti yí padà.",
+    "en": "The world has changed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-daju",
+   "yo": "dájú",
+   "en": "be certain",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó dá mi lójú pé yóò wá.",
+    "en": "I'm sure he'll come."
+   },
+   "register": null,
+   "notes": "Ó dá mi lójú = I'm certain (literally “it is sure in my eye”).",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-idaniloju",
+   "yo": "ìdánilójú",
+   "en": "certainty, assurance",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kò sí ìdánilójú pé ó máa ṣiṣẹ́.",
+    "en": "There's no certainty it will work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H-H",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-iyemeji",
+   "yo": "iyèméjì",
+   "en": "doubt",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Kò sí iyèméjì nípa rẹ̀.",
+    "en": "There's no doubt about it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-siyemeji",
+   "yo": "ṣiyèméjì",
+   "en": "doubt (v.), be unsure",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mo ṣiyèméjì pé òótọ́ ni.",
+    "en": "I doubt it's true."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-seese",
+   "yo": "ṣeéṣe",
+   "en": "possible",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ṣé ó ṣeéṣe láti parí rẹ̀ lónìí?",
+    "en": "Is it possible to finish it today?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-ipile",
+   "yo": "ìpìlẹ̀",
+   "en": "foundation, basis",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ̀kọ́ ni ìpìlẹ̀ ìdàgbàsókè.",
+    "en": "Education is the foundation of development."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-lapapo",
+   "yo": "lápapọ̀",
+   "en": "overall, in general",
+   "pos": "adverb",
+   "level": "B2",
+   "example": {
+    "yo": "Lápapọ̀, ètò náà dára.",
+    "en": "Overall, the plan is good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-L",
+   "topic": "ideas",
+   "audio": null
+  },
+  {
+   "id": "voc-ideas-arojinle",
+   "yo": "àròjinlẹ̀",
+   "en": "deep thought, reflection",
+   "pos": "noun",
+   "level": "C1",
+   "example": {
+    "yo": "Ọ̀rọ̀ náà gba àròjinlẹ̀.",
+    "en": "The matter needs deep reflection."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M-L",
+   "topic": "ideas",
+   "audio": null
+  }
+ ]
+}

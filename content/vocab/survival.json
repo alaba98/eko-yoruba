@@ -1,0 +1,834 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "survival",
+  "title": "Survival and classroom phrases",
+  "titleYo": "Gbólóhùn pàtàkì",
+  "level": "A1",
+  "order": 0,
+  "desc": "The phrases you need on day one: saying you don't understand, asking people to repeat or slow down, asking how to say things in Yoruba, and asking for help.",
+  "notes": "Yoruba has two words for \"you\". Use ẹ (and the ẹ form of each phrase) to anyone older than you, to strangers and to more than one person; use o / ọ to friends, children and people younger than you. When in doubt, use ẹ: being too polite is never a mistake. Adding sà (sir) or mà (ma'am) makes a phrase warmer. Mi ò is the everyday spoken form of Mi kò (I don't)."
+ },
+ "words": [
+  {
+   "id": "voc-survival-mi-o-gbo",
+   "yo": "Mi ò gbọ́",
+   "en": "I don't understand; I didn't catch that",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ má bínú, mi ò gbọ́.",
+    "en": "Sorry, I didn't catch that."
+   },
+   "register": "neutral",
+   "notes": "gbọ́ means both \"hear\" and \"understand\". Mi ò is the spoken form of Mi kò.",
+   "related": [
+    "Kò yé mi"
+   ],
+   "verify": false,
+   "tones": "M L H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ko-ye-mi",
+   "yo": "Kò yé mi",
+   "en": "I don't understand (it isn't clear to me)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ìbéèrè yẹn kò yé mi.",
+    "en": "I don't understand that question."
+   },
+   "register": "neutral",
+   "notes": "Literally \"it is not clear to me\". The thing you don't understand comes first: Ọ̀rọ̀ yìí kò yé mi (I don't understand this word).",
+   "related": [
+    "Ó yé mi"
+   ],
+   "verify": false,
+   "tones": "L H M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-o-ye-mi",
+   "yo": "Ó yé mi",
+   "en": "I understand",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ó yé mi báyìí, ẹ ṣé.",
+    "en": "I understand now, thank you."
+   },
+   "register": "neutral",
+   "notes": "",
+   "related": [
+    "Kò yé mi"
+   ],
+   "verify": false,
+   "tones": "H H M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-se-o-ye-yin",
+   "yo": "Ṣé ó yé yín?",
+   "en": "do you understand? (respectful or plural)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ó yé yín, ẹ̀yin akẹ́kọ̀ọ́?",
+    "en": "Do you understand, students?"
+   },
+   "register": "respectful",
+   "notes": "Teachers ask a class this. To one friend or a child: Ṣé ó yé ọ?",
+   "related": [],
+   "verify": false,
+   "tones": "H H H H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-tun-un-so",
+   "yo": "Ẹ tún un sọ",
+   "en": "say it again (please)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ tún un sọ.",
+    "en": "Please say it again."
+   },
+   "register": "respectful",
+   "notes": "tún means \"again\" and un stands for \"it\". Familiar: Tún un sọ.",
+   "related": [],
+   "verify": false,
+   "tones": "M H M M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-leekan-si-i",
+   "yo": "lẹ́ẹ̀kan sí i",
+   "en": "once more, one more time",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ kà á lẹ́ẹ̀kan sí i.",
+    "en": "Please read it once more."
+   },
+   "register": null,
+   "notes": "From ẹ̀ẹ̀kan (once) + sí i (in addition).",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-M H M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-soro-diedie",
+   "yo": "Ẹ sọ̀rọ̀ díẹ̀díẹ̀",
+   "en": "please speak slowly",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ sọ̀rọ̀ díẹ̀díẹ̀ kí ó lè yé mi.",
+    "en": "Please speak slowly so that I can understand."
+   },
+   "register": "respectful",
+   "notes": "díẹ̀díẹ̀ means \"little by little\", so \"slowly\". Familiar: Sọ̀rọ̀ díẹ̀díẹ̀. You may also hear Ẹ rọra sọ̀rọ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M L-L H-L-H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-bawo-ni-a-se-n",
+   "yo": "Báwo ni a ṣe ń sọ … ní Yorùbá?",
+   "en": "how do you say … in Yoruba?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Báwo ni a ṣe ń sọ \"thank you\" ní Yorùbá?",
+    "en": "How do you say \"thank you\" in Yoruba?"
+   },
+   "register": null,
+   "notes": "Put the English word in the gap. In fast speech: Báwo la ṣe ń sọ…?",
+   "related": [],
+   "verify": false,
+   "tones": "H-M M M M H M H M-L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ki-ni-won-n-pe",
+   "yo": "Kí ni wọ́n ń pe èyí ní Yorùbá?",
+   "en": "what's this called in Yoruba?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ni wọ́n ń pe èyí ní Yorùbá? — Ìwé ni.",
+    "en": "What's this called in Yoruba? — It's ìwé (a book)."
+   },
+   "register": null,
+   "notes": "Literally \"what do they call this in Yoruba?\" Point at the thing as you ask.",
+   "related": [],
+   "verify": false,
+   "tones": "H M H H M L-H H M-L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ki-ni-tumo-si",
+   "yo": "Kí ni … túmọ̀ sí?",
+   "en": "what does … mean?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ni \"ọ̀rẹ́\" túmọ̀ sí? — Ó túmọ̀ sí \"friend\".",
+    "en": "What does \"ọ̀rẹ́\" mean? — It means \"friend\"."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìtumọ̀"
+   ],
+   "verify": false,
+   "tones": "H M H-L H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-itumo",
+   "yo": "ìtumọ̀",
+   "en": "meaning; translation",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ni ìtumọ̀ ọ̀rọ̀ yìí?",
+    "en": "What's the meaning of this word?"
+   },
+   "register": null,
+   "notes": "Also spelt ìtúmọ̀.",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "ìtúmọ̀"
+   ],
+   "tones": "L-M-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-bawo-ni-a-se-n-2",
+   "yo": "Báwo ni a ṣe ń pè é?",
+   "en": "how do you pronounce it?",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀rọ̀ yìí ṣòro. Báwo ni a ṣe ń pè é?",
+    "en": "This word is hard. How do you pronounce it?"
+   },
+   "register": null,
+   "notes": "pè means \"call\" and also \"pronounce\".",
+   "related": [],
+   "verify": false,
+   "tones": "H-M M M M H L H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-se-mo-so-o-daadaa",
+   "yo": "Ṣé mo sọ ọ́ dáadáa?",
+   "en": "did I say it right?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "\"Ẹ káàárọ̀.\" Ṣé mo sọ ọ́ dáadáa?",
+    "en": "\"Ẹ káàárọ̀.\" Did I say it right?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M M H H-M-H-M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-o-tona",
+   "yo": "Ó tọ̀nà",
+   "en": "that's right, correct",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé \"omi\" ni water? — Ó tọ̀nà!",
+    "en": "Is \"omi\" water? — That's right!"
+   },
+   "register": null,
+   "notes": "The opposite is Kò tọ̀nà (that's not right).",
+   "related": [],
+   "verify": false,
+   "tones": "H L-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-ko-o-sile-fun",
+   "yo": "Ẹ kọ ọ́ sílẹ̀ fún mi",
+   "en": "write it down for me",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ kọ ọ́ sílẹ̀ fún mi.",
+    "en": "Please write it down for me."
+   },
+   "register": "respectful",
+   "notes": "Familiar: Kọ ọ́ sílẹ̀ fún mi.",
+   "related": [],
+   "verify": false,
+   "tones": "M M H H-L H M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-mo-n-ko-ede-yoruba",
+   "yo": "Mo ń kọ́ èdè Yorùbá",
+   "en": "I'm learning Yoruba",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń kọ́ èdè Yorùbá, ṣùgbọ́n kò rọrùn!",
+    "en": "I'm learning Yoruba, but it isn't easy!"
+   },
+   "register": null,
+   "notes": "kọ́ means both \"learn\" and \"teach\".",
+   "related": [],
+   "verify": false,
+   "tones": "M H H L-L M-L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-mo-gbo-yoruba-die",
+   "yo": "Mo gbọ́ Yorùbá díẹ̀",
+   "en": "I understand a little Yoruba",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Mo gbọ́ Yorùbá díẹ̀, ṣùgbọ́n mi ò lè sọ ọ́ dáadáa.",
+    "en": "I understand a little Yoruba, but I can't speak it well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H M-L-H H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-mo-le-so-yoruba-die",
+   "yo": "Mo lè sọ Yorùbá díẹ̀",
+   "en": "I can speak a little Yoruba",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Bẹ́ẹ̀ ni, mo lè sọ Yorùbá díẹ̀.",
+    "en": "Yes, I can speak a little Yoruba."
+   },
+   "register": null,
+   "notes": "lè means \"can\".",
+   "related": [],
+   "verify": false,
+   "tones": "M L M M-L-H H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-se-e-gbo-geesi",
+   "yo": "Ṣé ẹ gbọ́ Gẹ̀ẹ́sì?",
+   "en": "do you speak English?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́ sà, ṣé ẹ gbọ́ Gẹ̀ẹ́sì?",
+    "en": "Excuse me, sir, do you speak English?"
+   },
+   "register": "respectful",
+   "notes": "Literally \"do you hear English?\" To a friend: Ṣé o gbọ́ Gẹ̀ẹ́sì?",
+   "related": [],
+   "verify": false,
+   "tones": "H M H L-H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-bee-ni",
+   "yo": "Bẹ́ẹ̀ ni",
+   "en": "yes",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o ti jẹun? — Bẹ́ẹ̀ ni.",
+    "en": "Have you eaten? — Yes."
+   },
+   "register": "neutral",
+   "notes": "Literally \"it is so\". To an elder add mà or sà: Bẹ́ẹ̀ ni mà.",
+   "related": [
+    "Bẹ́ẹ̀ kọ́"
+   ],
+   "verify": false,
+   "tones": "H-L M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-bee-ko",
+   "yo": "Bẹ́ẹ̀ kọ́",
+   "en": "no",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé Túndé nìyí? — Bẹ́ẹ̀ kọ́, Ṣọlá ni.",
+    "en": "Is this Túndé? — No, it's Ṣọlá."
+   },
+   "register": "neutral",
+   "notes": "Literally \"it is not so\". For a strong \"no, not at all\", say Rárá.",
+   "related": [
+    "Bẹ́ẹ̀ ni",
+    "rárá"
+   ],
+   "verify": false,
+   "tones": "H-L H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-boya",
+   "yo": "Bóyá",
+   "en": "maybe, perhaps",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Bóyá màá wá lọ́la.",
+    "en": "Maybe I'll come tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-joo",
+   "yo": "Ẹ jọ̀ọ́",
+   "en": "please; excuse me (to get attention)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́ mà, ibo ni ọjà wà?",
+    "en": "Excuse me, ma'am, where's the market?"
+   },
+   "register": "respectful",
+   "notes": "Start any request or question to a stranger with it. Familiar: Jọ̀ọ́. You will also hear Dákun, a softer, pleading \"please\".",
+   "related": [
+    "Jọ̀ọ́"
+   ],
+   "verify": false,
+   "tones": "M L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-je-ki-n-koja",
+   "yo": "Ẹ jẹ́ kí n kọjá",
+   "en": "excuse me, let me pass",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ jẹ́ kí n kọjá.",
+    "en": "Excuse me, let me get past."
+   },
+   "register": "respectful",
+   "notes": "Literally \"let me pass\". To a friend: Jẹ́ kí n kọjá.",
+   "related": [],
+   "verify": false,
+   "tones": "M H H M M-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-ma-binu",
+   "yo": "Ẹ má bínú",
+   "en": "sorry (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ má bínú, mi ò mọ̀ pé ẹ wà níbí.",
+    "en": "Sorry, I didn't know you were here."
+   },
+   "register": "respectful",
+   "notes": "An apology; literally \"don't be angry\". Familiar: Má bínú. For sympathy (someone fell or is ill) say Pẹ̀lẹ́ instead.",
+   "related": [
+    "Pẹ̀lẹ́"
+   ],
+   "verify": false,
+   "tones": "M H H-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ko-buru",
+   "yo": "Kò burú",
+   "en": "that's all right",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ má bínú. — Kò burú.",
+    "en": "Sorry. — That's all right."
+   },
+   "register": "neutral",
+   "notes": "Literally \"it isn't bad\".",
+   "related": [],
+   "verify": false,
+   "tones": "L M-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ko-si-wahala",
+   "yo": "Kò sí wàhálà",
+   "en": "no problem",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o lè dúró dè mí? — Kò sí wàhálà.",
+    "en": "Can you wait for me? — No problem."
+   },
+   "register": "informal",
+   "notes": "wàhálà (trouble) is heard all over Nigeria. More formal: Kò sí ìṣòro.",
+   "related": [],
+   "verify": false,
+   "tones": "L H L-H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-se",
+   "yo": "Ẹ ṣé",
+   "en": "thank you (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ ṣé gan-an, ìyá.",
+    "en": "Thank you very much, ma'am."
+   },
+   "register": "respectful",
+   "notes": "Also said Ẹ ṣeun. The reply is Kò tọ́pẹ́ (it's nothing).",
+   "related": [
+    "O ṣé"
+   ],
+   "verify": false,
+   "tones": "M H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-o-se",
+   "yo": "O ṣé",
+   "en": "thank you (to a friend)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "O ṣé, Kúnlé!",
+    "en": "Thanks, Kúnlé!"
+   },
+   "register": "familiar",
+   "notes": "Only to friends and people younger than you.",
+   "related": [
+    "Ẹ ṣé"
+   ],
+   "verify": false,
+   "tones": "M H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-gba-mi-o",
+   "yo": "Ẹ gbà mí o!",
+   "en": "help!",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ gbà mí o! Olè!",
+    "en": "Help! Thief!"
+   },
+   "register": "neutral",
+   "notes": "A cry for help in danger; literally \"save me\". For everyday help use Ẹ ràn mí lọ́wọ́.",
+   "related": [
+    "Ẹ ràn mí lọ́wọ́"
+   ],
+   "verify": false,
+   "tones": "M L H M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-ran-mi-lowo",
+   "yo": "Ẹ ràn mí lọ́wọ́",
+   "en": "please help me",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé ẹ lè ràn mí lọ́wọ́? Àpò mi wúwo.",
+    "en": "Could you help me? My bag is heavy."
+   },
+   "register": "respectful",
+   "notes": "Familiar: Ràn mí lọ́wọ́. Literally \"help me at the hand\".",
+   "related": [],
+   "verify": false,
+   "tones": "M L H H-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-mo-ti-sonu",
+   "yo": "Mo ti sọnù",
+   "en": "I'm lost",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, mo ti sọnù. Ibo ni ibùdókọ̀ wà?",
+    "en": "Excuse me, I'm lost. Where's the bus station?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M M-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ibo-ni-wa",
+   "yo": "Ibo ni … wà?",
+   "en": "where is …?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo ni ọjà wà?",
+    "en": "Where's the market?"
+   },
+   "register": null,
+   "notes": "Put the place or thing in the gap. In speech: Ibo ló wà? (Where is it?)",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ibo-ni-ile-igbonse-wa",
+   "yo": "Ibo ni ilé ìgbọ̀nsẹ̀ wà?",
+   "en": "where's the toilet?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ibo ni ilé ìgbọ̀nsẹ̀ wà?",
+    "en": "Excuse me, where's the toilet?"
+   },
+   "register": null,
+   "notes": "Many people simply use the English word \"toilet\" in the Yoruba sentence.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M M-H L-L-L L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-elo-ni-eyi",
+   "yo": "Èló ni èyí?",
+   "en": "how much is this?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Èló ni èyí, ìyá? — Ọgọ́rùn-ún náírà.",
+    "en": "How much is this, ma'am? — A hundred naira."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "Èló ni?"
+   ],
+   "verify": false,
+   "tones": "L-H M L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ki-ni-eyi",
+   "yo": "Kí ni èyí?",
+   "en": "what is this?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ni èyí? — Ọsàn ni.",
+    "en": "What's this? — It's an orange."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M L-H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-mi-o-mo",
+   "yo": "Mi ò mọ̀",
+   "en": "I don't know",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ibo ni Bọ́lá wà? — Mi ò mọ̀.",
+    "en": "Where's Bọ́lá? — I don't know."
+   },
+   "register": "neutral",
+   "notes": "Full form: Èmi kò mọ̀. The opposite is Mo mọ̀ (I know).",
+   "related": [],
+   "verify": false,
+   "tones": "M L L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ki-lo-de",
+   "yo": "Kí ló dé?",
+   "en": "what's wrong? why?",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ló dé? Ṣé ara rẹ kò yá ni?",
+    "en": "What's wrong? Aren't you well?"
+   },
+   "register": null,
+   "notes": "Literally \"what has arrived?\" Before a sentence it means \"why\": Kí ló dé tí o fi ń sunkún? (Why are you crying?)",
+   "related": [],
+   "verify": false,
+   "tones": "H H H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-e-duro-die",
+   "yo": "Ẹ dúró díẹ̀",
+   "en": "wait a moment",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ dúró díẹ̀, mo ń bọ̀.",
+    "en": "Wait a moment, I'm coming."
+   },
+   "register": "respectful",
+   "notes": "Familiar: Dúró díẹ̀.",
+   "related": [],
+   "verify": false,
+   "tones": "M H-H H-L",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-o-dara",
+   "yo": "Ó dára",
+   "en": "OK, fine, good",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká pàdé lọ́la. — Ó dára.",
+    "en": "Let's meet tomorrow. — OK."
+   },
+   "register": "neutral",
+   "notes": "Literally \"it is good\".",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-o-to",
+   "yo": "Ó tó",
+   "en": "that's enough",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé kí n bù sí i? — Ó tó, ẹ ṣé.",
+    "en": "Shall I give you more? — That's enough, thank you."
+   },
+   "register": null,
+   "notes": "Useful when someone keeps serving you food.",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-ki-ni-oruko-yin",
+   "yo": "Kí ni orúkọ yín?",
+   "en": "what's your name? (respectful)",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàsán sà. Kí ni orúkọ yín?",
+    "en": "Good afternoon, sir. What's your name?"
+   },
+   "register": "respectful",
+   "notes": "To a child or friend: Kí ni orúkọ rẹ?",
+   "related": [],
+   "verify": false,
+   "tones": "H M M-H-M H",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-oruko-mi-ni",
+   "yo": "Orúkọ mi ni …",
+   "en": "my name is …",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Orúkọ mi ni Dàmọ́lá.",
+    "en": "My name is Dàmọ́lá."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M M M",
+   "topic": "survival",
+   "audio": null
+  },
+  {
+   "id": "voc-survival-inu-mi-dun-lati-pade",
+   "yo": "Inú mi dùn láti pàdé yín",
+   "en": "pleased to meet you",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ káàbọ̀! — Ẹ ṣé, inú mi dùn láti pàdé yín.",
+    "en": "Welcome! — Thank you, I'm pleased to meet you."
+   },
+   "register": "respectful",
+   "notes": "To a friend: Inú mi dùn láti pàdé rẹ.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M L H-M L-H H",
+   "topic": "survival",
+   "audio": null
+  }
+ ]
+}

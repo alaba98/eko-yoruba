@@ -1,0 +1,194 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "tech2",
+  "title": "Phones and the internet",
+  "titleYo": "Fóònù àti ayélujára",
+  "level": "A2",
+  "order": 59,
+  "desc": "Online and offline, passwords, downloads, emails, screens, networks and video calls.",
+  "notes": "Much tech vocabulary is borrowed from English and given Yoruba tones (ímeèlì, dátà); there are also Yoruba coinages, used more in writing and the news: ẹ̀rọ ayélujára, ojú-ìwé."
+ },
+ "words": [
+  {
+   "id": "voc-tech2-lori-ayelujara",
+   "yo": "lórí ayélujára",
+   "en": "online",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Mo rà á lórí ayélujára.",
+    "en": "I bought it online."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H M-H-M-H-M",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-imeeli",
+   "yo": "ímeèlì",
+   "en": "email",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi ímeèlì ránṣẹ́ sí mi.",
+    "en": "Send me an email."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-L-L",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-data",
+   "yo": "dátà",
+   "en": "mobile data",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dátà mi ti tán.",
+    "en": "My data has run out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-oju-foonu",
+   "yo": "ojú fóònù",
+   "en": "phone screen",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ojú fóònù mi ti fọ́.",
+    "en": "My phone screen is cracked."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-L-L",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-gba-sile",
+   "yo": "gba … sílẹ̀",
+   "en": "download; record",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Gba ohun èlò yìí sílẹ̀.",
+    "en": "Download this app."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-L",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-oro-ipamo",
+   "yo": "ọ̀rọ̀ ìpamọ́",
+   "en": "password",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Má sọ ọ̀rọ̀ ìpamọ́ rẹ fún ẹnikẹ́ni.",
+    "en": "Don't tell anyone your password."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-M-H",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-ipe-fidio",
+   "yo": "ìpè fídíò",
+   "en": "video call",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "A ṣe ìpè fídíò pẹ̀lú àwọn ẹbí wa.",
+    "en": "We had a video call with our relatives."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H-H-L",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-oju-iwe",
+   "yo": "ojú-ìwé",
+   "en": "page, web page",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ka ojú-ìwé kẹta.",
+    "en": "Read the third page."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-ifiranse",
+   "yo": "ìfiránṣẹ́",
+   "en": "message, post",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo rí ìfiránṣẹ́ rẹ lórí ìkànnì àjọlò.",
+    "en": "I saw your post on social media."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "tech2",
+   "audio": null
+  },
+  {
+   "id": "voc-tech2-pin-si",
+   "yo": "pín … sí",
+   "en": "share (online) with",
+   "pos": "split verb",
+   "level": "B1",
+   "example": {
+    "yo": "Pín fídíò náà sí ẹgbẹ́ wa.",
+    "en": "Share the video with our group."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H",
+   "topic": "tech2",
+   "audio": null
+  }
+ ]
+}

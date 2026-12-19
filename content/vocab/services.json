@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "services",
+  "title": "Places and services in town",
+  "titleYo": "Ibi àti iṣẹ́ ìlú",
+  "level": "A2",
+  "order": 66,
+  "desc": "The post office, police station, fire station, places of worship, government offices, queues, exits and tall buildings.",
+  "notes": "ilé “house” and ibi “place” build most place names: ilé ìfìwéránṣẹ́ “house for sending letters”, ibi ìdúró “stopping place”."
+ },
+ "words": [
+  {
+   "id": "voc-services-ile-ifiweranse",
+   "yo": "ilé ìfìwéránṣẹ́",
+   "en": "post office",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fẹ́ lọ sí ilé ìfìwéránṣẹ́.",
+    "en": "I want to go to the post office."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-H-H-H",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-apoowe",
+   "yo": "àpòòwé",
+   "en": "envelope",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi lẹ́tà náà sínú àpòòwé.",
+    "en": "Put the letter in an envelope."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ago-olopaa",
+   "yo": "àgọ́ ọlọ́pàá",
+   "en": "police station",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n mú u lọ sí àgọ́ ọlọ́pàá.",
+    "en": "They took him to the police station."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-H-L-H",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ile-ijosin",
+   "yo": "ilé ìjọsìn",
+   "en": "place of worship",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ilé ìjọsìn mẹ́ta ló wà ní òpópónà yìí.",
+    "en": "There are three places of worship on this street."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M-L",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ila",
+   "yo": "ìlà",
+   "en": "queue, line",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìlà náà gùn gan-an.",
+    "en": "The queue is very long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ijade",
+   "yo": "ìjáde",
+   "en": "exit, way out",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ibo ni ìjáde wà?",
+    "en": "Where's the exit?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ibi-iduro-oko",
+   "yo": "ibi ìdúró ọkọ̀",
+   "en": "bus stop; car park",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dúró dè mí ní ibi ìdúró ọkọ̀.",
+    "en": "Wait for me at the bus stop."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-H-H M-L",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ile-gogoro",
+   "yo": "ilé gogoro",
+   "en": "tall building, tower",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ilé gogoro pọ̀ ní Erékùṣù Èkó.",
+    "en": "There are lots of tall buildings on Lagos Island."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-M-M",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-ile-ise-panapana",
+   "yo": "ilé iṣẹ́ panápaná",
+   "en": "fire station",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n pe ilé iṣẹ́ panápaná.",
+    "en": "They called the fire station."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H M-H-M-H",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-eka-ijoba",
+   "yo": "ẹ̀ka ìjọba",
+   "en": "government department",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀ka ìjọba wo ló ń bójú tó ọ̀rọ̀ yìí?",
+    "en": "Which government department deals with this?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-M-M",
+   "topic": "services",
+   "audio": null
+  },
+  {
+   "id": "voc-services-iwe-idanimo",
+   "yo": "ìwé ìdánimọ̀",
+   "en": "identity card, ID",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ fi ìwé ìdánimọ̀ yín hàn mí.",
+    "en": "Please show me your ID."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H-M-L",
+   "topic": "services",
+   "audio": null
+  }
+ ]
+}

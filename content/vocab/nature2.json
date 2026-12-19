@@ -1,0 +1,338 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "nature2",
+  "title": "Land, water and the environment",
+  "titleYo": "Ilẹ̀, omi àti àyíká",
+  "level": "B1",
+  "order": 62,
+  "desc": "Islands, lakes, deserts, valleys, soil, roots and branches, and the vocabulary of pollution and climate change.",
+  "notes": "Compound place-words are very regular: etí “edge, ear” gives etí òkun “seashore” and etí odò “riverbank”."
+ },
+ "words": [
+  {
+   "id": "voc-nature2-eti-okun",
+   "yo": "etí òkun",
+   "en": "beach, seashore",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A lọ sí etí òkun ní ọjọ́ Àìkú.",
+    "en": "We went to the beach on Sunday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-eti-odo",
+   "yo": "etí odò",
+   "en": "riverbank",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn obìnrin ń fọṣọ ní etí odò.",
+    "en": "The women are washing clothes at the riverbank."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-erekusu",
+   "yo": "erékùṣù",
+   "en": "island",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èkó ní ọ̀pọ̀ erékùṣù.",
+    "en": "Lagos has many islands."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-adagun",
+   "yo": "adágún",
+   "en": "lake, pond",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹja pọ̀ nínú adágún yìí.",
+    "en": "There are lots of fish in this lake."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-eweko",
+   "yo": "ewéko",
+   "en": "plants, vegetation",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ewéko máa ń hù dáadáa nígbà òjò.",
+    "en": "Plants grow well in the rainy season."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-erupe",
+   "yo": "erùpẹ̀",
+   "en": "soil, earth",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Erùpẹ̀ ibí dára fún oko.",
+    "en": "The soil here is good for farming."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-eka-igi",
+   "yo": "ẹ̀ka igi",
+   "en": "branch (of a tree)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀ka igi kan ṣubú lé ọkọ̀.",
+    "en": "A branch fell on a car."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-M",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-gbongbo",
+   "yo": "gbòǹgbò",
+   "en": "root",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbòǹgbò igi náà jìn gan-an.",
+    "en": "The tree's roots go very deep."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-asale",
+   "yo": "aṣálẹ̀",
+   "en": "desert",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Aṣálẹ̀ Sàhárà tóbi gan-an.",
+    "en": "The Sahara desert is huge."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-afonifoji",
+   "yo": "àfonífojì",
+   "en": "valley",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Abúlé náà wà nínú àfonífojì.",
+    "en": "The village is in a valley."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-M-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-isun-omi",
+   "yo": "ìsun omi",
+   "en": "spring (of water)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìsun omi kan wà lẹ́yìn òkè náà.",
+    "en": "There's a spring behind the hill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-M",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-ategun",
+   "yo": "atẹ́gùn",
+   "en": "air; breeze",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣí fèrèsé kí atẹ́gùn wọlé.",
+    "en": "Open the window to let some air in."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-iho",
+   "yo": "ihò",
+   "en": "hole; cave",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ejò náà wọ inú ihò.",
+    "en": "The snake went into a hole."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-ina-igbo",
+   "yo": "iná igbó",
+   "en": "bush fire",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Iná igbó jó ọ̀pọ̀ oko.",
+    "en": "A bush fire burnt many farms."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-eranko-igbo",
+   "yo": "ẹranko igbó",
+   "en": "wild animals",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹranko igbó pọ̀ nínú ọgbà ẹranko yìí.",
+    "en": "There are many wild animals in this park."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M M-H",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-imititi-ile",
+   "yo": "ìmìtìtì ilẹ̀",
+   "en": "earthquake",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìmìtìtì ilẹ̀ ba ìlú náà jẹ́.",
+    "en": "The earthquake destroyed the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L M-L",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-ibayikaje",
+   "yo": "ìbàyíkájẹ́",
+   "en": "pollution",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìbàyíkájẹ́ ń pa àwọn ẹja inú odò.",
+    "en": "Pollution is killing the fish in the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H-H",
+   "topic": "nature2",
+   "audio": null
+  },
+  {
+   "id": "voc-nature2-iyipada-oju-ojo",
+   "yo": "ìyípadà ojú ọjọ́",
+   "en": "climate change",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìyípadà ojú ọjọ́ ń fa ọ̀dá àti omíyalé.",
+    "en": "Climate change is causing droughts and floods."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L M-H M-H",
+   "topic": "nature2",
+   "audio": null
+  }
+ ]
+}

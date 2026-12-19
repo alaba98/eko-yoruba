@@ -1,0 +1,272 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "animals2",
+  "title": "More animals",
+  "titleYo": "Ẹranko mìíràn",
+  "level": "A2",
+  "order": 88,
+  "desc": "Lion and leopard, frog and crab, parrot and egret, chicks, maggots and the giant rat, and how to say male and female.",
+  "notes": "akọ (male) and abo (female) go after the noun: ajá akọ, ewúrẹ́ abo. They can also describe people: akọ ọmọ is a boy."
+ },
+ "words": [
+  {
+   "id": "voc-animals2-kiniun",
+   "yo": "kìnìún",
+   "en": "lion",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kìnìún kan ń sùn lábẹ́ igi.",
+    "en": "A lion is sleeping under a tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-ako",
+   "yo": "akọ",
+   "en": "male",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Akọ ni ajá yìí àbí abo?",
+    "en": "Is this dog male or female?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "abo"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-abo",
+   "yo": "abo",
+   "en": "female",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Abo ni ewúrẹ́ wa, ó ti bímọ.",
+    "en": "Our goat is female; she's had kids."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "akọ"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-akan",
+   "yo": "akàn",
+   "en": "crab",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo fẹ́ràn ọbẹ̀ akàn.",
+    "en": "I love crab soup."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-ede",
+   "yo": "edé",
+   "en": "shrimp, prawn",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi edé sínú ọbẹ̀.",
+    "en": "Put prawns in the soup."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-akere",
+   "yo": "àkèré",
+   "en": "frog",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn àkèré ń ké lẹ́bàá odò lálẹ́.",
+    "en": "Frogs croak by the river at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọ̀pọ̀lọ́"
+   ],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-adaba",
+   "yo": "àdàbà",
+   "en": "dove",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àdàbà funfun méjì bà lé òrùlé.",
+    "en": "Two white doves landed on the roof."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-amotekun",
+   "yo": "àmọ̀tẹ́kùn",
+   "en": "leopard",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n rí àmọ̀tẹ́kùn kan nínú igbó.",
+    "en": "They saw a leopard in the forest."
+   },
+   "register": null,
+   "notes": "Also the name of the south-west's regional security corps.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-okete",
+   "yo": "òkété",
+   "en": "giant pouched rat",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òkété jẹ àgbàdo inú oko wa.",
+    "en": "A giant rat ate the corn on our farm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-odidere",
+   "yo": "odídẹrẹ́",
+   "en": "(grey) parrot",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Odídẹrẹ́ wa lè sọ “Ẹ kú àárọ̀”.",
+    "en": "Our parrot can say “Good morning”."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-lekeleke",
+   "yo": "lékeléke",
+   "en": "cattle egret",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn lékeléke máa ń tẹ̀lé àwọn màlúù.",
+    "en": "Egrets follow the cattle around."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-H-M",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-inaki",
+   "yo": "ìnàkí",
+   "en": "chimpanzee",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìnàkí jọ ènìyàn gan-an.",
+    "en": "Chimpanzees look a lot like people."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-etu",
+   "yo": "ẹtu",
+   "en": "antelope (duiker)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdẹ pa ẹtu kan nínú igbó.",
+    "en": "The hunter killed an antelope in the forest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "animals2",
+   "audio": null
+  },
+  {
+   "id": "voc-animals2-idin",
+   "yo": "ìdin",
+   "en": "maggot, grub",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìdin ti wọ inú ẹran náà.",
+    "en": "Maggots have got into the meat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "animals2",
+   "audio": null
+  }
+ ]
+}

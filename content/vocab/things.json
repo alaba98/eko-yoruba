@@ -1,0 +1,410 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "things",
+  "title": "Everyday things",
+  "titleYo": "Àwọn nǹkan ojoojúmọ́",
+  "level": "A2",
+  "order": 43,
+  "desc": "Soap, towels, buckets, keys, lamps, bottles, stones and dust: the objects and materials of an ordinary day.",
+  "notes": "Many household words are compounds: aṣọ ìnura is “cloth for wiping”, àpamọ́wọ́ is “what keeps (money) in the hand”. Loanwords from English (gílóòbù, gíláàsì) take Yoruba tones."
+ },
+ "words": [
+  {
+   "id": "voc-things-ose",
+   "yo": "ọṣẹ",
+   "en": "soap",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fi ọṣẹ fọ ọwọ́ rẹ.",
+    "en": "Wash your hands with soap."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-apoti",
+   "yo": "àpótí",
+   "en": "box",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kí ló wà nínú àpótí yìí?",
+    "en": "What's in this box?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-irori",
+   "yo": "ìrọ̀rí",
+   "en": "pillow",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìrọ̀rí yìí rọ̀ gan-an.",
+    "en": "This pillow is really soft."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-fitila",
+   "yo": "fìtílà",
+   "en": "lamp",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Tan fìtílà, ilé ti ṣókùnkùn.",
+    "en": "Turn on the lamp, the house has got dark."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-aso-inura",
+   "yo": "aṣọ ìnura",
+   "en": "towel",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ fún mi ní aṣọ ìnura kan.",
+    "en": "Please give me a towel."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-garawa",
+   "yo": "garawa",
+   "en": "bucket",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bu omi sínú garawa.",
+    "en": "Put some water in the bucket."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-igbale",
+   "yo": "ìgbálẹ̀",
+   "en": "broom",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbálẹ̀ wà lẹ́yìn ilẹ̀kùn.",
+    "en": "The broom is behind the door."
+   },
+   "register": null,
+   "notes": "From gbá ilẹ̀ “sweep the floor”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-ooya",
+   "yo": "òòyà",
+   "en": "comb",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o rí òòyà mi?",
+    "en": "Have you seen my comb?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-agbojo",
+   "yo": "agbòjò",
+   "en": "umbrella",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mú agbòjò dání, òjò lè rọ̀.",
+    "en": "Take an umbrella; it might rain."
+   },
+   "register": null,
+   "notes": "Literally “receiver of rain”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-abela",
+   "yo": "àbẹ́là",
+   "en": "candle",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Iná mànàmáná lọ, a sì tan àbẹ́là.",
+    "en": "The power went off, so we lit a candle."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-isana",
+   "yo": "ìṣáná",
+   "en": "matches",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o ní ìṣáná?",
+    "en": "Do you have any matches?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-owu",
+   "yo": "òwú",
+   "en": "thread; cotton",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Abẹ́rẹ́ àti òwú ni mo fi rán an.",
+    "en": "I sewed it with a needle and thread."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-okun",
+   "yo": "okùn",
+   "en": "rope, string, cord",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi okùn so ó.",
+    "en": "Tie it with a rope."
+   },
+   "register": null,
+   "notes": "Don't mix it up with okun “strength” (mid–mid).",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-agolo",
+   "yo": "agolo",
+   "en": "tin, can",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ra agolo wàrà kan.",
+    "en": "She bought a tin of milk."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-apamowo",
+   "yo": "àpamọ́wọ́",
+   "en": "wallet, purse",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo gbàgbé àpamọ́wọ́ mi nílé.",
+    "en": "I left my wallet at home."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-H-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-gilaasi",
+   "yo": "gíláàsì",
+   "en": "glass (material or drinking glass)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gíláàsì náà fọ́.",
+    "en": "The glass broke."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-okuta",
+   "yo": "òkúta",
+   "en": "stone, rock",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọmọ náà ju òkúta sínú odò.",
+    "en": "The child threw a stone into the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-iyanrin",
+   "yo": "iyanrìn",
+   "en": "sand",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Iyanrìn pọ̀ ní etí òkun.",
+    "en": "There's a lot of sand at the beach."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-ere",
+   "yo": "ẹrẹ̀",
+   "en": "mud",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹrẹ̀ ti ba bàtà mi jẹ́.",
+    "en": "Mud has ruined my shoes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-eefin",
+   "yo": "èéfín",
+   "en": "smoke",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èéfín ń jáde láti ilé ìdáná.",
+    "en": "Smoke is coming out of the kitchen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-irin",
+   "yo": "irin",
+   "en": "iron, metal",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ilẹ̀kùn irin ni.",
+    "en": "It's a metal door."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "things",
+   "audio": null
+  },
+  {
+   "id": "voc-things-giloobu",
+   "yo": "gílóòbù",
+   "en": "light bulb",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gílóòbù yìí ti jóná.",
+    "en": "This bulb has blown."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "things",
+   "audio": null
+  }
+ ]
+}

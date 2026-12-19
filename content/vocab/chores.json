@@ -1,0 +1,395 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "chores",
+  "title": "Chores and getting ready",
+  "titleYo": "Iṣẹ́ ilé àti ìmúra",
+  "level": "A2",
+  "order": 79,
+  "desc": "Changing, combing, hanging out the washing, tidying up, pounding yam: the small jobs of every day.",
+  "notes": "Many chore phrases are verb + noun, and in speech they often run together: fọ aṣọ → fọṣọ, gbá ilẹ̀ → gbálẹ̀, gún iyán → gúnyán."
+ },
+ "words": [
+  {
+   "id": "voc-chores-paaro",
+   "yo": "pààrọ̀",
+   "en": "change, swap, exchange",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Jẹ́ kí n pààrọ̀ aṣọ kí a tó jáde.",
+    "en": "Let me change my clothes before we go out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-fa-irun",
+   "yo": "fá irun",
+   "en": "shave",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá máa ń fá irun ní gbogbo àárọ̀ Ọjọ́ Ajé.",
+    "en": "Dad shaves every Monday morning."
+   },
+   "register": null,
+   "notes": "fá = shave, irun = hair; fá irùngbọ̀n = shave your beard.",
+   "related": [],
+   "verify": false,
+   "tones": "H M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-ya-irun",
+   "yo": "ya irun",
+   "en": "comb (your hair)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń ya irun níwájú dígí.",
+    "en": "She's combing her hair in front of the mirror."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-iyarun",
+   "yo": "ìyarun",
+   "en": "comb",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o rí ìyarun mi?",
+    "en": "Have you seen my comb?"
+   },
+   "register": null,
+   "notes": "From ya irun, “part the hair”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-digi",
+   "yo": "dígí",
+   "en": "mirror",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wo ara rẹ nínú dígí.",
+    "en": "Look at yourself in the mirror."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-sa-aso",
+   "yo": "sá aṣọ",
+   "en": "hang out the washing (to dry)",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ti sá aṣọ sí oòrùn.",
+    "en": "I've hung the clothes out in the sun."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-ka-aso",
+   "yo": "ká aṣọ",
+   "en": "take in the washing; fold clothes",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ká aṣọ wọlé, òjò ń bọ̀!",
+    "en": "Bring the washing in, rain is coming!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-palemo",
+   "yo": "palẹ̀mọ́",
+   "en": "tidy up, clear away",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ palẹ̀mọ́ kí àwọn àlejò tó dé.",
+    "en": "Tidy up before the visitors arrive."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-yo",
+   "yo": "yọ",
+   "en": "come out (sun, a tooth); pull out, remove",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Oòrùn ti yọ, ẹ jẹ́ ká sá aṣọ.",
+    "en": "The sun's out, let's hang out the washing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-gun",
+   "yo": "gun",
+   "en": "climb; ride",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn ọmọdé fẹ́ràn láti gun igi.",
+    "en": "Children love climbing trees."
+   },
+   "register": null,
+   "notes": "Mid tone. Not gùn “be long”.",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-akaso",
+   "yo": "àkàsọ̀",
+   "en": "ladder",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gun àkàsọ̀ kí o bá mi mú àpótí náà.",
+    "en": "Climb the ladder and get the box for me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-faanu",
+   "yo": "fáànù",
+   "en": "(electric) fan",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Tan fáànù, ooru ti pọ̀ jù.",
+    "en": "Switch on the fan, it's far too hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-ipanu",
+   "yo": "ìpanu",
+   "en": "snack",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ra ìpanu fún àwọn ọmọ.",
+    "en": "I bought snacks for the children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-gunyan",
+   "yo": "gúnyán",
+   "en": "pound yam",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ta ló máa gúnyán lónìí?",
+    "en": "Who's going to pound the yam today?"
+   },
+   "register": null,
+   "notes": "From gún (pound) + iyán (pounded yam).",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-elubo",
+   "yo": "èlùbọ́",
+   "en": "yam flour (for àmàlà)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A fi èlùbọ́ ṣe àmàlà.",
+    "en": "We made àmàlà with yam flour."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-siro",
+   "yo": "ṣírò",
+   "en": "work out, calculate",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣírò iye owó tí a ná.",
+    "en": "Work out how much we spent."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-patako",
+   "yo": "pátákó",
+   "en": "board, plank; blackboard",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olùkọ́ kọ ọ̀rọ̀ náà sórí pátákó.",
+    "en": "The teacher wrote the word on the board."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "alt": [
+    "pátákò"
+   ],
+   "tones": "H-H-H",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-petepete",
+   "yo": "pẹ̀tẹ̀pẹ́tẹ̀",
+   "en": "mud",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀nà kún fún pẹ̀tẹ̀pẹ́tẹ̀ lẹ́yìn òjò.",
+    "en": "The road was full of mud after the rain."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-hun",
+   "yo": "hun",
+   "en": "weave, knit",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń hun apẹ̀rẹ̀ láti ta lọ́jà.",
+    "en": "He's weaving baskets to sell at the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-paanu",
+   "yo": "páànù",
+   "en": "corrugated iron sheet (roofing)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òjò ń pariwo lórí páànù.",
+    "en": "The rain is drumming on the tin roof."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "chores",
+   "audio": null
+  },
+  {
+   "id": "voc-chores-iyewu",
+   "yo": "ìyẹ̀wù",
+   "en": "room, inner chamber",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá wà nínú ìyẹ̀wù rẹ̀.",
+    "en": "Father is in his room."
+   },
+   "register": null,
+   "notes": "More traditional than yàrá.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "chores",
+   "audio": null
+  }
+ ]
+}

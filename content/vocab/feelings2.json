@@ -1,0 +1,251 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "feelings2",
+  "title": "More feelings",
+  "titleYo": "Ìmọ̀lára sí i",
+  "level": "B1",
+  "order": 65,
+  "desc": "Fed up, embarrassed, upset, heartbroken, homesick, keen, disappointed, comforted: the feelings you need to talk about your life.",
+  "notes": "Many feelings put the feeling first and you as the object: Ó sú mi “it has wearied me” (I'm fed up), Ó tì mí lójú “it pushed me in the eye” (I'm embarrassed). Others use inú “inside” or ọkàn “heart”."
+ },
+ "words": [
+  {
+   "id": "voc-feelings2-o-su-mi",
+   "yo": "Ó sú mi.",
+   "en": "I'm fed up with it. I'm bored of it.",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H M",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-o-ti-mi-loju",
+   "yo": "Ó tì mí lójú.",
+   "en": "I'm embarrassed.",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L H H-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-inu-mi-baje",
+   "yo": "Inú mi bàjẹ́.",
+   "en": "I'm upset.",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M L-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-o-wu-mi",
+   "yo": "Ó wù mí.",
+   "en": "I'd love to. It appeals to me.",
+   "pos": "phrase",
+   "level": "A2",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H L H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-okan-mi-baje",
+   "yo": "Ọkàn mi bàjẹ́.",
+   "en": "I'm heartbroken.",
+   "pos": "phrase",
+   "level": "B1",
+   "example": null,
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M L-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-itara",
+   "yo": "ìtara",
+   "en": "enthusiasm, keenness",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi ìtara ṣe iṣẹ́ náà.",
+    "en": "She did the work with enthusiasm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-ijakule",
+   "yo": "ìjákulẹ̀",
+   "en": "disappointment",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àbájáde náà jẹ́ ìjákulẹ̀ fún wa.",
+    "en": "The result was a disappointment for us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-L",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-ifoya",
+   "yo": "ìfòyà",
+   "en": "fear, alarm",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìfòyà bá gbogbo ènìyàn.",
+    "en": "Everyone was alarmed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-itunu",
+   "yo": "ìtùnú",
+   "en": "comfort, consolation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rọ̀ rẹ jẹ́ ìtùnú fún mi.",
+    "en": "Your words were a comfort to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-edun",
+   "yo": "ẹ̀dùn",
+   "en": "grief, sorrow",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀dùn ọkàn ńlá ni ikú rẹ̀ jẹ́.",
+    "en": "His death was a great sorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-ikaaanu",
+   "yo": "ìkáàánú",
+   "en": "pity, regret",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ní ìkáàánú fún un.",
+    "en": "I feel sorry for him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-igbekele",
+   "yo": "ìgbẹ́kẹ̀lé",
+   "en": "trust, confidence",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìgbẹ́kẹ̀lé ló ń mú ìbáṣepọ̀ dúró.",
+    "en": "Trust is what keeps a relationship going."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-ife-okan",
+   "yo": "ìfẹ́ ọkàn",
+   "en": "heart's desire, wish",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìfẹ́ ọkàn mi ni láti sọ Yorùbá dáadáa.",
+    "en": "My heart's desire is to speak Yoruba well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-L",
+   "topic": "feelings2",
+   "audio": null
+  },
+  {
+   "id": "voc-feelings2-ikedun",
+   "yo": "ìkẹ́dùn",
+   "en": "sympathy, condolence",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A fi ìkẹ́dùn wa ránṣẹ́ sí ìdílé náà.",
+    "en": "We sent our condolences to the family."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "feelings2",
+   "audio": null
+  }
+ ]
+}

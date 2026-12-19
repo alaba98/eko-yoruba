@@ -1,0 +1,882 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "time",
+  "title": "Time, days and months",
+  "titleYo": "Àkókò, ọjọ́ àti oṣù",
+  "level": "A1",
+  "order": 8,
+  "desc": "Parts of the day, days of the week, yesterday and tomorrow, and the months.",
+  "notes": "The days of the week have Yoruba names (several honour deities or ideas: Ajé is wealth, Ìṣẹ́gun is victory). Months are usually said by number (oṣù kìíní, “the first month”) or in English; the traditional month names are listed at the end and marked for checking, because their tones vary between sources."
+ },
+ "words": [
+  {
+   "id": "voc-time-akoko",
+   "yo": "àkókò",
+   "en": "time, period",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mi ò ní àkókò.",
+    "en": "I don't have time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-igba",
+   "yo": "ìgbà",
+   "en": "time, occasion",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìgbà wo lo máa dé?",
+    "en": "When will you arrive?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-aago",
+   "yo": "aago",
+   "en": "clock; o'clock; bell",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Aago mélòó ló lù?",
+    "en": "What time is it?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-wakati",
+   "yo": "wákàtí",
+   "en": "hour",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wákàtí méjì ni ìrìnàjò náà.",
+    "en": "The journey is two hours."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-iseju",
+   "yo": "ìṣẹ́jú",
+   "en": "minute",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Dúró fún ìṣẹ́jú márùn-ún.",
+    "en": "Wait five minutes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo",
+   "yo": "ọjọ́",
+   "en": "day",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ wo ni òní?",
+    "en": "What day is it today?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-oni",
+   "yo": "òní",
+   "en": "today",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òní ni ọjọ́ ìbí mi.",
+    "en": "Today is my birthday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-lonii",
+   "yo": "lónìí",
+   "en": "today (adverb)",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ṣiṣẹ́ lónìí.",
+    "en": "I'll work today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ana",
+   "yo": "àná",
+   "en": "yesterday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àná ni wọ́n dé.",
+    "en": "They arrived yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-lanaa",
+   "yo": "lánàá",
+   "en": "yesterday (adverb)",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo rí i lánàá.",
+    "en": "I saw him yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ola",
+   "yo": "ọ̀la",
+   "en": "tomorrow",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀la ni ìdánwò.",
+    "en": "The exam is tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọlá"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-lola",
+   "yo": "lọ́la",
+   "en": "tomorrow (adverb)",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Màá wá lọ́la.",
+    "en": "I'll come tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ijeta",
+   "yo": "ìjẹta",
+   "en": "the day before yesterday",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìjẹta ni mo dé.",
+    "en": "I arrived the day before yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-otunla",
+   "yo": "ọ̀túnla",
+   "en": "the day after tomorrow",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀túnla ni ìgbéyàwó.",
+    "en": "The wedding is the day after tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ose",
+   "yo": "ọ̀sẹ̀",
+   "en": "week",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀sẹ̀ tó ń bọ̀ ni.",
+    "en": "It's next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-osu",
+   "yo": "oṣù",
+   "en": "month",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Oṣù kan ni mo lò níbẹ̀.",
+    "en": "I spent a month there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-odun",
+   "yo": "ọdún",
+   "en": "year",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọdún tó kọjá ni mo bẹ̀rẹ̀.",
+    "en": "I started last year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo-aiku",
+   "yo": "Ọjọ́ Àìkú",
+   "en": "Sunday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ Àìkú ni a máa ń sinmi.",
+    "en": "We rest on Sundays."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo-aje",
+   "yo": "Ọjọ́ Ajé",
+   "en": "Monday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Iṣẹ́ máa bẹ̀rẹ̀ lọ́jọ́ Ajé.",
+    "en": "Work starts on Monday."
+   },
+   "register": null,
+   "notes": "Ajé is wealth and commerce.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo-isegun",
+   "yo": "Ọjọ́ Ìṣẹ́gun",
+   "en": "Tuesday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́ Ìṣẹ́gun ni ìpàdé.",
+    "en": "The meeting is on Tuesday."
+   },
+   "register": null,
+   "notes": "Ìṣẹ́gun means victory.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojoru",
+   "yo": "Ọjọ́rú",
+   "en": "Wednesday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "A máa pàdé lọ́jọ́rú.",
+    "en": "We'll meet on Wednesday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojobo",
+   "yo": "Ọjọ́bọ̀",
+   "en": "Thursday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjọ́bọ̀ ni mo máa padà.",
+    "en": "I'll come back on Thursday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo-eti",
+   "yo": "Ọjọ́ Ẹtì",
+   "en": "Friday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọjà máa ń kún lọ́jọ́ Ẹtì.",
+    "en": "The market is busy on Fridays."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ojo-abameta",
+   "yo": "Ọjọ́ Àbámẹ́ta",
+   "en": "Saturday",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìgbéyàwó náà máa wáyé lọ́jọ́ Àbámẹ́ta.",
+    "en": "The wedding will take place on Saturday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H-H-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-aaro",
+   "yo": "àárọ̀",
+   "en": "morning",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo máa ń sáré láàárọ̀.",
+    "en": "I go running in the mornings."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "òwúrọ̀"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-owuro",
+   "yo": "òwúrọ̀",
+   "en": "morning (early)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìrìnàjò náà bẹ̀rẹ̀ ní òwúrọ̀ kùtùkùtù.",
+    "en": "The journey began early in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-osan",
+   "yo": "ọ̀sán",
+   "en": "afternoon; daytime",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀sán ni oòrùn máa ń mú jù.",
+    "en": "The sun is fiercest in the afternoon."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-irole",
+   "yo": "ìrọ̀lẹ́",
+   "en": "evening",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "A máa jáde nírọ̀lẹ́.",
+    "en": "We'll go out in the evening."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ale",
+   "yo": "alẹ́",
+   "en": "night",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dé lálẹ́.",
+    "en": "He arrived at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-oganjo-oru",
+   "yo": "ọ̀gànjọ́ òru",
+   "en": "midnight",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n dé ní ọ̀gànjọ́ òru.",
+    "en": "They arrived at midnight."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H L-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-bayii",
+   "yo": "báyìí",
+   "en": "now",
+   "pos": "adverb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ wá báyìí!",
+    "en": "Come now!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-leyin-naa",
+   "yo": "lẹ́yìn náà",
+   "en": "afterwards, then",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "A jẹun, lẹ́yìn náà a lọ.",
+    "en": "We ate, and then we left."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-tele",
+   "yo": "tẹ́lẹ̀",
+   "en": "before, previously",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ti rí i tẹ́lẹ̀.",
+    "en": "I've seen it before."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-laipe",
+   "yo": "láìpẹ́",
+   "en": "soon",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó máa dé láìpẹ́.",
+    "en": "She'll arrive soon."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-lojoojumo",
+   "yo": "lójoojúmọ́",
+   "en": "every day",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo máa ń kọ́ Yorùbá lójoojúmọ́.",
+    "en": "I study Yoruba every day."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M-M-H-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-osu-kiini",
+   "yo": "oṣù kìíní",
+   "en": "January (“the first month”)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Oṣù kìíní ni ọdún máa ń bẹ̀rẹ̀.",
+    "en": "The year begins in January."
+   },
+   "register": null,
+   "notes": "Months are usually named by number: oṣù kejì (February), oṣù kẹta (March)…",
+   "related": [],
+   "verify": false,
+   "tones": "M-L L-H-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-seere",
+   "yo": "Ṣẹẹrẹ",
+   "en": "January (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ṣẹẹrẹ ni oṣù kìíní.",
+    "en": "Ṣẹẹrẹ is the first month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-erele",
+   "yo": "Èrèlé",
+   "en": "February (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Èrèlé ni oṣù kejì.",
+    "en": "Èrèlé is the second month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-erena",
+   "yo": "Ẹrẹ́nà",
+   "en": "March (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ẹrẹ́nà ni oṣù kẹta.",
+    "en": "Ẹrẹ́nà is the third month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-igbe",
+   "yo": "Igbe",
+   "en": "April (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Igbe ni oṣù kẹrin.",
+    "en": "Igbe is the fourth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ebibi",
+   "yo": "Èbìbí",
+   "en": "May (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Èbìbí ni oṣù karùn-ún.",
+    "en": "Èbìbí is the fifth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-okudu",
+   "yo": "Òkúdù",
+   "en": "June (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Òkúdù ni oṣù kẹfà.",
+    "en": "Òkúdù is the sixth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-agemo",
+   "yo": "Agẹmọ",
+   "en": "July (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Agẹmọ ni oṣù keje.",
+    "en": "Agẹmọ is the seventh month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ogun",
+   "yo": "Ògún",
+   "en": "August (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ògún ni oṣù kẹjọ.",
+    "en": "Ògún is the eighth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-owewe",
+   "yo": "Ọ̀wẹwẹ̀",
+   "en": "September (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ọ̀wẹwẹ̀ ni oṣù kẹsàn-án.",
+    "en": "Ọ̀wẹwẹ̀ is the ninth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-owara",
+   "yo": "Ọ̀wàrà",
+   "en": "October (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ọ̀wàrà ni oṣù kẹwàá.",
+    "en": "Ọ̀wàrà is the tenth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-belu",
+   "yo": "Bélú",
+   "en": "November (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Bélú ni oṣù kọkànlá.",
+    "en": "Bélú is the eleventh month."
+   },
+   "register": null,
+   "notes": "Written Belu without tone marks in the news sources we checked; the tones here need a native speaker.",
+   "related": [],
+   "verify": true,
+   "tones": "H-H",
+   "topic": "time",
+   "audio": null
+  },
+  {
+   "id": "voc-time-ope",
+   "yo": "Ọ̀pẹ",
+   "en": "December (traditional name)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oṣù Ọ̀pẹ ni oṣù kejìlá.",
+    "en": "Ọ̀pẹ is the twelfth month."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "time",
+   "audio": null
+  }
+ ]
+}

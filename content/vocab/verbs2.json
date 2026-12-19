@@ -1,0 +1,860 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "verbs2",
+  "title": "More verbs",
+  "titleYo": "Ọ̀rọ̀-ìṣe sí i",
+  "level": "B1",
+  "order": 39,
+  "desc": "Frequent verbs for intermediate conversation: organising, deciding, reporting, agreeing and disagreeing.",
+  "notes": "Many of these are compounds of a short verb and a noun (ṣe + ètò → ṣètò “organise”, dì + ìbò → dìbò “vote”). Split verbs are shown with … where the object goes."
+ },
+ "words": [
+  {
+   "id": "voc-verbs2-sese",
+   "yo": "ṣẹ̀ṣẹ̀",
+   "en": "just (recently)",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ṣẹ̀ṣẹ̀ dé.",
+    "en": "I've just arrived."
+   },
+   "register": null,
+   "notes": "Goes before the verb, like tún and ṣì.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-feree",
+   "yo": "fẹ́rẹ̀ẹ́",
+   "en": "almost, nearly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́rẹ̀ẹ́ gbàgbé.",
+    "en": "I nearly forgot."
+   },
+   "register": null,
+   "notes": "Goes before the verb.",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-pariwo",
+   "yo": "pariwo",
+   "en": "shout, make a noise",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ má pariwo, ọmọ ń sùn.",
+    "en": "Don't make a noise, the baby's asleep."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-teti-si",
+   "yo": "tẹ́tí sí",
+   "en": "listen to",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ tẹ́tí sí mi.",
+    "en": "Listen to me, please."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-gba-mora",
+   "yo": "gbá … mọ́ra",
+   "en": "hug",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó gbá mi mọ́ra.",
+    "en": "She hugged me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-fi-han",
+   "yo": "fi … hàn",
+   "en": "show",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fi í hàn mí.",
+    "en": "Show it to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-dabi",
+   "yo": "dàbí",
+   "en": "look like, be like",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó dàbí bàbá rẹ̀.",
+    "en": "He looks like his father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-seto",
+   "yo": "ṣètò",
+   "en": "organise, arrange",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ta ló ṣètò ìpàdé yìí?",
+    "en": "Who organised this meeting?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-koju",
+   "yo": "kojú",
+   "en": "face, confront",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A gbọ́dọ̀ kojú ìṣòro náà.",
+    "en": "We must face the problem."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-yan",
+   "yo": "yàn",
+   "en": "choose; appoint",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Èwo lo yàn?",
+    "en": "Which one did you choose?"
+   },
+   "register": null,
+   "notes": "Becomes yan before a noun: yan aṣọ.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-wulo",
+   "yo": "wúlò",
+   "en": "be useful",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwé yìí wúlò gan-an.",
+    "en": "This book is really useful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-huwa",
+   "yo": "hùwà",
+   "en": "behave",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó hùwà bí ọmọdé.",
+    "en": "He behaved like a child."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-dekun",
+   "yo": "dẹ́kun",
+   "en": "stop (doing something)",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Dẹ́kun ariwo yẹn!",
+    "en": "Stop that noise!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-pase",
+   "yo": "pàṣẹ",
+   "en": "order, command",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀gá pàṣẹ pé kí gbogbo wa dé lásìkò.",
+    "en": "The boss ordered us all to arrive on time."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-darapo-mo",
+   "yo": "darapọ̀ mọ́",
+   "en": "join",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo fẹ́ darapọ̀ mọ́ ẹgbẹ́ yín.",
+    "en": "I want to join your group."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-seranwo",
+   "yo": "ṣèrànwọ́",
+   "en": "help, assist",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o lè ṣèrànwọ́?",
+    "en": "Can you help?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-nira",
+   "yo": "nira",
+   "en": "be difficult",
+   "pos": "stative verb (describes a quality)",
+   "level": "B1",
+   "example": {
+    "yo": "Iṣẹ́ yìí nira.",
+    "en": "This work is difficult."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-sayewo",
+   "yo": "ṣàyẹ̀wò",
+   "en": "examine, check",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Dókítà ṣàyẹ̀wò mi.",
+    "en": "The doctor examined me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-sakiyesi",
+   "yo": "ṣàkíyèsí",
+   "en": "notice, observe",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o ṣàkíyèsí pé ó ti yí padà?",
+    "en": "Did you notice he's changed?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-kilo-fun",
+   "yo": "kìlọ̀ fún",
+   "en": "warn",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo kìlọ̀ fún un.",
+    "en": "I warned him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-fesi",
+   "yo": "fèsì",
+   "en": "reply, respond",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Kò tíì fèsì sí lẹ́tà mi.",
+    "en": "She hasn't replied to my letter yet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-moyi",
+   "yo": "mọyì",
+   "en": "value, appreciate",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo mọyì ìrànlọ́wọ́ rẹ.",
+    "en": "I appreciate your help."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-tiraka",
+   "yo": "tiraka",
+   "en": "struggle, strive",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń tiraka láti rí iṣẹ́.",
+    "en": "He's struggling to find work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-gbalejo",
+   "yo": "gbàlejò",
+   "en": "host, receive guests",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "A máa gbàlejò lọ́jọ́ Àbámẹ́ta.",
+    "en": "We're having guests on Saturday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-yera-fun",
+   "yo": "yẹra fún",
+   "en": "avoid",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Yẹra fún ọ̀nà yẹn.",
+    "en": "Avoid that road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-dinku",
+   "yo": "dínkù",
+   "en": "decrease, go down",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Iye owó ti dínkù.",
+    "en": "The price has gone down."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-po-si-i",
+   "yo": "pọ̀ sí i",
+   "en": "increase, grow",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Iye àwọn akẹ́kọ̀ọ́ ti pọ̀ sí i.",
+    "en": "The number of students has increased."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L H M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-saseyori",
+   "yo": "ṣàṣeyọrí",
+   "en": "succeed",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo mọ̀ pé o máa ṣàṣeyọrí.",
+    "en": "I know you'll succeed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-gbero",
+   "yo": "gbèrò",
+   "en": "plan, intend",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Kí lo ń gbèrò láti ṣe?",
+    "en": "What are you planning to do?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-sapejuwe",
+   "yo": "ṣàpèjúwe",
+   "en": "describe",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣàpèjúwe ilé rẹ fún mi.",
+    "en": "Describe your house to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-tesiwaju",
+   "yo": "tẹ̀síwájú",
+   "en": "continue, go on",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ tẹ̀síwájú.",
+    "en": "Please go on."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-yoju",
+   "yo": "yọjú",
+   "en": "show up, turn up",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Kò yọjú síbi ìpàdé.",
+    "en": "He didn't turn up at the meeting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-dojuko",
+   "yo": "dojúkọ",
+   "en": "face, be up against",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Orílẹ̀-èdè náà ń dojúkọ ọ̀pọ̀ ìṣòro.",
+    "en": "The country is facing many problems."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-mojuto",
+   "yo": "mójútó",
+   "en": "oversee, look after",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ló ń mójútó iṣẹ́ náà?",
+    "en": "Who is overseeing the work?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-jabo",
+   "yo": "jábọ̀",
+   "en": "report back",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Màá jábọ̀ fún yín lọ́la.",
+    "en": "I'll report back to you tomorrow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-royin",
+   "yo": "ròyìn",
+   "en": "report, tell the news",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ròyìn ohun tó ṣẹlẹ̀.",
+    "en": "He reported what happened."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-sakoso",
+   "yo": "ṣàkóso",
+   "en": "rule, govern, manage",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ló ń ṣàkóso ìpínlẹ̀ yìí?",
+    "en": "Who governs this state?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-safihan",
+   "yo": "ṣàfihàn",
+   "en": "show, present, launch",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ṣàfihàn fíìmù tuntun náà lánàá.",
+    "en": "They premiered the new film yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-lodi-si",
+   "yo": "lòdì sí",
+   "en": "be against, oppose",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mo lòdì sí èrò yẹn.",
+    "en": "I'm against that idea."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-fidi-mule",
+   "yo": "fìdí … múlẹ̀",
+   "en": "confirm; establish",
+   "pos": "split verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba ti fìdí ìròyìn náà múlẹ̀.",
+    "en": "The government has confirmed the report."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H H-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-sawari",
+   "yo": "ṣàwárí",
+   "en": "discover, find out",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn onímọ̀ ṣàwárí oògùn tuntun.",
+    "en": "Scientists discovered a new medicine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-ropo",
+   "yo": "rọ́pò",
+   "en": "replace",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ló máa rọ́pò rẹ̀?",
+    "en": "Who will replace him?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-lepa",
+   "yo": "lépa",
+   "en": "pursue, chase",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó ń lépa àlá rẹ̀.",
+    "en": "She's pursuing her dream."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-jogun",
+   "yo": "jogún",
+   "en": "inherit",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó jogún ilé lọ́wọ́ bàbá rẹ̀.",
+    "en": "He inherited a house from his father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-jerii-si",
+   "yo": "jẹ́rìí sí",
+   "en": "testify to, vouch for",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mo lè jẹ́rìí sí i.",
+    "en": "I can vouch for it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H H",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-fura",
+   "yo": "fura",
+   "en": "suspect",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Mo fura pé ó ń purọ́.",
+    "en": "I suspect he's lying."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "verbs2",
+   "audio": null
+  },
+  {
+   "id": "voc-verbs2-dena",
+   "yo": "dènà",
+   "en": "block; prevent",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Igi kan dènà ọ̀nà.",
+    "en": "A tree blocked the road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "verbs2",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,2305 @@
+{
+ "kind": "readings",
+ "readings": [
+  {
+   "id": "r-a1-meet-ade",
+   "level": "A1",
+   "title": "Meet Adé",
+   "titleYo": "Ẹ pàdé Adé",
+   "summary": "Adé introduces himself: where he is from, where he lives, his job and his family.",
+   "after": [
+    "g-svo",
+    "g-subj-pron",
+    "g-to-be",
+    "g-possession"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-meet-ade-s1",
+      "yo": "Ẹ kú àárọ̀ o!",
+      "en": "Good morning!",
+      "gloss": "you.HON greet morning PART"
+     },
+     {
+      "id": "r-a1-meet-ade-s2",
+      "yo": "Orúkọ mi ni Adé.",
+      "en": "My name is Adé.",
+      "gloss": "name my FOC Adé"
+     },
+     {
+      "id": "r-a1-meet-ade-s3",
+      "yo": "Mo wá láti Ìbàdàn.",
+      "en": "I come from Ibadan.",
+      "gloss": "I come from Ìbàdàn"
+     },
+     {
+      "id": "r-a1-meet-ade-s4",
+      "yo": "Ṣùgbọ́n mo ń gbé ní Èkó báyìí.",
+      "en": "But I live in Lagos now.",
+      "gloss": "but I PROG live in Lagos now"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-meet-ade-s5",
+      "yo": "Olùkọ́ ni mí.",
+      "en": "I am a teacher.",
+      "gloss": "teacher FOC me"
+     },
+     {
+      "id": "r-a1-meet-ade-s6",
+      "yo": "Mo ń kọ́ àwọn ọmọdé ní èdè Gẹ̀ẹ́sì.",
+      "en": "I teach children English.",
+      "gloss": "I PROG teach PL child in language English"
+     },
+     {
+      "id": "r-a1-meet-ade-s7",
+      "yo": "Mo ní ìyàwó kan àti ọmọ méjì.",
+      "en": "I have a wife and two children.",
+      "gloss": "I have wife one and child two"
+     },
+     {
+      "id": "r-a1-meet-ade-s8",
+      "yo": "Orúkọ ìyàwó mi ni Fúnmi.",
+      "en": "My wife's name is Fúnmi.",
+      "gloss": "name wife my FOC Fúnmi"
+     },
+     {
+      "id": "r-a1-meet-ade-s9",
+      "yo": "Ó jẹ́ nọ́ọ̀sì.",
+      "en": "She is a nurse.",
+      "gloss": "3SG be nurse"
+     },
+     {
+      "id": "r-a1-meet-ade-s10",
+      "yo": "Àwọn ọmọ wa ni Tọ́lá àti Kẹ́hìndé.",
+      "en": "Our children are Tọ́lá and Kẹ́hìndé.",
+      "gloss": "PL child our FOC Tọ́lá and Kẹ́hìndé"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-meet-ade-s11",
+      "yo": "Mo fẹ́ràn oúnjẹ Yorùbá gan-an.",
+      "en": "I really like Yoruba food.",
+      "gloss": "I like food Yoruba very.much"
+     },
+     {
+      "id": "r-a1-meet-ade-s12",
+      "yo": "Mo fẹ́ràn àmàlà àti ẹ̀wà.",
+      "en": "I like amala and beans.",
+      "gloss": "I like àmàlà and beans"
+     },
+     {
+      "id": "r-a1-meet-ade-s13",
+      "yo": "Ẹ ṣé o!",
+      "en": "Thank you!",
+      "gloss": "you.HON do PART"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "orúkọ",
+     "en": "name",
+     "id": "r-a1-meet-ade-g1"
+    },
+    {
+     "yo": "wá láti",
+     "en": "come from",
+     "id": "r-a1-meet-ade-g2"
+    },
+    {
+     "yo": "gbé",
+     "en": "live (in a place)",
+     "id": "r-a1-meet-ade-g3"
+    },
+    {
+     "yo": "báyìí",
+     "en": "now",
+     "id": "r-a1-meet-ade-g4"
+    },
+    {
+     "yo": "olùkọ́",
+     "en": "teacher",
+     "id": "r-a1-meet-ade-g5"
+    },
+    {
+     "yo": "kọ́",
+     "en": "teach; learn",
+     "id": "r-a1-meet-ade-g6"
+    },
+    {
+     "yo": "ìyàwó",
+     "en": "wife",
+     "id": "r-a1-meet-ade-g7"
+    },
+    {
+     "yo": "nọ́ọ̀sì",
+     "en": "nurse",
+     "id": "r-a1-meet-ade-g8"
+    },
+    {
+     "yo": "fẹ́ràn",
+     "en": "like",
+     "id": "r-a1-meet-ade-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Where is Adé from?",
+     "o": [
+      "Lagos",
+      "Ibadan",
+      "Ọ̀yọ́"
+     ],
+     "a": "Ibadan"
+    },
+    {
+     "t": "choice",
+     "q": "Where does he live now?",
+     "o": [
+      "Lagos",
+      "Ibadan",
+      "Abeokuta"
+     ],
+     "a": "Lagos"
+    },
+    {
+     "t": "choice",
+     "q": "What is Adé's job?",
+     "o": [
+      "Nurse",
+      "Driver",
+      "Teacher"
+     ],
+     "a": "Teacher"
+    },
+    {
+     "t": "choice",
+     "q": "Who is Fúnmi?",
+     "o": [
+      "His wife",
+      "His daughter",
+      "His mother"
+     ],
+     "a": "His wife"
+    },
+    {
+     "t": "choice",
+     "q": "How many children does Adé have?",
+     "o": [
+      "One",
+      "Two",
+      "Three"
+     ],
+     "a": "Two"
+    }
+   ],
+   "culture": [
+    "Ẹ kú àárọ̀ is the respectful greeting, for elders, strangers and more than one person. To a friend or a child you say Káàárọ̀."
+   ]
+  },
+  {
+   "id": "r-a1-my-family",
+   "level": "A1",
+   "title": "My family",
+   "titleYo": "Ìdílé mi",
+   "summary": "Bọ́lá describes the four people in her family and what they do.",
+   "after": [
+    "g-possession",
+    "g-to-be",
+    "g-negation-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-my-family-s1",
+      "yo": "Èmi ni Bọ́lá.",
+      "en": "I am Bọ́lá.",
+      "gloss": "me FOC Bọ́lá"
+     },
+     {
+      "id": "r-a1-my-family-s2",
+      "yo": "Ìdílé mi kò tóbi.",
+      "en": "My family is not big.",
+      "gloss": "family my NEG be.big"
+     },
+     {
+      "id": "r-a1-my-family-s3",
+      "yo": "Ènìyàn mẹ́rin ló wà nínú ìdílé mi.",
+      "en": "There are four people in my family.",
+      "gloss": "person four FOC.3SG be.at inside family my"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-my-family-s4",
+      "yo": "Bàbá mi ń jẹ́ Túndé.",
+      "en": "My father is called Túndé.",
+      "gloss": "father my PROG be.called Túndé"
+     },
+     {
+      "id": "r-a1-my-family-s5",
+      "yo": "Awakọ̀ ni.",
+      "en": "He is a driver.",
+      "gloss": "driver FOC"
+     },
+     {
+      "id": "r-a1-my-family-s6",
+      "yo": "Ìyá mi ń jẹ́ Ṣadé.",
+      "en": "My mother is called Ṣadé.",
+      "gloss": "mother my PROG be.called Ṣadé"
+     },
+     {
+      "id": "r-a1-my-family-s7",
+      "yo": "Ó ń ta aṣọ lọ́jà.",
+      "en": "She sells cloth at the market.",
+      "gloss": "3SG PROG sell cloth at.market"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-my-family-s8",
+      "yo": "Mo ní ẹ̀gbọ́n kan.",
+      "en": "I have one older brother.",
+      "gloss": "I have older.sibling one"
+     },
+     {
+      "id": "r-a1-my-family-s9",
+      "yo": "Orúkọ rẹ̀ ni Dàpọ̀.",
+      "en": "His name is Dàpọ̀.",
+      "gloss": "name his FOC Dàpọ̀"
+     },
+     {
+      "id": "r-a1-my-family-s10",
+      "yo": "Ó ń lọ sí ilé ìwé gíga.",
+      "en": "He goes to university.",
+      "gloss": "3SG PROG go to house book high"
+     },
+     {
+      "id": "r-a1-my-family-s11",
+      "yo": "Èmi ni àbíkẹ́yìn.",
+      "en": "I am the last-born.",
+      "gloss": "me FOC last.born"
+     },
+     {
+      "id": "r-a1-my-family-s12",
+      "yo": "Mo nífẹ̀ẹ́ ìdílé mi.",
+      "en": "I love my family.",
+      "gloss": "I love family my"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ìdílé",
+     "en": "family",
+     "id": "r-a1-my-family-g1"
+    },
+    {
+     "yo": "tóbi",
+     "en": "be big",
+     "id": "r-a1-my-family-g2"
+    },
+    {
+     "yo": "ń jẹ́",
+     "en": "is called",
+     "id": "r-a1-my-family-g3"
+    },
+    {
+     "yo": "awakọ̀",
+     "en": "driver",
+     "id": "r-a1-my-family-g4"
+    },
+    {
+     "yo": "ta",
+     "en": "sell",
+     "id": "r-a1-my-family-g5"
+    },
+    {
+     "yo": "ẹ̀gbọ́n",
+     "en": "older sibling",
+     "id": "r-a1-my-family-g6"
+    },
+    {
+     "yo": "ilé ìwé gíga",
+     "en": "university, college",
+     "id": "r-a1-my-family-g7"
+    },
+    {
+     "yo": "àbíkẹ́yìn",
+     "en": "last-born child",
+     "id": "r-a1-my-family-g8"
+    },
+    {
+     "yo": "nífẹ̀ẹ́",
+     "en": "love",
+     "id": "r-a1-my-family-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "How many people are in Bọ́lá's family?",
+     "o": [
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "a": "Four"
+    },
+    {
+     "t": "choice",
+     "q": "What does her father do?",
+     "o": [
+      "He is a driver",
+      "He is a teacher",
+      "He sells cloth"
+     ],
+     "a": "He is a driver"
+    },
+    {
+     "t": "choice",
+     "q": "Where does her mother sell cloth?",
+     "o": [
+      "At home",
+      "At school",
+      "At the market"
+     ],
+     "a": "At the market"
+    },
+    {
+     "t": "choice",
+     "q": "Who is Dàpọ̀?",
+     "o": [
+      "Her younger brother",
+      "Her older brother",
+      "Her father"
+     ],
+     "a": "Her older brother"
+    },
+    {
+     "t": "choice",
+     "q": "Bọ́lá is …",
+     "o": [
+      "the first-born",
+      "the last-born",
+      "an only child"
+     ],
+     "a": "the last-born"
+    }
+   ],
+   "culture": [
+    "Yoruba doesn't split brother and sister: ẹ̀gbọ́n is any older sibling and àbúrò any younger one. Add ọkùnrin (male) or obìnrin (female) if it matters."
+   ]
+  },
+  {
+   "id": "r-a1-my-day",
+   "level": "A1",
+   "title": "My Monday",
+   "titleYo": "Ọjọ́ Ajé mi",
+   "summary": "A bank worker describes one ordinary Monday, from waking up to going to bed.",
+   "after": [
+    "g-aspect-1",
+    "g-numbers-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-my-day-s1",
+      "yo": "Òní ni ọjọ́ Ajé.",
+      "en": "Today is Monday.",
+      "gloss": "today FOC day Monday"
+     },
+     {
+      "id": "r-a1-my-day-s2",
+      "yo": "Mo jí ní aago mẹ́fà àárọ̀.",
+      "en": "I woke up at six in the morning.",
+      "gloss": "I wake at clock six morning"
+     },
+     {
+      "id": "r-a1-my-day-s3",
+      "yo": "Mo wẹ̀, mo sì jẹun.",
+      "en": "I had a bath and ate.",
+      "gloss": "I bathe I and eat"
+     },
+     {
+      "id": "r-a1-my-day-s4",
+      "yo": "Mo jẹ àkàrà, mo sì mu tíì.",
+      "en": "I ate bean fritters and drank tea.",
+      "gloss": "I eat bean.fritters I and drink tea"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-my-day-s5",
+      "yo": "Mo lọ sí ibi iṣẹ́ ní aago mẹ́jọ.",
+      "en": "I went to work at eight.",
+      "gloss": "I go to place work at clock eight"
+     },
+     {
+      "id": "r-a1-my-day-s6",
+      "yo": "Mo ń ṣiṣẹ́ ní ilé ìfowópamọ́.",
+      "en": "I work at a bank.",
+      "gloss": "I PROG work at house money.saving"
+     },
+     {
+      "id": "r-a1-my-day-s7",
+      "yo": "Iṣẹ́ pọ̀ lónìí.",
+      "en": "There was a lot of work today.",
+      "gloss": "work be.many today"
+     },
+     {
+      "id": "r-a1-my-day-s8",
+      "yo": "Mo jẹ oúnjẹ ọ̀sán ní aago kan.",
+      "en": "I ate lunch at one.",
+      "gloss": "I eat food afternoon at clock one"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-my-day-s9",
+      "yo": "Mo padà sí ilé ní aago márùn-ún ìrọ̀lẹ́.",
+      "en": "I went back home at five in the evening.",
+      "gloss": "I return to house at clock five evening"
+     },
+     {
+      "id": "r-a1-my-day-s10",
+      "yo": "Ó rẹ̀ mí díẹ̀.",
+      "en": "I was a little tired.",
+      "gloss": "3SG tire me little"
+     },
+     {
+      "id": "r-a1-my-day-s11",
+      "yo": "Mo wo tẹlifíṣọ̀n, mo sì sùn ní aago mẹ́wàá.",
+      "en": "I watched television and went to sleep at ten.",
+      "gloss": "I watch television I and sleep at clock ten"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "jí",
+     "en": "wake up",
+     "id": "r-a1-my-day-g1"
+    },
+    {
+     "yo": "aago",
+     "en": "clock; o'clock",
+     "id": "r-a1-my-day-g2"
+    },
+    {
+     "yo": "wẹ̀",
+     "en": "bathe",
+     "id": "r-a1-my-day-g3"
+    },
+    {
+     "yo": "jẹun",
+     "en": "eat (a meal)",
+     "id": "r-a1-my-day-g4"
+    },
+    {
+     "yo": "ibi iṣẹ́",
+     "en": "workplace",
+     "id": "r-a1-my-day-g5"
+    },
+    {
+     "yo": "ilé ìfowópamọ́",
+     "en": "bank",
+     "id": "r-a1-my-day-g6"
+    },
+    {
+     "yo": "padà",
+     "en": "return, go back",
+     "id": "r-a1-my-day-g7"
+    },
+    {
+     "yo": "Ó rẹ̀ mí",
+     "en": "I'm tired",
+     "id": "r-a1-my-day-g8"
+    },
+    {
+     "yo": "sùn",
+     "en": "sleep",
+     "id": "r-a1-my-day-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What day is it?",
+     "o": [
+      "Sunday",
+      "Monday",
+      "Friday"
+     ],
+     "a": "Monday"
+    },
+    {
+     "t": "choice",
+     "q": "What time did the writer wake up?",
+     "o": [
+      "Six",
+      "Seven",
+      "Eight"
+     ],
+     "a": "Six"
+    },
+    {
+     "t": "choice",
+     "q": "What did the writer drink in the morning?",
+     "o": [
+      "Water",
+      "Coffee",
+      "Tea"
+     ],
+     "a": "Tea"
+    },
+    {
+     "t": "choice",
+     "q": "Where does the writer work?",
+     "o": [
+      "At a bank",
+      "At a school",
+      "At a market"
+     ],
+     "a": "At a bank"
+    },
+    {
+     "t": "choice",
+     "q": "How did the writer feel in the evening?",
+     "o": [
+      "Hungry",
+      "A little tired",
+      "Very happy"
+     ],
+     "a": "A little tired"
+    }
+   ],
+   "culture": [
+    "Àkàrà (bean fritters) with ẹ̀kọ (a soft corn pudding) or bread is a classic Yoruba breakfast."
+   ]
+  },
+  {
+   "id": "r-a1-market",
+   "level": "A1",
+   "title": "At the market",
+   "titleYo": "Ní ọjà",
+   "summary": "Bọ́lá and her mother go shopping, and her mother haggles over tomatoes.",
+   "after": [
+    "g-questions-1",
+    "g-numbers-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-market-s1",
+      "yo": "Lónìí, mo lọ sí ọjà pẹ̀lú ìyá mi.",
+      "en": "Today I went to the market with my mother.",
+      "gloss": "today I go to market with mother my"
+     },
+     {
+      "id": "r-a1-market-s2",
+      "yo": "Ọjà náà tóbi, ó sì kún fún èèyàn.",
+      "en": "The market is big and full of people.",
+      "gloss": "market the be.big 3SG and be.full for people"
+     },
+     {
+      "id": "r-a1-market-s3",
+      "yo": "A fẹ́ ra tòmátì, àlùbọ́sà àti ata.",
+      "en": "We wanted to buy tomatoes, onions and peppers.",
+      "gloss": "we want buy tomato onion and pepper"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-market-s4",
+      "yo": "Ìyá mi béèrè pé: “Èló ni èyí?”",
+      "en": "My mother asked: “How much is this?”",
+      "gloss": "mother my ask that how.much FOC this"
+     },
+     {
+      "id": "r-a1-market-s5",
+      "yo": "Ọlọ́jà náà sọ pé: “Ẹgbẹ̀rún kan náírà ni.”",
+      "en": "The trader said: “It's a thousand naira.”",
+      "gloss": "trader the say that thousand one naira FOC"
+     },
+     {
+      "id": "r-a1-market-s6",
+      "yo": "Ìyá mi ní: “Ó wọ́n jù!”",
+      "en": "My mother said: “That's too expensive!”",
+      "gloss": "mother my say 3SG be.costly too.much"
+     },
+     {
+      "id": "r-a1-market-s7",
+      "yo": "Níkẹyìn, ó tà á ní ẹgbẹ̀rin náírà.",
+      "en": "In the end, she sold it for eight hundred naira.",
+      "gloss": "finally 3SG sell 3SG at eight.hundred naira"
+     },
+     {
+      "id": "r-a1-market-s8",
+      "yo": "Inú mi dùn.",
+      "en": "I was happy.",
+      "gloss": "inside my sweet"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-market-s9",
+      "yo": "A tún ra iṣu méjì àti ẹja kan.",
+      "en": "We also bought two yams and a fish.",
+      "gloss": "we also buy yam two and fish one"
+     },
+     {
+      "id": "r-a1-market-s10",
+      "yo": "Lẹ́yìn náà, a padà sí ilé.",
+      "en": "After that, we went back home.",
+      "gloss": "after that we return to house"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọjà",
+     "en": "market",
+     "id": "r-a1-market-g1"
+    },
+    {
+     "yo": "ra",
+     "en": "buy",
+     "id": "r-a1-market-g2"
+    },
+    {
+     "yo": "Èló ni?",
+     "en": "How much is it?",
+     "id": "r-a1-market-g3"
+    },
+    {
+     "yo": "ọlọ́jà",
+     "en": "trader, seller",
+     "id": "r-a1-market-g4"
+    },
+    {
+     "yo": "ẹgbẹ̀rún",
+     "en": "a thousand",
+     "id": "r-a1-market-g5"
+    },
+    {
+     "yo": "Ó wọ́n jù",
+     "en": "It's too expensive",
+     "id": "r-a1-market-g6"
+    },
+    {
+     "yo": "níkẹyìn",
+     "en": "finally, in the end",
+     "id": "r-a1-market-g7"
+    },
+    {
+     "yo": "ẹgbẹ̀rin",
+     "en": "eight hundred",
+     "id": "r-a1-market-g8"
+    },
+    {
+     "yo": "iṣu",
+     "en": "yam",
+     "id": "r-a1-market-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Who went to the market with Bọ́lá?",
+     "o": [
+      "Her father",
+      "Her mother",
+      "Her friend"
+     ],
+     "a": "Her mother"
+    },
+    {
+     "t": "choice",
+     "q": "What was the first price the trader asked?",
+     "o": [
+      "₦800",
+      "₦1,000",
+      "₦2,000"
+     ],
+     "a": "₦1,000"
+    },
+    {
+     "t": "choice",
+     "q": "What did Bọ́lá's mother think of that price?",
+     "o": [
+      "Too expensive",
+      "Very cheap",
+      "Fair"
+     ],
+     "a": "Too expensive"
+    },
+    {
+     "t": "choice",
+     "q": "What did they pay in the end?",
+     "o": [
+      "₦1,000",
+      "₦500",
+      "₦800"
+     ],
+     "a": "₦800"
+    },
+    {
+     "t": "choice",
+     "q": "What else did they buy?",
+     "o": [
+      "Two yams and a fish",
+      "Rice and beans",
+      "Bread and eggs"
+     ],
+     "a": "Two yams and a fish"
+    }
+   ],
+   "culture": [
+    "In most Yoruba markets prices are not fixed: haggling is expected and done with good humour. A useful line is Ẹ jọ̀ọ́, ẹ dín in kù (Please, reduce it)."
+   ]
+  },
+  {
+   "id": "r-a1-our-house",
+   "level": "A1",
+   "title": "Our house",
+   "titleYo": "Ilé wa",
+   "summary": "A child describes the rooms of the family house in Ọ̀yọ́ and the mango tree in front.",
+   "after": [
+    "g-location",
+    "g-numbers-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-our-house-s1",
+      "yo": "Ilé wa wà ní Ọ̀yọ́.",
+      "en": "Our house is in Ọ̀yọ́.",
+      "gloss": "house our be.at in Ọ̀yọ́"
+     },
+     {
+      "id": "r-a1-our-house-s2",
+      "yo": "Ilé náà kò tóbi, ṣùgbọ́n ó dára.",
+      "en": "The house isn't big, but it's nice.",
+      "gloss": "house the NEG be.big but 3SG be.good"
+     },
+     {
+      "id": "r-a1-our-house-s3",
+      "yo": "Ó ní yàrá mẹ́ta.",
+      "en": "It has three rooms.",
+      "gloss": "3SG have room three"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-our-house-s4",
+      "yo": "Yàrá kan jẹ́ ti bàbá àti ìyá mi.",
+      "en": "One room is my father's and mother's.",
+      "gloss": "room one be of father and mother my"
+     },
+     {
+      "id": "r-a1-our-house-s5",
+      "yo": "Èmi àti àbúrò mi ń sùn ní yàrá kejì.",
+      "en": "My younger brother and I sleep in the second room.",
+      "gloss": "I and younger.sibling my PROG sleep in room second"
+     },
+     {
+      "id": "r-a1-our-house-s6",
+      "yo": "Yàrá kẹta ni yàrá ìgbàlejò.",
+      "en": "The third room is the sitting room.",
+      "gloss": "room third FOC room receiving.guests"
+     },
+     {
+      "id": "r-a1-our-house-s7",
+      "yo": "Ilé ìdáná wà lẹ́yìn ilé.",
+      "en": "The kitchen is behind the house.",
+      "gloss": "house cooking be.at behind house"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-our-house-s8",
+      "yo": "Igi máńgòrò ńlá kan wà níwájú ilé wa.",
+      "en": "There is a big mango tree in front of our house.",
+      "gloss": "tree mango big one be.at in.front house our"
+     },
+     {
+      "id": "r-a1-our-house-s9",
+      "yo": "Ní ìrọ̀lẹ́, a ń jókòó sábẹ́ igi náà.",
+      "en": "In the evening we sit under the tree.",
+      "gloss": "in evening we PROG sit under tree the"
+     },
+     {
+      "id": "r-a1-our-house-s10",
+      "yo": "Mo fẹ́ràn ilé wa gan-an.",
+      "en": "I like our house very much.",
+      "gloss": "I like house our very.much"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "yàrá",
+     "en": "room",
+     "id": "r-a1-our-house-g1"
+    },
+    {
+     "yo": "yàrá ìgbàlejò",
+     "en": "sitting room, parlour",
+     "id": "r-a1-our-house-g2"
+    },
+    {
+     "yo": "ilé ìdáná",
+     "en": "kitchen",
+     "id": "r-a1-our-house-g3"
+    },
+    {
+     "yo": "lẹ́yìn",
+     "en": "behind; after",
+     "id": "r-a1-our-house-g4"
+    },
+    {
+     "yo": "níwájú",
+     "en": "in front of",
+     "id": "r-a1-our-house-g5"
+    },
+    {
+     "yo": "sábẹ́",
+     "en": "under (sí abẹ́)",
+     "id": "r-a1-our-house-g6"
+    },
+    {
+     "yo": "jókòó",
+     "en": "sit",
+     "id": "r-a1-our-house-g7"
+    },
+    {
+     "yo": "máńgòrò",
+     "en": "mango",
+     "id": "r-a1-our-house-g8"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Where is the house?",
+     "o": [
+      "In Ọ̀yọ́",
+      "In Lagos",
+      "In Ibadan"
+     ],
+     "a": "In Ọ̀yọ́"
+    },
+    {
+     "t": "choice",
+     "q": "How many rooms does it have?",
+     "o": [
+      "Two",
+      "Four",
+      "Three"
+     ],
+     "a": "Three"
+    },
+    {
+     "t": "choice",
+     "q": "Where is the kitchen?",
+     "o": [
+      "In front of the house",
+      "Behind the house",
+      "In the sitting room"
+     ],
+     "a": "Behind the house"
+    },
+    {
+     "t": "choice",
+     "q": "What is in front of the house?",
+     "o": [
+      "A big mango tree",
+      "A car",
+      "A shop"
+     ],
+     "a": "A big mango tree"
+    },
+    {
+     "t": "choice",
+     "q": "What does the family do in the evening?",
+     "o": [
+      "Watch TV",
+      "Sit under the tree",
+      "Go to the market"
+     ],
+     "a": "Sit under the tree"
+    }
+   ],
+   "culture": [
+    "In many Yoruba homes the kitchen is a separate room or space at the back, and evenings are spent outside where it is cooler."
+   ]
+  },
+  {
+   "id": "r-a1-weather",
+   "level": "A1",
+   "title": "Sun, then rain",
+   "titleYo": "Oòrùn, lẹ́yìn náà òjò",
+   "summary": "A hot sunny day ends in a sudden storm.",
+   "after": [
+    "g-aspect-1",
+    "g-negation-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a1-weather-s1",
+      "yo": "Lónìí, oòrùn ń ràn.",
+      "en": "Today the sun is shining.",
+      "gloss": "today sun PROG shine"
+     },
+     {
+      "id": "r-a1-weather-s2",
+      "yo": "Ooru mú gan-an.",
+      "en": "It's very hot.",
+      "gloss": "heat hold very.much"
+     },
+     {
+      "id": "r-a1-weather-s3",
+      "yo": "Kò sí òjò rárá.",
+      "en": "There's no rain at all.",
+      "gloss": "NEG exist rain at.all"
+     },
+     {
+      "id": "r-a1-weather-s4",
+      "yo": "Àwọn ọmọdé ń ṣeré níta.",
+      "en": "The children are playing outside.",
+      "gloss": "PL child PROG play outside"
+     },
+     {
+      "id": "r-a1-weather-s5",
+      "yo": "Mo wọ aṣọ funfun nítorí ooru.",
+      "en": "I put on white clothes because of the heat.",
+      "gloss": "I wear cloth white because.of heat"
+     }
+    ],
+    [
+     {
+      "id": "r-a1-weather-s6",
+      "yo": "Ṣùgbọ́n ní ìrọ̀lẹ́, ojú ọjọ́ ṣú.",
+      "en": "But in the evening, the sky grew dark.",
+      "gloss": "but in evening face day darken"
+     },
+     {
+      "id": "r-a1-weather-s7",
+      "yo": "Afẹ́fẹ́ ń fẹ́.",
+      "en": "The wind is blowing.",
+      "gloss": "wind PROG blow"
+     },
+     {
+      "id": "r-a1-weather-s8",
+      "yo": "Òjò bẹ̀rẹ̀ sí í rọ̀.",
+      "en": "It started to rain.",
+      "gloss": "rain begin to HTS fall"
+     },
+     {
+      "id": "r-a1-weather-s9",
+      "yo": "A sá wọlé kíákíá.",
+      "en": "We ran inside quickly.",
+      "gloss": "we run enter.house quickly"
+     },
+     {
+      "id": "r-a1-weather-s10",
+      "yo": "Òjò rọ̀ títí di òru.",
+      "en": "It rained until night.",
+      "gloss": "rain fall until become night"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "oòrùn",
+     "en": "sun",
+     "id": "r-a1-weather-g1"
+    },
+    {
+     "yo": "ooru",
+     "en": "heat",
+     "id": "r-a1-weather-g2"
+    },
+    {
+     "yo": "òjò",
+     "en": "rain",
+     "id": "r-a1-weather-g3"
+    },
+    {
+     "yo": "ṣeré",
+     "en": "play",
+     "id": "r-a1-weather-g4"
+    },
+    {
+     "yo": "níta",
+     "en": "outside",
+     "id": "r-a1-weather-g5"
+    },
+    {
+     "yo": "ojú ọjọ́",
+     "en": "the weather; the sky",
+     "id": "r-a1-weather-g6"
+    },
+    {
+     "yo": "afẹ́fẹ́",
+     "en": "wind, air",
+     "id": "r-a1-weather-g7"
+    },
+    {
+     "yo": "rọ̀",
+     "en": "fall (of rain)",
+     "id": "r-a1-weather-g8"
+    },
+    {
+     "yo": "kíákíá",
+     "en": "quickly",
+     "id": "r-a1-weather-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What was the weather like in the morning?",
+     "o": [
+      "Rainy",
+      "Sunny and hot",
+      "Cold"
+     ],
+     "a": "Sunny and hot"
+    },
+    {
+     "t": "choice",
+     "q": "What were the children doing?",
+     "o": [
+      "Playing outside",
+      "Sleeping",
+      "Reading"
+     ],
+     "a": "Playing outside"
+    },
+    {
+     "t": "choice",
+     "q": "Why did the writer wear white clothes?",
+     "o": [
+      "For church",
+      "Because of the heat",
+      "For a party"
+     ],
+     "a": "Because of the heat"
+    },
+    {
+     "t": "choice",
+     "q": "When did the rain start?",
+     "o": [
+      "In the morning",
+      "At noon",
+      "In the evening"
+     ],
+     "a": "In the evening"
+    },
+    {
+     "t": "choice",
+     "q": "How long did it rain?",
+     "o": [
+      "Until night",
+      "For an hour",
+      "Five minutes"
+     ],
+     "a": "Until night"
+    }
+   ],
+   "culture": [
+    "South-west Nigeria has two main seasons: the rainy season (ìgbà òjò), roughly April to October, and the dry season (ẹ̀ẹ̀rùn)."
+   ]
+  },
+  {
+   "id": "r-a2-ibadan",
+   "level": "A2",
+   "title": "A trip to Ibadan",
+   "titleYo": "Ìrìnàjò sí Ìbàdàn",
+   "summary": "Kúnlé travels from Lagos to visit his grandmother in Ibadan.",
+   "after": [
+    "g-serial",
+    "g-future",
+    "r-a1-meet-ade"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-ibadan-s1",
+      "yo": "Ní ọ̀sẹ̀ tó kọjá, mo lọ sí Ìbàdàn láti kí ìyá àgbà mi.",
+      "en": "Last week I went to Ibadan to visit my grandmother.",
+      "gloss": "in week REL.3SG pass I go to Ìbàdàn to greet mother old my"
+     },
+     {
+      "id": "r-a2-ibadan-s2",
+      "yo": "Mo wọ ọkọ̀ èrò láti Èkó ní aago méje àárọ̀.",
+      "en": "I took a bus from Lagos at seven in the morning.",
+      "gloss": "I enter vehicle passenger from Lagos at clock seven morning"
+     },
+     {
+      "id": "r-a2-ibadan-s3",
+      "yo": "Ọ̀nà náà kò jìnnà, ṣùgbọ́n súnkẹrẹ-fàkẹrẹ ọkọ̀ pọ̀ gan-an.",
+      "en": "It isn't far, but there was a lot of traffic.",
+      "gloss": "road the NEG be.far but traffic.jam vehicle be.many very.much"
+     },
+     {
+      "id": "r-a2-ibadan-s4",
+      "yo": "A dé Ìbàdàn ní aago mọ́kànlá.",
+      "en": "We got to Ibadan at eleven.",
+      "gloss": "we arrive Ìbàdàn at clock eleven"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-ibadan-s5",
+      "yo": "Ilé ìyá àgbà mi kò jìnnà sí ọjà.",
+      "en": "My grandmother's house isn't far from the market.",
+      "gloss": "house mother old my NEG be.far to market"
+     },
+     {
+      "id": "r-a2-ibadan-s6",
+      "yo": "Nígbà tí mo dé, mo dọ̀bálẹ̀, mo sì kí i pé: “Ẹ kú àárọ̀, ìyá!”",
+      "en": "When I arrived, I lay down to greet her: “Good morning, Grandma!”",
+      "gloss": "when REL I arrive I prostrate I and greet 3SG that you.HON greet morning mother"
+     },
+     {
+      "id": "r-a2-ibadan-s7",
+      "yo": "Inú rẹ̀ dùn láti rí mi.",
+      "en": "She was happy to see me.",
+      "gloss": "inside her sweet to see me"
+     },
+     {
+      "id": "r-a2-ibadan-s8",
+      "yo": "Ó se àmàlà àti ọbẹ̀ ewédú fún mi.",
+      "en": "She cooked amala and ewedu soup for me.",
+      "gloss": "3SG cook àmàlà and soup ewédú for me"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-ibadan-s9",
+      "yo": "Ní ọ̀sán, mo rìn kiri ìlú pẹ̀lú ọ̀rẹ́ mi Tádé.",
+      "en": "In the afternoon I walked around town with my friend Tádé.",
+      "gloss": "in afternoon I walk around town with friend my Tádé"
+     },
+     {
+      "id": "r-a2-ibadan-s10",
+      "yo": "Ìbàdàn tóbi gan-an; ilé púpọ̀ ló ní òrùlé pupa.",
+      "en": "Ibadan is huge; many houses have red roofs.",
+      "gloss": "Ìbàdàn be.big very.much house many FOC.3SG have roof red"
+     },
+     {
+      "id": "r-a2-ibadan-s11",
+      "yo": "Ní ìrọ̀lẹ́ ọjọ́ kejì, mo padà sí Èkó.",
+      "en": "On the evening of the second day, I went back to Lagos.",
+      "gloss": "in evening day second I return to Lagos"
+     },
+     {
+      "id": "r-a2-ibadan-s12",
+      "yo": "Ìyá àgbà mi fún mi ní ẹ̀bùn: àdìrẹ aláwọ̀ búlúù.",
+      "en": "My grandmother gave me a present: a blue adire cloth.",
+      "gloss": "mother old my give me in gift àdìrẹ having.colour blue"
+     },
+     {
+      "id": "r-a2-ibadan-s13",
+      "yo": "Màá tún lọ kí i láìpẹ́.",
+      "en": "I'll go and see her again soon.",
+      "gloss": "I.FUT again go greet 3SG soon"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọ̀sẹ̀ tó kọjá",
+     "en": "last week",
+     "id": "r-a2-ibadan-g1"
+    },
+    {
+     "yo": "ìyá àgbà",
+     "en": "grandmother",
+     "id": "r-a2-ibadan-g2"
+    },
+    {
+     "yo": "ọkọ̀ èrò",
+     "en": "bus, passenger vehicle",
+     "id": "r-a2-ibadan-g3"
+    },
+    {
+     "yo": "súnkẹrẹ-fàkẹrẹ",
+     "en": "traffic jam",
+     "id": "r-a2-ibadan-g4"
+    },
+    {
+     "yo": "jìnnà",
+     "en": "be far",
+     "id": "r-a2-ibadan-g5"
+    },
+    {
+     "yo": "dọ̀bálẹ̀",
+     "en": "lie face down to greet (men)",
+     "id": "r-a2-ibadan-g6"
+    },
+    {
+     "yo": "ewédú",
+     "en": "jute-leaf soup",
+     "id": "r-a2-ibadan-g7"
+    },
+    {
+     "yo": "rìn kiri",
+     "en": "walk around",
+     "id": "r-a2-ibadan-g8"
+    },
+    {
+     "yo": "òrùlé",
+     "en": "roof",
+     "id": "r-a2-ibadan-g9"
+    },
+    {
+     "yo": "ẹ̀bùn",
+     "en": "gift",
+     "id": "r-a2-ibadan-g10"
+    },
+    {
+     "yo": "láìpẹ́",
+     "en": "soon",
+     "id": "r-a2-ibadan-g11"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Why did Kúnlé go to Ibadan?",
+     "o": [
+      "To visit his grandmother",
+      "For work",
+      "To buy cloth"
+     ],
+     "a": "To visit his grandmother"
+    },
+    {
+     "t": "choice",
+     "q": "What slowed the journey down?",
+     "o": [
+      "Rain",
+      "Traffic",
+      "A broken bus"
+     ],
+     "a": "Traffic"
+    },
+    {
+     "t": "choice",
+     "q": "How did Kúnlé greet his grandmother?",
+     "o": [
+      "He shook her hand",
+      "He knelt",
+      "He lay down (prostrated)"
+     ],
+     "a": "He lay down (prostrated)"
+    },
+    {
+     "t": "choice",
+     "q": "What did his grandmother cook?",
+     "o": [
+      "Amala and ewedu",
+      "Jollof rice",
+      "Pounded yam and egusi"
+     ],
+     "a": "Amala and ewedu"
+    },
+    {
+     "t": "choice",
+     "q": "What present did she give him?",
+     "o": [
+      "A book",
+      "A blue adire cloth",
+      "Some money"
+     ],
+     "a": "A blue adire cloth"
+    },
+    {
+     "t": "choice",
+     "q": "What is the main idea?",
+     "o": [
+      "Lagos traffic is terrible",
+      "A happy visit to a grandmother",
+      "How to cook amala"
+     ],
+     "a": "A happy visit to a grandmother"
+    }
+   ],
+   "culture": [
+    "Yoruba men greet elders by lying down (dọ̀bálẹ̀) and women by kneeling (kúnlẹ̀). Today many young men just bow or touch the ground, but with a grandparent the full greeting is still common.",
+    "Ibadan's old town is famous for its rusty brown metal roofs."
+   ]
+  },
+  {
+   "id": "r-a2-letter",
+   "level": "A2",
+   "title": "A letter to a friend",
+   "titleYo": "Lẹ́tà sí ọ̀rẹ́ mi",
+   "summary": "Àdùkẹ́ writes to her friend Ṣadé to say she is coming to London.",
+   "after": [
+    "g-future",
+    "g-questions-2"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-letter-s1",
+      "yo": "Ṣadé ọ̀wọ́n,",
+      "en": "Dear Ṣadé,",
+      "gloss": "Ṣadé dear"
+     },
+     {
+      "id": "r-a2-letter-s2",
+      "yo": "Báwo ni o? Ṣé àlàáfíà ni?",
+      "en": "How are you? Are you well?",
+      "gloss": "how FOC you Q peace FOC"
+     },
+     {
+      "id": "r-a2-letter-s3",
+      "yo": "Èmi wà dáadáa, ìdílé mi náà sì wà dáadáa.",
+      "en": "I'm fine, and my family is fine too.",
+      "gloss": "I be.at well family my too and be.at well"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-letter-s4",
+      "yo": "Mo kọ lẹ́tà yìí láti sọ fún ọ pé mo ń bọ̀ sí Lọ́ńdọ̀nù ní oṣù tó ń bọ̀.",
+      "en": "I'm writing to tell you that I'm coming to London next month.",
+      "gloss": "I write letter this to say for you that I PROG come to London in month REL.3SG PROG come"
+     },
+     {
+      "id": "r-a2-letter-s5",
+      "yo": "Ilé-iṣẹ́ mi ló rán mi lọ fún ìpàdé ọ̀sẹ̀ méjì.",
+      "en": "My company is sending me for a two-week meeting.",
+      "gloss": "company my FOC.3SG send me go for meeting week two"
+     },
+     {
+      "id": "r-a2-letter-s6",
+      "yo": "Màá dé ní ọjọ́ Ẹtì, ọjọ́ kẹrìnlá oṣù.",
+      "en": "I'll arrive on Friday the fourteenth.",
+      "gloss": "I.FUT arrive on day Friday day fourteenth month"
+     },
+     {
+      "id": "r-a2-letter-s7",
+      "yo": "Ṣé a lè rí ara wa ní ọjọ́ Àbámẹ́ta?",
+      "en": "Can we meet up on Saturday?",
+      "gloss": "Q we can see body our on day Saturday"
+     },
+     {
+      "id": "r-a2-letter-s8",
+      "yo": "Mo fẹ́ kí o mú mi lọ jẹun ní ilé oúnjẹ Nàìjíríà kan.",
+      "en": "I'd like you to take me to eat at a Nigerian restaurant.",
+      "gloss": "I want that you take me go eat at house food Nigeria one"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-letter-s9",
+      "yo": "Màá mú gàárì àti ẹ̀wà wá fún ọ láti ilé.",
+      "en": "I'll bring you garri and beans from home.",
+      "gloss": "I.FUT take garri and beans come for you from home"
+     },
+     {
+      "id": "r-a2-letter-s10",
+      "yo": "Kí Ọlọ́run pa wá mọ́ títí a ó fi pàdé.",
+      "en": "May God keep us until we meet.",
+      "gloss": "that God keep us PART until we FUT then meet"
+     },
+     {
+      "id": "r-a2-letter-s11",
+      "yo": "Ọ̀rẹ́ rẹ, Àdùkẹ́",
+      "en": "Your friend, Àdùkẹ́",
+      "gloss": "friend your Àdùkẹ́"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọ̀wọ́n",
+     "en": "dear",
+     "id": "r-a2-letter-g1"
+    },
+    {
+     "yo": "àlàáfíà",
+     "en": "peace, wellbeing",
+     "id": "r-a2-letter-g2"
+    },
+    {
+     "yo": "lẹ́tà",
+     "en": "letter",
+     "id": "r-a2-letter-g3"
+    },
+    {
+     "yo": "oṣù tó ń bọ̀",
+     "en": "next month",
+     "id": "r-a2-letter-g4"
+    },
+    {
+     "yo": "ilé-iṣẹ́",
+     "en": "company, firm",
+     "id": "r-a2-letter-g5"
+    },
+    {
+     "yo": "ìpàdé",
+     "en": "meeting",
+     "id": "r-a2-letter-g6"
+    },
+    {
+     "yo": "rí ara wa",
+     "en": "see each other, meet up",
+     "id": "r-a2-letter-g7"
+    },
+    {
+     "yo": "mú … wá",
+     "en": "bring",
+     "id": "r-a2-letter-g8"
+    },
+    {
+     "yo": "pàdé",
+     "en": "meet",
+     "id": "r-a2-letter-g9"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Why is Àdùkẹ́ going to London?",
+     "o": [
+      "On holiday",
+      "For a work meeting",
+      "To study"
+     ],
+     "a": "For a work meeting"
+    },
+    {
+     "t": "choice",
+     "q": "How long will the meeting last?",
+     "o": [
+      "One week",
+      "Two weeks",
+      "A month"
+     ],
+     "a": "Two weeks"
+    },
+    {
+     "t": "choice",
+     "q": "When will she arrive?",
+     "o": [
+      "Friday the 14th",
+      "Saturday the 15th",
+      "Monday the 4th"
+     ],
+     "a": "Friday the 14th"
+    },
+    {
+     "t": "choice",
+     "q": "What does she want to do with Ṣadé?",
+     "o": [
+      "Go shopping",
+      "Watch football",
+      "Eat at a Nigerian restaurant"
+     ],
+     "a": "Eat at a Nigerian restaurant"
+    },
+    {
+     "t": "choice",
+     "q": "What will she bring from home?",
+     "o": [
+      "Garri and beans",
+      "Cloth",
+      "Pepper"
+     ],
+     "a": "Garri and beans"
+    }
+   ],
+   "culture": [
+    "Letters and messages often open by asking after the person's health and family (Ṣé àlàáfíà ni?) and close with a short prayer such as Kí Ọlọ́run pa wá mọ́ (May God keep us)."
+   ]
+  },
+  {
+   "id": "r-a2-my-job",
+   "level": "A2",
+   "title": "My work as a nurse",
+   "titleYo": "Iṣẹ́ nọ́ọ̀sì mi",
+   "summary": "Ṣọlá describes what she usually does at the hospital, using the habitual máa ń.",
+   "after": [
+    "g-habitual",
+    "g-negation-2"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-my-job-s1",
+      "yo": "Nọ́ọ̀sì ni mí ní ilé ìwòsàn kan ní Abẹ́òkúta.",
+      "en": "I'm a nurse at a hospital in Abeokuta.",
+      "gloss": "nurse FOC me at house healing one in Abẹ́òkúta"
+     },
+     {
+      "id": "r-a2-my-job-s2",
+      "yo": "Mo máa ń jí ní aago márùn-ún ààbọ̀ àárọ̀.",
+      "en": "I usually wake up at half past five.",
+      "gloss": "I HAB PROG wake at clock five half morning"
+     },
+     {
+      "id": "r-a2-my-job-s3",
+      "yo": "Iṣẹ́ mi máa ń bẹ̀rẹ̀ ní aago méje.",
+      "en": "My work starts at seven.",
+      "gloss": "work my HAB PROG begin at clock seven"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-my-job-s4",
+      "yo": "Mo máa ń tọ́jú àwọn aláìsàn.",
+      "en": "I look after the patients.",
+      "gloss": "I HAB PROG care.for PL sick.person"
+     },
+     {
+      "id": "r-a2-my-job-s5",
+      "yo": "Mo máa ń fún wọn ní oògùn, mo sì máa ń bá wọn sọ̀rọ̀.",
+      "en": "I give them medicine and talk with them.",
+      "gloss": "I HAB PROG give them in medicine I and HAB PROG with them talk"
+     },
+     {
+      "id": "r-a2-my-job-s6",
+      "yo": "Àwọn kan máa ń bẹ̀rù, ṣùgbọ́n mo máa ń sọ fún wọn pé: “Ẹ má bẹ̀rù, ara yín á yá.”",
+      "en": "Some are afraid, but I tell them: “Don't be afraid, you'll get better.”",
+      "gloss": "PL some HAB PROG fear but I HAB PROG say for them that you.PL NEG fear body your.PL FUT be.well"
+     },
+     {
+      "id": "r-a2-my-job-s7",
+      "yo": "Iṣẹ́ náà le, ó sì máa ń rẹ̀ mí.",
+      "en": "The work is hard and it tires me out.",
+      "gloss": "work the be.hard 3SG and HAB PROG tire me"
+     },
+     {
+      "id": "r-a2-my-job-s8",
+      "yo": "Ṣùgbọ́n inú mi máa ń dùn tí ara aláìsàn bá yá.",
+      "en": "But I'm happy when a patient gets better.",
+      "gloss": "but inside my HAB PROG sweet when body sick.person COND be.well"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-my-job-s9",
+      "yo": "Ní ọjọ́ Àìkú, mi kì í ṣiṣẹ́.",
+      "en": "On Sundays I don't work.",
+      "gloss": "on day Sunday I NEG HAB work"
+     },
+     {
+      "id": "r-a2-my-job-s10",
+      "yo": "Mo máa ń lọ sí ṣọ́ọ̀ṣì, mo sì máa ń sinmi.",
+      "en": "I go to church and rest.",
+      "gloss": "I HAB PROG go to church I and HAB PROG rest"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ilé ìwòsàn",
+     "en": "hospital",
+     "id": "r-a2-my-job-g1"
+    },
+    {
+     "yo": "máa ń",
+     "en": "usually (habitual)",
+     "id": "r-a2-my-job-g2"
+    },
+    {
+     "yo": "ààbọ̀",
+     "en": "half",
+     "id": "r-a2-my-job-g3"
+    },
+    {
+     "yo": "tọ́jú",
+     "en": "take care of",
+     "id": "r-a2-my-job-g4"
+    },
+    {
+     "yo": "aláìsàn",
+     "en": "patient, sick person",
+     "id": "r-a2-my-job-g5"
+    },
+    {
+     "yo": "oògùn",
+     "en": "medicine",
+     "id": "r-a2-my-job-g6"
+    },
+    {
+     "yo": "bẹ̀rù",
+     "en": "be afraid",
+     "id": "r-a2-my-job-g7"
+    },
+    {
+     "yo": "Ara yín á yá",
+     "en": "You'll get better",
+     "id": "r-a2-my-job-g8"
+    },
+    {
+     "yo": "kì í",
+     "en": "never, doesn't (habitual negative)",
+     "id": "r-a2-my-job-g9"
+    },
+    {
+     "yo": "sinmi",
+     "en": "rest",
+     "id": "r-a2-my-job-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Where does Ṣọlá work?",
+     "o": [
+      "At a school",
+      "At a hospital",
+      "At a bank"
+     ],
+     "a": "At a hospital"
+    },
+    {
+     "t": "choice",
+     "q": "What time does she usually wake up?",
+     "o": [
+      "5:30",
+      "6:00",
+      "7:00"
+     ],
+     "a": "5:30"
+    },
+    {
+     "t": "choice",
+     "q": "What does she tell frightened patients?",
+     "o": [
+      "Go home",
+      "Don't be afraid, you'll get better",
+      "Take more medicine"
+     ],
+     "a": "Don't be afraid, you'll get better"
+    },
+    {
+     "t": "choice",
+     "q": "What makes her happy?",
+     "o": [
+      "Sundays",
+      "Her salary",
+      "When a patient gets better"
+     ],
+     "a": "When a patient gets better"
+    },
+    {
+     "t": "choice",
+     "q": "What does she do on Sundays?",
+     "o": [
+      "Works extra hours",
+      "Goes to church and rests",
+      "Visits the market"
+     ],
+     "a": "Goes to church and rests"
+    }
+   ],
+   "culture": [
+    "Ara rẹ á yá / Ara yín á yá (You'll get better) is what people say to anyone who is ill; the reply is Àmín or Ẹ ṣé."
+   ]
+  },
+  {
+   "id": "r-a2-birthday",
+   "level": "A2",
+   "title": "Tọ́lá's birthday",
+   "titleYo": "Ọjọ́ ìbí Tọ́lá",
+   "summary": "A big brother describes the family's plans for his little sister's tenth birthday.",
+   "after": [
+    "g-future",
+    "g-aspect-1"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-birthday-s1",
+      "yo": "Ọ̀la ni ọjọ́ ìbí àbúrò mi, Tọ́lá.",
+      "en": "Tomorrow is my little sister Tọ́lá's birthday.",
+      "gloss": "tomorrow FOC day birth younger.sibling my Tọ́lá"
+     },
+     {
+      "id": "r-a2-birthday-s2",
+      "yo": "Ọmọ ọdún mẹ́wàá ni yóò pé.",
+      "en": "She'll be ten.",
+      "gloss": "child year ten FOC FUT complete"
+     },
+     {
+      "id": "r-a2-birthday-s3",
+      "yo": "Ìyá wa ti ra kéèkì ńlá kan.",
+      "en": "Our mother has bought a big cake.",
+      "gloss": "mother our PERF buy cake big one"
+     },
+     {
+      "id": "r-a2-birthday-s4",
+      "yo": "Bàbá wa yóò se ìrẹsì àti dòdò.",
+      "en": "Our father will cook rice and fried plantain.",
+      "gloss": "father our FUT cook rice and fried.plantain"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-birthday-s5",
+      "yo": "A ti pe àwọn ọ̀rẹ́ Tọ́lá láti ilé ìwé rẹ̀.",
+      "en": "We've invited Tọ́lá's friends from her school.",
+      "gloss": "we PERF call PL friend Tọ́lá from house book her"
+     },
+     {
+      "id": "r-a2-birthday-s6",
+      "yo": "Wọ́n á dé ní aago mẹ́ta ọ̀sán.",
+      "en": "They'll arrive at three in the afternoon.",
+      "gloss": "they FUT arrive at clock three afternoon"
+     },
+     {
+      "id": "r-a2-birthday-s7",
+      "yo": "Lẹ́yìn oúnjẹ, gbogbo wa yóò kọrin, a ó sì jó.",
+      "en": "After the meal we'll all sing and dance.",
+      "gloss": "after food all us FUT sing we FUT and dance"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-birthday-s8",
+      "yo": "Mo ti ra ẹ̀bùn fún un: ìwé ìtàn kan àti bàtà tuntun.",
+      "en": "I've bought her a present: a storybook and new shoes.",
+      "gloss": "I PERF buy gift for 3SG book story one and shoe new"
+     },
+     {
+      "id": "r-a2-birthday-s9",
+      "yo": "Mi ò tíì sọ fún un, nítorí ó jẹ́ àṣírí!",
+      "en": "I haven't told her, because it's a secret!",
+      "gloss": "I NEG yet say for 3SG because 3SG be secret"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ọjọ́ ìbí",
+     "en": "birthday",
+     "id": "r-a2-birthday-g1"
+    },
+    {
+     "yo": "pé",
+     "en": "complete, reach (an age)",
+     "id": "r-a2-birthday-g2"
+    },
+    {
+     "yo": "kéèkì",
+     "en": "cake",
+     "id": "r-a2-birthday-g3"
+    },
+    {
+     "yo": "dòdò",
+     "en": "fried plantain",
+     "id": "r-a2-birthday-g4"
+    },
+    {
+     "yo": "pe",
+     "en": "call; invite",
+     "id": "r-a2-birthday-g5"
+    },
+    {
+     "yo": "kọrin",
+     "en": "sing",
+     "id": "r-a2-birthday-g6"
+    },
+    {
+     "yo": "jó",
+     "en": "dance",
+     "id": "r-a2-birthday-g7"
+    },
+    {
+     "yo": "ìwé ìtàn",
+     "en": "storybook",
+     "id": "r-a2-birthday-g8"
+    },
+    {
+     "yo": "kò tíì / ò tíì",
+     "en": "not yet",
+     "id": "r-a2-birthday-g9"
+    },
+    {
+     "yo": "àṣírí",
+     "en": "secret",
+     "id": "r-a2-birthday-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "How old will Tọ́lá be?",
+     "o": [
+      "Eight",
+      "Ten",
+      "Twelve"
+     ],
+     "a": "Ten"
+    },
+    {
+     "t": "choice",
+     "q": "Who bought the cake?",
+     "o": [
+      "Their mother",
+      "Their father",
+      "The writer"
+     ],
+     "a": "Their mother"
+    },
+    {
+     "t": "choice",
+     "q": "When will the friends arrive?",
+     "o": [
+      "In the morning",
+      "At 3 pm",
+      "At night"
+     ],
+     "a": "At 3 pm"
+    },
+    {
+     "t": "choice",
+     "q": "What is the writer's present?",
+     "o": [
+      "A cake",
+      "A dress",
+      "A storybook and new shoes"
+     ],
+     "a": "A storybook and new shoes"
+    },
+    {
+     "t": "choice",
+     "q": "Why hasn't he told Tọ́lá about it?",
+     "o": [
+      "It's a secret",
+      "He forgot",
+      "She is away"
+     ],
+     "a": "It's a secret"
+    }
+   ],
+   "culture": [
+    "At birthdays, elders often pray for the celebrant, for example Ọlọ́run á fi ẹ̀mí gígùn fún ọ (God will give you long life)."
+   ]
+  },
+  {
+   "id": "r-a2-tortoise-well",
+   "level": "A2",
+   "title": "Tortoise and the well",
+   "titleYo": "Ìjàpá àti kànga",
+   "summary": "A short tale in the style of the Ìjàpá stories: Tortoise refuses to help dig a well, then steals the water.",
+   "after": [
+    "g-serial",
+    "g-negation-2",
+    "g-imperative"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-tortoise-well-s1",
+      "yo": "Ní ìgbà àtijọ́, ọ̀gbẹlẹ̀ dé bá ìlú àwọn ẹranko.",
+      "en": "Long ago, a drought struck the town of the animals.",
+      "gloss": "in time old drought arrive meet town PL animal"
+     },
+     {
+      "id": "r-a2-tortoise-well-s2",
+      "yo": "Kò sí omi níbikíbi.",
+      "en": "There was no water anywhere.",
+      "gloss": "NEG exist water anywhere"
+     },
+     {
+      "id": "r-a2-tortoise-well-s3",
+      "yo": "Ọba àwọn ẹranko, Kìnnìún, pe gbogbo wọn jọ.",
+      "en": "The king of the animals, Lion, called them all together.",
+      "gloss": "king PL animal Lion call all them together"
+     },
+     {
+      "id": "r-a2-tortoise-well-s4",
+      "yo": "Ó ní: “Ẹ jẹ́ ká jọ gbẹ́ kànga kan.”",
+      "en": "He said: “Let's dig a well together.”",
+      "gloss": "3SG say you.PL let that.we together dig well one"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-tortoise-well-s5",
+      "yo": "Gbogbo ẹranko gbà, àyàfi Ìjàpá.",
+      "en": "All the animals agreed, except Tortoise.",
+      "gloss": "all animal agree except Tortoise"
+     },
+     {
+      "id": "r-a2-tortoise-well-s6",
+      "yo": "Ìjàpá ní: “Ara mi kò yá, mi ò lè ṣiṣẹ́.”",
+      "en": "Tortoise said: “I'm not well, I can't work.”",
+      "gloss": "Tortoise say body my NEG be.well I NEG can work"
+     },
+     {
+      "id": "r-a2-tortoise-well-s7",
+      "yo": "Àwọn ẹranko yòókù ṣiṣẹ́ fún ọjọ́ mẹ́ta.",
+      "en": "The other animals worked for three days.",
+      "gloss": "PL animal remaining work for day three"
+     },
+     {
+      "id": "r-a2-tortoise-well-s8",
+      "yo": "Níkẹyìn, omi tútù jáde nínú kànga náà.",
+      "en": "At last, cool water came up in the well.",
+      "gloss": "finally water cool come.out inside well the"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-tortoise-well-s9",
+      "yo": "Ní òru, Ìjàpá yọ́ lọ sí ibi kànga, ó sì mu omi púpọ̀.",
+      "en": "At night, Tortoise crept to the well and drank a lot of water.",
+      "gloss": "in night Tortoise sneak go to place well 3SG and drink water much"
+     },
+     {
+      "id": "r-a2-tortoise-well-s10",
+      "yo": "Ó tún wẹ̀ nínú rẹ̀, ó sì ba omi náà jẹ́.",
+      "en": "He also bathed in it and spoiled the water.",
+      "gloss": "3SG also bathe inside it 3SG and spoil water the PART"
+     },
+     {
+      "id": "r-a2-tortoise-well-s11",
+      "yo": "Ní àárọ̀, àwọn ẹranko rí ẹsẹ̀ Ìjàpá nínú ẹrẹ̀ lẹ́gbẹ̀ẹ́ kànga.",
+      "en": "In the morning, the animals saw Tortoise's footprints in the mud beside the well.",
+      "gloss": "in morning PL animal see foot Tortoise inside mud beside well"
+     },
+     {
+      "id": "r-a2-tortoise-well-s12",
+      "yo": "Wọ́n lé e kúrò nínú ìlú.",
+      "en": "They drove him out of the town.",
+      "gloss": "they chase 3SG leave inside town"
+     },
+     {
+      "id": "r-a2-tortoise-well-s13",
+      "yo": "Láti ọjọ́ náà, Ìjàpá kì í gbé ní àárín àwọn ẹranko mìíràn.",
+      "en": "From that day on, Tortoise has never lived among the other animals.",
+      "gloss": "from day that Tortoise NEG HAB live in middle PL animal other"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "ìgbà àtijọ́",
+     "en": "olden days",
+     "id": "r-a2-tortoise-well-g1"
+    },
+    {
+     "yo": "ọ̀gbẹlẹ̀",
+     "en": "drought",
+     "id": "r-a2-tortoise-well-g2"
+    },
+    {
+     "yo": "ẹranko",
+     "en": "animal",
+     "id": "r-a2-tortoise-well-g3"
+    },
+    {
+     "yo": "Kìnnìún",
+     "en": "Lion",
+     "id": "r-a2-tortoise-well-g4"
+    },
+    {
+     "yo": "kànga",
+     "en": "well (for water)",
+     "id": "r-a2-tortoise-well-g5"
+    },
+    {
+     "yo": "àyàfi",
+     "en": "except",
+     "id": "r-a2-tortoise-well-g6"
+    },
+    {
+     "yo": "yòókù",
+     "en": "the rest, the others",
+     "id": "r-a2-tortoise-well-g7"
+    },
+    {
+     "yo": "yọ́",
+     "en": "creep, sneak",
+     "id": "r-a2-tortoise-well-g8"
+    },
+    {
+     "yo": "ba … jẹ́",
+     "en": "spoil, ruin",
+     "id": "r-a2-tortoise-well-g9"
+    },
+    {
+     "yo": "ẹrẹ̀",
+     "en": "mud",
+     "id": "r-a2-tortoise-well-g10"
+    },
+    {
+     "yo": "lé … kúrò",
+     "en": "drive out",
+     "id": "r-a2-tortoise-well-g11"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "What problem did the animals have?",
+     "o": [
+      "No food",
+      "No water",
+      "A fire"
+     ],
+     "a": "No water"
+    },
+    {
+     "t": "choice",
+     "q": "What excuse did Tortoise give?",
+     "o": [
+      "He was busy",
+      "He was ill",
+      "He had no tools"
+     ],
+     "a": "He was ill"
+    },
+    {
+     "t": "choice",
+     "q": "How long did the other animals dig?",
+     "o": [
+      "One day",
+      "Three days",
+      "A week"
+     ],
+     "a": "Three days"
+    },
+    {
+     "t": "choice",
+     "q": "How did the animals know Tortoise had been at the well?",
+     "o": [
+      "Lion saw him",
+      "His footprints were in the mud",
+      "He told them"
+     ],
+     "a": "His footprints were in the mud"
+    },
+    {
+     "t": "choice",
+     "q": "What is the lesson of the story?",
+     "o": [
+      "Wells are hard to dig",
+      "Lions are wise kings",
+      "Those who won't share the work shouldn't take the reward"
+     ],
+     "a": "Those who won't share the work shouldn't take the reward"
+    }
+   ],
+   "culture": [
+    "Ìjàpá (Tortoise) is the clever, greedy trickster of Yoruba folktales (àlọ́). The tales are told in the evening, often with a song the listeners join in, and usually end with a lesson."
+   ]
+  },
+  {
+   "id": "r-a2-doctor",
+   "level": "A2",
+   "title": "A visit to the doctor",
+   "titleYo": "Mo lọ rí dókítà",
+   "summary": "Fẹ́mi falls ill with fever and a headache and goes to the hospital.",
+   "after": [
+    "g-reported",
+    "g-habitual"
+   ],
+   "paragraphs": [
+    [
+     {
+      "id": "r-a2-doctor-s1",
+      "yo": "Lánàá, ara mi kò yá.",
+      "en": "Yesterday I wasn't well.",
+      "gloss": "yesterday body my NEG be.well"
+     },
+     {
+      "id": "r-a2-doctor-s2",
+      "yo": "Orí ń fọ́ mi, inú sì ń run mí.",
+      "en": "I had a headache and a stomach ache.",
+      "gloss": "head PROG break me stomach and PROG ache me"
+     },
+     {
+      "id": "r-a2-doctor-s3",
+      "yo": "Mo tún ní ibà díẹ̀.",
+      "en": "I also had a slight fever.",
+      "gloss": "I also have fever little"
+     },
+     {
+      "id": "r-a2-doctor-s4",
+      "yo": "Ìyàwó mi sọ pé kí n lọ sí ilé ìwòsàn.",
+      "en": "My wife said I should go to the hospital.",
+      "gloss": "wife my say that that I go to house healing"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-doctor-s5",
+      "yo": "Mo dúró fún wákàtí kan kí dókítà tó rí mi.",
+      "en": "I waited an hour before the doctor saw me.",
+      "gloss": "I wait for hour one before doctor reach see me"
+     },
+     {
+      "id": "r-a2-doctor-s6",
+      "yo": "Dókítà bi mí pé: “Kí ló ń ṣe ọ́?”",
+      "en": "The doctor asked me: “What's wrong with you?”",
+      "gloss": "doctor ask me that what FOC.3SG PROG do you"
+     },
+     {
+      "id": "r-a2-doctor-s7",
+      "yo": "Mo sọ fún un pé orí ń fọ́ mi, mo sì ní ibà.",
+      "en": "I told her that I had a headache and a fever.",
+      "gloss": "I say for 3SG that head PROG break me I and have fever"
+     },
+     {
+      "id": "r-a2-doctor-s8",
+      "yo": "Ó yẹ̀ ẹ̀jẹ̀ mi wò.",
+      "en": "She tested my blood.",
+      "gloss": "3SG examine blood my look"
+     },
+     {
+      "id": "r-a2-doctor-s9",
+      "yo": "Ó ní ibà ni, kì í ṣe àìsàn ńlá.",
+      "en": "She said it was malaria, not a serious illness.",
+      "gloss": "3SG say fever FOC NEG HTS be illness big"
+     }
+    ],
+    [
+     {
+      "id": "r-a2-doctor-s10",
+      "yo": "Ó fún mi ní oògùn, ó sì sọ pé kí n mu omi púpọ̀.",
+      "en": "She gave me medicine and said I should drink plenty of water.",
+      "gloss": "3SG give me in medicine 3SG and say that that I drink water much"
+     },
+     {
+      "id": "r-a2-doctor-s11",
+      "yo": "Ó tún ní kí n sinmi fún ọjọ́ mẹ́ta.",
+      "en": "She also told me to rest for three days.",
+      "gloss": "3SG also say that I rest for day three"
+     },
+     {
+      "id": "r-a2-doctor-s12",
+      "yo": "Báyìí, ara mi ti ń yá.",
+      "en": "Now I'm getting better.",
+      "gloss": "now body my PERF PROG be.well"
+     }
+    ]
+   ],
+   "glossary": [
+    {
+     "yo": "Ara mi kò yá",
+     "en": "I'm not well",
+     "id": "r-a2-doctor-g1"
+    },
+    {
+     "yo": "Orí ń fọ́ mi",
+     "en": "I have a headache",
+     "id": "r-a2-doctor-g2"
+    },
+    {
+     "yo": "Inú ń run mí",
+     "en": "I have a stomach ache",
+     "id": "r-a2-doctor-g3"
+    },
+    {
+     "yo": "ibà",
+     "en": "fever; malaria",
+     "id": "r-a2-doctor-g4"
+    },
+    {
+     "yo": "dókítà",
+     "en": "doctor",
+     "id": "r-a2-doctor-g5"
+    },
+    {
+     "yo": "wákàtí",
+     "en": "hour",
+     "id": "r-a2-doctor-g6"
+    },
+    {
+     "yo": "Kí ló ń ṣe ọ́?",
+     "en": "What's wrong with you?",
+     "id": "r-a2-doctor-g7"
+    },
+    {
+     "yo": "ẹ̀jẹ̀",
+     "en": "blood",
+     "id": "r-a2-doctor-g8"
+    },
+    {
+     "yo": "yẹ̀ … wò",
+     "en": "examine, test",
+     "id": "r-a2-doctor-g9"
+    },
+    {
+     "yo": "sinmi",
+     "en": "rest",
+     "id": "r-a2-doctor-g10"
+    }
+   ],
+   "questions": [
+    {
+     "t": "choice",
+     "q": "Which of these did Fẹ́mi NOT have?",
+     "o": [
+      "A headache",
+      "A cough",
+      "A fever"
+     ],
+     "a": "A cough"
+    },
+    {
+     "t": "choice",
+     "q": "Who told him to go to the hospital?",
+     "o": [
+      "His wife",
+      "His mother",
+      "His friend"
+     ],
+     "a": "His wife"
+    },
+    {
+     "t": "choice",
+     "q": "How long did he wait?",
+     "o": [
+      "Ten minutes",
+      "An hour",
+      "All day"
+     ],
+     "a": "An hour"
+    },
+    {
+     "t": "choice",
+     "q": "What did the doctor find?",
+     "o": [
+      "A serious illness",
+      "Malaria",
+      "Nothing"
+     ],
+     "a": "Malaria"
+    },
+    {
+     "t": "choice",
+     "q": "What did the doctor tell him to do?",
+     "o": [
+      "Drink water and rest for three days",
+      "Go back to work",
+      "Stop eating"
+     ],
+     "a": "Drink water and rest for three days"
+    }
+   ],
+   "culture": [
+    "Ibà is the everyday word for malarial fever; people often call any fever ibà."
+   ]
+  }
+ ]
+}

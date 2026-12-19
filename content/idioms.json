@@ -1,0 +1,411 @@
+{
+ "kind": "idioms",
+ "idioms": [
+  {
+   "id": "id-owo-mi-di",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọwọ́ mi dí",
+   "en": "I'm busy",
+   "literal": "my hand is blocked",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ má bínú, ọwọ́ mi dí báyìí.",
+    "en": "Sorry, I'm busy right now."
+   }
+  },
+  {
+   "id": "id-oju-n-pon-mi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ojú ń pọ́n mi",
+   "en": "I'm going through hard times",
+   "literal": "my eyes are turning red",
+   "level": "B1",
+   "example": {
+    "yo": "Ojú ń pọ́n mi látìgbà tí mo ti pàdánù iṣẹ́ mi.",
+    "en": "Things have been hard since I lost my job."
+   }
+  },
+  {
+   "id": "id-oju-ti-mi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ojú tì mí",
+   "en": "I was embarrassed",
+   "literal": "my eyes were shut (in shame)",
+   "level": "A2",
+   "example": {
+    "yo": "Ojú tì mí nígbà tí mo gbàgbé orúkọ rẹ̀.",
+    "en": "I was embarrassed when I forgot her name."
+   }
+  },
+  {
+   "id": "id-okan-mi-o-bale",
+   "audio": null,
+   "verify": false,
+   "yo": "Ọkàn mi ò balẹ̀",
+   "en": "I'm uneasy, I'm worried",
+   "literal": "my heart hasn't landed",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkàn mi ò balẹ̀ títí ọmọ mi fi dé.",
+    "en": "I was uneasy until my child got home."
+   }
+  },
+  {
+   "id": "id-inu-mi-dun",
+   "audio": null,
+   "verify": false,
+   "yo": "Inú mi dùn",
+   "en": "I'm happy, pleased",
+   "literal": "my inside is sweet",
+   "level": "A1",
+   "example": {
+    "yo": "Inú mi dùn pé o wá.",
+    "en": "I'm glad you came."
+   }
+  },
+  {
+   "id": "id-enu-ya-mi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹnu yà mí",
+   "en": "I was amazed",
+   "literal": "my mouth fell open",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹnu yà mí nígbà tí mo rí ilé náà.",
+    "en": "I was amazed when I saw the house."
+   }
+  },
+  {
+   "id": "id-fese-fe",
+   "audio": null,
+   "verify": false,
+   "yo": "fẹsẹ̀ fẹ",
+   "en": "run away, take to one's heels",
+   "literal": "blow away with the feet",
+   "level": "B1",
+   "example": {
+    "yo": "Olè náà fẹsẹ̀ fẹ nígbà tí ó rí ọlọ́pàá.",
+    "en": "The thief took to his heels when he saw the police."
+   }
+  },
+  {
+   "id": "id-foju-di",
+   "audio": null,
+   "verify": false,
+   "yo": "fojú di",
+   "en": "underestimate, look down on",
+   "literal": "blind the eye to",
+   "level": "B1",
+   "example": {
+    "yo": "Má fojú di mí; mo lè ṣe é.",
+    "en": "Don't underestimate me; I can do it."
+   }
+  },
+  {
+   "id": "id-pawo-po",
+   "audio": null,
+   "verify": false,
+   "yo": "pawọ́ pọ̀",
+   "en": "join hands, cooperate",
+   "literal": "put hands together",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká pawọ́ pọ̀ kọ́ ilé ìwé náà.",
+    "en": "Let's join hands to build the school."
+   }
+  },
+  {
+   "id": "id-fenu-ko",
+   "audio": null,
+   "verify": false,
+   "yo": "fẹnu kò",
+   "en": "agree, reach a consensus",
+   "literal": "bring mouths together",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn àgbà ti fẹnu kò lórí ọ̀rọ̀ náà.",
+    "en": "The elders have agreed on the matter."
+   }
+  },
+  {
+   "id": "id-da-si-oro",
+   "audio": null,
+   "verify": false,
+   "yo": "dá sí ọ̀rọ̀",
+   "en": "interfere, butt in",
+   "literal": "cut into the matter",
+   "level": "B1",
+   "example": {
+    "yo": "Má dá sí ọ̀rọ̀ tí kò kàn ọ́.",
+    "en": "Don't butt into matters that don't concern you."
+   }
+  },
+  {
+   "id": "id-lowo-ninu",
+   "audio": null,
+   "verify": false,
+   "yo": "lọ́wọ́ nínú",
+   "en": "have a hand in",
+   "literal": "have a hand inside",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ní ó lọ́wọ́ nínú ọ̀rọ̀ náà.",
+    "en": "They say he had a hand in it."
+   }
+  },
+  {
+   "id": "id-foju-si",
+   "audio": null,
+   "verify": false,
+   "yo": "fojú sí",
+   "en": "pay attention to",
+   "literal": "put the eye on",
+   "level": "B1",
+   "example": {
+    "yo": "Fojú sí iṣẹ́ rẹ.",
+    "en": "Pay attention to your work."
+   }
+  },
+  {
+   "id": "id-owo-te-e",
+   "audio": null,
+   "verify": true,
+   "yo": "Ọwọ́ tẹ̀ ẹ́",
+   "en": "he/she was caught",
+   "literal": "the hand touched him",
+   "level": "B2",
+   "example": {
+    "yo": "Ọwọ́ ọlọ́pàá tẹ olè náà níkẹyìn.",
+    "en": "The police finally caught the thief."
+   }
+  },
+  {
+   "id": "id-ori-mi-yo",
+   "audio": null,
+   "verify": false,
+   "yo": "Orí mi yọ",
+   "en": "I had a narrow escape",
+   "literal": "my head came out",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ̀ náà fẹ́rẹ̀ kọlù mí; orí mi yọ.",
+    "en": "The car nearly hit me; I had a narrow escape."
+   }
+  },
+  {
+   "id": "id-ko-kan-mi",
+   "audio": null,
+   "verify": false,
+   "yo": "Kò kàn mí",
+   "en": "it's none of my business; it doesn't concern me",
+   "literal": "it doesn't touch me",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀rọ̀ wọn kò kàn mí.",
+    "en": "Their quarrel is none of my business."
+   }
+  },
+  {
+   "id": "id-abi",
+   "audio": null,
+   "verify": false,
+   "yo": "Àbí?",
+   "en": "isn't it? right?",
+   "literal": "or?",
+   "level": "A2",
+   "register": "informal",
+   "example": {
+    "yo": "Oúnjẹ yìí dùn, àbí?",
+    "en": "This food is good, isn't it?"
+   }
+  },
+  {
+   "id": "id-sebi",
+   "audio": null,
+   "verify": false,
+   "yo": "Ṣebí",
+   "en": "didn't I say…? surely…",
+   "level": "B1",
+   "register": "informal",
+   "example": {
+    "yo": "Ṣebí mo sọ fún ọ pé òjò máa rọ̀!",
+    "en": "Didn't I tell you it would rain!"
+   }
+  },
+  {
+   "id": "id-o-tan",
+   "audio": null,
+   "verify": false,
+   "yo": "Ó tán",
+   "en": "that's it, it's settled, it's over",
+   "literal": "it is finished",
+   "level": "A2",
+   "register": "informal",
+   "example": {
+    "yo": "A ti san owó; ó tán!",
+    "en": "We've paid; that's that!"
+   }
+  },
+  {
+   "id": "id-o-ya",
+   "audio": null,
+   "verify": false,
+   "yo": "Ó yá",
+   "en": "come on, let's go; it's ready",
+   "literal": "it is quick / ready",
+   "level": "A1",
+   "register": "informal",
+   "example": {
+    "yo": "Ó yá, ẹ jẹ́ ká lọ!",
+    "en": "Come on, let's go!"
+   }
+  },
+  {
+   "id": "id-mo-wa-loju-ona",
+   "audio": null,
+   "verify": false,
+   "yo": "Mo wà lójú ọ̀nà",
+   "en": "I'm on my way",
+   "literal": "I'm on the face of the road",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ dúró dè mí, mo wà lójú ọ̀nà.",
+    "en": "Wait for me, I'm on my way."
+   }
+  },
+  {
+   "id": "id-agba-oje",
+   "audio": null,
+   "verify": false,
+   "yo": "àgbà ọ̀jẹ̀",
+   "en": "an old hand, a veteran expert",
+   "literal": "an elder of the masquerade guild",
+   "level": "B2",
+   "example": {
+    "yo": "Àgbà ọ̀jẹ̀ ni nínú iṣẹ́ ìròyìn.",
+    "en": "She's a veteran of journalism."
+   }
+  },
+  {
+   "id": "id-fi-se-yeye",
+   "audio": null,
+   "verify": false,
+   "yo": "fi … ṣe yẹ̀yẹ́",
+   "en": "make fun of",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n fi mí ṣe yẹ̀yẹ́ nítorí ohùn mi.",
+    "en": "They made fun of me because of my accent."
+   }
+  },
+  {
+   "id": "id-gbokan-le",
+   "audio": null,
+   "verify": false,
+   "yo": "gbọ́kàn lé",
+   "en": "rely on, put one's trust in",
+   "literal": "lift one's heart onto",
+   "level": "B2",
+   "example": {
+    "yo": "Mo gbọ́kàn lé ọ̀rẹ́ mi.",
+    "en": "I rely on my friend."
+   }
+  },
+  {
+   "id": "id-omoluabi",
+   "audio": null,
+   "verify": false,
+   "yo": "ọmọlúàbí",
+   "en": "a person of good character and upbringing",
+   "level": "B1",
+   "usage": "The Yoruba ideal: respectful, honest, hardworking, considerate. Calling someone ọmọlúàbí is high praise.",
+   "example": {
+    "yo": "Ọmọlúàbí ni; ó ní ọ̀wọ̀ fún gbogbo èèyàn.",
+    "en": "He's a true ọmọlúàbí; he respects everyone."
+   }
+  },
+  {
+   "id": "id-fowo-soya",
+   "audio": null,
+   "verify": false,
+   "yo": "fọwọ́ sọ̀yà",
+   "en": "declare confidently; boast",
+   "literal": "strike the chest with the hand",
+   "level": "B2",
+   "example": {
+    "yo": "Ó fọwọ́ sọ̀yà pé òun máa yege.",
+    "en": "He declared confidently that he would pass."
+   }
+  },
+  {
+   "id": "id-o-lokan",
+   "audio": null,
+   "verify": false,
+   "yo": "Ó lọ́kàn",
+   "en": "he/she is brave",
+   "literal": "he has a heart",
+   "level": "B1",
+   "example": {
+    "yo": "Ó lọ́kàn gan-an; kò bẹ̀rù ẹnikẹ́ni.",
+    "en": "She's very brave; she fears no one."
+   }
+  },
+  {
+   "id": "id-bo-lowo",
+   "audio": null,
+   "verify": false,
+   "yo": "bọ́ lọ́wọ́",
+   "en": "escape from (someone's grip)",
+   "literal": "slip from the hand",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹja náà bọ́ lọ́wọ́ mi.",
+    "en": "The fish slipped out of my hands."
+   }
+  },
+  {
+   "id": "id-ko-si-nnkan",
+   "audio": null,
+   "verify": false,
+   "yo": "Kò sí nǹkan",
+   "en": "it's nothing; no problem; you're welcome",
+   "literal": "there's nothing",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ má bínú! — Kò sí nǹkan.",
+    "en": "Sorry! — No problem."
+   }
+  },
+  {
+   "id": "id-oro-enu",
+   "audio": null,
+   "verify": true,
+   "yo": "ọ̀rọ̀ ẹnu",
+   "en": "empty talk, mere words",
+   "literal": "words of the mouth",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀rọ̀ ẹnu lásán ni ìlérí rẹ̀.",
+    "en": "His promise is just empty talk."
+   }
+  },
+  {
+   "id": "id-emi-re-a-gun",
+   "audio": null,
+   "verify": false,
+   "yo": "Ẹ̀mí rẹ á gùn",
+   "en": "you'll live long (blessing, often as thanks)",
+   "literal": "your life will be long",
+   "level": "A2",
+   "register": "familiar",
+   "example": {
+    "yo": "O ṣé, ẹ̀mí rẹ á gùn.",
+    "en": "Thank you; may you live long."
+   }
+  }
+ ]
+}

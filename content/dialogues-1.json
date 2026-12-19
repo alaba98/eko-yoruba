@@ -1,0 +1,2156 @@
+{
+ "kind": "dialogues",
+ "dialogues": [
+  {
+   "id": "d-greet-elder",
+   "level": "A1",
+   "title": "Greeting an elder in the morning",
+   "titleYo": "Kíkí àgbà láàárọ̀",
+   "scenario": "Early morning. Túndé, a young man, passes his elderly neighbour, Ìyá Ṣadé, sweeping her yard. He greets first.",
+   "after": [
+    "g-subj-pron",
+    "greetings"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Túndé",
+     "role": "a young man in his twenties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Ṣadé",
+     "role": "his neighbour",
+     "in her sixties": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàárọ̀ mà.",
+     "en": "Good morning, ma'am.",
+     "gloss": "you.HON greet.morning ma'am",
+     "key": true,
+     "notes": "Túndé speaks first: the younger person always greets first. He bows as he says it.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-greet-elder-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàárọ̀, ọmọ mi. Ṣé o jí dáadáa?",
+     "en": "Good morning, my child. Did you sleep well?",
+     "gloss": "greet.morning child my Q you wake well",
+     "notes": "She uses o, the familiar “you”, because he is young. Literally “did you wake well?”",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-greet-elder-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni mà. Ṣé ẹ jí dáadáa?",
+     "en": "Yes, ma'am. Did you sleep well?",
+     "gloss": "so FOC ma'am Q you.HON wake well",
+     "key": true,
+     "notes": "He returns the question with ẹ, the respectful “you”.",
+     "grammar": [
+      "g-subj-pron",
+      "g-questions-1"
+     ],
+     "id": "d-greet-elder-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "A dúpẹ́ o. Báwo ni ìyá rẹ?",
+     "en": "Thank God. How's your mother?",
+     "gloss": "we thank PART how FOC mother your",
+     "notes": "A dúpẹ́ “we give thanks” is a common answer to “did you wake well?”. The o at the end softens and warms the sentence.",
+     "real": [
+      "filler"
+     ],
+     "id": "d-greet-elder-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wọ́n wà dáadáa mà. Wọ́n ní kí n kí yín.",
+     "en": "She's well, ma'am. She sends her greetings.",
+     "gloss": "3PL.HON be.at well ma'am 3PL.HON say that I greet you.HON",
+     "key": true,
+     "notes": "Wọ́n, not ó, for his mother: an elder. Wọ́n ní kí n kí yín “she said I should greet you” is the standard way to pass on greetings.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "id": "d-greet-elder-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé. Bá mi kí wọn.",
+     "en": "Thanks. Greet her for me.",
+     "gloss": "you thank with me greet them",
+     "notes": "Bá mi kí wọn: literally “greet them with me”. She also uses wọn for Túndé's mother, an adult.",
+     "id": "d-greet-elder-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ṣé o ń lọ síbi iṣẹ́ ni?",
+     "en": "Are you off to work?",
+     "gloss": "Q you PROG go to.place work FOC",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-greet-elder-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Bẹ́ẹ̀ ni mà. Ẹ kú iṣẹ́ o.",
+     "en": "Yes, ma'am. Well done with your work.",
+     "gloss": "so FOC ma'am you.HON greet work PART",
+     "key": true,
+     "notes": "She is sweeping, so he greets her work: ẹ kú iṣẹ́.",
+     "id": "d-greet-elder-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé, ọmọ mi. Ọlọ́run á sìn ọ́ lọ.",
+     "en": "Thank you, my child. God go with you.",
+     "gloss": "you thank child my God FUT accompany you go",
+     "notes": "A blessing (àdúrà). The answer is Àmín or Àṣẹ.",
+     "grammar": [
+      "g-future",
+      "g-serial"
+     ],
+     "id": "d-greet-elder-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àmín. Ó dìgbà mà.",
+     "en": "Amen. See you later, ma'am.",
+     "gloss": "amen it until.time ma'am",
+     "key": true,
+     "id": "d-greet-elder-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dìgbà.",
+     "en": "See you.",
+     "gloss": "it until.time",
+     "id": "d-greet-elder-l11",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "The younger person always greets first, and greets with the body: a young man bows, and for a parent or a very senior elder may prostrate fully ({dọ̀bálẹ̀}); a young woman curtsies or kneels ({kúnlẹ̀}). Walking past an elder without greeting is a real slight.",
+    "Elders get {ẹ} and {wọ́n}; elders answer younger people with {o} and {ó}. This dialogue shows both sides.",
+    "Asking after each other's family and passing on greetings ({Wọ́n ní kí n kí yín}) is part of every greeting, not small talk to rush.",
+    "Blessings are woven into everyday talk. Answering {Àmín} or {Àṣẹ} is polite whatever your own beliefs."
+   ],
+   "real": [
+    "The particle {o} at the end of {A dúpẹ́ o} and {Ẹ kú iṣẹ́ o} adds warmth and emphasis.",
+    "{Ẹ káàárọ̀} is a contraction of {Ẹ kú àárọ̀}; {síbi} is {sí ibi}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Who greets first, and why?",
+     "o": [
+      "Túndé, because he is younger",
+      "Ìyá Ṣadé, because she is older",
+      "Whoever sees the other first"
+     ],
+     "a": "Túndé, because he is younger"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Ìyá Ṣadé say “Ṣé o jí dáadáa?” and Túndé “Ṣé ẹ jí dáadáa?”",
+     "o": [
+      "Túndé is younger, so he uses ẹ and she uses o",
+      "It's still morning",
+      "They are angry with each other"
+     ],
+     "a": "Túndé is younger, so he uses ẹ and she uses o"
+    },
+    {
+     "t": "choice",
+     "q": "What does Túndé say because Ìyá Ṣadé is sweeping?",
+     "o": [
+      "Ẹ kú iṣẹ́",
+      "Ẹ káàbọ̀",
+      "Ẹ kú ọ̀fọ̀"
+     ],
+     "a": "Ẹ kú iṣẹ́"
+    },
+    {
+     "t": "choice",
+     "q": "“Wọ́n ní kí n kí yín” means…",
+     "o": [
+      "She sends you her greetings.",
+      "They told me to leave.",
+      "They said you are kind."
+     ],
+     "a": "She sends you her greetings."
+    },
+    {
+     "t": "choice",
+     "q": "How does Túndé answer the blessing?",
+     "o": [
+      "Àmín",
+      "Ẹ káàárọ̀",
+      "Kò sí nǹkan"
+     ],
+     "a": "Àmín"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-greet-friend",
+   "level": "A1",
+   "title": "Two friends meet",
+   "titleYo": "Ọ̀rẹ́ méjì pàdé",
+   "scenario": "Afternoon on a university campus. Ṣọlá runs into her friend Kúnlé, whom she hasn't seen for weeks.",
+   "after": [
+    "d-greet-elder",
+    "g-aspect-1"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ṣọlá",
+     "role": "a student",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Kúnlé",
+     "role": "her friend",
+     "the same age": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Kúnlé! Báwo ni?",
+     "en": "Kúnlé! How's it going?",
+     "gloss": "Kúnlé how FOC",
+     "key": true,
+     "notes": "Báwo ni? is the friend-to-friend greeting. You would never open with it to an elder.",
+     "id": "d-greet-friend-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Dáadáa ni. Ìwọ ńkọ́?",
+     "en": "Fine. And you?",
+     "gloss": "well FOC you.EMPH what.about",
+     "key": true,
+     "grammar": [
+      "g-emphatic"
+     ],
+     "id": "d-greet-friend-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo wà. Ó ti pẹ́ o!",
+     "en": "I'm good. It's been ages!",
+     "gloss": "I be.at it PERF be.long PART",
+     "key": true,
+     "notes": "Mo wà, literally “I am (here)”, is a casual “I'm fine”.",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-greet-friend-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó ti pẹ́ gan-an. Ibo lo wà látìgbà yìí?",
+     "en": "Ages. Where have you been all this time?",
+     "gloss": "it PERF be.long really where FOC.you be.at since.time this",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-greet-friend-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo lọ sí Abẹ́òkúta, sọ́dọ̀ ìyá àgbà mi.",
+     "en": "I went to Abeokuta, to my grandmother's.",
+     "gloss": "I go to Abẹ́òkúta to.place mother old my",
+     "notes": "sọ́dọ̀ = sí ọ̀dọ̀, “to the place of”.",
+     "grammar": [
+      "g-location"
+     ],
+     "real": [
+      "elision"
+     ],
+     "id": "d-greet-friend-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, ṣé wọ́n wà dáadáa?",
+     "en": "Oh, is she well?",
+     "gloss": "ah Q 3PL.HON be.at well",
+     "notes": "Even between friends, an absent grandmother is wọ́n.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "id": "d-greet-friend-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wọ́n wà. Ṣé o ti jẹun? Ebi ń pa mí.",
+     "en": "She's fine. Have you eaten? I'm starving.",
+     "gloss": "3PL.HON be.at Q you PERF eat hunger PROG kill me",
+     "key": true,
+     "grammar": [
+      "g-aspect-1",
+      "g-to-be"
+     ],
+     "id": "d-greet-friend-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mi ò tíì jẹun. Jẹ́ ká lọ sí búkà.",
+     "en": "I haven't eaten yet. Let's go to the buka.",
+     "gloss": "I NEG yet eat let we go to buka",
+     "key": true,
+     "grammar": [
+      "g-negation-1",
+      "g-imperative"
+     ],
+     "id": "d-greet-friend-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yá! Ṣùgbọ́n owó mi ò pọ̀ o.",
+     "en": "Let's go! But I haven't got much money.",
+     "gloss": "it be.ready but money my NEG be.many PART",
+     "notes": "Ó yá: “come on, let's go, it's time”.",
+     "id": "d-greet-friend-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí wàhálà, èmi ni màá sanwó.",
+     "en": "No problem, I'll pay.",
+     "gloss": "NEG be.there trouble me FOC I.FUT pay.money",
+     "notes": "Kò sí wàhálà “no trouble” is everywhere in Nigerian speech. sanwó = san owó.",
+     "grammar": [
+      "g-emphatic",
+      "g-future"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-greet-friend-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "O ṣé, ọ̀rẹ́ mi!",
+     "en": "Thanks, my friend!",
+     "gloss": "you thank friend my",
+     "key": true,
+     "id": "d-greet-friend-l11",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Friends of the same age use {o} and first names freely, and skip the long greetings they would give an elder.",
+    "“Have you eaten?” is an act of care, and whoever invites usually pays.",
+    "Even in casual talk, absent elders keep their {wọ́n}."
+   ],
+   "real": [
+    "{Ibo lo wà} contracts {Ibo ni o wà}; {látìgbà} is {láti ìgbà}; {sanwó} is {san owó}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "How does Kúnlé answer “Báwo ni?”",
+     "o": [
+      "Dáadáa ni.",
+      "Ẹ káàsán.",
+      "Àṣẹ."
+     ],
+     "a": "Dáadáa ni."
+    },
+    {
+     "t": "choice",
+     "q": "Where has Ṣọlá been?",
+     "o": [
+      "At her grandmother's in Abeokuta",
+      "At work in Lagos",
+      "At the buka"
+     ],
+     "a": "At her grandmother's in Abeokuta"
+    },
+    {
+     "t": "choice",
+     "q": "Who pays for the food?",
+     "o": [
+      "Kúnlé",
+      "Ṣọlá",
+      "They share"
+     ],
+     "a": "Kúnlé"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Kúnlé use wọ́n for Ṣọlá's grandmother?",
+     "o": [
+      "She is an elder",
+      "There are several grandmothers",
+      "He doesn't know her name"
+     ],
+     "a": "She is an elder"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-intro",
+   "level": "A1",
+   "title": "Introducing yourself",
+   "titleYo": "Ìfaraẹnihàn",
+   "scenario": "Lúsì, an English teacher from London who lives in Ibadan, meets Mr Àjàyí at a community event.",
+   "after": [
+    "g-to-be",
+    "g-possession"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Lúsì",
+     "role": "a teacher from London",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ọ̀gbẹ́ni Àjàyí",
+     "role": "an older man",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán sà.",
+     "en": "Good afternoon, sir.",
+     "gloss": "you.HON greet.afternoon sir",
+     "key": true,
+     "id": "d-intro-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàsán. Ṣé dáadáa ni?",
+     "en": "Good afternoon. All well?",
+     "gloss": "greet.afternoon Q well FOC",
+     "id": "d-intro-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Dáadáa ni sà. Orúkọ mi ni Lúsì.",
+     "en": "Very well, sir. My name is Lucy.",
+     "gloss": "well FOC sir name my FOC Lúsì",
+     "key": true,
+     "grammar": [
+      "g-possession",
+      "g-to-be"
+     ],
+     "id": "d-intro-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Inú mi dùn láti mọ̀ ọ́, Lúsì. Ibo lo ti wá?",
+     "en": "Pleased to meet you, Lucy. Where are you from?",
+     "gloss": "inside my be.sweet to know you Lúsì where FOC.you from come",
+     "key": true,
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-intro-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Lọ́ńdọ̀nù ni mo ti wá, ṣùgbọ́n mo ń gbé ní Ìbàdàn báyìí.",
+     "en": "I'm from London, but I live in Ibadan now.",
+     "gloss": "London FOC I from come but I PROG live in Ìbàdàn now",
+     "key": true,
+     "grammar": [
+      "g-location",
+      "g-aspect-1"
+     ],
+     "id": "d-intro-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, o gbọ́ Yorùbá dáadáa! Ta ló kọ́ ọ?",
+     "en": "Oh, you speak Yoruba well! Who taught you?",
+     "gloss": "ah you hear Yoruba well who FOC.3SG teach you",
+     "notes": "gbọ́ Yorùbá “hear Yoruba” means understand or speak it.",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-intro-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo ń kọ́ ọ díẹ̀díẹ̀. Olùkọ́ mi ni Ìyáàfin Ọlálérè.",
+     "en": "I'm learning it bit by bit. My teacher is Mrs Ọlálérè.",
+     "gloss": "I PROG learn 3SG little.by.little teacher my FOC Mrs Ọlálérè",
+     "notes": "Modesty is the right reply to a compliment on your Yoruba.",
+     "id": "d-intro-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Iṣẹ́ wo lo ń ṣe níbí?",
+     "en": "What work do you do here?",
+     "gloss": "work which FOC.you PROG do here",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-intro-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Olùkọ́ ni mí. Mo ń kọ́ àwọn ọmọdé ní èdè Gẹ̀ẹ́sì.",
+     "en": "I'm a teacher. I teach children English.",
+     "gloss": "teacher FOC me I PROG teach PL child OBJ language English",
+     "key": true,
+     "grammar": [
+      "g-to-be",
+      "g-plural"
+     ],
+     "id": "d-intro-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dára gan-an. Káàbọ̀ sí Ìbàdàn o!",
+     "en": "That's great. Welcome to Ibadan!",
+     "gloss": "it be.good really welcome to Ìbàdàn PART",
+     "id": "d-intro-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé sà. Kí ni orúkọ yín?",
+     "en": "Thank you, sir. What is your name?",
+     "gloss": "you.HON thank sir what FOC name your.HON",
+     "key": true,
+     "notes": "orúkọ yín, not orúkọ rẹ: he is older.",
+     "grammar": [
+      "g-possession"
+     ],
+     "id": "d-intro-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àjàyí ni orúkọ mi. Ọ̀gbẹ́ni Àjàyí.",
+     "en": "My name is Àjàyí. Mr Àjàyí.",
+     "gloss": "Àjàyí FOC name my Mr Àjàyí",
+     "notes": "She will call him Ọ̀gbẹ́ni Àjàyí or sà, never plain Àjàyí.",
+     "id": "d-intro-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Younger people don't call elders by name alone. Use a title: {Ọ̀gbẹ́ni} (Mr), {Ìyáàfin} (Mrs), {Bàbá …}, {Ìyá …}, or {sà} / {mà}.",
+    "A foreigner who speaks Yoruba gets warm attention. Answer compliments modestly.",
+    "Where you are from ({Ibo lo ti wá?}) is one of the first questions anyone asks, often meaning your family's home town, not where you live."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Where does Lúsì live now?",
+     "o": [
+      "Ibadan",
+      "London",
+      "Lagos"
+     ],
+     "a": "Ibadan"
+    },
+    {
+     "t": "choice",
+     "q": "What is Lúsì's job?",
+     "o": [
+      "Teacher",
+      "Student",
+      "Doctor"
+     ],
+     "a": "Teacher"
+    },
+    {
+     "t": "choice",
+     "q": "Why does Lúsì say “orúkọ yín” and not “orúkọ rẹ”?",
+     "o": [
+      "Mr Àjàyí is older than her",
+      "He has two names",
+      "She is asking about his family"
+     ],
+     "a": "Mr Àjàyí is older than her"
+    },
+    {
+     "t": "choice",
+     "q": "“Inú mi dùn láti mọ̀ ọ́” means…",
+     "o": [
+      "Pleased to meet you.",
+      "I'm glad you came.",
+      "I know you."
+     ],
+     "a": "Pleased to meet you."
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-market",
+   "level": "A2",
+   "title": "Bargaining for tomatoes",
+   "titleYo": "Ìdúnàádúrà lọ́jà",
+   "scenario": "Bọ́lá is buying tomatoes at Bódìjà market in Ibadan from Ìyá Àlàkẹ́, a trader she doesn't know yet.",
+   "after": [
+    "g-questions-2",
+    "g-numbers-2",
+    "market"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bọ́lá",
+     "role": "a customer in her thirties",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyá Àlàkẹ́",
+     "role": "a tomato trader",
+     "older": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kú ọjà o, mà.",
+     "en": "Good day to you at your trading, ma'am.",
+     "gloss": "you.HON greet market PART ma'am",
+     "key": true,
+     "notes": "Greet the trader before asking a price: Ẹ kú ọjà.",
+     "id": "d-market-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Òo, ọmọ mi. Kí lo fẹ́ rà?",
+     "en": "Hello, my dear. What would you like to buy?",
+     "gloss": "yes child my what FOC.you want buy",
+     "key": true,
+     "grammar": [
+      "g-questions-2"
+     ],
+     "verify": true,
+     "id": "d-market-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Èló ni tòmátì yìí?",
+     "en": "How much are these tomatoes?",
+     "gloss": "how.much FOC tomato this",
+     "key": true,
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-market-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹgbẹ̀rún kan náírà ni òṣùwọ̀n kan.",
+     "en": "A thousand naira a bowl.",
+     "gloss": "thousand one naira FOC measure one",
+     "notes": "Tomatoes and grain are sold by the bowl or tin.",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "verify": true,
+     "id": "d-market-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà, ó wọ́n jù! Ẹ jọ̀ọ́, ẹ dín in kù.",
+     "en": "Ah, that's too dear! Please bring it down.",
+     "gloss": "ah it be.expensive too.much you.HON please you.HON reduce 3SG lessen",
+     "key": true,
+     "notes": "Bargaining is expected; the first price leaves room. dín … kù is a split verb.",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-market-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Tòmátì wọ́n lọ́dún yìí o. Èló lo fẹ́ san?",
+     "en": "Tomatoes are dear this year. How much do you want to pay?",
+     "gloss": "tomato be.expensive in.year this PART how.much FOC.you want pay",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-market-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ gba ẹgbẹ̀ta.",
+     "en": "Take six hundred.",
+     "gloss": "you.HON take six.hundred",
+     "notes": "ẹgbẹ̀ta (600) comes from the old counting system (3 × 200). Many people would say the number in English.",
+     "real": [
+      "code-switch"
+     ],
+     "verify": true,
+     "id": "d-market-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá o, kò tó. Mú ẹgbẹ̀rin wá.",
+     "en": "No, that's not enough. Make it eight hundred.",
+     "gloss": "no PART NEG be.enough take eight.hundred come",
+     "notes": "Literally “bring eight hundred”.",
+     "grammar": [
+      "g-serial",
+      "g-negation-2"
+     ],
+     "verify": true,
+     "id": "d-market-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa, màá san ẹgbẹ̀rin. Ṣùgbọ́n ẹ fi kún un díẹ̀ o.",
+     "en": "OK, I'll pay eight hundred. But add a little extra.",
+     "gloss": "it good I.FUT pay eight.hundred but you.HON put add 3SG little PART",
+     "key": true,
+     "notes": "Asking for a little extra on top (Lagos: «jara») is normal and good-humoured.",
+     "grammar": [
+      "g-future"
+     ],
+     "real": [
+      "contraction"
+     ],
+     "id": "d-market-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa, mo ti fi kún un. Ṣé o tún fẹ́ ata?",
+     "en": "Fine, I've added some. Do you want pepper as well?",
+     "gloss": "it good I PERF put add 3SG Q you also want pepper",
+     "id": "d-market-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Rárá mà, ẹ ṣé. Owó rèé.",
+     "en": "No thanks, ma'am. Here's the money.",
+     "gloss": "no ma'am you.HON thank money here.is",
+     "key": true,
+     "id": "d-market-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọjà á tà o!",
+     "en": "May your goods sell!",
+     "gloss": "goods FUT sell PART",
+     "key": true,
+     "notes": "A blessing customers give traders.",
+     "id": "d-market-l12",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àṣẹ! O ṣé, padà wá o.",
+     "en": "Amen! Thank you, come again.",
+     "gloss": "so.be.it you thank return come PART",
+     "id": "d-market-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Greet first ({Ẹ kú ọjà}), then ask the price. Starting with the price alone feels rude.",
+    "Bargain for market goods with good humour, and don't fight hard over tiny sums. Fixed-price shops are different.",
+    "Regular customers ({oníbàárà}) get better prices and a little extra. Once you have a trader you like, keep going back.",
+    "Close with a blessing: {Ọjà á tà} — {Àṣẹ}."
+   ],
+   "real": [
+    "{Ó dáa} is the everyday contraction of {Ó dára}, “OK”.",
+    "In big-city markets the numbers are often in English: «eight hundred»."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Bọ́lá buy?",
+     "o": [
+      "Tomatoes",
+      "Pepper",
+      "Fish"
+     ],
+     "a": "Tomatoes"
+    },
+    {
+     "t": "choice",
+     "q": "What price do they settle on?",
+     "o": [
+      "800 naira",
+      "600 naira",
+      "1,000 naira"
+     ],
+     "a": "800 naira"
+    },
+    {
+     "t": "choice",
+     "q": "What does “Ọjà á tà o!” do?",
+     "o": [
+      "Wishes the trader good sales",
+      "Asks the price",
+      "Complains about the price"
+     ],
+     "a": "Wishes the trader good sales"
+    },
+    {
+     "t": "choice",
+     "q": "What does Bọ́lá ask for at the end of the bargaining?",
+     "o": [
+      "A little extra on top",
+      "A plastic bag",
+      "Change"
+     ],
+     "a": "A little extra on top"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-directions",
+   "level": "A2",
+   "title": "Asking the way",
+   "titleYo": "Bíbéèrè ọ̀nà",
+   "scenario": "Dàpọ̀ is looking for the general hospital in a town she doesn't know. She asks an older man selling newspapers.",
+   "after": [
+    "g-location",
+    "travel"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Dàpọ̀",
+     "role": "a young woman",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Bàbá Oníwèé",
+     "role": "an older newspaper seller",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ káàárọ̀ sà. Ẹ jọ̀ọ́, ibo ni ilé ìwòsàn ìjọba wà?",
+     "en": "Good morning, sir. Excuse me, where is the government hospital?",
+     "gloss": "you.HON greet.morning sir you.HON please where FOC house healing government be.at",
+     "key": true,
+     "grammar": [
+      "g-questions-1",
+      "g-location"
+     ],
+     "id": "d-directions-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó jìnnà díẹ̀ sí ibí. Máa lọ tààrà títí o fi máa dé ìkóríta.",
+     "en": "It's a little way from here. Go straight on until you reach the junction.",
+     "gloss": "it be.far little to here keep go straight until you use FUT reach junction",
+     "key": true,
+     "grammar": [
+      "g-location",
+      "g-imperative"
+     ],
+     "id": "d-directions-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé kí n yà sí ọ̀tún ní ìkóríta?",
+     "en": "Should I turn right at the junction?",
+     "gloss": "Q that I turn to right at junction",
+     "key": true,
+     "id": "d-directions-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Rárá, yà sí òsì. Wàá rí ṣọ́ọ̀ṣì ńlá kan lápá ọ̀tún.",
+     "en": "No, turn left. You'll see a big church on the right.",
+     "gloss": "no turn to left you.FUT see church big one on.side right",
+     "grammar": [
+      "g-future",
+      "g-qualifiers"
+     ],
+     "id": "d-directions-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé ilé ìwòsàn wà lẹ́gbẹ̀ẹ́ ṣọ́ọ̀ṣì náà?",
+     "en": "Is the hospital next to the church?",
+     "gloss": "Q house healing be.at beside church the",
+     "grammar": [
+      "g-location"
+     ],
+     "id": "d-directions-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó wà ní òdìkejì ṣọ́ọ̀ṣì náà, ní apá kejì ọ̀nà.",
+     "en": "It's opposite the church, on the other side of the road.",
+     "gloss": "it be.at at opposite church the at side second road",
+     "key": true,
+     "grammar": [
+      "g-location"
+     ],
+     "id": "d-directions-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé mo lè rìn débẹ̀?",
+     "en": "Can I walk there?",
+     "gloss": "Q I can walk reach.there",
+     "real": [
+      "elision"
+     ],
+     "notes": "débẹ̀ = dé ibẹ̀, “reach there”.",
+     "id": "d-directions-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O lè rìn, ṣùgbọ́n ó máa tó ìṣẹ́jú ogún. Tí o bá wọ ọ̀kadà, wàá tètè dé.",
+     "en": "You can walk, but it'll take about twenty minutes. If you take an okada, you'll get there quickly.",
+     "gloss": "you can walk but it FUT reach minute twenty if you COND board okada you.FUT quickly arrive",
+     "notes": "Tí … bá is “if”; you'll meet it properly at B1.",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-directions-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé gan-an sà.",
+     "en": "Thank you very much, sir.",
+     "gloss": "you.HON thank very sir",
+     "key": true,
+     "id": "d-directions-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò tọ́pẹ́. Ṣọ́ra fún ọkọ̀ o.",
+     "en": "You're welcome. Mind the traffic.",
+     "gloss": "NEG reach.thanks be.careful for vehicle PART",
+     "key": true,
+     "notes": "Kò tọ́pẹ́: “it isn't worth thanks”.",
+     "id": "d-directions-l10",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Ask older strangers with {ẹ jọ̀ọ́} and {sà} / {mà}. People will often walk you part of the way.",
+    "Directions are given by landmarks: a church, a mosque, a filling station, a big tree, a junction.",
+    "{Kò tọ́pẹ́} is the gracious reply to thanks."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "Which hospital is Dàpọ̀ looking for?",
+     "o": [
+      "The government hospital",
+      "A private clinic",
+      "The university hospital"
+     ],
+     "a": "The government hospital"
+    },
+    {
+     "t": "choice",
+     "q": "Which way should she turn at the junction?",
+     "o": [
+      "Left",
+      "Right",
+      "Back the way she came"
+     ],
+     "a": "Left"
+    },
+    {
+     "t": "choice",
+     "q": "Where is the hospital?",
+     "o": [
+      "Opposite the church, across the road",
+      "Behind the mosque",
+      "Next to the market"
+     ],
+     "a": "Opposite the church, across the road"
+    },
+    {
+     "t": "choice",
+     "q": "How long is the walk?",
+     "o": [
+      "About twenty minutes",
+      "About five minutes",
+      "About an hour"
+     ],
+     "a": "About twenty minutes"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-phone",
+   "level": "A2",
+   "title": "On the phone",
+   "titleYo": "Lórí fóònù",
+   "scenario": "Fẹ́mi calls his older sister Kẹ́mi to arrange a visit. The line is bad.",
+   "after": [
+    "g-future",
+    "tech"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Fẹ́mi",
+     "role": "the younger brother",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Kẹ́mi",
+     "role": "his older sister",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Hẹ́lò? Ẹ̀gbọ́n mi, ẹ káàsán o.",
+     "en": "Hello? Sis, good afternoon.",
+     "gloss": "hello older.sibling my you.HON greet.afternoon PART",
+     "key": true,
+     "notes": "Phone calls start with English “hello”. He uses ẹ: she is older.",
+     "grammar": [
+      "g-subj-pron"
+     ],
+     "id": "d-phone-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Fẹ́mi! Báwo ni? Ṣé àlàáfíà ni?",
+     "en": "Fẹ́mi! How are you? All well?",
+     "gloss": "Fẹ́mi how FOC Q peace FOC",
+     "id": "d-phone-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àlàáfíà ni. Ẹ jọ̀ọ́, mo fẹ́ wá kí yín lọ́jọ́ Àbámẹ́ta.",
+     "en": "All well. I'd like to come and see you on Saturday.",
+     "gloss": "peace FOC you.HON please I want come greet you.HON on.day Saturday",
+     "key": true,
+     "notes": "wá kí “come and greet” is how Yoruba says “visit”.",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-phone-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kí lo sọ? N kò gbọ́ ọ dáadáa.",
+     "en": "What did you say? I can't hear you properly.",
+     "gloss": "what FOC.you say I NEG hear you well",
+     "key": true,
+     "grammar": [
+      "g-negation-1"
+     ],
+     "id": "d-phone-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ṣé ẹ ń gbọ́ mi báyìí?",
+     "en": "Can you hear me now?",
+     "gloss": "Q you.HON PROG hear me now",
+     "key": true,
+     "id": "d-phone-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bẹ́ẹ̀ ni, mo ń gbọ́ ọ báyìí. «Network» ni.",
+     "en": "Yes, I can hear you now. It's the network.",
+     "gloss": "so FOC I PROG hear you now network FOC",
+     "real": [
+      "code-switch"
+     ],
+     "id": "d-phone-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Mo ní, mo fẹ́ wá sọ́dọ̀ yín lọ́jọ́ Àbámẹ́ta.",
+     "en": "I said I want to come to yours on Saturday.",
+     "gloss": "I say I want come to.place you.HON on.day Saturday",
+     "notes": "Mo ní “I said” is used to repeat yourself.",
+     "real": [
+      "elision"
+     ],
+     "id": "d-phone-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa! Aago mélòó lo máa dé?",
+     "en": "Great! What time will you get here?",
+     "gloss": "it good clock how.many FOC.you FUT arrive",
+     "grammar": [
+      "g-numbers-2",
+      "g-future"
+     ],
+     "id": "d-phone-l8",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ní nǹkan bí aago méjì ọ̀sán.",
+     "en": "At about two in the afternoon.",
+     "gloss": "at thing like clock two afternoon",
+     "notes": "nǹkan bí: “about, approximately”.",
+     "id": "d-phone-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa. Màá se ẹ̀fọ́ rírò fún ọ.",
+     "en": "Good. I'll make efo riro for you.",
+     "gloss": "it good I.FUT cook vegetable stirred for you",
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-phone-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Háà, ẹ ṣé o! Ẹ bá mi kí ọkọ yín.",
+     "en": "Oh, thank you! Say hello to your husband for me.",
+     "gloss": "ah you.HON thank PART you.HON with me greet husband your.HON",
+     "key": true,
+     "id": "d-phone-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wọ́n á gbọ́. Ó dìgbà o.",
+     "en": "He'll get the message. Bye for now.",
+     "gloss": "3PL.HON FUT hear it until.time PART",
+     "key": true,
+     "notes": "Wọ́n á gbọ́ “he will hear (it)” is the standard reply when someone sends greetings.",
+     "id": "d-phone-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dìgbà.",
+     "en": "Bye.",
+     "gloss": "it until.time",
+     "id": "d-phone-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Older siblings get {ẹ} for life, on the phone as anywhere else.",
+    "Sending greetings: {Bá mi kí X} — {Wọ́n á gbọ́} (or {Á gbọ́} for someone younger).",
+    "Visiting is “coming to greet”: {wá kí yín}."
+   ],
+   "real": [
+    "English words like «network» slip into Yoruba constantly, especially for technology. This is normal city speech."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "When will Fẹ́mi visit?",
+     "o": [
+      "Saturday",
+      "Sunday",
+      "Friday"
+     ],
+     "a": "Saturday"
+    },
+    {
+     "t": "choice",
+     "q": "Why can't Kẹ́mi hear at first?",
+     "o": [
+      "The network is bad",
+      "There's loud music",
+      "She was asleep"
+     ],
+     "a": "The network is bad"
+    },
+    {
+     "t": "choice",
+     "q": "What will Kẹ́mi cook?",
+     "o": [
+      "Efo riro",
+      "Amala",
+      "Jollof rice"
+     ],
+     "a": "Efo riro"
+    },
+    {
+     "t": "choice",
+     "q": "“Wọ́n á gbọ́” answers…",
+     "o": [
+      "a request to pass on greetings",
+      "a question about the time",
+      "a complaint"
+     ],
+     "a": "a request to pass on greetings"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-visit",
+   "level": "B1",
+   "title": "Visiting a friend's family",
+   "titleYo": "Lílọ kí ìdílé ọ̀rẹ́",
+   "scenario": "Tọ́lá visits her friend Àdùkẹ́ at home for the first time and meets Àdùkẹ́'s father.",
+   "after": [
+    "d-greet-elder",
+    "c-greetings"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Tọ́lá",
+     "role": "the visitor",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Bàbá Àdùkẹ́",
+     "role": "Àdùkẹ́'s father",
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Àdùkẹ́",
+     "role": "Tọ́lá's friend",
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kúlé o!",
+     "en": "Hello, anyone home?",
+     "gloss": "you.HON greet.house PART",
+     "key": true,
+     "notes": "Called out at the door.",
+     "real": [
+      "contraction"
+     ],
+     "id": "d-visit-l1",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Tọ́lá! Káàbọ̀, wọlé.",
+     "en": "Tọ́lá! Welcome, come in.",
+     "gloss": "Tọ́lá welcome enter.house",
+     "id": "d-visit-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ káàsán sà.",
+     "en": "Good afternoon, sir.",
+     "gloss": "you.HON greet.afternoon sir",
+     "key": true,
+     "notes": "She kneels or curtsies (kúnlẹ̀) to greet her friend's father.",
+     "id": "d-visit-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Káàsán, ọmọ mi. Dìde, dìde. Ṣé dáadáa ni?",
+     "en": "Good afternoon, my child. Up you get. Are you well?",
+     "gloss": "greet.afternoon child my get.up get.up Q well FOC",
+     "notes": "The elder tells her to rise from her greeting.",
+     "id": "d-visit-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Dáadáa ni sà. Orúkọ mi ni Tọ́lá; ọ̀rẹ́ Àdùkẹ́ ni mí.",
+     "en": "Very well, sir. My name is Tọ́lá; I'm Àdùkẹ́'s friend.",
+     "gloss": "well FOC sir name my FOC Tọ́lá friend Àdùkẹ́ FOC me",
+     "key": true,
+     "grammar": [
+      "g-to-be",
+      "g-possession"
+     ],
+     "id": "d-visit-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Inú mi dùn láti rí ọ. Ọmọ ta ni ọ́?",
+     "en": "I'm glad to meet you. Whose child are you?",
+     "gloss": "inside my be.sweet to see you child who FOC you",
+     "notes": "Elders place you through your family. This is friendly, not nosy.",
+     "id": "d-visit-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọmọ Ọ̀gbẹ́ni Àdìgún ni mí. A ń gbé ní Bódìjà.",
+     "en": "I'm Mr Àdìgún's daughter. We live in Bódìjà.",
+     "gloss": "child Mr Àdìgún FOC me we PROG live in Bódìjà",
+     "grammar": [
+      "g-to-be"
+     ],
+     "id": "d-visit-l7",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àdìgún? Mo mọ bàbá rẹ! A jọ ṣiṣẹ́ rí.",
+     "en": "Àdìgún? I know your father! We used to work together.",
+     "gloss": "Àdìgún I know father your we together work ever",
+     "notes": "Yoruba social life runs on connections like this.",
+     "id": "d-visit-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Bàbá, ẹ jẹ́ kí ó jókòó. Tọ́lá, kí ni kí n gbé wá fún ọ? Omi tàbí «mineral»?",
+     "en": "Dad, let her sit down. Tọ́lá, what can I get you? Water or a soft drink?",
+     "gloss": "father you.HON let that she sit Tọ́lá what FOC that I carry come for you water or soft.drink",
+     "notes": "In Nigeria a soft drink is a «mineral».",
+     "real": [
+      "code-switch"
+     ],
+     "grammar": [
+      "g-imperative",
+      "g-serial"
+     ],
+     "id": "d-visit-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Omi ti tó, o ṣé.",
+     "en": "Water's fine, thanks.",
+     "gloss": "water PERF be.enough you thank",
+     "key": true,
+     "id": "d-visit-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ jẹun níbí lónìí o. Ìyá Àdùkẹ́ ti se oúnjẹ.",
+     "en": "You two eat here today. Àdùkẹ́'s mother has cooked.",
+     "gloss": "you.PL eat here today PART mother Àdùkẹ́ PERF cook food",
+     "notes": "He calls his wife “Àdùkẹ́'s mother”, a very common way to refer to a parent.",
+     "id": "d-visit-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ ṣé gan-an sà.",
+     "en": "Thank you so much, sir.",
+     "gloss": "you.HON thank very sir",
+     "id": "d-visit-l12",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yá, mo fẹ́ máa lọ. Ẹ ṣé fún ohun gbogbo.",
+     "en": "Well, I should be going. Thank you for everything.",
+     "gloss": "it be.time I want be.going go you.HON thank for thing all",
+     "key": true,
+     "id": "d-visit-l13",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dàbọ̀, ọmọ mi. Bá mi kí bàbá rẹ.",
+     "en": "Goodbye, my child. Greet your father for me.",
+     "gloss": "it until.return child my with me greet father your",
+     "id": "d-visit-l14",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Wọ́n á gbọ́ sà.",
+     "en": "He'll get the message, sir.",
+     "gloss": "3PL.HON FUT hear sir",
+     "key": true,
+     "id": "d-visit-l15",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Announce yourself at the door with {Ẹ kúlé}.",
+    "Women kneel or curtsy and men bow or prostrate to greet a friend's parents; the elder tells you to rise.",
+    "“Whose child are you?” places you in a web of families. Answering with your father's name and your area is normal.",
+    "Accept something when offered: a drink at least. Refusing all hospitality can seem cold.",
+    "Parents are often called after their child: {Ìyá Àdùkẹ́}, {Bàbá Àdùkẹ́}."
+   ],
+   "real": [
+    "«mineral» for a soft drink is Nigerian English, used inside Yoruba sentences."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "How does Tọ́lá greet Àdùkẹ́'s father?",
+     "o": [
+      "She kneels and says Ẹ káàsán sà",
+      "She shakes his hand and says Báwo ni",
+      "She waves from the door"
+     ],
+     "a": "She kneels and says Ẹ káàsán sà"
+    },
+    {
+     "t": "choice",
+     "q": "How does Bàbá Àdùkẹ́ know Tọ́lá's father?",
+     "o": [
+      "They used to work together",
+      "They are brothers",
+      "They were at school together"
+     ],
+     "a": "They used to work together"
+    },
+    {
+     "t": "choice",
+     "q": "Who cooked?",
+     "o": [
+      "Àdùkẹ́'s mother",
+      "Àdùkẹ́",
+      "Tọ́lá"
+     ],
+     "a": "Àdùkẹ́'s mother"
+    },
+    {
+     "t": "choice",
+     "q": "“Ọmọ ta ni ọ́?” asks…",
+     "o": [
+      "Whose child are you?",
+      "How old are you?",
+      "Where is your child?"
+     ],
+     "a": "Whose child are you?"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-party",
+   "level": "B1",
+   "title": "At an owambe",
+   "titleYo": "Níbi àríyá",
+   "scenario": "Bíọ́dún arrives at Mr Adéwálé's sixtieth birthday party in Lagos. Live band, matching outfits, a lot of food.",
+   "after": [
+    "d-visit",
+    "clothing"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Bíọ́dún",
+     "role": "a guest",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ṣadé",
+     "role": "her friend",
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Ọ̀gbẹ́ni Adéwálé",
+     "role": "the celebrant",
+     "sixty today": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "Bíọ́dún! O ti dé! Aṣọ rẹ dára o!",
+     "en": "Bíọ́dún! You made it! Your outfit is gorgeous!",
+     "gloss": "Bíọ́dún you PERF arrive cloth your be.good PART",
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-party-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "O ṣé! Ìwọ náà rẹwà gan-an. Ṣé aṣọ ẹbí nìyẹn?",
+     "en": "Thanks! You look lovely too. Is that the party fabric?",
+     "gloss": "you thank you.EMPH too be.beautiful really Q cloth family that.is",
+     "notes": "aṣọ ẹbí: the fabric everyone close to the celebrant wears.",
+     "grammar": [
+      "g-emphatic"
+     ],
+     "id": "d-party-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bẹ́ẹ̀ ni. Gbogbo wa ló wọ ankara aláwọ̀ ewé.",
+     "en": "Yes. We're all in green ankara.",
+     "gloss": "so FOC all we FOC.3SG wear ankara of.colour leaf",
+     "id": "d-party-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ibo ni Ọ̀gbẹ́ni Adéwálé wà? Mo fẹ́ kí wọn.",
+     "en": "Where's Mr Adéwálé? I want to greet him.",
+     "gloss": "where FOC Mr Adéwálé be.at I want greet them",
+     "key": true,
+     "notes": "Greet the celebrant first.",
+     "grammar": [
+      "g-questions-1"
+     ],
+     "id": "d-party-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Wọ́n wà níbẹ̀ yẹn, lẹ́gbẹ̀ẹ́ àwọn onílù.",
+     "en": "He's over there, by the drummers.",
+     "gloss": "3PL.HON be.at there that beside PL drummer",
+     "grammar": [
+      "g-location"
+     ],
+     "id": "d-party-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ kú ọjọ́ ìbí o, sà! Ẹ kú ìnáwó!",
+     "en": "Happy birthday, sir! Well done on the party!",
+     "gloss": "you.HON greet day birth PART sir you.HON greet spending",
+     "key": true,
+     "notes": "Ẹ kú ìnáwó, “greetings for the spending”, congratulates the hosts.",
+     "id": "d-party-l6",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "O ṣé o, ọmọ mi. Ẹ̀mí rẹ á gùn.",
+     "en": "Thank you, my dear. You'll live long.",
+     "gloss": "you thank PART child my life your FUT be.long",
+     "notes": "Elders bless the young as they thank them.",
+     "id": "d-party-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Àmín! Ọlọ́run á fún yín ní ẹ̀mí gígùn.",
+     "en": "Amen! God will give you long life.",
+     "gloss": "amen God FUT give you.HON OBJ life long",
+     "key": true,
+     "grammar": [
+      "g-future",
+      "g-qualifiers"
+     ],
+     "id": "d-party-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Àṣẹ! Ẹ lọ jẹun, ẹ lọ jó. Ìrẹsì «jollof» wà, àmàlà wà.",
+     "en": "Amen! Go and eat, go and dance. There's jollof rice, there's amala.",
+     "gloss": "so.be.it you.PL go eat you.PL go dance rice jollof be.there amala be.there",
+     "real": [
+      "code-switch"
+     ],
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-party-l9",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Bíọ́dún, jẹ́ ká lọ jó! Orin yìí dùn gan-an.",
+     "en": "Bíọ́dún, let's dance! This music is great.",
+     "gloss": "Bíọ́dún let we go dance song this be.sweet really",
+     "grammar": [
+      "g-imperative"
+     ],
+     "id": "d-party-l10",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó yá! Ṣùgbọ́n jẹ́ kí n kọ́kọ́ jẹun díẹ̀.",
+     "en": "Let's! But let me eat a little first.",
+     "gloss": "it be.ready but let that I first eat little",
+     "key": true,
+     "notes": "kọ́kọ́ “first” comes before the verb.",
+     "id": "d-party-l11",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Háà, ìwọ àti oúnjẹ! Ó dáa, jẹ́ ká jẹun ná.",
+     "en": "Ha, you and food! Fine, let's eat first.",
+     "gloss": "ah you.EMPH and food it good let we eat first",
+     "notes": "Friendly teasing. ná “first, for now”.",
+     "real": [
+      "contraction"
+     ],
+     "id": "d-party-l12",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "An owambe ({àríyá}) is a big Yoruba party: live jùjú or fújì band, matching {aṣọ ẹbí}, food for everyone who turns up.",
+    "Greet and congratulate the celebrant before anything else: {Ẹ kú ọjọ́ ìbí}, {Ẹ kú ìnáwó}.",
+    "Blessings go back and forth; answer {Àmín} or {Àṣẹ}.",
+    "Guests often “spray” money on the celebrant and dancers, pressing notes onto their foreheads, to honour them."
+   ],
+   "real": [
+    "Food names like «jollof» stay English. {Ó dáa} is the contracted {Ó dára}."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What colour is the party fabric?",
+     "o": [
+      "Green",
+      "Red",
+      "Blue"
+     ],
+     "a": "Green"
+    },
+    {
+     "t": "choice",
+     "q": "What does “Ẹ kú ìnáwó” congratulate?",
+     "o": [
+      "The hosts, for putting on the party",
+      "The band, for playing well",
+      "The guests, for coming"
+     ],
+     "a": "The hosts, for putting on the party"
+    },
+    {
+     "t": "choice",
+     "q": "What does Mr Adéwálé wish Bíọ́dún?",
+     "o": [
+      "Long life",
+      "A good husband",
+      "Plenty of money"
+     ],
+     "a": "Long life"
+    },
+    {
+     "t": "choice",
+     "q": "What does Bíọ́dún want to do before dancing?",
+     "o": [
+      "Eat",
+      "Change clothes",
+      "Greet the band"
+     ],
+     "a": "Eat"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-condolence",
+   "level": "B1",
+   "title": "Condolences and congratulations",
+   "titleYo": "Ẹ kú ọ̀fọ̀, ẹ kú oríire",
+   "scenario": "Two visits. First Túndé visits Mrs Ọlọ́fin, whose mother has died. A week later he congratulates his friend Fúnmi on her new baby.",
+   "after": [
+    "greetings",
+    "d-visit"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Túndé",
+     "role": "a young man",
+     "register": "respectful"
+    },
+    {
+     "id": "B",
+     "name": "Ìyáàfin Ọlọ́fin",
+     "role": "an older neighbour in mourning",
+     "register": "familiar"
+    },
+    {
+     "id": "C",
+     "name": "Fúnmi",
+     "role": "his friend",
+     "a new mother": null,
+     "register": "familiar"
+    }
+   ],
+   "lines": [
+    {
+     "who": "A",
+     "yo": "Ẹ kú ọ̀fọ̀ o, mà.",
+     "en": "My condolences, ma'am.",
+     "gloss": "you.HON greet mourning PART ma'am",
+     "key": true,
+     "id": "d-condolence-l1",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "O ṣé o, Túndé. O ṣé tí o wá.",
+     "en": "Thank you, Túndé. Thank you for coming.",
+     "gloss": "you thank PART Túndé you thank REL you come",
+     "id": "d-condolence-l2",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọlọ́run á tù yín nínú. Ọlọ́run á tẹ́ ìyá yín sí afẹ́fẹ́ rere.",
+     "en": "God will comfort you. May God rest your mother in peace.",
+     "gloss": "God FUT console you.HON inside God FUT lay mother your.HON to air good",
+     "key": true,
+     "notes": "The usual prayer for the dead: literally “God will lay them in good air”.",
+     "id": "d-condolence-l3",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Àmín. Wọ́n gbé ayé dáadáa; wọ́n lò ju ọgọ́rin ọdún lọ.",
+     "en": "Amen. She lived a good life; she lived past eighty.",
+     "gloss": "amen 3PL.HON live world well 3PL.HON spend exceed eighty year go",
+     "notes": "ju … lọ is “more than”.",
+     "grammar": [
+      "g-comparison"
+     ],
+     "id": "d-condolence-l4",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìsinmi ni fún wọn. Ìgbà wo ni ìsìnkú?",
+     "en": "She is at rest. When is the funeral?",
+     "gloss": "rest FOC for them time which FOC funeral",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "id": "d-condolence-l5",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ọjọ́ Àbámẹ́ta tó ń bọ̀. Ẹ jọ̀ọ́, ẹ wá.",
+     "en": "Next Saturday. Please come, all of you.",
+     "gloss": "day Saturday REL PROG come you.PL please you.PL come",
+     "notes": "ẹ here is plural: Túndé and his family.",
+     "id": "d-condolence-l6",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "A ó wá, mà. Ọlọ́run á fún yín ní agbára.",
+     "en": "We'll come, ma'am. God give you strength.",
+     "gloss": "we FUT come ma'am God FUT give you.HON OBJ strength",
+     "key": true,
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-condolence-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Fúnmi! Mo gbọ́ pé o ti bímọ! Ẹ kú oríire o!",
+     "en": "Fúnmi! I heard you've had the baby! Congratulations!",
+     "gloss": "Fúnmi I hear that you PERF bear.child you.PL greet good.fortune PART",
+     "key": true,
+     "notes": "Ẹ (plural) congratulates her and her family together.",
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-condolence-l8",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "O ṣé o! Ọmọkùnrin ni.",
+     "en": "Thank you! It's a boy.",
+     "gloss": "you thank PART boy FOC",
+     "id": "d-condolence-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ẹ kú ọwọ́ lómi o! Ìgbà wo ni ìkómọjáde?",
+     "en": "Well done, new mum! When's the naming ceremony?",
+     "gloss": "you.PL greet hand in.water PART time which FOC naming",
+     "notes": "Ẹ kú ọwọ́ lómi, literally “greetings, hands in the water”, is said to a new mother busy bathing her baby.",
+     "grammar": [
+      "g-questions-2"
+     ],
+     "verify": true,
+     "id": "d-condolence-l10",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Ọjọ́ kẹjọ ni, lọ́jọ́ Ajé.",
+     "en": "On the eighth day, Monday.",
+     "gloss": "day eighth FOC on.day Monday",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-condolence-l11",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Màá wá. Ọmọ náà á dàgbà, á sì gbọ́n!",
+     "en": "I'll be there. The child will grow up, and grow up wise!",
+     "gloss": "I.FUT come child the FUT grow FUT and be.wise",
+     "key": true,
+     "grammar": [
+      "g-future"
+     ],
+     "id": "d-condolence-l12",
+     "audio": null
+    },
+    {
+     "who": "C",
+     "yo": "Àmín o!",
+     "en": "Amen!",
+     "gloss": "amen PART",
+     "id": "d-condolence-l13",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Yoruba greets people for their circumstances, sad and happy: {Ẹ kú ọ̀fọ̀} for a loss, {Ẹ kú oríire} for good fortune.",
+    "A condolence visit is a duty. Say little, pray, and ask about the funeral.",
+    "The death of someone very old is mourned and also celebrated as the end of a full life.",
+    "A baby's naming ceremony ({ìkómọjáde}, also {ìsọmọlórúkọ}) is usually on the eighth day. Bring a gift; expect prayers and food."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "What does Túndé say first to Mrs Ọlọ́fin?",
+     "o": [
+      "Ẹ kú ọ̀fọ̀",
+      "Ẹ kú oríire",
+      "Ẹ kú ìnáwó"
+     ],
+     "a": "Ẹ kú ọ̀fọ̀"
+    },
+    {
+     "t": "choice",
+     "q": "How old was Mrs Ọlọ́fin's mother?",
+     "o": [
+      "Over eighty",
+      "Over sixty",
+      "Over a hundred"
+     ],
+     "a": "Over eighty"
+    },
+    {
+     "t": "choice",
+     "q": "When is the naming ceremony?",
+     "o": [
+      "On the eighth day, Monday",
+      "Next Saturday",
+      "Tomorrow"
+     ],
+     "a": "On the eighth day, Monday"
+    },
+    {
+     "t": "choice",
+     "q": "What does Túndé wish the baby?",
+     "o": [
+      "To grow up and be wise",
+      "To be rich",
+      "To travel abroad"
+     ],
+     "a": "To grow up and be wise"
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "d-work",
+   "level": "B1",
+   "title": "Monday at the office",
+   "titleYo": "Ọjọ́ Ajé níbi iṣẹ́",
+   "scenario": "A Lagos office on a Monday morning. Kẹ́hìndé's manager asks about a report. Office Yoruba is full of English.",
+   "after": [
+    "work",
+    "g-aspect-1"
+   ],
+   "cast": [
+    {
+     "id": "A",
+     "name": "Ọ̀gbẹ́ni Ọlálékan",
+     "role": "the manager",
+     "register": "familiar"
+    },
+    {
+     "id": "B",
+     "name": "Kẹ́hìndé",
+     "role": "a junior colleague",
+     "register": "respectful"
+    }
+   ],
+   "lines": [
+    {
+     "who": "B",
+     "yo": "Ẹ káàárọ̀ sà.",
+     "en": "Good morning, sir.",
+     "gloss": "you.HON greet.morning sir",
+     "key": true,
+     "id": "d-work-l1",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Káàárọ̀, Kẹ́hìndé. Ṣé o ti parí «report» yẹn?",
+     "en": "Morning, Kẹ́hìndé. Have you finished that report?",
+     "gloss": "greet.morning Kẹ́hìndé Q you PERF finish report that",
+     "real": [
+      "code-switch"
+     ],
+     "grammar": [
+      "g-aspect-1"
+     ],
+     "id": "d-work-l2",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Mo ti fẹ́rẹ̀ parí i, sà. Ó ku apá kan.",
+     "en": "I've nearly finished it, sir. One section is left.",
+     "gloss": "I PERF almost finish 3SG sir it remain part one",
+     "key": true,
+     "notes": "fẹ́rẹ̀ “almost” goes before the verb.",
+     "id": "d-work-l3",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ìpàdé wà ní aago mẹ́wàá. Mo fẹ́ kí o parí rẹ̀ kí ìpàdé tó bẹ̀rẹ̀.",
+     "en": "There's a meeting at ten. I want you to finish it before the meeting starts.",
+     "gloss": "meeting be.there at clock ten I want that you finish it before meeting reach begin",
+     "grammar": [
+      "g-numbers-2"
+     ],
+     "id": "d-work-l4",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò sí wàhálà sà. Màá fi ránṣẹ́ sí yín ní aago mẹ́sàn-án ààbọ̀.",
+     "en": "No problem, sir. I'll send it to you at half past nine.",
+     "gloss": "NEG be.there trouble sir I.FUT put send to you.HON at clock nine half",
+     "key": true,
+     "grammar": [
+      "g-future",
+      "g-numbers-2"
+     ],
+     "id": "d-work-l5",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ó dáa. Ṣé Túnjí ti dé?",
+     "en": "Good. Has Túnjí arrived?",
+     "gloss": "it good Q Túnjí PERF arrive",
+     "id": "d-work-l6",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Kò tíì dé sà. Ó pè pé «traffic» ti dá òun dúró.",
+     "en": "Not yet, sir. He called to say traffic has held him up.",
+     "gloss": "NEG yet arrive sir 3SG call that traffic PERF hold LOG stop",
+     "notes": "òun refers back to the person who said it (Túnjí), not to Kẹ́hìndé.",
+     "real": [
+      "code-switch"
+     ],
+     "grammar": [
+      "g-negation-1",
+      "g-reported"
+     ],
+     "id": "d-work-l7",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Ọ̀rọ̀ Èkó nìyẹn! Ó dáa, sọ fún un pé kí ó wá tààrà sí ìpàdé.",
+     "en": "That's Lagos for you! OK, tell him to come straight to the meeting.",
+     "gloss": "matter Lagos that.is it good say to him that he come straight to meeting",
+     "key": true,
+     "grammar": [
+      "g-reported"
+     ],
+     "id": "d-work-l8",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ó dáa sà. Ṣé kí n gbé tíì wá fún yín?",
+     "en": "Will do, sir. Shall I bring you some tea?",
+     "gloss": "it good sir Q that I carry tea come for you.HON",
+     "grammar": [
+      "g-serial"
+     ],
+     "id": "d-work-l9",
+     "audio": null
+    },
+    {
+     "who": "A",
+     "yo": "Rárá, o ṣé. O kú iṣẹ́ o.",
+     "en": "No, thanks. Keep up the good work.",
+     "gloss": "no you thank you greet work PART",
+     "notes": "The familiar O kú iṣẹ́ from a senior to a junior.",
+     "id": "d-work-l10",
+     "audio": null
+    },
+    {
+     "who": "B",
+     "yo": "Ẹ ṣé sà.",
+     "en": "Thank you, sir.",
+     "gloss": "you.HON thank sir",
+     "key": true,
+     "id": "d-work-l11",
+     "audio": null
+    }
+   ],
+   "culture": [
+    "Juniors use {ẹ} and {sà} / {mà} to seniors at work; seniors use {o}. Age and position both count.",
+    "{Ẹ kú iṣẹ́} is said all day at work, in both directions."
+   ],
+   "real": [
+    "Office Yoruba is full of English: «report», «meeting», «traffic». This is normal Lagos speech, not “bad Yoruba”.",
+    "{Ọ̀rọ̀ Èkó nìyẹn}, “that's Lagos talk”, is a common sigh about the city."
+   ],
+   "quiz": [
+    {
+     "t": "choice",
+     "q": "When is the meeting?",
+     "o": [
+      "At ten",
+      "At half past nine",
+      "At two"
+     ],
+     "a": "At ten"
+    },
+    {
+     "t": "choice",
+     "q": "When will Kẹ́hìndé send the report?",
+     "o": [
+      "At half past nine",
+      "At ten",
+      "Tomorrow"
+     ],
+     "a": "At half past nine"
+    },
+    {
+     "t": "choice",
+     "q": "Why is Túnjí late?",
+     "o": [
+      "Traffic",
+      "He is ill",
+      "He overslept"
+     ],
+     "a": "Traffic"
+    },
+    {
+     "t": "choice",
+     "q": "In “Ó pè pé traffic ti dá òun dúró”, who does òun refer to?",
+     "o": [
+      "Túnjí",
+      "Kẹ́hìndé",
+      "The manager"
+     ],
+     "a": "Túnjí"
+    }
+   ],
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,1260 @@
+{
+ "kind": "culture",
+ "lessons": [
+  {
+   "id": "c-greetings",
+   "level": "A1",
+   "title": "Greetings and posture",
+   "titleYo": "Ìkíni àti ìtẹríba",
+   "summary": "Why greeting matters so much, who greets first, how to stand (or kneel), and a greeting for every situation.",
+   "after": [
+    "greetings"
+   ],
+   "blocks": [
+    {
+     "p": "In Yoruba culture, greeting is not small talk you can skip. How you greet shows how you were raised. Someone who walks past an elder without greeting is judged harshly, and good greeting is one of the marks of an {ọmọlúàbí}, a person of good character."
+    },
+    {
+     "h": "Who greets first"
+    },
+    {
+     "list": [
+      "The younger person greets the older person, always.",
+      "The person arriving greets the people already there.",
+      "The person passing greets the people sitting ({Ẹ kú ìjókòó}).",
+      "On the phone or by message, still greet before you get to the point."
+     ]
+    },
+    {
+     "h": "Posture"
+    },
+    {
+     "table": {
+      "head": [
+       "Who",
+       "What they do",
+       "Yoruba"
+      ],
+      "rows": [
+       [
+        "young men",
+        "bow; for parents, in-laws, royalty and very senior elders, prostrate full-length or touch the ground",
+        "{dọ̀bálẹ̀}"
+       ],
+       [
+        "young women",
+        "kneel on one or both knees, or curtsy deeply",
+        "{kúnlẹ̀}"
+       ],
+       [
+        "the elder",
+        "answers, blesses, and tells you to get up",
+        "{Dìde}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "In cities many young men do a quick half-prostration: bending low and touching the ground with the fingertips. The deeper the bow, the more respect it shows. Take your hands out of your pockets, take off a cap if you are wearing one, and give and receive things with the right hand, or with both hands."
+    },
+    {
+     "warn": "Avoid the left hand for giving, receiving, eating or pointing. It is traditionally considered disrespectful."
+    },
+    {
+     "h": "A greeting for every time of day"
+    },
+    {
+     "table": {
+      "head": [
+       "Greeting",
+       "When",
+       "Familiar form"
+      ],
+      "rows": [
+       [
+        "{Ẹ káàárọ̀}",
+        "morning, until about noon",
+        "{Káàárọ̀}"
+       ],
+       [
+        "{Ẹ káàsán}",
+        "afternoon, noon to about four",
+        "{Káàsán}"
+       ],
+       [
+        "{Ẹ kúùrọ̀lẹ́}",
+        "early evening, about four to seven",
+        "{Kúùrọ̀lẹ́}"
+       ],
+       [
+        "{Ẹ káalẹ́}",
+        "after dark",
+        "{Káalẹ́}"
+       ],
+       [
+        "{Ó dàárọ̀}",
+        "good night (until morning)",
+        "{Ó dàárọ̀}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "A greeting for every situation"
+    },
+    {
+     "p": "{Ẹ kú} + a noun greets people for what they are doing or going through. It works for the good, the bad and the merely sweaty."
+    },
+    {
+     "table": {
+      "head": [
+       "Greeting",
+       "To someone who is…"
+      ],
+      "rows": [
+       [
+        "{Ẹ kú iṣẹ́}",
+        "working"
+       ],
+       [
+        "{Ẹ kú ọjà}",
+        "trading in the market"
+       ],
+       [
+        "{Ẹ kú ilé} / {Ẹ kúlé}",
+        "at home (said as you arrive)"
+       ],
+       [
+        "{Ẹ kú àbọ̀} / {Ẹ káàbọ̀}",
+        "arriving: welcome"
+       ],
+       [
+        "{Ẹ kú ìrìnàjò}",
+        "back from a journey"
+       ],
+       [
+        "{Ẹ kú ìjókòó}",
+        "sitting together"
+       ],
+       [
+        "{Ẹ kú òjò} · {Ẹ kú ooru} · {Ẹ kú òtútù}",
+        "out in the rain, the heat, the cold"
+       ],
+       [
+        "{Ẹ kú ọdún}",
+        "celebrating a festival or the New Year"
+       ],
+       [
+        "{Ẹ kú oríire}",
+        "enjoying good fortune: a birth, a new job"
+       ],
+       [
+        "{Ẹ kú àṣeyọrí}",
+        "celebrating a success"
+       ],
+       [
+        "{Ẹ kú ìnáwó}",
+        "hosting a celebration"
+       ],
+       [
+        "{Ẹ kú ọ̀fọ̀}",
+        "mourning"
+       ],
+       [
+        "{Ẹ kú àìsàn}",
+        "ill, or caring for someone ill"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "{Ẹ ṣé} (thank you) is always a safe reply to an {ẹ kú} greeting. Elders often answer with a blessing; reply to that with {Àmín} or {Àṣẹ}."
+    },
+    {
+     "words": [
+      {
+       "yo": "ìkíni",
+       "en": "greeting",
+       "id": "c-greetings-w1"
+      },
+      {
+       "yo": "dọ̀bálẹ̀",
+       "en": "prostrate (to greet)",
+       "id": "c-greetings-w2"
+      },
+      {
+       "yo": "kúnlẹ̀",
+       "en": "kneel",
+       "id": "c-greetings-w3"
+      },
+      {
+       "yo": "ọ̀wọ̀",
+       "en": "respect",
+       "id": "c-greetings-w4"
+      },
+      {
+       "yo": "ìtẹríba",
+       "en": "humility, deference",
+       "id": "c-greetings-w5"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "You arrive at a friend's house and her grandfather is sitting outside. Who should greet first?",
+     "o": [
+      "You",
+      "The grandfather",
+      "Whoever speaks first"
+     ],
+     "a": "You"
+    },
+    {
+     "t": "choice",
+     "q": "How does a young woman traditionally greet an elder?",
+     "o": [
+      "She kneels or curtsies (kúnlẹ̀)",
+      "She prostrates (dọ̀bálẹ̀)",
+      "She waves"
+     ],
+     "a": "She kneels or curtsies (kúnlẹ̀)"
+    },
+    {
+     "t": "choice",
+     "q": "Your neighbour is out in the rain. You say…",
+     "o": [
+      "Ẹ kú òjò",
+      "Ẹ kú ọ̀fọ̀",
+      "Ẹ kú ọjà"
+     ],
+     "a": "Ẹ kú òjò"
+    },
+    {
+     "t": "choice",
+     "q": "Which hand should you avoid for giving and receiving?",
+     "o": [
+      "The left",
+      "The right",
+      "Neither"
+     ],
+     "a": "The left"
+    },
+    {
+     "t": "choice",
+     "q": "It's 5 p.m. You greet an older colleague with…",
+     "o": [
+      "Ẹ kúùrọ̀lẹ́",
+      "Ẹ káàárọ̀",
+      "Ó dàárọ̀"
+     ],
+     "a": "Ẹ kúùrọ̀lẹ́"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-respect",
+   "level": "A2",
+   "title": "Age and respect in the language",
+   "titleYo": "Ọjọ́ orí àti ọ̀wọ̀",
+   "summary": "Seniority organises Yoruba social life, and the grammar shows it. Titles, pronouns, names and everyday behaviour.",
+   "after": [
+    "c-greetings",
+    "g-subj-pron"
+   ],
+   "blocks": [
+    {
+     "p": "Yoruba society is ordered by seniority, and even a year or two matters. That is why the words for siblings are {ẹ̀gbọ́n} (older) and {àbúrò} (younger) rather than brother and sister. Respect for those older than you is built into the grammar, the vocabulary and daily behaviour."
+    },
+    {
+     "h": "In the grammar"
+    },
+    {
+     "table": {
+      "head": [
+       "Plain",
+       "Respectful",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{o} you",
+        "{ẹ}",
+        "{Ṣé o ti jẹun?} → {Ṣé ẹ ti jẹun?}"
+       ],
+       [
+        "{ó} he/she",
+        "{wọ́n}",
+        "{Bàbá ti dé. Ó ti dé.} → {Wọ́n ti dé.}"
+       ],
+       [
+        "{rẹ} your",
+        "{yín}",
+        "{orúkọ rẹ} → {orúkọ yín}"
+       ],
+       [
+        "{rẹ̀} his/her",
+        "{wọn}",
+        "{ilé rẹ̀} → {ilé wọn}"
+       ],
+       [
+        "{ìwọ}",
+        "{ẹ̀yin}",
+        "{Ìwọ ńkọ́?} → {Ẹ̀yin ńkọ́?}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Mixing them is a common learner mistake: once you choose {ẹ} for someone, keep using it, including in commands ({Ẹ jókòó}) and possessives ({orúkọ yín})."
+    },
+    {
+     "h": "Names and titles"
+    },
+    {
+     "list": [
+      "Don't call someone older by their first name alone. Use a title: {Bàbá}, {Ìyá}, {Ọ̀gbẹ́ni} (Mr), {Ìyáàfin} (Mrs), {sà}, {mà}, or {ẹ̀gbọ́n mi} for an older sibling or cousin.",
+      "Adults are often called after their first child: {Ìyá Túndé}, {Bàbá Bọ́lá}.",
+      "In cities, any older woman may be {Àǹtí} (aunty) and any older man {Bùrọ̀dá} or uncle, related or not.",
+      "Traditionally, a wife avoids calling her husband's relatives by their names, even the younger ones, and uses pet names or titles instead."
+     ]
+    },
+    {
+     "h": "In behaviour"
+    },
+    {
+     "list": [
+      "The younger person carries the bags, fetches things, opens the door and runs errands.",
+      "Don't interrupt an elder, and don't contradict one bluntly in public.",
+      "At a meal, wait for the elders to start.",
+      "Don't sit while an elder is left standing; offer your seat.",
+      "Give and receive with the right hand, or both hands."
+     ]
+    },
+    {
+     "note": "Respect runs both ways. Elders are expected to guide, protect and provide for the young, and a proverb like [[pv-agba-ki-i-wa-loja|Àgbà kì í wà lọ́jà…]] reminds them of that duty."
+    },
+    {
+     "ex": [
+      {
+       "yo": "Ṣé ẹ ti jẹun, mà?",
+       "gloss": "Q you.HON PERF eat ma'am",
+       "en": "Have you eaten, ma'am?",
+       "id": "c-respect-x1"
+      },
+      {
+       "yo": "Ẹ jọ̀ọ́, ẹ jókòó síbí.",
+       "gloss": "you.HON please you.HON sit to.here",
+       "en": "Please sit here.",
+       "id": "c-respect-x2"
+      },
+      {
+       "yo": "Ìyá mi kò sí nílé; wọ́n lọ sọ́jà.",
+       "gloss": "mother my NEG be.at at.home 3PL.HON go to.market",
+       "en": "My mother isn't home; she has gone to the market.",
+       "id": "c-respect-x3"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Talking about your grandmother: “She is asleep.”",
+     "o": [
+      "Wọ́n ti sùn.",
+      "Ó ti sùn.",
+      "Ìwọ ti sùn."
+     ],
+     "a": "Wọ́n ti sùn."
+    },
+    {
+     "t": "choice",
+     "q": "You've started using ẹ with your neighbour. What's “your house” for her?",
+     "o": [
+      "ilé yín",
+      "ilé rẹ",
+      "ilé rẹ̀"
+     ],
+     "a": "ilé yín"
+    },
+    {
+     "t": "choice",
+     "q": "Which is NOT a respectful way to address an older woman?",
+     "o": [
+      "Her first name alone",
+      "Mà",
+      "Ìyá + her child's name"
+     ],
+     "a": "Her first name alone"
+    },
+    {
+     "t": "choice",
+     "q": "Why are the sibling words ẹ̀gbọ́n and àbúrò rather than brother and sister?",
+     "o": [
+      "Seniority by age matters more than gender",
+      "Yoruba has no gender words",
+      "They are loanwords"
+     ],
+     "a": "Seniority by age matters more than gender"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-names",
+   "level": "B1",
+   "title": "Names, naming ceremonies and oríkì",
+   "titleYo": "Orúkọ, ìsọmọlórúkọ àti oríkì",
+   "summary": "Yoruba names are sentences with meaning. How they are chosen, what the ceremony involves, and the praise poetry behind them.",
+   "after": [
+    "c-respect"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Gbogbo orúkọ Yorùbá ló ní ìtumọ̀.",
+      "en": "Every Yoruba name has a meaning."
+     }
+    },
+    {
+     "p": "A Yoruba name is usually a short sentence: {Olúwaṣeun} “God has done it”, {Ayọ̀délé} “joy has come home”, {Adéwálé} “the crown has come home”. Parents choose names to record the circumstances of the birth, the family's history, their faith, or their hopes for the child. Most people have several names."
+    },
+    {
+     "h": "Three kinds of name"
+    },
+    {
+     "table": {
+      "head": [
+       "Kind",
+       "Meaning",
+       "Examples"
+      ],
+      "rows": [
+       [
+        "{àmútọ̀runwá}",
+        "“brought from heaven”: names given by the circumstances of birth",
+        "{Táíwò} and {Kẹ́hìndé} (twins), {Ìdòwú} (the child after twins), {Òjó} (a boy born with the cord round his neck), {Babátúndé} “father has returned” (born soon after a grandfather died)"
+       ],
+       [
+        "{àbísọ}",
+        "names the family chooses",
+        "{Olúwafẹ́mi} “God loves me”, {Fọláṣadé} “honour makes a crown”, {Oyèwọlé} “a title has come into the house”"
+       ],
+       [
+        "{oríkì}",
+        "short praise names expressing hopes or affection",
+        "{Àdùkẹ́}, {Àyìnkẹ́}, {Àkànbí}, {Àlàbí}, {Àjàní}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "What the first part tells you"
+    },
+    {
+     "p": "The beginning of a name often shows the family's background: {Adé-} (crown) suggests a royal family, {Oyè-} (title) a chieftaincy family, {Olú-} or {Olúwa-} (lord, God) is common across faiths, {Ògún-} links to the òrìṣà of iron, {Ifá-} or {Fá-} to Ifá, and {Ọ̀ṣun-} to the river òrìṣà."
+    },
+    {
+     "h": "The naming ceremony"
+    },
+    {
+     "p": "The naming ceremony, {ìsọmọlórúkọ} (also {ìkómọjáde}, “bringing the child out”), is usually held on the eighth day after birth. Traditionally it was the seventh day for a girl and the ninth for a boy. An elder announces the names and prays over the child. In the traditional rite, small symbolic things are touched to the baby's lips or tasted by the family, each with a prayer, for example:"
+    },
+    {
+     "table": {
+      "head": [
+       "Item",
+       "Prayer it carries"
+      ],
+      "rows": [
+       [
+        "{omi} water",
+        "the child will never lack, never thirst"
+       ],
+       [
+        "{oyin} honey",
+        "a sweet life"
+       ],
+       [
+        "{iyọ̀} salt",
+        "a life full of flavour and goodness"
+       ],
+       [
+        "{obì} kola nut",
+        "to ward off misfortune"
+       ],
+       [
+        "{orógbó} bitter kola",
+        "long life"
+       ],
+       [
+        "{epo pupa} palm oil",
+        "a smooth, easy life"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Details vary between families, towns and faiths; Christian and Muslim families hold their own versions with prayers and readings. Guests bring gifts, money is given, and there is food."
+    },
+    {
+     "h": "Oríkì — praise poetry"
+    },
+    {
+     "p": "Beyond the short praise name, {oríkì} is a whole art form: chanted praise poetry for a person or a lineage ({oríkì orílẹ̀}), recalling ancestors, deeds and qualities. Mothers chant a child's oríkì to praise or soothe them, griots and drummers perform oríkì at ceremonies, and hearing your oríkì is deeply moving. You will meet it again at C1."
+    },
+    {
+     "words": [
+      {
+       "yo": "orúkọ",
+       "en": "name",
+       "id": "c-names-w1"
+      },
+      {
+       "yo": "ìsọmọlórúkọ",
+       "en": "naming ceremony",
+       "id": "c-names-w2"
+      },
+      {
+       "yo": "Táíwò",
+       "en": "first-born twin",
+       "id": "c-names-w3"
+      },
+      {
+       "yo": "Kẹ́hìndé",
+       "en": "second-born twin (the senior)",
+       "id": "c-names-w4"
+      },
+      {
+       "yo": "Ìdòwú",
+       "en": "child born after twins",
+       "id": "c-names-w5"
+      },
+      {
+       "yo": "Babátúndé",
+       "en": "“father has returned”",
+       "id": "c-names-w6"
+      },
+      {
+       "yo": "Yétúndé",
+       "en": "“mother has returned”",
+       "id": "c-names-w7"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which name is given by the circumstances of birth (àmútọ̀runwá)?",
+     "o": [
+      "Kẹ́hìndé",
+      "Olúwafẹ́mi",
+      "Àdùkẹ́"
+     ],
+     "a": "Kẹ́hìndé"
+    },
+    {
+     "t": "choice",
+     "q": "A name beginning with Adé- suggests…",
+     "o": [
+      "a royal family",
+      "a hunting family",
+      "a twin"
+     ],
+     "a": "a royal family"
+    },
+    {
+     "t": "choice",
+     "q": "On which day is a naming ceremony usually held today?",
+     "o": [
+      "The eighth day",
+      "The first day",
+      "After one month"
+     ],
+     "a": "The eighth day"
+    },
+    {
+     "t": "choice",
+     "q": "What does honey (oyin) carry a prayer for?",
+     "o": [
+      "A sweet life",
+      "Long life",
+      "Many children"
+     ],
+     "a": "A sweet life"
+    },
+    {
+     "t": "choice",
+     "q": "Which twin is considered the senior?",
+     "o": [
+      "Kẹ́hìndé, the second-born",
+      "Táíwò, the first-born",
+      "Neither"
+     ],
+     "a": "Kẹ́hìndé, the second-born",
+     "x": "Táíwò is said to be sent ahead by Kẹ́hìndé to “taste the world”."
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-food",
+   "level": "A2",
+   "title": "Food culture and festivals",
+   "titleYo": "Àṣà oúnjẹ àti ọdún",
+   "summary": "How meals work, eating etiquette, and the festivals of the Yoruba calendar.",
+   "after": [
+    "food",
+    "c-greetings"
+   ],
+   "blocks": [
+    {
+     "h": "The shape of a meal"
+    },
+    {
+     "p": "Breakfast is often {ẹ̀kọ} (pap) with {àkàrà} (bean fritters), or bread and tea. The main meal is very often a “swallow” ({iyán}, {àmàlà}, {ẹ̀bà}) with soup ({ẹ̀fọ́ rírò}, {ẹ̀gúsí}, {ewédú}) and meat or fish, or a rice dish. Street food and roadside cooking are everywhere."
+    },
+    {
+     "h": "Eating etiquette"
+    },
+    {
+     "list": [
+      "Wash your hands before eating; a bowl of water is often brought to the table.",
+      "Eat a swallow with your right hand. Pinch off a piece, make a small dent, dip it in the soup and swallow it without much chewing.",
+      "Let the elders start first.",
+      "If you pass someone eating, they will usually invite you to join them ({Wá jẹun!}). It's a courtesy; you can decline with thanks.",
+      "Guests are always offered something. Accept at least a drink."
+     ]
+    },
+    {
+     "h": "Festivals"
+    },
+    {
+     "table": {
+      "head": [
+       "Festival",
+       "Where and when",
+       "What it is"
+      ],
+      "rows": [
+       [
+        "{Ọdún Ọ̀ṣun}",
+        "Òṣogbo, every August",
+        "honours Ọ̀ṣun at the sacred grove, a UNESCO World Heritage Site"
+       ],
+       [
+        "{Ọdún Ọlọ́jọ́}",
+        "Ilé-Ifẹ̀, usually October",
+        "honours Ògún and the {Ọọ̀ni} of Ifẹ̀"
+       ],
+       [
+        "{Ẹ̀yọ̀}",
+        "Lagos, on special occasions",
+        "white-robed masquerades of the Adámú Òrìṣà play"
+       ],
+       [
+        "{Egúngún}",
+        "many towns, through the year",
+        "ancestral masquerades"
+       ],
+       [
+        "{Ojúde Ọba}",
+        "Ìjẹ̀bú-Òde, after Eid al-Adha",
+        "age-groups and families parade before the king"
+       ],
+       [
+        "{Ọdún Ìjẹṣu}",
+        "many towns",
+        "the new-yam festival"
+       ],
+       [
+        "{Kérésìmesì}, {Iléyá}, {Ọdún Kékeré}",
+        "everywhere",
+        "Christmas, Eid al-Adha, Eid al-Fitr"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "At any festival, greet people with {Ẹ kú ọdún}. Muslims send meat to Christian neighbours at Iléyá and Christians share food at Christmas; celebrating each other's festivals is normal."
+    },
+    {
+     "words": [
+      {
+       "yo": "ẹ̀fọ́ rírò",
+       "en": "efo riro (rich vegetable stew)",
+       "id": "c-food-w1"
+      },
+      {
+       "yo": "Wá jẹun!",
+       "en": "come and eat! (invitation)",
+       "id": "c-food-w2"
+      },
+      {
+       "yo": "Ẹ kú ọdún",
+       "en": "season's greetings",
+       "id": "c-food-w3"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which hand do you eat àmàlà with?",
+     "o": [
+      "The right",
+      "The left",
+      "Either"
+     ],
+     "a": "The right"
+    },
+    {
+     "t": "choice",
+     "q": "Where is the Ọ̀ṣun festival held?",
+     "o": [
+      "Òṣogbo",
+      "Lagos",
+      "Ìbàdàn"
+     ],
+     "a": "Òṣogbo"
+    },
+    {
+     "t": "choice",
+     "q": "Someone eating says “Wá jẹun!” to you as you pass. This is…",
+     "o": [
+      "a courtesy you may decline with thanks",
+      "an order you must obey",
+      "an insult"
+     ],
+     "a": "a courtesy you may decline with thanks"
+    },
+    {
+     "t": "choice",
+     "q": "What do you say to people at a festival?",
+     "o": [
+      "Ẹ kú ọdún",
+      "Ẹ kú ọ̀fọ̀",
+      "Ẹ kú iṣẹ́"
+     ],
+     "a": "Ẹ kú ọdún"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-religion",
+   "level": "B1",
+   "title": "Yoruba religion and Ifá",
+   "titleYo": "Ẹ̀sìn ìbílẹ̀ àti Ifá",
+   "summary": "Olódùmarè and the òrìṣà, Ifá divination, àṣẹ, and how traditional religion lives alongside Christianity and Islam.",
+   "after": [
+    "religion"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Olódùmarè ni Ọlọ́run Ọba, ẹlẹ́dàá ohun gbogbo.",
+      "en": "Olódùmarè is God Almighty, the creator of all things."
+     }
+    },
+    {
+     "p": "Yoruba traditional religion recognises one supreme God, {Olódùmarè}, who is distant and is approached through the {òrìṣà}: divine powers, many associated with natural forces, crafts or deified ancestors. Practitioners honour them with prayer, song, offerings and festivals."
+    },
+    {
+     "table": {
+      "head": [
+       "Òrìṣà",
+       "Associated with"
+      ],
+      "rows": [
+       [
+        "{Ọbàtálá}",
+        "creation, purity, calm; white cloth"
+       ],
+       [
+        "{Ògún}",
+        "iron, tools, war, roads; honoured by smiths, drivers and mechanics"
+       ],
+       [
+        "{Ṣàngó}",
+        "thunder and lightning; a deified king of Ọ̀yọ́"
+       ],
+       [
+        "{Ọ̀ṣun}",
+        "rivers, fertility, love and sweetness"
+       ],
+       [
+        "{Yemọja}",
+        "the mother of waters"
+       ],
+       [
+        "{Ọ̀rúnmìlà}",
+        "wisdom and Ifá"
+       ],
+       [
+        "{Èṣù}",
+        "the messenger and enforcer, master of crossroads and choices"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "{Èṣù} is not the Devil. Early Bible translations used his name for Satan, a confusion many Yoruba scholars and practitioners have worked to correct. In the traditional system he carries sacrifices and enforces the consequences of choices."
+    },
+    {
+     "h": "Ifá"
+    },
+    {
+     "p": "{Ifá} is a system of divination and a vast body of oral literature. A {babaláwo} (Ifá priest) casts sixteen palm nuts ({ikin}) or a divining chain ({ọ̀pẹ̀lẹ̀}) to arrive at one of 256 signs ({odù}). Each odù has many verses, which the priest recites and interprets for the client's situation. UNESCO recognises the Ifá divination system as part of the intangible cultural heritage of humanity. Ifá verses are a major source of Yoruba proverbs, stories and wisdom."
+    },
+    {
+     "h": "Àṣẹ"
+    },
+    {
+     "p": "{Àṣẹ} is the power that makes things happen: authority, the force behind words and prayers. In everyday speech it is also the answer to a blessing, “so be it”."
+    },
+    {
+     "h": "Religion today"
+    },
+    {
+     "bi": {
+      "yo": "Ọ̀pọ̀lọpọ̀ Yorùbá jẹ́ Kìrìsìtẹ́nì tàbí Mùsùlùmí lónìí.",
+      "en": "Most Yoruba people today are Christian or Muslim."
+     }
+    },
+    {
+     "p": "Christianity and Islam each have millions of Yoruba followers, often in the same family, and traditional practice continues alongside them. Yoruba religion also crossed the Atlantic and lives on in Lucumí (Santería) in Cuba, Candomblé in Brazil and òrìṣà worship in Trinidad and the United States."
+    },
+    {
+     "warn": "Words like “juju” and “fetish” are colonial-era labels that misrepresent the religion. Describe practices in the terms practitioners use."
+    },
+    {
+     "words": [
+      {
+       "yo": "Olódùmarè",
+       "en": "the Supreme Being",
+       "id": "c-religion-w1"
+      },
+      {
+       "yo": "òrìṣà",
+       "en": "deity, divine power",
+       "id": "c-religion-w2"
+      },
+      {
+       "yo": "babaláwo",
+       "en": "Ifá priest",
+       "id": "c-religion-w3"
+      },
+      {
+       "yo": "odù",
+       "en": "one of the 256 signs of Ifá",
+       "id": "c-religion-w4"
+      },
+      {
+       "yo": "àṣẹ",
+       "en": "power, authority; so be it",
+       "id": "c-religion-w5"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "How many odù (signs) are there in Ifá?",
+     "o": [
+      "256",
+      "16",
+      "401"
+     ],
+     "a": "256"
+    },
+    {
+     "t": "choice",
+     "q": "Which òrìṣà is associated with iron, tools and roads?",
+     "o": [
+      "Ògún",
+      "Ọ̀ṣun",
+      "Ọbàtálá"
+     ],
+     "a": "Ògún"
+    },
+    {
+     "t": "choice",
+     "q": "Is Èṣù the Devil?",
+     "o": [
+      "No; that idea comes from early Bible translations",
+      "Yes",
+      "Only in Ìbàdàn"
+     ],
+     "a": "No; that idea comes from early Bible translations"
+    },
+    {
+     "t": "choice",
+     "q": "Where does Yoruba religion survive as Candomblé?",
+     "o": [
+      "Brazil",
+      "Cuba",
+      "Ghana"
+     ],
+     "a": "Brazil"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-drum",
+   "level": "B1",
+   "title": "The talking drum",
+   "titleYo": "Ìlù tí ń sọ̀rọ̀",
+   "summary": "How the dùndún “speaks” by copying tones, and what that tells you about the language.",
+   "after": [
+    "f-minimal",
+    "arts"
+   ],
+   "blocks": [
+    {
+     "p": "The {dùndún} is an hourglass-shaped drum with two heads joined by leather cords. Holding it under one arm, the drummer squeezes the cords to tighten the heads and raise the pitch, and strikes the drum with a curved stick. By moving between pitches, and sliding between them, the drum copies the tones of Yoruba speech."
+    },
+    {
+     "h": "How a drum can speak"
+    },
+    {
+     "p": "Because Yoruba is tonal, the melody of a phrase carries a lot of its meaning. Look at the tone patterns of some common phrases:"
+    },
+    {
+     "table": {
+      "head": [
+       "Phrase",
+       "Tones",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{Ẹ káàbọ̀}",
+        "M H-L-L",
+        "welcome"
+       ],
+       [
+        "{Ọlọ́run}",
+        "M-H-M",
+        "God"
+       ],
+       [
+        "{Ẹ kú ìnáwó}",
+        "M H L-H-H",
+        "well done on the celebration"
+       ],
+       [
+        "{Ó dàbọ̀}",
+        "H L-L",
+        "goodbye"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "A single short word is ambiguous on the drum (M-M could be {ọkọ}, {ọmọ}, {aṣọ}…), so drummers use longer, fixed phrases: greetings, proverbs and {oríkì}. Listeners who know the language and the occasion fill in the words. At a party the drummer may “call” a guest by drumming their oríkì, and the guest answers by dancing and spraying money."
+    },
+    {
+     "h": "The family of drums"
+    },
+    {
+     "list": [
+      "{dùndún}: the talking drum. In an ensemble the lead drum is the {ìyá ìlù}, “mother drum”.",
+      "{gángan}: a smaller talking drum.",
+      "{bàtá}: the drums of Ṣàngó, which also speak, in a sharper, more percussive way."
+     ]
+    },
+    {
+     "real": "This is why you've been drilling minimal sets. The drum makes vivid something true of every sentence: if you say the right consonants and vowels on the wrong tones, you are saying something else."
+    },
+    {
+     "words": [
+      {
+       "yo": "dùndún",
+       "en": "talking drum",
+       "id": "c-drum-w1"
+      },
+      {
+       "yo": "gángan",
+       "en": "small talking drum",
+       "id": "c-drum-w2"
+      },
+      {
+       "yo": "onílù",
+       "en": "drummer",
+       "id": "c-drum-w3"
+      },
+      {
+       "yo": "ìyá ìlù",
+       "en": "lead drum (“mother drum”)",
+       "id": "c-drum-w4"
+      }
+     ]
+    }
+   ],
+   "drills": [
+    {
+     "t": "tone",
+     "yo": "Ọlọ́run"
+    },
+    {
+     "t": "tone",
+     "yo": "dùndún"
+    },
+    {
+     "t": "choice",
+     "q": "How does the drummer change the pitch of the dùndún?",
+     "o": [
+      "By squeezing the cords under his arm",
+      "By filling it with water",
+      "By hitting it harder"
+     ],
+     "a": "By squeezing the cords under his arm"
+    },
+    {
+     "t": "choice",
+     "q": "Why do drummers use long fixed phrases rather than single words?",
+     "o": [
+      "Short words are ambiguous: many share a tone pattern",
+      "The drum can only play long notes",
+      "It's more polite"
+     ],
+     "a": "Short words are ambiguous: many share a tone pattern"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-media",
+   "level": "B1",
+   "title": "Film, music and media",
+   "titleYo": "Sinimá, orin àti ìròyìn",
+   "summary": "Where to hear real Yoruba every day, and a plan for using films, music, radio and books to reach C1.",
+   "after": [
+    "arts"
+   ],
+   "blocks": [
+    {
+     "p": "You learn to follow real speech by listening to a lot of it. Yoruba has a huge amount of film, music and broadcast media, much of it easy to find online."
+    },
+    {
+     "h": "Film"
+    },
+    {
+     "p": "Yoruba-language film grew out of the travelling theatre of the mid-20th century (Hubert Ogunde, and Duro Ladipo, whose play {Ọba Kòso} tells the story of Ṣàngó). Today Yoruba Nollywood produces a vast number of films, from village epics full of proverbs to Lagos comedies full of code-switching. Directors such as Tunde Kelani have adapted Yoruba literature for the screen. Many films are on streaming platforms with English subtitles."
+    },
+    {
+     "h": "Music"
+    },
+    {
+     "table": {
+      "head": [
+       "Style",
+       "Feel",
+       "Names to start with"
+      ],
+      "rows": [
+       [
+        "jùjú",
+        "guitars and talking drum, praise singing",
+        "King Sunny Adé, Ebenezer Obey"
+       ],
+       [
+        "fújì",
+        "percussion-driven, Islamic-influenced vocals",
+        "Sikiru Ayinde Barrister, Kollington Ayinla"
+       ],
+       [
+        "àpàlà",
+        "older, percussion and call-and-response",
+        "Haruna Ishola, Ayinla Omowura"
+       ],
+       [
+        "Afrobeat",
+        "horns, long grooves, political lyrics",
+        "Fela Kuti"
+       ],
+       [
+        "Afrobeats",
+        "today's pop, mixing Yoruba, Pidgin and English",
+        "most Lagos chart music"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "Artists' names are given as they are usually written in English."
+    },
+    {
+     "h": "Books, radio and news"
+    },
+    {
+     "list": [
+      "D. O. Fágúnwà's {Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀} (1938), one of the first novels written in Yoruba, translated by Wole Soyinka as *The Forest of a Thousand Daemons*.",
+      "Yoruba-language radio and TV stations across the south-west carry news, drama and phone-in shows.",
+      "BBC News Yorùbá publishes news online in Yoruba."
+     ]
+    },
+    {
+     "h": "A listening plan"
+    },
+    {
+     "olist": [
+      "A2: children's songs and folktales ({àlọ́}); slow news with a transcript.",
+      "B1: Yoruba films with English subtitles. Pause, repeat lines aloud (shadowing), note the set phrases.",
+      "B2: switch subtitles off for scenes you've seen; radio phone-ins; write down five new expressions per film.",
+      "C1: films and radio drama without subtitles; listen for proverbs and oríkì and look them up afterwards."
+     ]
+    },
+    {
+     "real": "Films are full of exactly what textbooks leave out: elision, fillers, ideophones, proverbs from elders, and Lagos characters switching between Yoruba, Pidgin and English in one sentence."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which music style is driven by percussion with Islamic-influenced vocals?",
+     "o": [
+      "Fújì",
+      "Jùjú",
+      "Afrobeat"
+     ],
+     "a": "Fújì"
+    },
+    {
+     "t": "choice",
+     "q": "Who wrote Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀?",
+     "o": [
+      "D. O. Fágúnwà",
+      "Wole Soyinka",
+      "Fela Kuti"
+     ],
+     "a": "D. O. Fágúnwà"
+    },
+    {
+     "t": "choice",
+     "q": "What does “shadowing” mean in the listening plan?",
+     "o": [
+      "Repeating lines aloud right after you hear them",
+      "Watching without sound",
+      "Reading the script first"
+     ],
+     "a": "Repeating lines aloud right after you hear them"
+    }
+   ],
+   "section": "culture"
+  },
+  {
+   "id": "c-proverb-use",
+   "level": "B1",
+   "title": "How proverbs are used",
+   "titleYo": "Bí a ṣe ń pòwe",
+   "summary": "Who uses òwe, when, how they are introduced, and the etiquette of quoting one in front of elders.",
+   "after": [
+    "c-respect"
+   ],
+   "blocks": [
+    {
+     "bi": {
+      "yo": "Òwe lẹṣin ọ̀rọ̀.",
+      "en": "Proverbs are the horse of speech."
+     }
+    },
+    {
+     "p": "Proverbs ({òwe}) are central to persuasive, polite and beautiful Yoruba. They make a point indirectly, so the listener draws the conclusion. They are used to advise, to criticise without causing offence, to settle disputes, to comfort and to praise."
+    },
+    {
+     "h": "Who uses them"
+    },
+    {
+     "p": "Proverbs are above all the elders' tool. A younger person may use one, but modestly, and in front of elders it is polite to acknowledge them first, crediting the wisdom to them rather than claiming it."
+    },
+    {
+     "h": "How they are introduced"
+    },
+    {
+     "table": {
+      "head": [
+       "Opening",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{Àwọn àgbà máa ń sọ pé…}",
+        "The elders say…"
+       ],
+       [
+        "{Bí àwọn àgbà ti máa ń sọ,…}",
+        "As the elders say,…"
+       ],
+       [
+        "{Òwe Yorùbá kan sọ pé…}",
+        "A Yoruba proverb says…"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "How they are built"
+    },
+    {
+     "p": "Many proverbs have two halves that balance each other: an image, then its application. {Àgbájọ ọwọ́ la fi ń sọ̀yà;} {àjèjì ọwọ́ kan ò gbẹ́rù dórí.} Often a speaker says only the first half and lets the listener complete it, as in English “Too many cooks…”."
+    },
+    {
+     "h": "Rules of thumb for learners"
+    },
+    {
+     "list": [
+      "Learn the meaning and the typical situation before you use a proverb.",
+      "Use one at a time. A speech stuffed with proverbs sounds like showing off.",
+      "Never translate an English saying word for word and present it as a Yoruba proverb.",
+      "Some proverbs are sharp ([[pv-adie-funfun|Adìẹ funfun…]]). Know who you are talking to."
+     ]
+    },
+    {
+     "note": "Practise with “Match a proverb to a situation” in Practice, and with the example dialogues on each proverb's page."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "How might a young person introduce a proverb in front of elders?",
+     "o": [
+      "Àwọn àgbà máa ń sọ pé…",
+      "Mo mọ̀ pé…",
+      "Gbọ́ mi…"
+     ],
+     "a": "Àwọn àgbà máa ń sọ pé…"
+    },
+    {
+     "t": "choice",
+     "q": "Why use a proverb rather than saying something directly?",
+     "o": [
+      "To make the point indirectly and politely",
+      "Because Yoruba has no direct way to say it",
+      "To confuse the listener"
+     ],
+     "a": "To make the point indirectly and politely"
+    },
+    {
+     "t": "choice",
+     "q": "Is it acceptable to translate an English proverb word for word and call it a Yoruba proverb?",
+     "o": [
+      "No",
+      "Yes, if it rhymes",
+      "Only in writing"
+     ],
+     "a": "No"
+    }
+   ],
+   "section": "culture"
+  }
+ ]
+}

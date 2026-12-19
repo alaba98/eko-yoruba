@@ -1,0 +1,302 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "people",
+  "title": "People and roles",
+  "titleYo": "Àwọn ènìyàn",
+  "level": "A2",
+  "order": 45,
+  "desc": "Neighbours, strangers, young and old, rich and poor, soldiers, barbers and writers: the people in everyday stories.",
+  "notes": "Many people-words start with oní- / olù- / a- (“one who…”): onígbàjámọ̀ “one who does haircuts”, òǹkọ̀wé “one who writes”, aládùúgbò “one who shares the neighbourhood”."
+ },
+ "words": [
+  {
+   "id": "voc-people-ajoji",
+   "yo": "àjòjì",
+   "en": "stranger, foreigner",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àjòjì ni mí níbí.",
+    "en": "I'm a stranger here."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-arugbo",
+   "yo": "arúgbó",
+   "en": "old person",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Arúgbó náà ń rìn díẹ̀díẹ̀.",
+    "en": "The old man is walking slowly."
+   },
+   "register": null,
+   "notes": "Polite alternatives: àgbàlagbà, àgbà.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-olori",
+   "yo": "olórí",
+   "en": "leader, head",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olórí ẹgbẹ́ náà ti dé.",
+    "en": "The group's leader has arrived."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-onigbajamo",
+   "yo": "onígbàjámọ̀",
+   "en": "barber",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo lọ sọ́dọ̀ onígbàjámọ̀ lánàá.",
+    "en": "I went to the barber's yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-L",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-mekaniiki",
+   "yo": "mẹkáníìkì",
+   "en": "mechanic",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mẹkáníìkì ń tún ọkọ̀ mi ṣe.",
+    "en": "The mechanic is repairing my car."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-L-L",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-omo-ogun",
+   "yo": "ọmọ ogun",
+   "en": "soldier",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn ọmọ ogun dé ìlú náà.",
+    "en": "Soldiers arrived in the town."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-ota",
+   "yo": "ọ̀tá",
+   "en": "enemy",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kò ní ọ̀tá kankan.",
+    "en": "He hasn't got a single enemy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-ayaba",
+   "yo": "ayaba",
+   "en": "queen; king's wife",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ayaba náà wọ adé.",
+    "en": "The queen wore a crown."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-onijo",
+   "yo": "oníjó",
+   "en": "dancer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oníjó tó dáńgájíá ni.",
+    "en": "She's an excellent dancer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-onkowe",
+   "yo": "òǹkọ̀wé",
+   "en": "writer, author",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òǹkọ̀wé náà kọ ìwé mẹ́wàá.",
+    "en": "The author wrote ten books."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-akinkanju",
+   "yo": "akínkanjú",
+   "en": "brave person, hero",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Akínkanjú ni; kò bẹ̀rù ohunkóhun.",
+    "en": "He's brave; he fears nothing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-aditi",
+   "yo": "adití",
+   "en": "deaf person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Adití ni, nítorí náà a máa ń kọ̀wé sí i.",
+    "en": "He's deaf, so we write things down for him."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-afoju",
+   "yo": "afọ́jú",
+   "en": "blind person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Afọ́jú náà ń kọrin ní ọjà.",
+    "en": "The blind man sings in the market."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-omowe",
+   "yo": "ọ̀mọ̀wé",
+   "en": "scholar; Dr (academic title)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀mọ̀wé Adébáyọ̀ ló kọ ìwé náà.",
+    "en": "Dr Adébáyọ̀ wrote the book."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-elewon",
+   "yo": "ẹlẹ́wọ̀n",
+   "en": "prisoner",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n dá ẹlẹ́wọ̀n náà sílẹ̀.",
+    "en": "They released the prisoner."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "people",
+   "audio": null
+  },
+  {
+   "id": "voc-people-odale",
+   "yo": "ọ̀dàlẹ̀",
+   "en": "traitor",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n pè é ní ọ̀dàlẹ̀.",
+    "en": "They called him a traitor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "people",
+   "audio": null
+  }
+ ]
+}

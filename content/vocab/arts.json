@@ -1,0 +1,580 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "arts",
+  "title": "Arts and music",
+  "titleYo": "Iṣẹ́ ọnà àti orin",
+  "level": "B1",
+  "order": 19,
+  "desc": "Music, drums, dance, film, poetry and the visual arts.",
+  "notes": "Yoruba music runs from the talking drum to jùjú, fújì, àpàlà and today's Afrobeats; Yoruba-language film (Yoruba Nollywood) is a huge industry. Verbal art (oríkì, ewì, àlọ́) is in the Culture section."
+ },
+ "words": [
+  {
+   "id": "voc-arts-orin",
+   "yo": "orin",
+   "en": "song; music",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Orin yìí dùn.",
+    "en": "This song is lovely."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-korin",
+   "yo": "kọrin",
+   "en": "sing",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ó máa ń kọrin ní ṣọ́ọ̀ṣì.",
+    "en": "She sings in church."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-olorin",
+   "yo": "olórin",
+   "en": "musician, singer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Olórin olókìkí ni.",
+    "en": "He's a famous musician."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ijo",
+   "yo": "ijó",
+   "en": "dance",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ijó yìí lárinrin.",
+    "en": "This dance is lively."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-jo",
+   "yo": "jó",
+   "en": "dance",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ wá jó!",
+    "en": "Come and dance!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ilu",
+   "yo": "ìlù",
+   "en": "drum",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Wọ́n ń lu ìlù.",
+    "en": "They're drumming."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìlú"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-onilu",
+   "yo": "onílù",
+   "en": "drummer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Onílù náà ń lu ìlù dáadáa.",
+    "en": "The drummer is playing well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-dundun",
+   "yo": "dùndún",
+   "en": "dundun (talking drum)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Dùndún lè sọ̀rọ̀ bí ènìyàn.",
+    "en": "The talking drum can speak like a person."
+   },
+   "register": null,
+   "notes": "It imitates the tones of speech.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-gangan",
+   "yo": "gángan",
+   "en": "gangan (small talking drum)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gbé gángan sábẹ́ apá rẹ̀.",
+    "en": "He carried the gangan under his arm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-bata",
+   "yo": "bàtá",
+   "en": "bata drum",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìlù bàtá jẹ́ ti Ṣàngó.",
+    "en": "The bata drum belongs to Ṣàngó."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-agogo",
+   "yo": "agogo",
+   "en": "bell; metal gong",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Agogo ni wọ́n fi bẹ̀rẹ̀ orin náà.",
+    "en": "The song began with the gong."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-sekere",
+   "yo": "sẹ̀kẹ̀rẹ̀",
+   "en": "shekere (gourd rattle)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń mi sẹ̀kẹ̀rẹ̀.",
+    "en": "She's shaking the shekere."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-juju",
+   "yo": "jùjú",
+   "en": "juju (music style)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Orin jùjú gbajúmọ̀ níbi ayẹyẹ.",
+    "en": "Juju music is popular at parties."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-fuji",
+   "yo": "fújì",
+   "en": "fuji (music style)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fẹ́ràn orin fújì.",
+    "en": "He loves fuji music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-apala",
+   "yo": "àpàlà",
+   "en": "apala (music style)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àpàlà jẹ́ orin àtijọ́.",
+    "en": "Apala is an older style of music."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-oro-orin",
+   "yo": "ọ̀rọ̀ orin",
+   "en": "lyrics",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀rọ̀ orin náà jinlẹ̀.",
+    "en": "The lyrics are deep."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L M-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ohun-orin",
+   "yo": "ohùn orin",
+   "en": "melody, tune",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ohùn orin náà rọrùn láti kọ.",
+    "en": "The tune is easy to sing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ere",
+   "yo": "eré",
+   "en": "play; drama; film",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A wo eré kan lánàá.",
+    "en": "We watched a film yesterday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ère",
+    "èrè"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-sinima",
+   "yo": "sinimá",
+   "en": "film; cinema",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Sinimá Yorùbá pọ̀ lórí tẹlifíṣọ̀n.",
+    "en": "There are lots of Yoruba films on TV."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-osere",
+   "yo": "òṣèré",
+   "en": "actor, actress",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Òṣèré náà gbajúmọ̀.",
+    "en": "The actor is famous."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-sere",
+   "yo": "ṣeré",
+   "en": "play; perform",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn ọmọ ń ṣeré.",
+    "en": "The children are playing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-itan",
+   "yo": "ìtàn",
+   "en": "story; history",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá àgbà sọ ìtàn kan fún wa.",
+    "en": "Grandma told us a story."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-alo",
+   "yo": "àlọ́",
+   "en": "folktale; riddle",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyá àgbà pa àlọ́ fún wa.",
+    "en": "Grandma told us a folktale."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-oriki",
+   "yo": "oríkì",
+   "en": "praise poetry",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbogbo ìdílé ló ní oríkì tirẹ̀.",
+    "en": "Every lineage has its own oríkì."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ewi",
+   "yo": "ewì",
+   "en": "poetry, poem",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó kọ ewì kan nípa ìfẹ́.",
+    "en": "She wrote a poem about love."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-akewi",
+   "yo": "akéwì",
+   "en": "poet",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Akéwì náà ka ewì rẹ̀.",
+    "en": "The poet recited his poem."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ise-ona",
+   "yo": "iṣẹ́ ọnà",
+   "en": "art, craft",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Iṣẹ́ ọnà Yorùbá lókìkí.",
+    "en": "Yoruba art is renowned."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ere-2",
+   "yo": "ère",
+   "en": "statue, carving",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn ère Ifẹ̀ jẹ́ iṣẹ́ ọnà àtijọ́.",
+    "en": "The Ife heads are ancient works of art."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "eré",
+    "èrè"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-gbe",
+   "yo": "gbẹ́",
+   "en": "carve",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó gbẹ́ ère láti inú igi.",
+    "en": "He carved a statue out of wood."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-ayaworan",
+   "yo": "ayàwòrán",
+   "en": "painter, artist",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ayàwòrán ni àbúrò mi.",
+    "en": "My younger sibling is an artist."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-H",
+   "topic": "arts",
+   "audio": null
+  },
+  {
+   "id": "voc-arts-asa",
+   "yo": "àṣà",
+   "en": "culture, custom",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àṣà Yorùbá lọ́rọ̀.",
+    "en": "Yoruba culture is rich."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "arts",
+   "audio": null
+  }
+ ]
+}

@@ -1,0 +1,212 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "manner",
+  "title": "How things are done",
+  "titleYo": "Bí a ṣe ń ṣe nǹkan",
+  "level": "B1",
+  "order": 74,
+  "desc": "Quickly, gently, slowly, completely, greatly, suddenly, unexpectedly, on purpose: adverbs of manner and degree, many of them doubled words.",
+  "notes": "Doubling a word often makes an adverb or intensifies it: díẹ̀ “a little” → díẹ̀díẹ̀ “little by little, slowly”; pátá “completely” → pátápátá “totally”."
+ },
+ "words": [
+  {
+   "id": "voc-manner-kiakia",
+   "yo": "kíákíá",
+   "en": "quickly, at once",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Wá kíákíá!",
+    "en": "Come quickly!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-pelepele",
+   "yo": "pẹ̀lẹ́pẹ̀lẹ́",
+   "en": "gently, carefully",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Gbé e pẹ̀lẹ́pẹ̀lẹ́, ó lè fọ́.",
+    "en": "Carry it carefully; it can break."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-jeje",
+   "yo": "jẹ́jẹ́",
+   "en": "quietly, calmly",
+   "pos": "adverb",
+   "level": "A2",
+   "example": {
+    "yo": "Ó jókòó jẹ́jẹ́.",
+    "en": "She sat quietly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-patapata",
+   "yo": "pátápátá",
+   "en": "totally, completely",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo gbàgbé rẹ̀ pátápátá.",
+    "en": "I completely forgot it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-H-H",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-gidigidi",
+   "yo": "gidigidi",
+   "en": "greatly, very much",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Inú mi dùn gidigidi.",
+    "en": "I'm very glad."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-warawara",
+   "yo": "wàràwàrà",
+   "en": "hastily, in a rush",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó jẹun wàràwàrà, ó sì jáde.",
+    "en": "He ate in a rush and went out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-logan",
+   "yo": "lọ́gán",
+   "en": "immediately, at once",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó dáhùn lọ́gán.",
+    "en": "She answered immediately."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-lairotele",
+   "yo": "láìròtẹ́lẹ̀",
+   "en": "unexpectedly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Ó dé láìròtẹ́lẹ̀.",
+    "en": "He arrived unexpectedly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L-H-L",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-laimo",
+   "yo": "láìmọ̀",
+   "en": "unknowingly",
+   "pos": "adverb",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ṣẹ̀ ẹ́ láìmọ̀.",
+    "en": "I offended him without knowing it."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-lona-kan",
+   "yo": "lọ́nà kan",
+   "en": "somehow, in a way",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Lọ́nà kan, ó tọ̀nà.",
+    "en": "In a way, he's right."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L M",
+   "topic": "manner",
+   "audio": null
+  },
+  {
+   "id": "voc-manner-funra-re",
+   "yo": "fúnra rẹ̀",
+   "en": "by himself, in person",
+   "pos": "phrase",
+   "level": "B1",
+   "example": {
+    "yo": "Ààrẹ fúnra rẹ̀ ló wá.",
+    "en": "The president himself came."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-M L",
+   "topic": "manner",
+   "audio": null
+  }
+ ]
+}

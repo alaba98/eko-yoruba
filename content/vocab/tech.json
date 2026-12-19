@@ -1,0 +1,572 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "tech",
+  "title": "Phone and technology",
+  "titleYo": "Fóònù àti ẹ̀rọ ìgbàlódé",
+  "level": "B1",
+  "order": 17,
+  "desc": "Phones, calls, messages, devices and the internet.",
+  "notes": "Tech talk mixes Yoruba coinages (ẹ̀rọ ayélujára, àtẹ̀jíṣẹ́) with English loans (fóònù, bátìrì). Both are correct; the coinages are heard more on radio and in writing."
+ },
+ "words": [
+  {
+   "id": "voc-tech-foonu",
+   "yo": "fóònù",
+   "en": "phone",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Fóònù mi ti kú.",
+    "en": "My phone has died."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ero-alagbeeka",
+   "yo": "ẹ̀rọ alágbèéká",
+   "en": "mobile phone (formal)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀rọ alágbèéká ti wọ́pọ̀ báyìí.",
+    "en": "Mobile phones are everywhere now."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-H-L-H-H",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ero-ibanisoro",
+   "yo": "ẹ̀rọ ìbánisọ̀rọ̀",
+   "en": "telephone (formal)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀rọ ìbánisọ̀rọ̀ ti yí ayé padà.",
+    "en": "The telephone has changed the world."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-H-M-L-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-pe",
+   "yo": "pè",
+   "en": "call",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Màá pè ọ́ lálẹ́.",
+    "en": "I'll call you tonight."
+   },
+   "register": null,
+   "notes": "Becomes pe before a noun: pe ìyá rẹ.",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ipe",
+   "yo": "ìpè",
+   "en": "(phone) call",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo pàdánù ìpè rẹ.",
+    "en": "I missed your call."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-helo",
+   "yo": "Hẹ́lò",
+   "en": "hello (on the phone)",
+   "pos": "interjection",
+   "level": "A1",
+   "example": {
+    "yo": "Hẹ́lò, ta ló ń sọ̀rọ̀?",
+    "en": "Hello, who's speaking?"
+   },
+   "register": null,
+   "notes": "Phone calls start with English “hello”, then the usual greetings.",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-nonba",
+   "yo": "nọ́ńbà",
+   "en": "number",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kí ni nọ́ńbà fóònù rẹ?",
+    "en": "What's your phone number?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-atejise",
+   "yo": "àtẹ̀jíṣẹ́",
+   "en": "text message",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Fi àtẹ̀jíṣẹ́ ránṣẹ́ sí mi.",
+    "en": "Send me a text."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-fi-ranse",
+   "yo": "fi … ránṣẹ́",
+   "en": "send",
+   "pos": "split verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fi owó náà ránṣẹ́ sí mi.",
+    "en": "Send me the money."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M H-H",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-gba",
+   "yo": "gbà",
+   "en": "receive; accept",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o gbà á?",
+    "en": "Did you get it?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-konputa",
+   "yo": "kọ̀ǹpútà",
+   "en": "computer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ń lo kọ̀ǹpútà níbi iṣẹ́.",
+    "en": "I use a computer at work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ayelujara",
+   "yo": "ayélujára",
+   "en": "the internet",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mo ka ìròyìn lórí ayélujára.",
+    "en": "I read the news online."
+   },
+   "register": null,
+   "notes": "Literally “the world-wide net”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H-M",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ikanni-ajolo",
+   "yo": "ìkànnì àjọlò",
+   "en": "social media",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Mo rí i lórí ìkànnì àjọlò.",
+    "en": "I saw it on social media."
+   },
+   "register": null,
+   "notes": "Coinages for social media vary.",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-L L-M-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ero",
+   "yo": "ẹ̀rọ",
+   "en": "machine, device",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀rọ yìí ti bàjẹ́.",
+    "en": "This machine is broken."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-baje",
+   "yo": "bàjẹ́",
+   "en": "break down, spoil",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Fóònù mi bàjẹ́.",
+    "en": "My phone broke."
+   },
+   "register": null,
+   "notes": "A split verb with an object: ba … jẹ́.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-batiri",
+   "yo": "bátìrì",
+   "en": "battery",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bátìrì ti tán.",
+    "en": "The battery is flat."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-saaja",
+   "yo": "ṣáájà",
+   "en": "charger",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o ní ṣáájà?",
+    "en": "Do you have a charger?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-aworan",
+   "yo": "àwòrán",
+   "en": "picture, photo",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ya àwòrán wa.",
+    "en": "Take a picture of us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-fidio",
+   "yo": "fídíò",
+   "en": "video",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wo fídíò yìí.",
+    "en": "Watch this video."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-kamera",
+   "yo": "kámẹ́rà",
+   "en": "camera",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kámẹ́rà rẹ̀ dára.",
+    "en": "Her camera is good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-telifison",
+   "yo": "tẹlifíṣọ̀n",
+   "en": "television",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A ń wo tẹlifíṣọ̀n.",
+    "en": "We're watching TV."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-redio",
+   "yo": "rédíò",
+   "en": "radio",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá máa ń gbọ́ rédíò láàárọ̀.",
+    "en": "Dad listens to the radio in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-iroyin",
+   "yo": "ìròyìn",
+   "en": "news",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣé o gbọ́ ìròyìn?",
+    "en": "Did you hear the news?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-tan",
+   "yo": "tan",
+   "en": "switch on",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Tan iná.",
+    "en": "Switch on the light."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-pa",
+   "yo": "pa",
+   "en": "switch off; kill",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Pa iná.",
+    "en": "Switch off the light."
+   },
+   "register": null,
+   "notes": "pa also means “kill”; context decides.",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ero-amuletutu",
+   "yo": "ẹ̀rọ amúlétutù",
+   "en": "air conditioner",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jọ̀ọ́, ẹ tan ẹ̀rọ amúlétutù.",
+    "en": "Please switch on the air conditioner."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-H-H-M-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-imo-ero",
+   "yo": "ìmọ̀ ẹ̀rọ",
+   "en": "technology",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìmọ̀ ẹ̀rọ ń tẹ̀síwájú.",
+    "en": "Technology keeps advancing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L-M",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ero-isiro",
+   "yo": "ẹ̀rọ ìṣirò",
+   "en": "calculator",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Lo ẹ̀rọ ìṣirò.",
+    "en": "Use a calculator."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-M-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-ohun",
+   "yo": "ohùn",
+   "en": "voice",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ohùn rẹ kò dún dáadáa.",
+    "en": "Your voice isn't coming through well."
+   },
+   "register": null,
+   "notes": "Also “tone”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-leta",
+   "yo": "lẹ́tà",
+   "en": "letter",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo kọ lẹ́tà sí ìyá mi.",
+    "en": "I wrote a letter to my mother."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "tech",
+   "audio": null
+  },
+  {
+   "id": "voc-tech-dake",
+   "yo": "dákẹ́",
+   "en": "be quiet",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ dákẹ́ o!",
+    "en": "Be quiet!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H",
+   "topic": "tech",
+   "audio": null
+  }
+ ]
+}

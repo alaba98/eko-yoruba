@@ -1,0 +1,309 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "economy",
+  "title": "Money, business and the economy",
+  "titleYo": "Ọrọ̀ ajé àti òwò",
+  "level": "B2",
+  "order": 80,
+  "desc": "Prices, taxes, jobs, profit and loss: the words that fill business news and talk about the cost of living.",
+  "notes": "ọrọ̀ (wealth) is not ọ̀rọ̀ (word). ọrọ̀ ajé, “the economy”, is literally “the wealth of Ajé”, the spirit of money and trade."
+ },
+ "words": [
+  {
+   "id": "voc-economy-oro-aje",
+   "yo": "ọrọ̀ ajé",
+   "en": "the economy",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo ènìyàn ló ń sọ̀rọ̀ nípa ọrọ̀ ajé.",
+    "en": "Everyone is talking about the economy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L M-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-owo-ori",
+   "yo": "owó orí",
+   "en": "tax (lit. head money)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo òṣìṣẹ́ ló ń san owó orí.",
+    "en": "Every worker pays tax."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-eto-isuna",
+   "yo": "ètò ìṣúná",
+   "en": "budget; public finance",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba gbé ètò ìṣúná ọdún tuntun kalẹ̀.",
+    "en": "The government presented the new year's budget."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "alt": [
+    "ètò ìsúná"
+   ],
+   "tones": "L-L L-H-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-owongogo",
+   "yo": "ọ̀wọ́ngógó",
+   "en": "scarcity, sky-high prices",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀wọ́ngógó epo ti dé lẹ́ẹ̀kan sí i.",
+    "en": "The fuel scarcity is back again."
+   },
+   "register": null,
+   "notes": "From ọ̀wọ́n, “scarce, dear”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-ainiselowo",
+   "yo": "àìníṣẹ́lọ́wọ́",
+   "en": "unemployment",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àìníṣẹ́lọ́wọ́ ń ba àwọn ọ̀dọ́ nínú jẹ́.",
+    "en": "Unemployment is getting young people down."
+   },
+   "register": null,
+   "notes": "Literally “not having work in hand”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H-H-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-owo-ele",
+   "yo": "owó èlé",
+   "en": "interest (on money)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Owó èlé tí báńkì ń gbà ti pọ̀ jù.",
+    "en": "The interest the bank charges is too high."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-dokowo",
+   "yo": "dókòwò",
+   "en": "invest; set up in business",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ó fẹ́ dókòwò sí iṣẹ́ àgbẹ̀.",
+    "en": "He wants to invest in farming."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "okòwò"
+   ],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-aladaani",
+   "yo": "aládàáni",
+   "en": "private (not government)",
+   "pos": "adjective",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé ìwé aládàáni ni àwọn ọmọ rẹ̀ ń lọ.",
+    "en": "Her children go to a private school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-M",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-agbateru",
+   "yo": "agbátẹrù",
+   "en": "sponsor, backer",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé iṣẹ́ kan ló ṣe agbátẹrù ìdíje náà.",
+    "en": "A company sponsored the competition."
+   },
+   "register": null,
+   "notes": "ṣe agbátẹrù = sponsor, back.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-alajosepo",
+   "yo": "alájọṣepọ̀",
+   "en": "(business) partner",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A ń wá alájọṣepọ̀ tuntun.",
+    "en": "We're looking for a new partner."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-M-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-ajosepo",
+   "yo": "àjọṣepọ̀",
+   "en": "partnership, cooperation",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àjọṣepọ̀ yìí máa ṣe wá láǹfààní.",
+    "en": "This partnership will benefit us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-alekun",
+   "yo": "àlékún",
+   "en": "increase, rise",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "A rí àlékún owó oṣù lọ́dún yìí.",
+    "en": "We got a pay rise this year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-ipadanu",
+   "yo": "ìpàdánù",
+   "en": "loss",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ilé iṣẹ́ náà ní ìpàdánù ńlá lọ́dún tó kọjá.",
+    "en": "The company made a big loss last year."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "èrè"
+   ],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-alaini",
+   "yo": "aláìní",
+   "en": "the needy, the poor",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹgbẹ́ wa ń ran àwọn aláìní lọ́wọ́.",
+    "en": "Our group helps the needy."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-iderun",
+   "yo": "ìdẹ̀rùn",
+   "en": "ease, comfort, relief",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Gbogbo wa la fẹ́ ìgbé ayé ìdẹ̀rùn.",
+    "en": "We all want a comfortable life."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "economy",
+   "audio": null
+  },
+  {
+   "id": "voc-economy-amayederun",
+   "yo": "amáyédẹrùn",
+   "en": "amenities, infrastructure",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìlú náà nílò àwọn nǹkan amáyédẹrùn bí omi àti iná mànàmáná.",
+    "en": "The town needs basic amenities like water and electricity."
+   },
+   "register": null,
+   "notes": "Literally “things that make life easy”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-M-L",
+   "topic": "economy",
+   "audio": null
+  }
+ ]
+}

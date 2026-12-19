@@ -1,0 +1,225 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-indefinites",
+   "level": "A2",
+   "section": "grammar",
+   "order": 4,
+   "title": "Someone, anyone, no one — and everyone",
+   "titleYo": "Ẹnìkan, ẹnikẹ́ni àti gbogbo ènìyàn",
+   "summary": "Add kan for “some-” (ẹnìkan, nǹkankan, ibìkan); repeat the noun for “any-” (ẹnikẹ́ni, ohunkóhun, ibikíbi); use kò with them for “no one” and “nothing”; use gbogbo for “every-”.",
+   "after": [
+    "g-negation-2",
+    "g-questions-2"
+   ],
+   "related": [
+    "g-relative",
+    "g-conditional"
+   ],
+   "blocks": [
+    {
+     "yo": "Láti sọ̀rọ̀ nípa ẹni, nǹkan tàbí ibi tí a kò mọ̀, a máa ń fi {kan} kún ọ̀rọ̀-orúkọ: ẹni kan → {ẹnìkan}, nǹkan kan → {nǹkankan}, ibi kan → {ibìkan}.",
+     "en": "For “someone”, “something” and “somewhere”, add kan (one) to the noun: ẹni (person) → ẹnìkan, nǹkan (thing) → nǹkankan, ibi (place) → ibìkan. Notice the low tone on ẹnìkan and ibìkan."
+    },
+    {
+     "yo": "Fún ẹnikẹ́ni, ohunkóhun àti ibikíbi, a máa ń tún ọ̀rọ̀-orúkọ náà sọ, a sì fi {k} sí àárín wọn: {ẹnikẹ́ni}, {ohunkóhun}, {ibikíbi}, {ìgbàkígbà}.",
+     "en": "For “anyone”, “anything”, “anywhere” and “any time”, say the noun twice with k- in between; the second copy starts on a high tone: ẹni → ẹnikẹ́ni, ohun → ohunkóhun, ibi → ibikíbi, ìgbà → ìgbàkígbà. Learn èyíkéyìí (any one, whichever) as a word."
+    },
+    {
+     "table": {
+      "head": [
+       "",
+       "some-",
+       "any-",
+       "no- (with kò)"
+      ],
+      "rows": [
+       [
+        "person",
+        "{ẹnìkan} someone",
+        "{ẹnikẹ́ni} anyone",
+        "{kò sí ẹnikẹ́ni} there's no one"
+       ],
+       [
+        "thing",
+        "{nǹkankan} something",
+        "{ohunkóhun} anything",
+        "{kò sí nǹkankan} there's nothing"
+       ],
+       [
+        "place",
+        "{ibìkan} somewhere",
+        "{níbikíbi} anywhere",
+        "{kò sí níbikíbi} it's nowhere"
+       ],
+       [
+        "time",
+        "{ìgbà kan} once, at one time",
+        "{ìgbàkígbà} any time",
+        "{kò … rí} never"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Tí {kò} bá wà nínú gbólóhùn, ẹnikẹ́ni túmọ̀ sí pé kò sí ẹnì kankan: {Mi ò rí ẹnikẹ́ni.} {Kò sí nǹkankan nínú àpótí.}",
+     "en": "With kò (or ò), the any- words and nǹkankan give “no one” and “nothing”: Mi ò rí ẹnikẹ́ni (I didn't see anyone = I saw no one). Kò sí nǹkankan nínú àpótí (there's nothing in the box). Yoruba never needs a separate word for “nobody”."
+    },
+    {
+     "yo": "Fún gbogbo ènìyàn, gbogbo nǹkan àti ibi gbogbo, a máa ń lo {gbogbo}: {gbogbo ènìyàn}, {gbogbo nǹkan}, {ibi gbogbo}, {nígbà gbogbo}.",
+     "en": "For “every-”, use gbogbo (all): gbogbo ènìyàn (everyone), gbogbo nǹkan (everything), ibi gbogbo (everywhere), nígbà gbogbo (always). With a pronoun it goes after: gbogbo wa (all of us), gbogbo yín (all of you)."
+    },
+    {
+     "yo": "Pẹ̀lú {tí … bá}, a máa ń lo àwọn ọ̀rọ̀ wọ̀nyí fún ẹni tàbí ohun tí a kò dá mọ̀: {Ẹnikẹ́ni tí ó bá fẹ́ lè wá.}",
+     "en": "With tí … bá, the any- words mean “whoever”, “whatever”, “wherever”, “whenever”: Ẹnikẹ́ni tí ó bá fẹ́ lè wá (whoever wants to can come). You'll meet this properly with conditions at B1."
+    }
+   ],
+   "formula": [
+    "noun + {kan} → some-: {ẹnìkan}, {nǹkankan}, {ibìkan}",
+    "noun + k- + noun → any-: {ẹnikẹ́ni}, {ohunkóhun}, {ibikíbi}, {ìgbàkígbà}",
+    "{kò} / {ò} … any- word → no one, nothing: {Mi ò rí ẹnikẹ́ni.}",
+    "any- word + {tí … bá} → whoever, whatever, wherever"
+   ],
+   "examples": [
+    {
+     "yo": "Ẹnìkan ti mú ife mi.",
+     "gloss": "someone PERF take cup my",
+     "en": "Someone has taken my cup.",
+     "id": "g-indefinites-ex1"
+    },
+    {
+     "yo": "Ṣé ẹnikẹ́ni wà nílé?",
+     "gloss": "Q anyone be.at in.house",
+     "en": "Is anyone home?",
+     "id": "g-indefinites-ex2"
+    },
+    {
+     "yo": "Kò sí ẹnikẹ́ni nínú ọ́fíìsì.",
+     "gloss": "NEG exist anyone inside office",
+     "en": "There's no one in the office.",
+     "id": "g-indefinites-ex3"
+    },
+    {
+     "yo": "Mo fẹ́ sọ nǹkankan fún ọ.",
+     "gloss": "I want say something for you",
+     "en": "I want to tell you something.",
+     "id": "g-indefinites-ex4"
+    },
+    {
+     "yo": "Kò jẹ ohunkóhun láti àárọ̀.",
+     "gloss": "3SG.NEG eat anything since morning",
+     "en": "He hasn't eaten anything since the morning.",
+     "id": "g-indefinites-ex5"
+    },
+    {
+     "yo": "Mo fi fóònù mi sí ibìkan.",
+     "gloss": "I put phone my at somewhere",
+     "en": "I've put my phone somewhere.",
+     "id": "g-indefinites-ex6"
+    },
+    {
+     "yo": "Ẹ lè pè mí ìgbàkígbà.",
+     "gloss": "you.HON can call me any.time",
+     "en": "You can call me any time.",
+     "register": "respectful",
+     "id": "g-indefinites-ex7"
+    },
+    {
+     "yo": "Gbogbo ènìyàn ló mọ̀ ọ́n.",
+     "gloss": "all person FOC.3SG know him",
+     "en": "Everyone knows him.",
+     "id": "g-indefinites-ex8"
+    },
+    {
+     "yo": "O lè jókòó níbikíbi tí o bá fẹ́.",
+     "gloss": "you can sit anywhere that you COND want",
+     "en": "You can sit wherever you like.",
+     "id": "g-indefinites-ex9"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo rí kò sí ẹnìkan.",
+     "right": "Mi ò rí ẹnikẹ́ni.",
+     "why": "For “I saw no one”, negate the verb with kò/ò and use the any- word: “I didn't see anyone”."
+    },
+    {
+     "wrong": "Ẹnikẹ́ni ti mú ife mi.",
+     "right": "Ẹnìkan ti mú ife mi.",
+     "why": "In a plain statement about one unknown person, use ẹnìkan (someone), not ẹnikẹ́ni (anyone)."
+    },
+    {
+     "wrong": "Ènìyàn gbogbo ló wá.",
+     "right": "Gbogbo ènìyàn ló wá.",
+     "why": "gbogbo goes before a noun (gbogbo ènìyàn) but after a pronoun (gbogbo wa)."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“Someone is calling you.”",
+     "o": [
+      "Ẹnìkan ń pè ọ́.",
+      "Ẹnikẹ́ni ń pè ọ́.",
+      "Gbogbo ènìyàn ń pè ọ́."
+     ],
+     "a": "Ẹnìkan ń pè ọ́."
+    },
+    {
+     "t": "cloze",
+     "q": "Mi ò rí ___ níbẹ̀.",
+     "en": "I didn't see anyone there.",
+     "o": [
+      "ẹnikẹ́ni",
+      "ẹnìkan",
+      "gbogbo"
+     ],
+     "a": "ẹnikẹ́ni"
+    },
+    {
+     "t": "choice",
+     "q": "“Kò sọ ohunkóhun” means…",
+     "o": [
+      "He didn't say anything.",
+      "He said something.",
+      "He said everything."
+     ],
+     "a": "He didn't say anything."
+    },
+    {
+     "t": "cloze",
+     "q": "Ẹ lè jókòó ___.",
+     "en": "You can sit anywhere.",
+     "o": [
+      "níbikíbi",
+      "ibìkan",
+      "ibi gbogbo"
+     ],
+     "a": "níbikíbi"
+    },
+    {
+     "t": "choice",
+     "q": "“Everyone came.”",
+     "o": [
+      "Gbogbo ènìyàn ló wá.",
+      "Ènìyàn gbogbo ló wá.",
+      "Ẹnikẹ́ni ló wá."
+     ],
+     "a": "Gbogbo ènìyàn ló wá."
+    },
+    {
+     "t": "cloze",
+     "q": "Ṣé o fẹ́ jẹ ___?",
+     "en": "Do you want to eat something?",
+     "o": [
+      "nǹkankan",
+      "ohunkóhun",
+      "ẹnìkan"
+     ],
+     "a": "nǹkankan"
+    }
+   ]
+  }
+ ]
+}

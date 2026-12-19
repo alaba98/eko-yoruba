@@ -1,0 +1,646 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "family",
+  "title": "Family and kinship",
+  "titleYo": "Ẹbí àti ìbátan",
+  "level": "A1",
+  "order": 2,
+  "desc": "Kinship words track age more than gender. Older relatives get ẹ and wọ́n.",
+  "notes": "ẹ̀gbọ́n (older sibling) and àbúrò (younger sibling) have no gender; add ọkùnrin (male) or obìnrin (female) when it matters. Parents are often called after their first child: Ìyá Túndé, Bàbá Bọ́lá. Many people also use English “uncle” and “aunty” for any older person."
+ },
+ "words": [
+  {
+   "id": "voc-family-ebi",
+   "yo": "ẹbí",
+   "en": "family (extended)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Gbogbo ẹbí mi wá síbi ìgbéyàwó náà.",
+    "en": "My whole family came to the wedding."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìdílé",
+    "ìbátan"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-idile",
+   "yo": "ìdílé",
+   "en": "household, immediate family",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìdílé wa kò tóbi.",
+    "en": "Our family isn't big."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-baba",
+   "yo": "bàbá",
+   "en": "father; sir (to an older man)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Bàbá mi jẹ́ àgbẹ̀.",
+    "en": "My father is a farmer."
+   },
+   "register": null,
+   "notes": "Also a respectful way to address any older man.",
+   "related": [
+    "ìyá",
+    "òbí"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-iya",
+   "yo": "ìyá",
+   "en": "mother; ma'am (to an older woman)",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyá mi ń se oúnjẹ.",
+    "en": "My mother is cooking."
+   },
+   "register": null,
+   "notes": "Also used to address older women.",
+   "related": [
+    "màmá",
+    "bàbá"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-mama",
+   "yo": "màmá",
+   "en": "mum",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Màmá, ẹ wá wò ó!",
+    "en": "Mum, come and look!"
+   },
+   "register": "respectful",
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-obi",
+   "yo": "òbí",
+   "en": "parent",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Òbí mi méjèèjì ṣì wà láàyè.",
+    "en": "Both my parents are still alive."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-omo",
+   "yo": "ọmọ",
+   "en": "child; son; daughter",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọ mẹ́ta ni wọ́n bí.",
+    "en": "They had three children."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-omokunrin",
+   "yo": "ọmọkùnrin",
+   "en": "son; boy",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọkùnrin mi ń lọ sí ilé ìwé.",
+    "en": "My son goes to school."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-omobinrin",
+   "yo": "ọmọbìnrin",
+   "en": "daughter; girl",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọmọbìnrin wọn ti ṣègbéyàwó.",
+    "en": "Their daughter has got married."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-egbon",
+   "yo": "ẹ̀gbọ́n",
+   "en": "older sibling",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀gbọ́n mi ń gbé ní Èkó.",
+    "en": "My older sibling lives in Lagos."
+   },
+   "register": null,
+   "notes": "No gender. Add ọkùnrin / obìnrin to specify brother / sister. Address them with ẹ.",
+   "related": [
+    "àbúrò"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-aburo",
+   "yo": "àbúrò",
+   "en": "younger sibling",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àbúrò mi obìnrin ń kàwé ní Ìbàdàn.",
+    "en": "My younger sister is studying in Ibadan."
+   },
+   "register": null,
+   "notes": "No gender: àbúrò ọkùnrin is a younger brother.",
+   "related": [
+    "ẹ̀gbọ́n"
+   ],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-egbon-okunrin",
+   "yo": "ẹ̀gbọ́n ọkùnrin",
+   "en": "older brother",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀gbọ́n mi ọkùnrin jẹ́ dókítà.",
+    "en": "My older brother is a doctor."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-aburo-obinrin",
+   "yo": "àbúrò obìnrin",
+   "en": "younger sister",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ní àbúrò obìnrin kan.",
+    "en": "I have one younger sister."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-oko",
+   "yo": "ọkọ",
+   "en": "husband",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkọ mi ń ṣiṣẹ́ ní báńkì.",
+    "en": "My husband works at a bank."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìyàwó"
+   ],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-iyawo",
+   "yo": "ìyàwó",
+   "en": "wife; bride",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyàwó mi wá láti Ọ̀yọ́.",
+    "en": "My wife comes from Ọ̀yọ́."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọkọ",
+    "aya"
+   ],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-aya",
+   "yo": "aya",
+   "en": "wife (formal, written)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aya rẹ̀ jẹ́ olùkọ́.",
+    "en": "His wife is a teacher."
+   },
+   "register": null,
+   "notes": "ìyàwó is the everyday word.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-oko-iyawo",
+   "yo": "ọkọ ìyàwó",
+   "en": "bridegroom",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ ìyàwó wọ agbádá funfun.",
+    "en": "The groom wore a white agbada."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-baba-agba",
+   "yo": "bàbá àgbà",
+   "en": "grandfather",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Bàbá àgbà mi ti lé ní ọgọ́rin ọdún.",
+    "en": "My grandfather is over eighty."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-iya-agba",
+   "yo": "ìyá àgbà",
+   "en": "grandmother",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìyá àgbà máa ń sọ ìtàn fún wa.",
+    "en": "Grandma tells us stories."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-omo-omo",
+   "yo": "ọmọ-ọmọ",
+   "en": "grandchild",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá àgbà ní ọmọ-ọmọ mẹ́wàá.",
+    "en": "Grandma has ten grandchildren."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-aburo-baba",
+   "yo": "àbúrò bàbá",
+   "en": "father's younger sibling (uncle or aunt)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àbúrò bàbá mi ló tọ́ mi dàgbà.",
+    "en": "My father's younger brother raised me."
+   },
+   "register": null,
+   "notes": "Yoruba describes relatives by relationship and age rather than with one word for “uncle”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-egbon-iya",
+   "yo": "ẹ̀gbọ́n ìyá",
+   "en": "mother's older sibling",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀gbọ́n ìyá mi ń gbé ní Àbújá.",
+    "en": "My mother's older sister lives in Abuja."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-ibatan",
+   "yo": "ìbátan",
+   "en": "relative",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbátan wa ni, kì í ṣe àjèjì.",
+    "en": "He's a relative, not a stranger."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-ana",
+   "yo": "àna",
+   "en": "in-law",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn àna mi máa wá lọ́sẹ̀ tó ń bọ̀.",
+    "en": "My in-laws are coming next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-ibeji",
+   "yo": "ìbejì",
+   "en": "twins",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìbejì ni wọ́n: Táíwò àti Kẹ́hìndé.",
+    "en": "They're twins: Táíwò and Kẹ́hìndé."
+   },
+   "register": null,
+   "notes": "Yoruba communities have one of the highest twin birth rates in the world. The first-born twin is Táíwò; the second, Kẹ́hìndé, is considered the elder.",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-agba",
+   "yo": "àgbà",
+   "en": "elder; adult",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó yẹ ká bọ̀wọ̀ fún àgbà.",
+    "en": "We should respect elders."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọmọdé"
+   ],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-omode",
+   "yo": "ọmọdé",
+   "en": "child, young person",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọdé ń ṣeré níta.",
+    "en": "The children are playing outside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-okunrin",
+   "yo": "ọkùnrin",
+   "en": "man; male",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọkùnrin yẹn ni bàbá Bọ́lá.",
+    "en": "That man is Bọ́lá's father."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-obinrin",
+   "yo": "obìnrin",
+   "en": "woman; female",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Obìnrin náà ń ta ẹ̀wà.",
+    "en": "The woman sells beans."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-ore",
+   "yo": "ọ̀rẹ́",
+   "en": "friend",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀rẹ́ mi àtàtà ni.",
+    "en": "He's my close friend."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-alejo",
+   "yo": "àlejò",
+   "en": "guest, visitor",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "A ní àlejò lónìí.",
+    "en": "We have visitors today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-oko-omo",
+   "yo": "ọkọ ọmọ",
+   "en": "son-in-law",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọkọ ọmọ mi wá kí wa.",
+    "en": "My son-in-law came to greet us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-iyawo-omo",
+   "yo": "ìyàwó ọmọ",
+   "en": "daughter-in-law",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìyàwó ọmọ mi dára gan-an.",
+    "en": "My daughter-in-law is a lovely person."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H M-M",
+   "topic": "family",
+   "audio": null
+  },
+  {
+   "id": "voc-family-iya-tunde",
+   "yo": "Ìyá Túndé",
+   "en": "Túndé's mother (way of addressing a parent)",
+   "pos": "name",
+   "level": "A2",
+   "example": {
+    "yo": "Ìyá Túndé ló ń bọ̀ yẹn.",
+    "en": "That's Túndé's mother coming."
+   },
+   "register": "respectful",
+   "notes": "Adults are often called “mother of / father of” their first child instead of by first name.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H H-H",
+   "topic": "family",
+   "audio": null
+  }
+ ]
+}

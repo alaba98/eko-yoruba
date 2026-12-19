@@ -1,0 +1,590 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "religion",
+  "title": "Religion and festivals",
+  "titleYo": "Ẹ̀sìn àti ọdún",
+  "level": "B1",
+  "order": 15,
+  "desc": "Faiths, worship, festivals and the ceremonies of life.",
+  "notes": "Yoruba people are Muslim, Christian and followers of the traditional religion, often within one family, and everyone celebrates everyone's festivals. Everyday speech is full of blessings that name Ọlọ́run (God); answering Àmín or Àṣẹ is normal courtesy whatever your own beliefs."
+ },
+ "words": [
+  {
+   "id": "voc-religion-esin",
+   "yo": "ẹ̀sìn",
+   "en": "religion",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀sìn wo lo ń ṣe?",
+    "en": "What religion do you practise?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-olorun",
+   "yo": "Ọlọ́run",
+   "en": "God",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọlọ́run á bù kún ọ.",
+    "en": "God will bless you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-olodumare",
+   "yo": "Olódùmarè",
+   "en": "the Supreme Being (traditional)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olódùmarè ni ẹlẹ́dàá ohun gbogbo.",
+    "en": "Olódùmarè is the creator of all things."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-orisa",
+   "yo": "òrìṣà",
+   "en": "orisha, deity",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀ṣun jẹ́ òrìṣà odò.",
+    "en": "Ọ̀ṣun is an orisha of the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-soosi",
+   "yo": "ṣọ́ọ̀ṣì",
+   "en": "church",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "A máa ń lọ sí ṣọ́ọ̀ṣì lọ́jọ́ Àìkú.",
+    "en": "We go to church on Sundays."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-mosalasi",
+   "yo": "mọ́sálásí",
+   "en": "mosque",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mọ́sálásí wà nítòsí ilé wa.",
+    "en": "There's a mosque near our house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "H-H-H-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-kirisiteni",
+   "yo": "Kìrìsìtẹ́nì",
+   "en": "Christian",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Kìrìsìtẹ́nì ni ìdílé wa.",
+    "en": "Our family is Christian."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "L-L-L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-musulumi",
+   "yo": "Mùsùlùmí",
+   "en": "Muslim",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Mùsùlùmí ni wọ́n.",
+    "en": "They're Muslims."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-adura",
+   "yo": "àdúrà",
+   "en": "prayer; blessing",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ jẹ́ ká gba àdúrà.",
+    "en": "Let's pray."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-gbadura",
+   "yo": "gbàdúrà",
+   "en": "pray",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Mo gbàdúrà fún ọ.",
+    "en": "I prayed for you."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-amin",
+   "yo": "Àmín",
+   "en": "amen",
+   "pos": "interjection",
+   "level": "A2",
+   "example": {
+    "yo": "Ọlọ́run á ràn wá lọ́wọ́. — Àmín.",
+    "en": "God will help us. — Amen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-ibukun",
+   "yo": "ìbùkún",
+   "en": "blessing",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ jẹ́ ìbùkún.",
+    "en": "A child is a blessing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-odun",
+   "yo": "ọdún",
+   "en": "festival; year",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọdún ti dé!",
+    "en": "The festival is here!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-keresimesi",
+   "yo": "Kérésìmesì",
+   "en": "Christmas",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ kú ọdún Kérésìmesì!",
+    "en": "Merry Christmas!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": true,
+   "tones": "H-H-L-M-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-odun-ileya",
+   "yo": "Ọdún Iléyá",
+   "en": "Eid al-Adha",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n máa ń pa àgbò lọ́dún Iléyá.",
+    "en": "Rams are slaughtered at Eid al-Adha."
+   },
+   "register": null,
+   "notes": "Iléyá means “return home”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-odun-kekere",
+   "yo": "Ọdún Kékeré",
+   "en": "Eid al-Fitr",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdún Kékeré ni òpin ààwẹ̀ Ramadan.",
+    "en": "Eid al-Fitr marks the end of the Ramadan fast."
+   },
+   "register": null,
+   "notes": "Literally “the small festival”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-M-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-aawe",
+   "yo": "ààwẹ̀",
+   "en": "fasting",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń gbààwẹ̀.",
+    "en": "She's fasting."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-odun-osun",
+   "yo": "Ọdún Ọ̀ṣun",
+   "en": "the Ọ̀ṣun festival",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdún Ọ̀ṣun máa ń wáyé ní Òṣogbo.",
+    "en": "The Ọ̀ṣun festival takes place in Osogbo."
+   },
+   "register": null,
+   "notes": "Held every August at the Ọ̀ṣun-Òṣogbo Sacred Grove, a UNESCO World Heritage site.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-ifa",
+   "yo": "Ifá",
+   "en": "Ifá (divination and its body of verses)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Babaláwo ń dá Ifá.",
+    "en": "The babalawo is consulting Ifá."
+   },
+   "register": null,
+   "notes": "See the culture lesson on Ifá.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-babalawo",
+   "yo": "babaláwo",
+   "en": "Ifá priest",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Babaláwo ni bàbá àgbà rẹ̀.",
+    "en": "Her grandfather is a babalawo."
+   },
+   "register": null,
+   "notes": "Literally “father who owns secrets”.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-egungun",
+   "yo": "Egúngún",
+   "en": "ancestral masquerade",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Egúngún jáde lónìí.",
+    "en": "The masquerades came out today."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-ebo",
+   "yo": "ẹbọ",
+   "en": "sacrifice, offering",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n rú ẹbọ.",
+    "en": "They made an offering."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-alufaa",
+   "yo": "àlùfáà",
+   "en": "priest; Muslim cleric",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àlùfáà ṣe ìwàásù.",
+    "en": "The priest preached a sermon."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-iwaasu",
+   "yo": "ìwàásù",
+   "en": "sermon",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìwàásù náà gùn jù.",
+    "en": "The sermon was too long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-bibeli",
+   "yo": "Bíbélì",
+   "en": "Bible",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó ń ka Bíbélì.",
+    "en": "She's reading the Bible."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-kurani",
+   "yo": "Kùránì",
+   "en": "Qur'an",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ náà ń ka Kùránì.",
+    "en": "The child is reading the Qur'an."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-ayeye",
+   "yo": "ayẹyẹ",
+   "en": "celebration, ceremony",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ayẹyẹ náà lárinrin.",
+    "en": "The celebration was lively."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-igbeyawo",
+   "yo": "ìgbéyàwó",
+   "en": "wedding; marriage",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbéyàwó wọn dùn.",
+    "en": "Their wedding was lovely."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-ikomojade",
+   "yo": "ìkómọjáde",
+   "en": "naming ceremony",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìkómọjáde ọmọ náà ni ọjọ́ kẹjọ.",
+    "en": "The baby's naming ceremony is on the eighth day."
+   },
+   "register": null,
+   "notes": "Also called ìsọmọlórúkọ. Usually on the eighth day after birth.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H-M",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-isinku",
+   "yo": "ìsìnkú",
+   "en": "funeral",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìsìnkú rẹ̀ máa wáyé lọ́jọ́ Ẹtì.",
+    "en": "His funeral will be on Friday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-idupe",
+   "yo": "ìdúpẹ́",
+   "en": "thanksgiving",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Wọ́n ṣe ìsìn ìdúpẹ́ ní ṣọ́ọ̀ṣì.",
+    "en": "They held a thanksgiving service at church."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "religion",
+   "audio": null
+  },
+  {
+   "id": "voc-religion-emi",
+   "yo": "ẹ̀mí",
+   "en": "spirit; life",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀mí rẹ á gùn.",
+    "en": "You'll live long."
+   },
+   "register": null,
+   "notes": "A common blessing.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "religion",
+   "audio": null
+  }
+ ]
+}

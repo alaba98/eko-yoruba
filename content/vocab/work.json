@@ -1,0 +1,634 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "work",
+  "title": "Work and school",
+  "titleYo": "Iṣẹ́ àti ẹ̀kọ́",
+  "level": "A2",
+  "order": 11,
+  "desc": "Jobs, the office, school and study.",
+  "notes": "Many job names are made with oní-/olù-/a- prefixes: olùkọ́ (one who teaches), oníṣòwò (one who trades), awakọ̀ (one who drives a vehicle). See the grammar point on word-building. Office Yoruba is full of English words; that's normal."
+ },
+ "words": [
+  {
+   "id": "voc-work-ise",
+   "yo": "iṣẹ́",
+   "en": "work, job",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Iṣẹ́ wo lo ń ṣe?",
+    "en": "What work do you do?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ìṣẹ́"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-sise",
+   "yo": "ṣiṣẹ́",
+   "en": "work",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń ṣiṣẹ́ ní Èkó.",
+    "en": "I work in Lagos."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ibi-ise",
+   "yo": "ibi iṣẹ́",
+   "en": "workplace",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ti dé ibi iṣẹ́.",
+    "en": "I've got to work."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-oga",
+   "yo": "ọ̀gá",
+   "en": "boss",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ọ̀gá mi ti dé.",
+    "en": "My boss has arrived."
+   },
+   "register": null,
+   "notes": "Ọ̀gá mi! is also a friendly or flattering “boss!” on the street.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-osise",
+   "yo": "òṣìṣẹ́",
+   "en": "worker, employee",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òṣìṣẹ́ ọgọ́rùn-ún ló wà níbẹ̀.",
+    "en": "A hundred people work there."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-owo-osu",
+   "yo": "owó oṣù",
+   "en": "salary",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọn kò tíì san owó oṣù.",
+    "en": "They haven't paid salaries yet."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ipade",
+   "yo": "ìpàdé",
+   "en": "meeting",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìpàdé máa bẹ̀rẹ̀ ní aago mẹ́wàá.",
+    "en": "The meeting starts at ten."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ofiisi",
+   "yo": "ọ́fíìsì",
+   "en": "office",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ́fíìsì rẹ̀ wà lókè.",
+    "en": "His office is upstairs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-agbe",
+   "yo": "àgbẹ̀",
+   "en": "farmer",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àgbẹ̀ ni bàbá àgbà mi.",
+    "en": "My grandfather is a farmer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-oluko",
+   "yo": "olùkọ́",
+   "en": "teacher",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Olùkọ́ wa ń kọ́ wa ní Yorùbá.",
+    "en": "Our teacher teaches us Yoruba."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-akekoo",
+   "yo": "akẹ́kọ̀ọ́",
+   "en": "student",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Akẹ́kọ̀ọ́ ni mí.",
+    "en": "I'm a student."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ile-iwe",
+   "yo": "ilé ìwé",
+   "en": "school",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọ ti lọ sí ilé ìwé.",
+    "en": "The children have gone to school."
+   },
+   "register": null,
+   "notes": "Literally “house of books”. In speech: iléèwé.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-yunifasiti",
+   "yo": "yunifásítì",
+   "en": "university",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ń kàwé ní yunifásítì Ìbàdàn.",
+    "en": "She's studying at the University of Ibadan."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-H-H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-kawe",
+   "yo": "kàwé",
+   "en": "read; study",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń kàwé fún ìdánwò.",
+    "en": "I'm studying for an exam."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-kowe",
+   "yo": "kọ̀wé",
+   "en": "write",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Kọ̀wé sí mi.",
+    "en": "Write to me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ko",
+   "yo": "kọ́",
+   "en": "learn; teach",
+   "pos": "verb",
+   "level": "A1",
+   "example": {
+    "yo": "Mo ń kọ́ èdè Yorùbá.",
+    "en": "I'm learning Yoruba."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "kọ",
+    "kọ̀"
+   ],
+   "verify": false,
+   "tones": "H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-idanwo",
+   "yo": "ìdánwò",
+   "en": "exam, test",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo yege nínú ìdánwò.",
+    "en": "I passed the exam."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-iwe",
+   "yo": "ìwé",
+   "en": "book; paper; letter",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ìwé yìí dára.",
+    "en": "This book is good."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-pensu",
+   "yo": "pẹ́ńsù",
+   "en": "pencil",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Yá mi ní pẹ́ńsù rẹ.",
+    "en": "Lend me your pencil."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-biro",
+   "yo": "bírò",
+   "en": "pen",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ṣé o ní bírò?",
+    "en": "Do you have a pen?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-kilaasi",
+   "yo": "kíláàsì",
+   "en": "class, classroom",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Kíláàsì wa ní akẹ́kọ̀ọ́ ogún.",
+    "en": "Our class has twenty students."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-eko",
+   "yo": "ẹ̀kọ́",
+   "en": "lesson; education",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹ̀kọ́ ṣe pàtàkì.",
+    "en": "Education matters."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ẹ̀kọ",
+    "Èkó"
+   ],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-loya",
+   "yo": "lọ́yà",
+   "en": "lawyer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Lọ́yà ni ẹ̀gbọ́n mi.",
+    "en": "My older sibling is a lawyer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-awako",
+   "yo": "awakọ̀",
+   "en": "driver",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Awakọ̀ náà wakọ̀ dáadáa.",
+    "en": "The driver drove well."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-olopaa",
+   "yo": "ọlọ́pàá",
+   "en": "police officer",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọlọ́pàá dá wa dúró.",
+    "en": "The police stopped us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-onimo-ero",
+   "yo": "onímọ̀ ẹ̀rọ",
+   "en": "engineer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Onímọ̀ ẹ̀rọ ni ọkọ rẹ̀.",
+    "en": "Her husband is an engineer."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L L-M",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-gbenagbena",
+   "yo": "gbẹ́nàgbẹ́nà",
+   "en": "carpenter",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Gbẹ́nàgbẹ́nà ló ṣe tábìlì yìí.",
+    "en": "A carpenter made this table."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-alagbede",
+   "yo": "alágbẹ̀dẹ",
+   "en": "blacksmith",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Alágbẹ̀dẹ ń rọ ọkọ́.",
+    "en": "The blacksmith is forging a hoe."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-M",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ode",
+   "yo": "ọdẹ",
+   "en": "hunter",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọdẹ náà wọ inú igbó lọ.",
+    "en": "The hunter went into the forest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-ise-owo",
+   "yo": "iṣẹ́ ọwọ́",
+   "en": "trade, craft",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó kọ́ iṣẹ́ ọwọ́.",
+    "en": "She learnt a trade."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H M-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-alainise",
+   "yo": "aláìníṣẹ́",
+   "en": "unemployed person",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀pọ̀ ọ̀dọ́ ni kò níṣẹ́.",
+    "en": "Many young people have no job."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H-H",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-sise-kara",
+   "yo": "ṣiṣẹ́ kára",
+   "en": "work hard",
+   "pos": "phrase",
+   "level": "A2",
+   "example": {
+    "yo": "Ó máa ń ṣiṣẹ́ kára.",
+    "en": "He works hard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H H-M",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-feyinti",
+   "yo": "fẹ̀yìntì",
+   "en": "retire",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Bàbá mi ti fẹ̀yìntì.",
+    "en": "My father has retired."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "work",
+   "audio": null
+  },
+  {
+   "id": "voc-work-isinmi",
+   "yo": "ìsinmi",
+   "en": "rest; holiday",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo wà ní ìsinmi.",
+    "en": "I'm on holiday."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M",
+   "topic": "work",
+   "audio": null
+  }
+ ]
+}

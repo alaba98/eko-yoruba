@@ -1,0 +1,376 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "security",
+  "title": "Law, crime and security",
+  "titleYo": "Òfin, ìwà ọ̀daràn àti ààbò",
+  "level": "B2",
+  "order": 81,
+  "desc": "Soldiers and civilians, fraud and kidnapping, trials and fines: the vocabulary of crime and security reports.",
+  "notes": "Many crime words are built with the a- (“one who”) and ì- (“the act of”) prefixes: jí ènìyàn gbé → ìjínigbé (kidnapping), ajínigbé (kidnapper)."
+ },
+ "words": [
+  {
+   "id": "voc-security-soja",
+   "yo": "sójà",
+   "en": "soldier",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀gbọ́n mi jẹ́ sójà.",
+    "en": "My older brother is a soldier."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "ọmọ ogun"
+   ],
+   "verify": false,
+   "tones": "H-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-fara-pa",
+   "yo": "fara pa",
+   "en": "get hurt, be injured",
+   "pos": "verb",
+   "level": "B1",
+   "example": {
+    "yo": "Ṣé o fara pa?",
+    "en": "Did you get hurt?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ologun",
+   "yo": "ológun",
+   "en": "the military; soldier",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ológun ló ṣèjọba lórílẹ̀-èdè náà fún ọ̀pọ̀ ọdún.",
+    "en": "The military ruled the country for many years."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-alagbada",
+   "yo": "alágbádá",
+   "en": "civilian (government)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ológun gbé ìjọba fún alágbádá.",
+    "en": "The military handed power to civilians."
+   },
+   "register": null,
+   "notes": "Literally “one who wears an agbádá” rather than a uniform.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H-H",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ogagun",
+   "yo": "ọ̀gágun",
+   "en": "(military) general, commander",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ọ̀gágun náà bá àwọn oníròyìn sọ̀rọ̀.",
+    "en": "The general spoke to reporters."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-fesun-kan",
+   "yo": "fẹ̀sùn kàn",
+   "en": "accuse",
+   "pos": "verb",
+   "level": "B2",
+   "example": {
+    "yo": "Ta ló fẹ̀sùn kàn ọ́?",
+    "en": "Who accused you?"
+   },
+   "register": null,
+   "notes": "From fi ẹ̀sùn kàn, “lay a charge on”. rel: ẹ̀sùn",
+   "related": [],
+   "verify": false,
+   "tones": "L-L L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ote",
+   "yo": "ọ̀tẹ̀",
+   "en": "rebellion, conspiracy, treachery",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n fẹ̀sùn ọ̀tẹ̀ kàn án.",
+    "en": "They accused him of treason."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-jibiti",
+   "yo": "jìbìtì",
+   "en": "fraud, scam",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹ ṣọ́ra fún jìbìtì lórí ayélujára.",
+    "en": "Watch out for scams online."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ijinigbe",
+   "yo": "ìjínigbé",
+   "en": "kidnapping",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjínigbé ti pọ̀ sí i lójú ọ̀nà yẹn.",
+    "en": "Kidnapping has increased on that road."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ajinigbe",
+   "yo": "ajínigbé",
+   "en": "kidnapper",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá mú àwọn ajínigbé méjì.",
+    "en": "The police arrested two kidnappers."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M-H",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ipaniyan",
+   "yo": "ìpànìyàn",
+   "en": "murder, killing",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ọlọ́pàá ń ṣe ìwádìí ìpànìyàn náà.",
+    "en": "The police are investigating the killing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-afemisofo",
+   "yo": "afẹ̀míṣòfò",
+   "en": "killer (lit. one who wastes lives)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn afẹ̀míṣòfò kọlu abúlé náà lóru.",
+    "en": "Killers attacked the village at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-L-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ifarapa",
+   "yo": "ìfarapa",
+   "en": "injury",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ẹni mẹ́ta ló ní ìfarapa nínú ìjàǹbá náà.",
+    "en": "Three people were injured in the accident."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-M-M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-itanran",
+   "yo": "ìtanràn",
+   "en": "fine (penalty)",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wọ́n ní kó san ìtanràn ẹgbẹ̀rún mẹ́wàá náírà.",
+    "en": "They made him pay a fine of ten thousand naira."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-igbejo",
+   "yo": "ìgbẹ́jọ́",
+   "en": "(court) hearing, trial",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìgbẹ́jọ́ náà máa tẹ̀síwájú lọ́sẹ̀ tó ń bọ̀.",
+    "en": "The trial will continue next week."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-rogbodiyan",
+   "yo": "rògbòdìyàn",
+   "en": "unrest, turmoil",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Rògbòdìyàn bẹ́ sílẹ̀ lẹ́yìn ìdìbò.",
+    "en": "Unrest broke out after the election."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L-L",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-irufin",
+   "yo": "ìrúfin",
+   "en": "offence, breaking the law",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Wíwakọ̀ láìní ìwé àṣẹ jẹ́ ìrúfin.",
+    "en": "Driving without a licence is an offence."
+   },
+   "register": null,
+   "notes": "From rú òfin, “break the law”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ajafetoo",
+   "yo": "ajàfẹ́tọ̀ọ́",
+   "en": "rights activist",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ajàfẹ́tọ̀ọ́ ọmọnìyàn bẹnu àtẹ́ lu òfin náà.",
+    "en": "Human rights activists condemned the law."
+   },
+   "register": null,
+   "notes": "bẹnu àtẹ́ lu = condemn, criticise publicly.",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H-L-H",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-ajijagbara",
+   "yo": "ajìjàgbara",
+   "en": "militant; freedom fighter",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Àwọn ajìjàgbara náà sọ pé àwọn ń jà fún ẹ̀tọ́ wọn.",
+    "en": "The militants say they are fighting for their rights."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L-M-M",
+   "topic": "security",
+   "audio": null
+  },
+  {
+   "id": "voc-security-onibaje",
+   "yo": "oníbàjẹ́",
+   "en": "corrupt person",
+   "pos": "noun",
+   "level": "B2",
+   "example": {
+    "yo": "Ìjọba ṣèlérí láti fìyà jẹ àwọn oníbàjẹ́.",
+    "en": "The government promised to punish corrupt officials."
+   },
+   "register": null,
+   "notes": "fìyà jẹ = punish.",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "security",
+   "audio": null
+  }
+ ]
+}

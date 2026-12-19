@@ -1,0 +1,2373 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-svo",
+   "title": "Word order — subject, verb, object",
+   "titleYo": "Ètò gbólóhùn",
+   "summary": "Yoruba builds sentences like English, but verbs never change and there are no words for “a” or “the”.",
+   "after": [
+    "f-tones"
+   ],
+   "related": [
+    "g-subj-pron",
+    "g-aspect-1"
+   ],
+   "blocks": [
+    {
+     "p": "A basic Yoruba sentence has the same order as English: who does it, the action, and what it is done to. {Adé ra ìwé} is “Adé bought a book”."
+    },
+    {
+     "list": [
+      "**The verb never changes.** No *-s*, no *-ed*, no agreement: {Mo ra ìwé}, {Ó ra ìwé}, {Wọ́n ra ìwé}.",
+      "**No “a” or “the”.** {ìwé} can mean a book, the book or books. Context decides; [[g-plural]] shows the words you can add.",
+      "**A bare action verb is usually past.** With no marker in front, {Adé ra ìwé} means he *bought* it. For “is buying” or “will buy” you add a small word before the verb ([[g-aspect-1]], [[g-future]]).",
+      "**The subject must be said.** A verb with no subject is an order: {Lọ sí ọjà!} means “Go to the market!”"
+     ]
+    },
+    {
+     "note": "**Tone tip.** Low-tone verbs such as {rà} (buy), {tà} (sell), {pè} (call) and {mọ̀} (know) are said with mid tone when a noun object follows them: {Ó rà á} “he bought it”, but {Ó ra ìwé} “he bought a book”. So you will meet the same verb with two tone patterns. Dictionaries list the low-tone form.",
+     "label": "Tone tip"
+    }
+   ],
+   "formula": [
+    "Subject + Verb + Object",
+    "Subject + Verb + Object + place or time: {Adé} + {ra} + {ìwé} + {lọ́jà}"
+   ],
+   "examples": [
+    {
+     "yo": "Adé ra ìwé.",
+     "gloss": "Adé buy book",
+     "en": "Adé bought a book.",
+     "id": "g-svo-ex1"
+    },
+    {
+     "yo": "Mo jẹ ẹja.",
+     "gloss": "I eat fish",
+     "en": "I ate fish.",
+     "id": "g-svo-ex2"
+    },
+    {
+     "yo": "Ó mu omi.",
+     "gloss": "3SG drink water",
+     "en": "He drank water. / She drank water.",
+     "id": "g-svo-ex3"
+    },
+    {
+     "yo": "A rí ọ̀rẹ́ wa.",
+     "gloss": "we see friend our",
+     "en": "We saw our friend.",
+     "id": "g-svo-ex4"
+    },
+    {
+     "yo": "Wọ́n kọ́ ilé.",
+     "gloss": "3PL build house",
+     "en": "They built a house.",
+     "id": "g-svo-ex5"
+    },
+    {
+     "yo": "Bọ́lá fẹ́ràn ọbẹ̀.",
+     "gloss": "Bọ́lá like stew",
+     "en": "Bọ́lá likes stew.",
+     "note": "fẹ́ràn describes a state, so with no marker it means “likes” now.",
+     "id": "g-svo-ex6"
+    },
+    {
+     "yo": "Ìyá mi se ìrẹsì.",
+     "gloss": "mother my cook rice",
+     "en": "My mother cooked rice.",
+     "id": "g-svo-ex7"
+    },
+    {
+     "yo": "Mo mọ Túndé.",
+     "gloss": "I know Túndé",
+     "en": "I know Túndé.",
+     "note": "mọ̀ (know) becomes mọ before the noun Túndé.",
+     "id": "g-svo-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Lọ sí ọjà.",
+     "right": "Ó lọ sí ọjà.",
+     "why": "Meaning “She went to the market”? Without a subject the verb is a command: “Go to the market!”"
+    },
+    {
+     "wrong": "Mo rà ìwé.",
+     "right": "Mo ra ìwé.",
+     "why": "A low-tone verb like rà takes mid tone before a noun object."
+    },
+    {
+     "wrong": "Mo ń fẹ́ràn ẹja.",
+     "right": "Mo fẹ́ràn ẹja.",
+     "why": "Verbs of liking, knowing and wanting describe states; they don't take ń for the present."
+    }
+   ],
+   "drills": [
+    {
+     "t": "tiles",
+     "en": "My mother cooked rice.",
+     "a": "Ìyá mi se ìrẹsì.",
+     "d": [
+      "ẹja"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "How do you say “They bought a book”?",
+     "o": [
+      "Wọ́n ra ìwé.",
+      "Ra ìwé.",
+      "Ìwé ra wọ́n."
+     ],
+     "a": "Wọ́n ra ìwé."
+    },
+    {
+     "t": "cloze",
+     "q": "Ó ___ omi.",
+     "en": "She drank water.",
+     "o": [
+      "mu",
+      "mú",
+      "jẹ"
+     ],
+     "a": "mu",
+     "x": "mu = drink; mú = take, hold."
+    },
+    {
+     "t": "choice",
+     "q": "What does “Ó rà á” mean?",
+     "o": [
+      "He bought it.",
+      "He sold it.",
+      "He called her."
+     ],
+     "a": "He bought it."
+    },
+    {
+     "t": "cloze",
+     "q": "Mo ___ Túndé.",
+     "en": "I know Túndé.",
+     "o": [
+      "mọ",
+      "mọ̀",
+      "mọ́"
+     ],
+     "a": "mọ",
+     "x": "mọ̀ becomes mọ before a noun object. mọ́ means “be clean”."
+    },
+    {
+     "t": "choice",
+     "q": "“Lọ sí ọjà.” means…",
+     "o": [
+      "Go to the market!",
+      "He went to the market.",
+      "I went to the market."
+     ],
+     "a": "Go to the market!"
+    },
+    {
+     "t": "type",
+     "q": "Translate: We saw our friend.",
+     "a": [
+      "A rí ọ̀rẹ́ wa."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 1
+  },
+  {
+   "id": "g-subj-pron",
+   "title": "Subject pronouns and respect",
+   "titleYo": "Ọ̀rọ̀ arọ́pò orúkọ olùwà",
+   "summary": "mo, o, ó, a, ẹ, wọ́n — with ẹ and wọ́n used for one older person. No he/she distinction.",
+   "after": [
+    "g-svo"
+   ],
+   "related": [
+    "g-emphatic",
+    "g-obj-pron",
+    "c-respect"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Person",
+       "Pronoun",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "I",
+        "{mo}",
+        "{Mo lọ.}",
+        "I went."
+       ],
+       [
+        "you (one friend, a child)",
+        "{o}",
+        "{O lọ.}",
+        "You went."
+       ],
+       [
+        "he, she, it",
+        "{ó}",
+        "{Ó lọ.}",
+        "He/she/it went."
+       ],
+       [
+        "we",
+        "{a}",
+        "{A lọ.}",
+        "We went."
+       ],
+       [
+        "you (several; one elder)",
+        "{ẹ}",
+        "{Ẹ lọ.}",
+        "You went."
+       ],
+       [
+        "they; he/she (respectful)",
+        "{wọ́n}",
+        "{Wọ́n lọ.}",
+        "They went. / He or she went."
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{ó} covers he, she and it: Yoruba pronouns have no gender. Note the tones: {o} (you) is mid, {ó} (he/she) is high."
+    },
+    {
+     "h": "Respect is grammar"
+    },
+    {
+     "p": "{ẹ} is plural “you”, and it is also how you address **one** person who is older than you or senior to you: parents, aunts and uncles, older siblings, teachers, a stranger older than you, your boss. {o} is for friends of your own age, younger people and children. Using {o} to an elder sounds rude, the way using a first name with a nickname might sound to a grandmother."
+    },
+    {
+     "p": "{wọ́n} works the same way in the third person. Talking about your father, you say {Wọ́n ti dé} “He has arrived” (literally “they have arrived”), not {Ó ti dé}."
+    },
+    {
+     "warn": "Don't confuse {wọ́n} (they, high tone) with {wọn} (them, their, mid tone): {Wọ́n rí wọn} “They saw them”."
+    }
+   ],
+   "formula": [
+    "Pronoun + Verb …",
+    "To an elder: {ẹ} + Verb · About an elder: {wọ́n} + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Mo ń lọ sí ọjà.",
+     "gloss": "I PROG go to market",
+     "en": "I'm going to the market.",
+     "id": "g-subj-pron-ex1"
+    },
+    {
+     "yo": "Ṣé o ti jẹun?",
+     "gloss": "Q you PERF eat",
+     "en": "Have you eaten? (to a friend)",
+     "register": "familiar",
+     "id": "g-subj-pron-ex2"
+    },
+    {
+     "yo": "Ṣé ẹ ti jẹun?",
+     "gloss": "Q you.HON PERF eat",
+     "en": "Have you eaten? (to an elder, or to several people)",
+     "register": "respectful",
+     "id": "g-subj-pron-ex3"
+    },
+    {
+     "yo": "Ó wà nílé.",
+     "gloss": "3SG be.at at.home",
+     "en": "He is at home. / She is at home.",
+     "id": "g-subj-pron-ex4"
+    },
+    {
+     "yo": "Wọ́n wà nílé.",
+     "gloss": "3PL be.at at.home",
+     "en": "They are at home. / He or she (an elder) is at home.",
+     "register": "respectful",
+     "id": "g-subj-pron-ex5"
+    },
+    {
+     "yo": "A fẹ́ lọ.",
+     "gloss": "we want go",
+     "en": "We want to go.",
+     "id": "g-subj-pron-ex6"
+    },
+    {
+     "yo": "Ẹ jọ̀ọ́, ẹ jókòó.",
+     "gloss": "you.HON please you.HON sit",
+     "en": "Please sit down. (to an elder)",
+     "register": "respectful",
+     "id": "g-subj-pron-ex7"
+    },
+    {
+     "yo": "Bàbá mi ti dé. Wọ́n ti dé.",
+     "gloss": "father my PERF arrive 3PL.HON PERF arrive",
+     "en": "My father has arrived. He has arrived.",
+     "id": "g-subj-pron-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Báwo ni o ṣe wà, bàbá?",
+     "right": "Báwo ni ẹ ṣe wà, bàbá?",
+     "why": "To an elder, use ẹ, never o."
+    },
+    {
+     "wrong": "Bàbá mi ti dé. Ó ti dé.",
+     "right": "Bàbá mi ti dé. Wọ́n ti dé.",
+     "why": "When talking about an elder, wọ́n is the respectful “he/she”."
+    },
+    {
+     "wrong": "Won lọ.",
+     "right": "Wọ́n lọ.",
+     "why": "“They” is wọ́n: high tone and an underdot. wọn (mid) means “them / their”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "You are asking your grandmother whether she has eaten.",
+     "o": [
+      "Ṣé ẹ ti jẹun?",
+      "Ṣé o ti jẹun?"
+     ],
+     "a": "Ṣé ẹ ti jẹun?"
+    },
+    {
+     "t": "choice",
+     "q": "“Ó ti dé” can mean…",
+     "o": [
+      "He has arrived.",
+      "She has arrived.",
+      "Either: ó has no gender."
+     ],
+     "a": "Either: ó has no gender."
+    },
+    {
+     "t": "cloze",
+     "q": "___ wà nílé.",
+     "en": "They are at home.",
+     "o": [
+      "Wọ́n",
+      "Wọn",
+      "Ó"
+     ],
+     "a": "Wọ́n"
+    },
+    {
+     "t": "choice",
+     "q": "Your friend Túndé is your age. “Are you going?”",
+     "o": [
+      "Ṣé o ń lọ?",
+      "Ṣé ẹ ń lọ?"
+     ],
+     "a": "Ṣé o ń lọ?",
+     "x": "Both are grammatical; o is the natural choice for an age-mate. ẹ would sound distant, or plural."
+    },
+    {
+     "t": "type",
+     "q": "Translate: We want to go.",
+     "a": [
+      "A fẹ́ lọ."
+     ]
+    },
+    {
+     "t": "tiles",
+     "en": "Please sit down. (to an elder)",
+     "a": "Ẹ jọ̀ọ́, ẹ jókòó.",
+     "d": [
+      "o"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Talking about your mother: “She has gone out.”",
+     "o": [
+      "Wọ́n ti jáde.",
+      "Ó ti jáde."
+     ],
+     "a": "Wọ́n ti jáde.",
+     "x": "jáde = go out. wọ́n is respectful for one elder."
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 2
+  },
+  {
+   "id": "g-obj-pron",
+   "title": "Object pronouns — me, you, him, us, them",
+   "titleYo": "Ọ̀rọ̀ arọ́pò orúkọ àbọ̀",
+   "summary": "mi, ọ, wa, yín, wọn — and “him/her/it”, which copies the verb's vowel.",
+   "after": [
+    "g-subj-pron"
+   ],
+   "related": [
+    "g-svo"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Object",
+       "Pronoun",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "me",
+        "{mi} / {mí}",
+        "{Ó rí mi.} {Ó pè mí.}",
+        "She saw me. She called me."
+       ],
+       [
+        "you (one)",
+        "{ọ} / {ọ́}",
+        "{Mo rí ọ.} {Mo pè ọ́.}",
+        "I saw you. I called you."
+       ],
+       [
+        "him, her, it",
+        "copy of the verb's vowel",
+        "{Mo rí i.} {Mo pè é.}",
+        "I saw him. I called her."
+       ],
+       [
+        "us",
+        "{wa}",
+        "{Ó rí wa.}",
+        "He saw us."
+       ],
+       [
+        "you (several; one elder)",
+        "{yín}",
+        "{Mo rí yín.}",
+        "I saw you."
+       ],
+       [
+        "them; him/her (respectful)",
+        "{wọn}",
+        "{Mo rí wọn.}",
+        "I saw them."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "The copying pronoun"
+    },
+    {
+     "p": "“Him”, “her” and “it” have no fixed form. After a verb, you repeat the verb's last vowel: {rí} → {rí i}, {jẹ} → {jẹ ẹ́}, {mú} → {mú u}, {pè} → {pè é}, {gbé} → {gbé e}, {rà} → {rà á}. A nasal vowel is copied with its nasal: {kàn} → {kàn án}."
+    },
+    {
+     "h": "Its tone"
+    },
+    {
+     "p": "The single-syllable object pronouns ({mi}, {ọ} and the copied vowel) take **high tone after a mid- or low-tone verb** and **mid tone after a high-tone verb**: {Ó rí mi} (rí is high) but {Ó pè mí} (pè is low); {Mo rí i} but {Mo jẹ ẹ́}. {wa}, {yín} and {wọn} never change."
+    },
+    {
+     "real": "In everyday speech you will also hear {ẹ} for “you” after a verb: {Mo rí ẹ}, and {rẹ} after {fẹ́ràn}: {Mo fẹ́ràn rẹ} “I love you / I like you”."
+    }
+   ],
+   "formula": [
+    "Verb + object pronoun",
+    "him/her/it = the verb's last vowel: high after a mid or low verb ({jẹ ẹ́}), mid after a high verb ({rí i})"
+   ],
+   "examples": [
+    {
+     "yo": "Ó rí mi.",
+     "gloss": "3SG see me",
+     "en": "She saw me.",
+     "id": "g-obj-pron-ex1"
+    },
+    {
+     "yo": "Bàbá pè mí.",
+     "gloss": "father call me",
+     "en": "Dad called me.",
+     "id": "g-obj-pron-ex2"
+    },
+    {
+     "yo": "Mo rí ọ lánàá.",
+     "gloss": "I see you yesterday",
+     "en": "I saw you yesterday.",
+     "id": "g-obj-pron-ex3"
+    },
+    {
+     "yo": "Ṣé o rí i?",
+     "gloss": "Q you see 3SG",
+     "en": "Did you see it?",
+     "id": "g-obj-pron-ex4"
+    },
+    {
+     "yo": "Ó jẹ ẹ́.",
+     "gloss": "3SG eat 3SG",
+     "en": "He ate it.",
+     "id": "g-obj-pron-ex5"
+    },
+    {
+     "yo": "Mo rà á lọ́jà.",
+     "gloss": "I buy 3SG at.market",
+     "en": "I bought it at the market.",
+     "id": "g-obj-pron-ex6"
+    },
+    {
+     "yo": "Màmá ń pè yín.",
+     "gloss": "mum PROG call you.PL",
+     "en": "Mum is calling you.",
+     "id": "g-obj-pron-ex7"
+    },
+    {
+     "yo": "Mo rí wọn.",
+     "gloss": "I see them",
+     "en": "I saw them. / I saw him or her (respectfully).",
+     "note": "wa, yín and wọn never change tone.",
+     "id": "g-obj-pron-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo rí òun.",
+     "right": "Mo rí i.",
+     "why": "òun is the emphatic form. The ordinary “him/her/it” after a verb copies the verb's vowel."
+    },
+    {
+     "wrong": "Ó pè mi.",
+     "right": "Ó pè mí.",
+     "why": "After a low- or mid-tone verb, mi takes high tone."
+    },
+    {
+     "wrong": "Mo jẹ e.",
+     "right": "Mo jẹ ẹ́.",
+     "why": "Copy the vowel exactly: jẹ has ẹ, so the pronoun is ẹ́, with the underdot and a high tone."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Mo rí ___.",
+     "en": "I saw him.",
+     "o": [
+      "i",
+      "í",
+      "òun"
+     ],
+     "a": "i"
+    },
+    {
+     "t": "cloze",
+     "q": "Ó jẹ ___.",
+     "en": "She ate it.",
+     "o": [
+      "ẹ́",
+      "ẹ",
+      "e"
+     ],
+     "a": "ẹ́"
+    },
+    {
+     "t": "cloze",
+     "q": "Bàbá pè ___.",
+     "en": "Dad called me.",
+     "o": [
+      "mí",
+      "mi",
+      "mo"
+     ],
+     "a": "mí"
+    },
+    {
+     "t": "choice",
+     "q": "What does “Mo rà á” mean?",
+     "o": [
+      "I bought it.",
+      "I sold it.",
+      "I saw it."
+     ],
+     "a": "I bought it."
+    },
+    {
+     "t": "type",
+     "q": "Translate: She saw us.",
+     "a": [
+      "Ó rí wa."
+     ]
+    },
+    {
+     "t": "tiles",
+     "en": "Mum is calling you (plural).",
+     "a": "Màmá ń pè yín.",
+     "d": [
+      "wa"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Ó mú ___.",
+     "en": "He took it.",
+     "o": [
+      "u",
+      "ú",
+      "ẹ"
+     ],
+     "a": "u",
+     "x": "mú is high, so the copied vowel is mid: mú u."
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 3
+  },
+  {
+   "id": "g-possession",
+   "title": "Possession — my, your, Adé's",
+   "titleYo": "Ọ̀rọ̀ ìní",
+   "summary": "The owner comes after the thing owned. ilé mi, ilé rẹ, ilé rẹ̀, ilé Adé — and tèmi, “mine”.",
+   "after": [
+    "g-obj-pron"
+   ],
+   "related": [
+    "g-qualifiers"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Owner",
+       "Form",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "my",
+        "{mi}",
+        "{ilé mi}",
+        "my house"
+       ],
+       [
+        "your (one)",
+        "{rẹ}",
+        "{ilé rẹ}",
+        "your house"
+       ],
+       [
+        "his, her, its",
+        "{rẹ̀}",
+        "{ilé rẹ̀}",
+        "his/her house"
+       ],
+       [
+        "our",
+        "{wa}",
+        "{ilé wa}",
+        "our house"
+       ],
+       [
+        "your (several; respectful)",
+        "{yín}",
+        "{ilé yín}",
+        "your house"
+       ],
+       [
+        "their; his/her (respectful)",
+        "{wọn}",
+        "{ilé wọn}",
+        "their house"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{rẹ} “your” and {rẹ̀} “his/her” differ only in tone: mid versus low. To an elder, “your” is {yín}: {Kí ni orúkọ yín?} “What is your name?”"
+    },
+    {
+     "h": "Noun + noun"
+    },
+    {
+     "p": "Put the owner after the thing owned: {ilé Adé} “Adé's house”, {ọmọ ọba} “the king's child”, {orúkọ ìyá mi} “my mother's name”."
+    },
+    {
+     "h": "Mine, yours, Adé's — ti"
+    },
+    {
+     "p": "To use a possessive on its own, put {ti} in front: {tèmi} (mine), {tìrẹ} (yours), {tirẹ̀} (his/hers), {tiwa} (ours), {tiyín} (yours), {tiwọn} (theirs), {ti Adé} (Adé's)."
+    },
+    {
+     "real": "In fast speech {rẹ} and {rẹ̀} often shrink to the vowel alone: {ilé ẹ} “your house”, {ilé ẹ̀} “his house”. You will hear this constantly; in careful writing, use the full forms."
+    }
+   ],
+   "formula": [
+    "Thing owned + owner: {ilé} + {mi} · {ilé} + {Adé}",
+    "On its own: {ti} + owner → {tèmi}, {ti Adé}"
+   ],
+   "examples": [
+    {
+     "yo": "Ilé mi tóbi.",
+     "gloss": "house my be.big",
+     "en": "My house is big.",
+     "id": "g-possession-ex1"
+    },
+    {
+     "yo": "Kí ni orúkọ rẹ?",
+     "gloss": "what FOC name your",
+     "en": "What's your name?",
+     "register": "familiar",
+     "id": "g-possession-ex2"
+    },
+    {
+     "yo": "Kí ni orúkọ yín?",
+     "gloss": "what FOC name your.HON",
+     "en": "What is your name?",
+     "register": "respectful",
+     "id": "g-possession-ex3"
+    },
+    {
+     "yo": "Orúkọ rẹ̀ ni Ṣadé.",
+     "gloss": "name her FOC Ṣadé",
+     "en": "Her name is Ṣadé.",
+     "id": "g-possession-ex4"
+    },
+    {
+     "yo": "Ọkọ̀ Adé nìyí.",
+     "gloss": "vehicle Adé here.is",
+     "en": "This is Adé's car.",
+     "id": "g-possession-ex5"
+    },
+    {
+     "yo": "Tèmi ni.",
+     "gloss": "mine FOC",
+     "en": "It's mine.",
+     "id": "g-possession-ex6"
+    },
+    {
+     "yo": "Ti Adé ni ìwé yìí.",
+     "gloss": "of Adé FOC book this",
+     "en": "This book is Adé's.",
+     "id": "g-possession-ex7"
+    },
+    {
+     "yo": "Ẹ̀gbọ́n mi ń gbé ní Èkó.",
+     "gloss": "older.sibling my PROG live in Lagos",
+     "en": "My older sibling lives in Lagos.",
+     "id": "g-possession-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "mi ilé",
+     "right": "ilé mi",
+     "why": "Possessives come after the noun."
+    },
+    {
+     "wrong": "Adé ilé",
+     "right": "ilé Adé",
+     "why": "The owner comes second: house + Adé."
+    },
+    {
+     "wrong": "ilé rẹ (meaning “his house”)",
+     "right": "ilé rẹ̀",
+     "why": "rẹ (mid) is “your”; rẹ̀ (low) is “his/her”. Only the tone differs."
+    },
+    {
+     "wrong": "Kí ni orúkọ rẹ, ìyá?",
+     "right": "Kí ni orúkọ yín, ìyá?",
+     "why": "To an elder, “your” is yín."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“his book”",
+     "o": [
+      "ìwé rẹ̀",
+      "ìwé rẹ",
+      "rẹ̀ ìwé"
+     ],
+     "a": "ìwé rẹ̀"
+    },
+    {
+     "t": "choice",
+     "q": "“Adé's car”",
+     "o": [
+      "ọkọ̀ Adé",
+      "Adé ọkọ̀",
+      "Adé rẹ̀ ọkọ̀"
+     ],
+     "a": "ọkọ̀ Adé"
+    },
+    {
+     "t": "cloze",
+     "q": "Kí ni orúkọ ___?",
+     "en": "What is your name? (to an elder)",
+     "o": [
+      "yín",
+      "rẹ",
+      "wọn"
+     ],
+     "a": "yín"
+    },
+    {
+     "t": "type",
+     "q": "Translate: My house is big.",
+     "a": [
+      "Ilé mi tóbi."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Tèmi ni.” means…",
+     "o": [
+      "It's mine.",
+      "It's yours.",
+      "I am the one."
+     ],
+     "a": "It's mine."
+    },
+    {
+     "t": "tiles",
+     "en": "My older sibling lives in Lagos.",
+     "a": "Ẹ̀gbọ́n mi ń gbé ní Èkó.",
+     "d": [
+      "rẹ̀"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 4
+  },
+  {
+   "id": "g-emphatic",
+   "title": "Emphatic pronouns — èmi, ìwọ, òun…",
+   "titleYo": "Ọ̀rọ̀ arọ́pò orúkọ alátẹnumọ́",
+   "summary": "The long pronouns for standing alone, contrast, “me and you”, and with yóò.",
+   "after": [
+    "g-subj-pron"
+   ],
+   "related": [
+    "g-focus",
+    "g-future"
+   ],
+   "blocks": [
+    {
+     "table": {
+      "head": [
+       "Short",
+       "Emphatic",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{mo}",
+        "{èmi}",
+        "I, me"
+       ],
+       [
+        "{o}",
+        "{ìwọ}",
+        "you (one)"
+       ],
+       [
+        "{ó}",
+        "{òun}",
+        "he, she, it"
+       ],
+       [
+        "{a}",
+        "{àwa}",
+        "we, us"
+       ],
+       [
+        "{ẹ}",
+        "{ẹ̀yin}",
+        "you (several; respectful)"
+       ],
+       [
+        "{wọ́n}",
+        "{àwọn}",
+        "they, them"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "Use the emphatic form:"
+    },
+    {
+     "list": [
+      "on its own: {Ta ni?} — {Èmi.} “Who is it?” — “Me.”",
+      "before {ni}, to say “it's me / it's him”: {Èmi ni.}, {Òun ni.}",
+      "for contrast and focus: {Èmi ni mo ṣe é} “*I'm* the one who did it”",
+      "with {àti} (and): {èmi àti ìwọ} “you and I”",
+      "before the future marker {yóò}: {Èmi yóò lọ} (not *Mo yóò lọ*)",
+      "with {ńkọ́} (what about…?): {Ìwọ ńkọ́?} “And you?”"
+     ]
+    }
+   ],
+   "formula": [
+    "Emphatic pronoun + {ni}: {Èmi ni.}",
+    "Emphatic + {ni} + short pronoun + verb: {Èmi ni mo ṣe é.}"
+   ],
+   "examples": [
+    {
+     "yo": "Ta ni? — Èmi ni.",
+     "gloss": "who FOC me FOC",
+     "en": "Who is it? — It's me.",
+     "id": "g-emphatic-ex1"
+    },
+    {
+     "yo": "Èmi ni mo ṣe é.",
+     "gloss": "me FOC I do 3SG",
+     "en": "I'm the one who did it.",
+     "id": "g-emphatic-ex2"
+    },
+    {
+     "yo": "Òun ló wá.",
+     "gloss": "3SG.EMPH FOC.3SG come",
+     "en": "He's the one who came.",
+     "id": "g-emphatic-ex3"
+    },
+    {
+     "yo": "Èmi àti Túndé lọ sí Ìbàdàn.",
+     "gloss": "me and Túndé go to Ìbàdàn",
+     "en": "Túndé and I went to Ìbàdàn.",
+     "id": "g-emphatic-ex4"
+    },
+    {
+     "yo": "Ẹ̀yin ni mo ń wá.",
+     "gloss": "you.PL.EMPH FOC I PROG look.for",
+     "en": "It's you I'm looking for.",
+     "id": "g-emphatic-ex5"
+    },
+    {
+     "yo": "Àwọn ló sọ bẹ́ẹ̀.",
+     "gloss": "3PL.EMPH FOC.3SG say so",
+     "en": "They're the ones who said so.",
+     "id": "g-emphatic-ex6"
+    },
+    {
+     "yo": "Ìwọ ńkọ́?",
+     "gloss": "you.EMPH what.about",
+     "en": "What about you?",
+     "register": "familiar",
+     "id": "g-emphatic-ex7"
+    },
+    {
+     "yo": "Ẹ̀yin ńkọ́?",
+     "gloss": "you.HON.EMPH what.about",
+     "en": "And you? (respectful)",
+     "register": "respectful",
+     "id": "g-emphatic-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo ni.",
+     "right": "Èmi ni.",
+     "why": "Short pronouns can't stand before ni. Use the emphatic form."
+    },
+    {
+     "wrong": "Mo yóò lọ.",
+     "right": "Èmi yóò lọ. / Mo máa lọ.",
+     "why": "yóò needs an emphatic pronoun, or use máa."
+    },
+    {
+     "wrong": "Ìwọ ń kọ́?",
+     "right": "Ìwọ ńkọ́?",
+     "why": "ńkọ́ is one word."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "___ ni.",
+     "en": "It's me.",
+     "o": [
+      "Èmi",
+      "Mo",
+      "Mi"
+     ],
+     "a": "Èmi"
+    },
+    {
+     "t": "cloze",
+     "q": "Ìwọ ___?",
+     "en": "What about you?",
+     "o": [
+      "ńkọ́",
+      "ni",
+      "wà"
+     ],
+     "a": "ńkọ́"
+    },
+    {
+     "t": "choice",
+     "q": "Which is correct for “I will go” with yóò?",
+     "o": [
+      "Èmi yóò lọ.",
+      "Mo yóò lọ."
+     ],
+     "a": "Èmi yóò lọ."
+    },
+    {
+     "t": "tiles",
+     "en": "I'm the one who did it.",
+     "a": "Èmi ni mo ṣe é.",
+     "d": [
+      "ó"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Answering “Ta ni?” (Who is it?) at the door:",
+     "o": [
+      "Èmi ni.",
+      "Mo ni.",
+      "Mi ni."
+     ],
+     "a": "Èmi ni."
+    },
+    {
+     "t": "type",
+     "q": "Translate: And you? (to an elder)",
+     "a": [
+      "Ẹ̀yin ńkọ́?"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 5
+  },
+  {
+   "id": "g-plural",
+   "title": "Plural, “a” and “the”",
+   "titleYo": "Ọ̀pọ̀ àti ẹyọ",
+   "summary": "Nouns don't change for plural. Use àwọn, a number, kan (a/one) or náà (the) when you need to be clear.",
+   "after": [
+    "g-svo"
+   ],
+   "related": [
+    "g-numbers-1",
+    "g-qualifiers"
+   ],
+   "blocks": [
+    {
+     "p": "A Yoruba noun has one form. {ọmọ} is child or children; {ìwé} is book or books. When it matters, add one of these:"
+    },
+    {
+     "table": {
+      "head": [
+       "Word",
+       "Position",
+       "Example",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{àwọn}",
+        "before the noun",
+        "{àwọn ọmọ}",
+        "the children (a particular group)"
+       ],
+       [
+        "a number",
+        "after the noun",
+        "{ọmọ mẹ́ta}",
+        "three children"
+       ],
+       [
+        "{kan}",
+        "after the noun",
+        "{ọkùnrin kan}",
+        "a man, a certain man"
+       ],
+       [
+        "{náà}",
+        "after the noun",
+        "{ọkùnrin náà}",
+        "the man (we already mentioned)"
+       ],
+       [
+        "{yìí} / {yẹn}",
+        "after the noun",
+        "{ìwé yìí}, {ilé yẹn}",
+        "this book, that house"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "{àwọn} is also the emphatic “they” ([[g-emphatic]]). With a number you normally don't add {àwọn}: {ọmọ mẹ́ta}, not {àwọn ọmọ mẹ́ta} (which would mean “the three children”)."
+    }
+   ],
+   "formula": [
+    "{àwọn} + Noun (+ possessive): {àwọn ìwé mi}",
+    "Noun + {kan} / {náà} / {yìí} / number"
+   ],
+   "examples": [
+    {
+     "yo": "Àwọn ọmọ ń ṣeré.",
+     "gloss": "PL child PROG play",
+     "en": "The children are playing.",
+     "id": "g-plural-ex1"
+    },
+    {
+     "yo": "Mo ra ìwé mẹ́ta.",
+     "gloss": "I buy book three",
+     "en": "I bought three books.",
+     "id": "g-plural-ex2"
+    },
+    {
+     "yo": "Àwọn ìwé mi dà?",
+     "gloss": "PL book my where.is",
+     "en": "Where are my books?",
+     "id": "g-plural-ex3"
+    },
+    {
+     "yo": "Ọkùnrin kan wá.",
+     "gloss": "man one come",
+     "en": "A man came.",
+     "id": "g-plural-ex4"
+    },
+    {
+     "yo": "Ọkùnrin náà ti lọ.",
+     "gloss": "man the PERF go",
+     "en": "The man has gone.",
+     "id": "g-plural-ex5"
+    },
+    {
+     "yo": "Àwọn olùkọ́ wa dára.",
+     "gloss": "PL teacher our be.good",
+     "en": "Our teachers are good.",
+     "id": "g-plural-ex6"
+    },
+    {
+     "yo": "Ajá yìí kéré.",
+     "gloss": "dog this be.small",
+     "en": "This dog is small.",
+     "id": "g-plural-ex7"
+    },
+    {
+     "yo": "Ẹ fún mi ní ẹyin méjì.",
+     "gloss": "you.HON give me OBJ egg two",
+     "en": "Give me two eggs, please.",
+     "register": "respectful",
+     "id": "g-plural-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo ra àwọn ìwé mẹ́ta.",
+     "right": "Mo ra ìwé mẹ́ta.",
+     "why": "The number already shows plural. With àwọn it means “the three books”."
+    },
+    {
+     "wrong": "àwọn mi ìwé",
+     "right": "àwọn ìwé mi",
+     "why": "àwọn goes before the noun; the possessive after it."
+    },
+    {
+     "wrong": "yìí ìwé",
+     "right": "ìwé yìí",
+     "why": "“This” follows the noun."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“The children are playing.”",
+     "o": [
+      "Àwọn ọmọ ń ṣeré.",
+      "Ọmọs ń ṣeré.",
+      "Ọmọ àwọn ń ṣeré."
+     ],
+     "a": "Àwọn ọmọ ń ṣeré."
+    },
+    {
+     "t": "cloze",
+     "q": "Ọkùnrin ___ wá.",
+     "en": "A man came.",
+     "o": [
+      "kan",
+      "náà",
+      "àwọn"
+     ],
+     "a": "kan"
+    },
+    {
+     "t": "cloze",
+     "q": "Ọkùnrin ___ ti lọ.",
+     "en": "The man (we talked about) has gone.",
+     "o": [
+      "náà",
+      "kan",
+      "àwọn"
+     ],
+     "a": "náà"
+    },
+    {
+     "t": "tiles",
+     "en": "Where are my books?",
+     "a": "Àwọn ìwé mi dà?",
+     "d": [
+      "yìí"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: This dog is small.",
+     "a": [
+      "Ajá yìí kéré."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“I bought three books.”",
+     "o": [
+      "Mo ra ìwé mẹ́ta.",
+      "Mo ra àwọn ìwé mẹ́ta.",
+      "Mo ra mẹ́ta ìwé."
+     ],
+     "a": "Mo ra ìwé mẹ́ta."
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 6
+  },
+  {
+   "id": "g-to-be",
+   "title": "“To be” — ni, jẹ́, wà, ní and describing verbs",
+   "titleYo": "Ọ̀rọ̀-ìṣe “jẹ́”",
+   "summary": "English “be” is split across several Yoruba words. Pick by meaning — identity, location, having or describing.",
+   "after": [
+    "g-svo",
+    "g-emphatic"
+   ],
+   "related": [
+    "g-focus",
+    "g-negation-1"
+   ],
+   "blocks": [
+    {
+     "p": "English uses *be* for many jobs. Yoruba uses a different word for each one, and one job (describing) needs no “be” at all."
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Yoruba",
+       "Example",
+       "Negative"
+      ],
+      "rows": [
+       [
+        "identity: X is a Y",
+        "{ni} (after the noun) or {jẹ́}",
+        "{Olùkọ́ ni mí.} {Mo jẹ́ olùkọ́.}",
+        "{Kì í ṣe olùkọ́.}"
+       ],
+       [
+        "location, existence",
+        "{wà}",
+        "{Mo wà nílé.} {Owó wà.}",
+        "{Kò sí nílé.} {Kò sí owó.}"
+       ],
+       [
+        "have",
+        "{ní}",
+        "{Mo ní owó.}",
+        "{Mi ò ní owó.}"
+       ],
+       [
+        "quality",
+        "the describing verb itself",
+        "{Ó dára.} {Ó ga.}",
+        "{Kò dára.}"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "ni — “it is X”"
+    },
+    {
+     "p": "{ni} follows the noun it identifies, and the person comes after it as an object pronoun with high tone: {Olùkọ́ ni mí} “I'm a teacher” (literally “teacher is me”), {Dókítà ni ọ́} “You're a doctor”, {Dókítà ni} “He's a doctor”. It is negated with {kì í ṣe}."
+    },
+    {
+     "h": "Describing verbs"
+    },
+    {
+     "p": "Words for qualities are verbs: {dára} (be good), {tóbi} (be big), {kéré} (be small), {ga} (be tall), {dùn} (be sweet, pleasant). So {Ó dára} is the whole sentence “It is good”: there is no separate “is”."
+    },
+    {
+     "h": "Feelings happen *to* you"
+    },
+    {
+     "p": "Some states are said the other way round: {Ebi ń pa mí} “I'm hungry” (hunger is killing me), {Òùngbẹ ń gbẹ mí} “I'm thirsty”, {Ó rẹ̀ mí} “I'm tired” (it tires me)."
+    }
+   ],
+   "formula": [
+    "Noun + {ni} + object pronoun: {Olùkọ́ ni mí.}",
+    "Subject + {wà} + place: {Mo wà ní Lọ́ńdọ̀nù.}",
+    "Subject + describing verb: {Ilé náà tóbi.}"
+   ],
+   "examples": [
+    {
+     "yo": "Olùkọ́ ni mí.",
+     "gloss": "teacher FOC me",
+     "en": "I'm a teacher.",
+     "id": "g-to-be-ex1"
+    },
+    {
+     "yo": "Mo jẹ́ akẹ́kọ̀ọ́.",
+     "gloss": "I be student",
+     "en": "I'm a student.",
+     "id": "g-to-be-ex2"
+    },
+    {
+     "yo": "Ọ̀rẹ́ mi ni Bọ́lá.",
+     "gloss": "friend my FOC Bọ́lá",
+     "en": "Bọ́lá is my friend.",
+     "id": "g-to-be-ex3"
+    },
+    {
+     "yo": "Mo wà ní Lọ́ńdọ̀nù.",
+     "gloss": "I be.at in London",
+     "en": "I'm in London.",
+     "id": "g-to-be-ex4"
+    },
+    {
+     "yo": "Kò sí nílé.",
+     "gloss": "NEG be.at at.home",
+     "en": "He isn't at home. / She isn't at home.",
+     "id": "g-to-be-ex5"
+    },
+    {
+     "yo": "Mo ní ẹ̀gbọ́n méjì.",
+     "gloss": "I have older.sibling two",
+     "en": "I have two older siblings.",
+     "id": "g-to-be-ex6"
+    },
+    {
+     "yo": "Oúnjẹ yìí dùn.",
+     "gloss": "food this be.tasty",
+     "en": "This food is delicious.",
+     "id": "g-to-be-ex7"
+    },
+    {
+     "yo": "Kì í ṣe dókítà.",
+     "gloss": "NEG - be doctor",
+     "en": "He isn't a doctor. / She isn't a doctor.",
+     "id": "g-to-be-ex8"
+    },
+    {
+     "yo": "Ebi ń pa mí.",
+     "gloss": "hunger PROG kill me",
+     "en": "I'm hungry.",
+     "id": "g-to-be-ex9"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo ni olùkọ́.",
+     "right": "Olùkọ́ ni mí. / Mo jẹ́ olùkọ́.",
+     "why": "ni follows the noun it identifies; it doesn't work like English “am”."
+    },
+    {
+     "wrong": "Mo wà olùkọ́.",
+     "right": "Mo jẹ́ olùkọ́.",
+     "why": "wà is for where something is, not what it is."
+    },
+    {
+     "wrong": "Ó jẹ́ dára.",
+     "right": "Ó dára.",
+     "why": "Describing words are verbs already; no extra “be”."
+    },
+    {
+     "wrong": "Kò wà nílé.",
+     "right": "Kò sí nílé.",
+     "why": "The negative of wà is sí: kò sí."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“I'm at home.”",
+     "o": [
+      "Mo wà nílé.",
+      "Mo jẹ́ nílé.",
+      "Ilé ni mí."
+     ],
+     "a": "Mo wà nílé."
+    },
+    {
+     "t": "choice",
+     "q": "“It's good.”",
+     "o": [
+      "Ó dára.",
+      "Ó jẹ́ dára.",
+      "Ó wà dára."
+     ],
+     "a": "Ó dára."
+    },
+    {
+     "t": "cloze",
+     "q": "Kò ___ nílé.",
+     "en": "She isn't at home.",
+     "o": [
+      "sí",
+      "wà",
+      "ní"
+     ],
+     "a": "sí"
+    },
+    {
+     "t": "cloze",
+     "q": "Olùkọ́ ni ___.",
+     "en": "I'm a teacher.",
+     "o": [
+      "mí",
+      "mi",
+      "mo"
+     ],
+     "a": "mí"
+    },
+    {
+     "t": "choice",
+     "q": "“I'm hungry.”",
+     "o": [
+      "Ebi ń pa mí.",
+      "Mo jẹ́ ebi.",
+      "Mo wà ebi."
+     ],
+     "a": "Ebi ń pa mí."
+    },
+    {
+     "t": "type",
+     "q": "Translate: I have two older siblings.",
+     "a": [
+      "Mo ní ẹ̀gbọ́n méjì."
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“He isn't a doctor.”",
+     "o": [
+      "Kì í ṣe dókítà.",
+      "Kò sí dókítà.",
+      "Kò wà dókítà."
+     ],
+     "a": "Kì í ṣe dókítà."
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 7
+  },
+  {
+   "id": "g-questions-1",
+   "title": "First questions — ṣé, kí ni, ta ni, ibo ni, báwo ni",
+   "titleYo": "Ìbéèrè",
+   "summary": "Yes/no questions with ṣé or ǹjẹ́; question words at the front followed by ni.",
+   "after": [
+    "g-to-be"
+   ],
+   "related": [
+    "g-questions-2",
+    "f-elision"
+   ],
+   "blocks": [
+    {
+     "h": "Yes/no questions"
+    },
+    {
+     "p": "Put {Ṣé} (everyday) or {Ǹjẹ́} (more formal) at the start of a statement: {O fẹ́ omi} → {Ṣé o fẹ́ omi?} “Do you want water?” Answer {Bẹ́ẹ̀ ni} (yes) or {Rárá} / {Bẹ́ẹ̀ kọ́} (no)."
+    },
+    {
+     "h": "Question words"
+    },
+    {
+     "table": {
+      "head": [
+       "Question word",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "{kí ni}",
+        "what",
+        "{Kí ni orúkọ rẹ?}"
+       ],
+       [
+        "{ta ni}",
+        "who",
+        "{Ta ni ọkùnrin yẹn?}"
+       ],
+       [
+        "{ibo ni}",
+        "where",
+        "{Ibo ni o ń lọ?}"
+       ],
+       [
+        "{báwo ni}",
+        "how",
+        "{Báwo ni ìyá rẹ?}"
+       ]
+      ]
+     }
+    },
+    {
+     "p": "The question word goes **first**, followed by {ni}. When a pronoun comes next, {ni} usually merges with it: {ni} + {o} → {lo}, {ni} + {ó} → {ló}, {ni} + {ẹ} → {lẹ}. So {Ibo ni o ń lọ?} is normally said {Ibo lo ń lọ?}"
+    },
+    {
+     "p": "{Báwo ni?} on its own is the everyday “How's it going?” between friends. To an elder, ask {Ṣé ẹ wà dáadáa?} “Are you well?”"
+    }
+   ],
+   "formula": [
+    "{Ṣé} / {Ǹjẹ́} + statement?",
+    "Question word + {ni} + rest of sentence?"
+   ],
+   "examples": [
+    {
+     "yo": "Ṣé o fẹ́ omi?",
+     "gloss": "Q you want water",
+     "en": "Do you want water?",
+     "register": "familiar",
+     "id": "g-questions-1-ex1"
+    },
+    {
+     "yo": "Ǹjẹ́ ẹ gbọ́ Yorùbá?",
+     "gloss": "Q you.HON hear Yoruba",
+     "en": "Do you understand Yoruba?",
+     "register": "respectful",
+     "id": "g-questions-1-ex2"
+    },
+    {
+     "yo": "Kí ni orúkọ rẹ?",
+     "gloss": "what FOC name your",
+     "en": "What's your name?",
+     "id": "g-questions-1-ex3"
+    },
+    {
+     "yo": "Ta ni ọkùnrin yẹn?",
+     "gloss": "who FOC man that",
+     "en": "Who is that man?",
+     "id": "g-questions-1-ex4"
+    },
+    {
+     "yo": "Ibo lo ń lọ?",
+     "gloss": "where FOC.you PROG go",
+     "en": "Where are you going?",
+     "id": "g-questions-1-ex5"
+    },
+    {
+     "yo": "Báwo ni ìyá rẹ?",
+     "gloss": "how FOC mother your",
+     "en": "How is your mother?",
+     "id": "g-questions-1-ex6"
+    },
+    {
+     "yo": "Bẹ́ẹ̀ ni, mo fẹ́.",
+     "gloss": "so FOC I want",
+     "en": "Yes, I do.",
+     "id": "g-questions-1-ex7"
+    },
+    {
+     "yo": "Rárá, mi ò fẹ́.",
+     "gloss": "no I NEG want",
+     "en": "No, I don't.",
+     "id": "g-questions-1-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Orúkọ rẹ ni kí?",
+     "right": "Kí ni orúkọ rẹ?",
+     "why": "Question words go at the start, followed by ni."
+    },
+    {
+     "wrong": "Ibo o ń lọ?",
+     "right": "Ibo ni o ń lọ? / Ibo lo ń lọ?",
+     "why": "Don't drop ni. In speech, ni + o becomes lo."
+    },
+    {
+     "wrong": "Ṣé o ń lọ, bàbá?",
+     "right": "Ṣé ẹ ń lọ, bàbá?",
+     "why": "To an elder, ẹ."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "___ ni orúkọ rẹ?",
+     "en": "What's your name?",
+     "o": [
+      "Kí",
+      "Ta",
+      "Ibo"
+     ],
+     "a": "Kí"
+    },
+    {
+     "t": "cloze",
+     "q": "___ ni ọkùnrin yẹn?",
+     "en": "Who is that man?",
+     "o": [
+      "Ta",
+      "Kí",
+      "Báwo"
+     ],
+     "a": "Ta"
+    },
+    {
+     "t": "choice",
+     "q": "“Ibo lo ń lọ?” is short for…",
+     "o": [
+      "Ibo ni o ń lọ?",
+      "Ibo ló ń lọ?",
+      "Ibo lọ ni o?"
+     ],
+     "a": "Ibo ni o ń lọ?"
+    },
+    {
+     "t": "choice",
+     "q": "Asking an older neighbour “Do you understand Yoruba?”",
+     "o": [
+      "Ǹjẹ́ ẹ gbọ́ Yorùbá?",
+      "Ṣé o gbọ́ Yorùbá?"
+     ],
+     "a": "Ǹjẹ́ ẹ gbọ́ Yorùbá?"
+    },
+    {
+     "t": "tiles",
+     "en": "How is your mother?",
+     "a": "Báwo ni ìyá rẹ?",
+     "d": [
+      "kí"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Do you want water? (to a friend)",
+     "a": [
+      "Ṣé o fẹ́ omi?",
+      "Ǹjẹ́ o fẹ́ omi?"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 8
+  },
+  {
+   "id": "g-aspect-1",
+   "title": "Now and before — ń and ti",
+   "titleYo": "Àsìkò — ń àti ti",
+   "summary": "A bare action verb is past; ń makes it “is …ing”; ti makes it “has …ed”. State verbs work differently.",
+   "after": [
+    "g-svo"
+   ],
+   "related": [
+    "g-future",
+    "g-habitual",
+    "g-negation-1"
+   ],
+   "blocks": [
+    {
+     "p": "Yoruba doesn't mark tense on the verb. It uses small words (aspect markers) before the verb, plus time words like {lánàá} (yesterday), {lónìí} (today) and {báyìí} (now)."
+    },
+    {
+     "table": {
+      "head": [
+       "Form",
+       "Meaning",
+       "Example"
+      ],
+      "rows": [
+       [
+        "verb alone",
+        "completed action (past)",
+        "{Mo lọ.} I went."
+       ],
+       [
+        "{ń} + verb",
+        "in progress (is …ing)",
+        "{Mo ń lọ.} I'm going."
+       ],
+       [
+        "{ti} + verb",
+        "perfect (has …ed)",
+        "{Mo ti lọ.} I have gone."
+       ],
+       [
+        "{ti ń} + verb",
+        "has been …ing",
+        "{Mo ti ń lọ.} I've been going."
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Action verbs and state verbs"
+    },
+    {
+     "p": "The “bare verb = past” rule is for actions. Verbs that describe a state — {mọ̀} (know), {fẹ́} (want), {fẹ́ràn} (like), {ní} (have), and describing verbs like {dára} — are read as **present** when bare: {Mo mọ̀} “I know”, {Ó dára} “It's good”."
+    },
+    {
+     "note": "{Ṣé o ti jẹun?} “Have you eaten?” is a very common friendly question; it is often an offer of food, not just a question."
+    }
+   ],
+   "formula": [
+    "Subject + {ń} + Verb (is …ing)",
+    "Subject + {ti} + Verb (has …ed)"
+   ],
+   "examples": [
+    {
+     "yo": "Mo lọ sí ọjà lánàá.",
+     "gloss": "I go to market yesterday",
+     "en": "I went to the market yesterday.",
+     "id": "g-aspect-1-ex1"
+    },
+    {
+     "yo": "Mo ń lọ sí ọjà báyìí.",
+     "gloss": "I PROG go to market now",
+     "en": "I'm going to the market now.",
+     "id": "g-aspect-1-ex2"
+    },
+    {
+     "yo": "Ó ti dé.",
+     "gloss": "3SG PERF arrive",
+     "en": "She has arrived.",
+     "id": "g-aspect-1-ex3"
+    },
+    {
+     "yo": "Ṣé o ti jẹun?",
+     "gloss": "Q you PERF eat",
+     "en": "Have you eaten?",
+     "id": "g-aspect-1-ex4"
+    },
+    {
+     "yo": "Mo ti ń kọ́ Yorùbá fún oṣù mẹ́ta.",
+     "gloss": "I PERF PROG learn Yoruba for month three",
+     "en": "I've been learning Yoruba for three months.",
+     "id": "g-aspect-1-ex5"
+    },
+    {
+     "yo": "Mo mọ̀.",
+     "gloss": "I know",
+     "en": "I know.",
+     "id": "g-aspect-1-ex6"
+    },
+    {
+     "yo": "Kí ni o ń ṣe?",
+     "gloss": "what FOC you PROG do",
+     "en": "What are you doing?",
+     "id": "g-aspect-1-ex7"
+    },
+    {
+     "yo": "Bàbá ń sùn.",
+     "gloss": "father PROG sleep",
+     "en": "Dad is sleeping.",
+     "id": "g-aspect-1-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo jẹun báyìí. (meaning “I'm eating now”)",
+     "right": "Mo ń jẹun báyìí.",
+     "why": "Without ń, an action verb is read as finished."
+    },
+    {
+     "wrong": "Mo ń mọ̀.",
+     "right": "Mo mọ̀.",
+     "why": "State verbs (know, want, like) don't take ń for the present."
+    },
+    {
+     "wrong": "Ó ti ń lọ. (meaning “He has gone”)",
+     "right": "Ó ti lọ.",
+     "why": "ti ń means “has been …ing”."
+    }
+   ],
+   "drills": [
+    {
+     "t": "cloze",
+     "q": "Mo ___ jẹun báyìí.",
+     "en": "I'm eating now.",
+     "o": [
+      "ń",
+      "ti",
+      "máa"
+     ],
+     "a": "ń"
+    },
+    {
+     "t": "cloze",
+     "q": "Ṣé o ___ jẹun?",
+     "en": "Have you eaten?",
+     "o": [
+      "ti",
+      "ń",
+      "kò"
+     ],
+     "a": "ti"
+    },
+    {
+     "t": "choice",
+     "q": "“Mo lọ sí ọjà.” means…",
+     "o": [
+      "I went to the market.",
+      "I'm going to the market.",
+      "I will go to the market."
+     ],
+     "a": "I went to the market."
+    },
+    {
+     "t": "choice",
+     "q": "“I know.”",
+     "o": [
+      "Mo mọ̀.",
+      "Mo ń mọ̀.",
+      "Mo ti ń mọ̀."
+     ],
+     "a": "Mo mọ̀."
+    },
+    {
+     "t": "tiles",
+     "en": "I've been learning Yoruba for three months.",
+     "a": "Mo ti ń kọ́ Yorùbá fún oṣù mẹ́ta.",
+     "d": [
+      "máa"
+     ]
+    },
+    {
+     "t": "type",
+     "q": "Translate: Dad is sleeping.",
+     "a": [
+      "Bàbá ń sùn."
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 9
+  },
+  {
+   "id": "g-negation-1",
+   "title": "Saying “not” — kò and ò",
+   "titleYo": "Ìyísódì",
+   "summary": "kò before the verb; mo becomes mi or n; ó disappears; ti becomes tíì (not yet).",
+   "after": [
+    "g-aspect-1"
+   ],
+   "related": [
+    "g-negation-2",
+    "g-to-be"
+   ],
+   "blocks": [
+    {
+     "p": "Put {kò} before the verb. In speech it shortens to {ò} after a pronoun. Some pronouns change shape:"
+    },
+    {
+     "table": {
+      "head": [
+       "Positive",
+       "Negative (full)",
+       "Negative (spoken)",
+       "Meaning"
+      ],
+      "rows": [
+       [
+        "{Mo lọ.}",
+        "{N kò lọ.}",
+        "{Mi ò lọ.}",
+        "I didn't go."
+       ],
+       [
+        "{O lọ.}",
+        "{O kò lọ.}",
+        "{O ò lọ.}",
+        "You didn't go."
+       ],
+       [
+        "{Ó lọ.}",
+        "{Kò lọ.}",
+        "{Kò lọ.}",
+        "He/she didn't go."
+       ],
+       [
+        "{A lọ.}",
+        "{A kò lọ.}",
+        "{A ò lọ.}",
+        "We didn't go."
+       ],
+       [
+        "{Ẹ lọ.}",
+        "{Ẹ kò lọ.}",
+        "{Ẹ ò lọ.}",
+        "You didn't go."
+       ],
+       [
+        "{Wọ́n lọ.}",
+        "{Wọn kò lọ.}",
+        "{Wọn ò lọ.}",
+        "They didn't go."
+       ]
+      ]
+     }
+    },
+    {
+     "list": [
+      "{ó} (he/she) **disappears** before {kò}: {Kò lọ}, never *Ó kò lọ*.",
+      "{wọ́n} loses its high tone: {Wọn kò lọ}.",
+      "{ti} (has) becomes {tíì} (yet): {Kò tíì dé} “He hasn't arrived yet”.",
+      "The negative of {wà} (be somewhere) is {sí}: {Kò sí nílé}."
+     ]
+    },
+    {
+     "p": "Other negatives — {má} (don't!), {kì í} (never, not usually), {kò ní} (won't) — are in [[g-negation-2]]."
+    }
+   ],
+   "formula": [
+    "Subject + {kò}/{ò} + Verb",
+    "Not yet: Subject + {kò tíì} + Verb"
+   ],
+   "examples": [
+    {
+     "yo": "Mi ò mọ̀.",
+     "gloss": "I NEG know",
+     "en": "I don't know.",
+     "id": "g-negation-1-ex1"
+    },
+    {
+     "yo": "Kò wá.",
+     "gloss": "NEG come",
+     "en": "He didn't come. / She didn't come.",
+     "id": "g-negation-1-ex2"
+    },
+    {
+     "yo": "Wọn kò lọ.",
+     "gloss": "3PL NEG go",
+     "en": "They didn't go.",
+     "id": "g-negation-1-ex3"
+    },
+    {
+     "yo": "A ò rí i.",
+     "gloss": "we NEG see 3SG",
+     "en": "We didn't see it.",
+     "id": "g-negation-1-ex4"
+    },
+    {
+     "yo": "Kò tíì dé.",
+     "gloss": "NEG yet arrive",
+     "en": "She hasn't arrived yet.",
+     "id": "g-negation-1-ex5"
+    },
+    {
+     "yo": "Mi ò tíì jẹun.",
+     "gloss": "I NEG yet eat",
+     "en": "I haven't eaten yet.",
+     "id": "g-negation-1-ex6"
+    },
+    {
+     "yo": "Kò sí owó.",
+     "gloss": "NEG be.there money",
+     "en": "There's no money.",
+     "id": "g-negation-1-ex7"
+    },
+    {
+     "yo": "N kò fẹ́ ẹ rárá.",
+     "gloss": "I NEG want 3SG at.all",
+     "en": "I don't want it at all.",
+     "id": "g-negation-1-ex8"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Ó kò lọ.",
+     "right": "Kò lọ.",
+     "why": "ó disappears before kò."
+    },
+    {
+     "wrong": "Mo kò mọ̀.",
+     "right": "Mi ò mọ̀. / N kò mọ̀.",
+     "why": "mo becomes mi or n in the negative."
+    },
+    {
+     "wrong": "Kò ti dé.",
+     "right": "Kò tíì dé.",
+     "why": "In the negative, ti becomes tíì."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "“She didn't come.”",
+     "o": [
+      "Kò wá.",
+      "Ó kò wá.",
+      "Ó wá kò."
+     ],
+     "a": "Kò wá."
+    },
+    {
+     "t": "cloze",
+     "q": "Mi ò ___ jẹun.",
+     "en": "I haven't eaten yet.",
+     "o": [
+      "tíì",
+      "ti",
+      "ń"
+     ],
+     "a": "tíì"
+    },
+    {
+     "t": "choice",
+     "q": "“I don't know.”",
+     "o": [
+      "Mi ò mọ̀.",
+      "Mo kò mọ̀.",
+      "Mo mọ̀ kò."
+     ],
+     "a": "Mi ò mọ̀."
+    },
+    {
+     "t": "cloze",
+     "q": "___ kò lọ.",
+     "en": "They didn't go.",
+     "o": [
+      "Wọn",
+      "Wọ́n",
+      "Ó"
+     ],
+     "a": "Wọn"
+    },
+    {
+     "t": "type",
+     "q": "Translate: There's no money.",
+     "a": [
+      "Kò sí owó."
+     ]
+    },
+    {
+     "t": "tiles",
+     "en": "We didn't see it.",
+     "a": "A ò rí i.",
+     "d": [
+      "kò"
+     ]
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 10
+  },
+  {
+   "id": "g-numbers-1",
+   "title": "Numbers 1–20",
+   "titleYo": "Òǹkà ọ̀kan dé ogún",
+   "summary": "Counting forms and the forms used after a noun. From 15 to 19 Yoruba counts down from twenty.",
+   "after": [
+    "f-tones"
+   ],
+   "related": [
+    "g-numbers-2",
+    "g-plural"
+   ],
+   "blocks": [
+    {
+     "p": "Numbers have different forms depending on use. The two you need first: the **counting** form (saying numbers aloud, “one, two, three”) and the form used **after a noun** (“three books”)."
+    },
+    {
+     "table": {
+      "head": [
+       " ",
+       "Counting",
+       "After a noun",
+       "Example"
+      ],
+      "rows": [
+       [
+        "1",
+        "{ọ̀kan}",
+        "{kan}",
+        "{ìwé kan} one book, a book"
+       ],
+       [
+        "2",
+        "{èjì}",
+        "{méjì}",
+        "{ọmọ méjì} two children"
+       ],
+       [
+        "3",
+        "{ẹ̀ta}",
+        "{mẹ́ta}",
+        "{ìwé mẹ́ta}"
+       ],
+       [
+        "4",
+        "{ẹ̀rin}",
+        "{mẹ́rin}",
+        "{ẹyin mẹ́rin}"
+       ],
+       [
+        "5",
+        "{àrún}",
+        "{márùn-ún}",
+        "{náírà márùn-ún}"
+       ],
+       [
+        "6",
+        "{ẹ̀fà}",
+        "{mẹ́fà}",
+        "{ẹyin mẹ́fà}"
+       ],
+       [
+        "7",
+        "{èje}",
+        "{méje}",
+        "{ọjọ́ méje} seven days"
+       ],
+       [
+        "8",
+        "{ẹ̀jọ}",
+        "{mẹ́jọ}",
+        "{aago mẹ́jọ} eight o'clock"
+       ],
+       [
+        "9",
+        "{ẹ̀sán}",
+        "{mẹ́sàn-án}",
+        "{oṣù mẹ́sàn-án}"
+       ],
+       [
+        "10",
+        "{ẹ̀wá}",
+        "{mẹ́wàá}",
+        "{ọmọ ọdún mẹ́wàá} ten years old"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "11 to 20 — adding and subtracting"
+    },
+    {
+     "p": "11–14 are “one/two/three/four **added to** ten” ({-lá}). 15–19 are “five/four/three/two/one **less than** twenty” ({dín}, reduce, + {ní ogún} → {-dínlógún}). So 16 is “four less than twenty”. This subtractive, base-20 system continues through the big numbers ([[g-numbers-2]])."
+    },
+    {
+     "table": {
+      "head": [
+       " ",
+       "After a noun",
+       "Built from"
+      ],
+      "rows": [
+       [
+        "11",
+        "{mọ́kànlá}",
+        "1 + 10"
+       ],
+       [
+        "12",
+        "{méjìlá}",
+        "2 + 10"
+       ],
+       [
+        "13",
+        "{mẹ́tàlá}",
+        "3 + 10"
+       ],
+       [
+        "14",
+        "{mẹ́rìnlá}",
+        "4 + 10"
+       ],
+       [
+        "15",
+        "{mẹ́ẹ̀ẹ́dógún}",
+        "20 − 5"
+       ],
+       [
+        "16",
+        "{mẹ́rìndínlógún}",
+        "20 − 4"
+       ],
+       [
+        "17",
+        "{mẹ́tàdínlógún}",
+        "20 − 3"
+       ],
+       [
+        "18",
+        "{méjìdínlógún}",
+        "20 − 2"
+       ],
+       [
+        "19",
+        "{mọ́kàndínlógún}",
+        "20 − 1"
+       ],
+       [
+        "20",
+        "{ogún}",
+        "twenty"
+       ]
+      ]
+     }
+    },
+    {
+     "note": "You will also hear another set used as the names of numbers and when counting objects one by one: {oókan}, {eéjì}, {ẹẹ́ta}, {ẹẹ́rin}, {aárùn-ún}… Children count {ení, èjì, ẹ̀ta…} in songs and games."
+    },
+    {
+     "real": "Many people, especially in cities, use English numbers for prices, phone numbers and dates. Learn the Yoruba system anyway: it is used in markets, on radio and by older people, and in prices you will hear it mixed with English."
+    }
+   ],
+   "formula": [
+    "Noun + number: {ọmọ méjì}",
+    "16 = {mẹ́rin} (4) + {dín} (less) + {ní ogún} (than 20) → {mẹ́rìndínlógún}"
+   ],
+   "examples": [
+    {
+     "yo": "Mo ní ọmọ méjì.",
+     "gloss": "I have child two",
+     "en": "I have two children.",
+     "id": "g-numbers-1-ex1"
+    },
+    {
+     "yo": "Ẹ fún mi ní ẹyin mẹ́fà.",
+     "gloss": "you.HON give me OBJ egg six",
+     "en": "Give me six eggs, please.",
+     "id": "g-numbers-1-ex2"
+    },
+    {
+     "yo": "Ọmọ ọdún mẹ́wàá ni.",
+     "gloss": "child year ten FOC",
+     "en": "She is ten years old.",
+     "id": "g-numbers-1-ex3"
+    },
+    {
+     "yo": "Ọ̀rẹ́ mẹ́ta ló wá.",
+     "gloss": "friend three FOC.3SG come",
+     "en": "Three friends came.",
+     "id": "g-numbers-1-ex4"
+    },
+    {
+     "yo": "Mo ra ọsàn mẹ́rìndínlógún.",
+     "gloss": "I buy orange sixteen",
+     "en": "I bought sixteen oranges.",
+     "id": "g-numbers-1-ex5"
+    },
+    {
+     "yo": "Ọmọ mélòó ló wà nínú kíláàsì?",
+     "gloss": "child how.many FOC.3SG be.at inside class",
+     "en": "How many children are in the class?",
+     "id": "g-numbers-1-ex6"
+    },
+    {
+     "yo": "Ogún ni wọ́n.",
+     "gloss": "twenty FOC 3PL",
+     "en": "There are twenty of them.",
+     "id": "g-numbers-1-ex7"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "méjì ọmọ",
+     "right": "ọmọ méjì",
+     "why": "Numbers follow the noun."
+    },
+    {
+     "wrong": "ọmọ èjì",
+     "right": "ọmọ méjì",
+     "why": "After a noun, use the m- form."
+    },
+    {
+     "wrong": "ọmọ ọ̀kan",
+     "right": "ọmọ kan",
+     "why": "“One” after a noun is kan."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Which number is “four less than twenty”?",
+     "o": [
+      "16",
+      "14",
+      "24"
+     ],
+     "a": "16"
+    },
+    {
+     "t": "cloze",
+     "q": "Mo ní ọmọ ___.",
+     "en": "I have two children.",
+     "o": [
+      "méjì",
+      "èjì",
+      "eéjì"
+     ],
+     "a": "méjì"
+    },
+    {
+     "t": "choice",
+     "q": "mọ́kànlá is…",
+     "o": [
+      "11",
+      "9",
+      "19"
+     ],
+     "a": "11",
+     "x": "1 added to 10."
+    },
+    {
+     "t": "choice",
+     "q": "mọ́kàndínlógún is…",
+     "o": [
+      "19",
+      "11",
+      "21"
+     ],
+     "a": "19",
+     "x": "1 less than 20."
+    },
+    {
+     "t": "type",
+     "q": "Type “ten” as used after a noun (ọmọ ọdún ___).",
+     "a": [
+      "mẹ́wàá"
+     ]
+    },
+    {
+     "t": "tiles",
+     "en": "I bought sixteen oranges.",
+     "a": "Mo ra ọsàn mẹ́rìndínlógún.",
+     "d": [
+      "mẹ́rìnlá"
+     ]
+    },
+    {
+     "t": "tone",
+     "yo": "mẹ́ta",
+     "en": "three"
+    }
+   ],
+   "section": "grammar",
+   "level": "A1",
+   "order": 11
+  }
+ ]
+}

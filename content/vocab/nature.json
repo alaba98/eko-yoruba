@@ -1,0 +1,648 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "nature",
+  "title": "Nature and animals",
+  "titleYo": "Ìṣẹ̀dá àti ẹranko",
+  "level": "A2",
+  "order": 14,
+  "desc": "Animals wild and domestic, trees, rivers and the land.",
+  "notes": "Animals star in Yoruba folktales (àlọ́), above all Ìjàpá the trickster tortoise. Many proverbs are built on animal images, so this topic pays off in the Proverbs section."
+ },
+ "words": [
+  {
+   "id": "voc-nature-eranko",
+   "yo": "ẹranko",
+   "en": "animal",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹranko pọ̀ nínú igbó.",
+    "en": "There are many animals in the forest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-aja",
+   "yo": "ajá",
+   "en": "dog",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ajá wa ń gbó.",
+    "en": "Our dog is barking."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ologbo",
+   "yo": "ológbò",
+   "en": "cat",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ológbò náà ń sùn.",
+    "en": "The cat is sleeping."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-adie",
+   "yo": "adìẹ",
+   "en": "hen, chicken",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Adìẹ yìí máa ń yé ẹyin.",
+    "en": "This hen lays eggs."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-akuko",
+   "yo": "àkùkọ",
+   "en": "cockerel",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àkùkọ kọ láàárọ̀.",
+    "en": "The cock crowed in the morning."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ewure",
+   "yo": "ewúrẹ́",
+   "en": "goat",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ewúrẹ́ ń jẹ koríko.",
+    "en": "The goat is eating grass."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-aguntan",
+   "yo": "àgùntàn",
+   "en": "sheep",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n pa àgùntàn fún ọdún.",
+    "en": "They slaughtered a sheep for the festival."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-agbo",
+   "yo": "àgbò",
+   "en": "ram",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àgbò ńlá ni wọ́n rà fún Iléyá.",
+    "en": "They bought a big ram for Eid."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-maluu",
+   "yo": "màlúù",
+   "en": "cow",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Màlúù pọ̀ ní àríwá.",
+    "en": "There are many cattle in the north."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-esin",
+   "yo": "ẹṣin",
+   "en": "horse",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọba gun ẹṣin.",
+    "en": "The king rode a horse."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-erin",
+   "yo": "erin",
+   "en": "elephant",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Erin tóbi ju gbogbo ẹranko lọ.",
+    "en": "The elephant is the biggest animal."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-kinniun",
+   "yo": "kìnnìún",
+   "en": "lion",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kìnnìún ni ọba ẹranko.",
+    "en": "The lion is king of the animals."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ekun",
+   "yo": "ẹkùn",
+   "en": "leopard",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹkùn lágbára gan-an.",
+    "en": "The leopard is very strong."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-obo",
+   "yo": "ọ̀bọ",
+   "en": "monkey",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ọ̀bọ ń fò láti igi kan sí òmíràn.",
+    "en": "The monkey jumps from tree to tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ejo",
+   "yo": "ejò",
+   "en": "snake",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ejò! Ẹ ṣọ́ra!",
+    "en": "Snake! Be careful!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ijapa",
+   "yo": "ìjàpá",
+   "en": "tortoise",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìjàpá ló gbọ́n jù nínú àlọ́.",
+    "en": "The tortoise is the cleverest one in the folktales."
+   },
+   "register": null,
+   "notes": "Ìjàpá the trickster is the hero (and often the villain) of Yoruba folktales.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-igbin",
+   "yo": "ìgbín",
+   "en": "snail",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìgbín máa ń rìn díẹ̀díẹ̀.",
+    "en": "Snails move slowly."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-eye",
+   "yo": "ẹyẹ",
+   "en": "bird",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ẹyẹ ń kọrin lórí igi.",
+    "en": "Birds are singing in the tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-adan",
+   "yo": "àdán",
+   "en": "bat",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àdán máa ń fò lálẹ́.",
+    "en": "Bats fly at night."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-kokoro",
+   "yo": "kòkòrò",
+   "en": "insect",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Kòkòrò pọ̀ nígbà òjò.",
+    "en": "There are many insects in the rainy season."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-efon",
+   "yo": "ẹ̀fọn",
+   "en": "mosquito",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀fọn ń jẹ mí.",
+    "en": "Mosquitoes are biting me."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-okere",
+   "yo": "ọ̀kẹ́rẹ́",
+   "en": "squirrel",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọ̀kẹ́rẹ́ ń jẹ ẹ̀pà.",
+    "en": "The squirrel is eating groundnuts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-igi",
+   "yo": "igi",
+   "en": "tree; wood",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Igi ńlá kan wà ní àgbàlá wa.",
+    "en": "There's a big tree in our yard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-igbo",
+   "yo": "igbó",
+   "en": "forest, bush",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n wọ inú igbó lọ.",
+    "en": "They went into the forest."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-odo",
+   "yo": "odò",
+   "en": "river",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àwọn ọmọ ń wẹ̀ nínú odò.",
+    "en": "The children are swimming in the river."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-okun",
+   "yo": "òkun",
+   "en": "sea",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Èkó wà létí òkun.",
+    "en": "Lagos is by the sea."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "okùn"
+   ],
+   "verify": false,
+   "tones": "L-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-oke",
+   "yo": "òkè",
+   "en": "hill, mountain",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Wọ́n gun òkè náà.",
+    "en": "They climbed the hill."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-apata",
+   "yo": "àpáta",
+   "en": "rock",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àpáta Olúmọ wà ní Abẹ́òkúta.",
+    "en": "Olumo Rock is in Abeokuta."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ododo",
+   "yo": "òdòdó",
+   "en": "flower",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Òdòdó yìí lẹ́wà.",
+    "en": "This flower is beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ewe",
+   "yo": "ewé",
+   "en": "leaf",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ewé ń jábọ́ lára igi.",
+    "en": "Leaves are falling from the tree."
+   },
+   "register": null,
+   "notes": "",
+   "related": [
+    "èwe"
+   ],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-koriko",
+   "yo": "koríko",
+   "en": "grass",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Koríko ti gùn jù.",
+    "en": "The grass has grown too long."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-oko",
+   "yo": "oko",
+   "en": "farm",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Bàbá lọ sí oko.",
+    "en": "Father went to the farm."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-aye",
+   "yo": "ayé",
+   "en": "the world; life",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ayé ti yí padà.",
+    "en": "The world has changed."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-iseda",
+   "yo": "ìṣẹ̀dá",
+   "en": "nature, creation",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ìṣẹ̀dá lẹ́wà.",
+    "en": "Nature is beautiful."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "nature",
+   "audio": null
+  },
+  {
+   "id": "voc-nature-ayika",
+   "yo": "àyíká",
+   "en": "environment, surroundings",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ jẹ́ ká tọ́jú àyíká wa.",
+    "en": "Let's take care of our environment."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H",
+   "topic": "nature",
+   "audio": null
+  }
+ ]
+}

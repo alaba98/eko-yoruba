@@ -1,0 +1,320 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "body2",
+  "title": "More of the body",
+  "titleYo": "Ẹ̀yà ara sí i",
+  "level": "A2",
+  "order": 44,
+  "desc": "Knees, lips, nails, bones and organs: what you need at the doctor's, the barber's or the gym.",
+  "notes": "To say something hurts, Yoruba makes the body part the subject: Orúnkún mi ń dùn mí “my knee is hurting me”."
+ },
+ "words": [
+  {
+   "id": "voc-body2-ete",
+   "yo": "ètè",
+   "en": "lip, lips",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ètè mi gbẹ.",
+    "en": "My lips are dry."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-orunkun",
+   "yo": "orúnkún",
+   "en": "knee",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Orúnkún mi ń dùn mí.",
+    "en": "My knee hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-ika-ese",
+   "yo": "ìka ẹsẹ̀",
+   "en": "toe",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìka ẹsẹ̀ mi wú.",
+    "en": "My toe is swollen."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-L",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-eekanna",
+   "yo": "èékánná",
+   "en": "nail (finger or toe)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Gé èékánná rẹ.",
+    "en": "Cut your nails."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-H-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-egungun",
+   "yo": "egungun",
+   "en": "bone",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó ṣẹ́ egungun ẹsẹ̀.",
+    "en": "He broke a bone in his leg."
+   },
+   "register": null,
+   "notes": "Not to be confused with egúngún, the masquerade.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-ikun",
+   "yo": "ikùn",
+   "en": "belly, tummy",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ikùn mi ń ro mí.",
+    "en": "My tummy aches."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-ibadi",
+   "yo": "ìbàdí",
+   "en": "waist, hips",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ó so aṣọ mọ́ ìbàdí.",
+    "en": "She tied the cloth round her waist."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-awo-ara",
+   "yo": "awọ ara",
+   "en": "skin",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Awọ ara rẹ̀ ń dán.",
+    "en": "Her skin is glowing."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M M-M",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-irungbon",
+   "yo": "irùngbọ̀n",
+   "en": "beard",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá mi ní irùngbọ̀n.",
+    "en": "My father has a beard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-L",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-atelewo",
+   "yo": "àtẹ́lẹwọ́",
+   "en": "palm (of the hand)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àtẹ́lẹwọ́ mi ń yún mi.",
+    "en": "My palm is itching."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H-M-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-igbonwo",
+   "yo": "ìgbọ̀nwọ́",
+   "en": "elbow",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ó fi ìgbọ̀nwọ́ tì mí.",
+    "en": "He pushed me with his elbow."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-egbe",
+   "yo": "ẹ̀gbẹ́",
+   "en": "side (of the body)",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ẹ̀gbẹ́ mi ń dùn mí.",
+    "en": "My side hurts."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-opolo",
+   "yo": "ọpọlọ",
+   "en": "brain",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọpọlọ ló ń darí gbogbo ara.",
+    "en": "The brain controls the whole body."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-edoforo",
+   "yo": "ẹ̀dọ̀fóró",
+   "en": "lungs",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Sìgá máa ń ba ẹ̀dọ̀fóró jẹ́.",
+    "en": "Cigarettes damage the lungs."
+   },
+   "register": null,
+   "notes": "Literally “floating liver”.",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-edo",
+   "yo": "ẹ̀dọ̀",
+   "en": "liver",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọtí púpọ̀ máa ń ba ẹ̀dọ̀ jẹ́.",
+    "en": "Too much alcohol damages the liver."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-kindinrin",
+   "yo": "kíndìnrín",
+   "en": "kidney",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àìsàn kíndìnrín ló ń ṣe é.",
+    "en": "He has kidney disease."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-H",
+   "topic": "body2",
+   "audio": null
+  },
+  {
+   "id": "voc-body2-isan",
+   "yo": "iṣan",
+   "en": "muscle; vein",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Iṣan ẹsẹ̀ rẹ̀ le gan-an.",
+    "en": "His leg muscles are very strong."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "body2",
+   "audio": null
+  }
+ ]
+}

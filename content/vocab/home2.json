@@ -1,0 +1,302 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "home2",
+  "title": "Around the house",
+  "titleYo": "Nínú ilé àti àyíká rẹ̀",
+  "level": "A2",
+  "order": 51,
+  "desc": "Corners, gates, ceilings, curtains, fans and bins, and the chores: wiping, making the bed, washing up.",
+  "notes": "ẹ̀rọ “machine” builds many appliance names: ẹ̀rọ ìfọṣọ “washing machine”, ẹ̀rọ amúlétutù “air conditioner” (machine that makes the house cool)."
+ },
+ "words": [
+  {
+   "id": "voc-home2-igun",
+   "yo": "igun",
+   "en": "corner",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Àga wà ní igun yàrá.",
+    "en": "There's a chair in the corner of the room."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-enu-ona",
+   "yo": "ẹnu ọ̀nà",
+   "en": "doorway, entrance",
+   "pos": "noun",
+   "level": "A1",
+   "example": {
+    "yo": "Ó dúró ní ẹnu ọ̀nà.",
+    "en": "She stood in the doorway."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-te-ibusun",
+   "yo": "tẹ́ ibùsùn",
+   "en": "make the bed",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Tẹ́ ibùsùn rẹ kí o tó jáde.",
+    "en": "Make your bed before you go out."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H M-L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-fo-abo",
+   "yo": "fọ abọ́",
+   "en": "wash the dishes",
+   "pos": "phrase",
+   "level": "A1",
+   "example": {
+    "yo": "Ta ló máa fọ abọ́ lónìí?",
+    "en": "Who's washing the dishes today?"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M M-H",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-nu",
+   "yo": "nu",
+   "en": "wipe",
+   "pos": "verb",
+   "level": "A2",
+   "example": {
+    "yo": "Nu tábìlì náà.",
+    "en": "Wipe the table."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-odede",
+   "yo": "ọ̀dẹ̀dẹ̀",
+   "en": "veranda, corridor",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Bàbá jókòó sí ọ̀dẹ̀dẹ̀.",
+    "en": "Dad is sitting on the veranda."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-aja",
+   "yo": "àjà",
+   "en": "ceiling; loft",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Aláǹtakùn wà lára àjà.",
+    "en": "There's a spider on the ceiling."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-geeti",
+   "yo": "géètì",
+   "en": "gate",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ ti géètì, ẹ jọ̀ọ́.",
+    "en": "Please shut the gate."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-aso-ferese",
+   "yo": "aṣọ fèrèsé",
+   "en": "curtain",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ṣí aṣọ fèrèsé, kí ìmọ́lẹ̀ wọlé.",
+    "en": "Open the curtains to let the light in."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-L-H",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-koboodu",
+   "yo": "kọ́bọ́ọ̀dù",
+   "en": "cupboard, wardrobe",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Àwọn abọ́ wà nínú kọ́bọ́ọ̀dù.",
+    "en": "The plates are in the cupboard."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-ero-afefe",
+   "yo": "ẹ̀rọ afẹ́fẹ́",
+   "en": "electric fan",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Tan ẹ̀rọ afẹ́fẹ́, ooru mú.",
+    "en": "Switch on the fan, it's hot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M M-H-H",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-ero-ifoso",
+   "yo": "ẹ̀rọ ìfọṣọ",
+   "en": "washing machine",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Fi aṣọ sínú ẹ̀rọ ìfọṣọ.",
+    "en": "Put the clothes in the washing machine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-M L-M-M",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-agba-idoti",
+   "yo": "àgbá ìdọ̀tí",
+   "en": "rubbish bin",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ju ìdọ̀tí sínú àgbá ìdọ̀tí.",
+    "en": "Throw the rubbish in the bin."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H L-L-H",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-idoti",
+   "yo": "ìdọ̀tí",
+   "en": "rubbish, dirt",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ìdọ̀tí pọ̀ ní ìta.",
+    "en": "There's a lot of rubbish outside."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-L-H",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-kapeeti",
+   "yo": "kápẹ́ẹ̀tì",
+   "en": "carpet, rug",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Má fi bàtà tẹ kápẹ́ẹ̀tì.",
+    "en": "Don't walk on the carpet in shoes."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "home2",
+   "audio": null
+  },
+  {
+   "id": "voc-home2-omi-ero",
+   "yo": "omi ẹ̀rọ",
+   "en": "tap water, piped water",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Omi ẹ̀rọ kò ṣàn lónìí.",
+    "en": "There's no tap water today."
+   },
+   "register": null,
+   "notes": "ẹ̀rọ omi is the tap or pipe itself.",
+   "related": [],
+   "verify": false,
+   "tones": "M-M L-M",
+   "topic": "home2",
+   "audio": null
+  }
+ ]
+}

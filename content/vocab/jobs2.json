@@ -1,0 +1,230 @@
+{
+ "kind": "vocab",
+ "topic": {
+  "id": "jobs2",
+  "title": "More jobs and trades",
+  "titleYo": "Iṣẹ́ àti òwò sí i",
+  "level": "A2",
+  "order": 76,
+  "desc": "Cooks, guards, pilots, accountants, scientists, secretaries, bricklayers, hairdressers, butchers and street sellers.",
+  "notes": "Trade names often use oní-/a-/olù- + what they handle or do: alákàrà “àkàrà seller”, ẹlẹ́ran “meat seller”, olùṣirò owó “one who counts money”."
+ },
+ "words": [
+  {
+   "id": "voc-jobs2-alase",
+   "yo": "alásè",
+   "en": "cook, chef",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Alásè ilé oúnjẹ náà mọ oúnjẹ sè.",
+    "en": "The restaurant's cook knows how to cook."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-eso",
+   "yo": "ẹ̀ṣọ́",
+   "en": "security guard",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Ẹ̀ṣọ́ ló ṣí géètì fún wa.",
+    "en": "The security guard opened the gate for us."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "L-H",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-akowe",
+   "yo": "akọ̀wé",
+   "en": "secretary, clerk",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Akọ̀wé ọ́fíìsì náà ti dé.",
+    "en": "The office secretary has arrived."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-H",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-apeja",
+   "yo": "apẹja",
+   "en": "fisherman",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Apẹja náà mú ẹja ńlá kan.",
+    "en": "The fisherman caught a big fish."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-M",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-eleran",
+   "yo": "ẹlẹ́ran",
+   "en": "butcher, meat seller",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Mo ra ẹran lọ́wọ́ ẹlẹ́ran.",
+    "en": "I bought meat from the butcher."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-M",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-alakara",
+   "yo": "alákàrà",
+   "en": "àkàrà seller",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Alákàrà ti dé, ẹ wá ra àkàrà!",
+    "en": "The àkàrà seller is here; come and buy!"
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-L",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-onidiri",
+   "yo": "onídìrí",
+   "en": "hairdresser (who braids hair)",
+   "pos": "noun",
+   "level": "A2",
+   "example": {
+    "yo": "Onídìrí ló dì í fún un.",
+    "en": "A hairdresser braided it for her."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L-H",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-awako-ofuurufu",
+   "yo": "awakọ̀ òfuurufú",
+   "en": "pilot",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Ọmọ rẹ̀ fẹ́ di awakọ̀ òfuurufú.",
+    "en": "Her son wants to be a pilot."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-M-L L-M-M-M-H",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-olusiro-owo",
+   "yo": "olùṣirò owó",
+   "en": "accountant",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Olùṣirò owó ni ìyàwó rẹ̀.",
+    "en": "His wife is an accountant."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-L-M-L M-H",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-onimo-sayensi",
+   "yo": "onímọ̀ sáyẹ́ǹsì",
+   "en": "scientist",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Àwọn onímọ̀ sáyẹ́ǹsì ń wá oògùn tuntun.",
+    "en": "Scientists are looking for a new medicine."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-L H-H-L-L",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-birikila",
+   "yo": "bíríkìlà",
+   "en": "bricklayer",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Bíríkìlà mẹ́ta ló ń kọ́ ilé náà.",
+    "en": "Three bricklayers are building the house."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "H-H-L-L",
+   "topic": "jobs2",
+   "audio": null
+  },
+  {
+   "id": "voc-jobs2-onise-owo",
+   "yo": "oníṣẹ́ ọwọ́",
+   "en": "craftsperson, artisan",
+   "pos": "noun",
+   "level": "B1",
+   "example": {
+    "yo": "Oníṣẹ́ ọwọ́ ni bàbá mi.",
+    "en": "My father is a craftsman."
+   },
+   "register": null,
+   "notes": "",
+   "related": [],
+   "verify": false,
+   "tones": "M-H-H M-H",
+   "topic": "jobs2",
+   "audio": null
+  }
+ ]
+}
