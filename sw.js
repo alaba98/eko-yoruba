@@ -3,8 +3,8 @@
  * Lessons and audio are kept by the app's own offline store (store.js, IndexedDB), so they pass straight through here.
  * Network first for the app files (so updates arrive within seconds when online), saved copy when offline or slow.
  */
-const VERSION = '23b6bb97bdb5';
-const SHELL = ["./", "index.html", "manifest.webmanifest", "app.css", "app.js", "audio.js", "course.css", "course.js", "drill.js", "listen.js", "reading.js", "speak.js", "store.js", "views2.js", "yoruba.js", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"];
+const VERSION = '9c178d45cdc5';
+const SHELL = ["./", "index.html", "manifest.webmanifest", "app.css", "app.js", "audio.js", "course.css", "course.js", "drill.js", "listen.js", "reading.js", "reinforce.js", "speak.js", "store.js", "views2.js", "yoruba.js", "icons/apple-touch-icon.png", "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png"];
 const CACHE = 'eko-shell-' + VERSION, FONTS = 'eko-fonts-1';
 const scoped = u => new URL(u, self.registration.scope).href;
 

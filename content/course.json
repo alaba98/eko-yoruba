@@ -3453,6 +3453,14 @@
      ],
      "lessons": [
       {
+       "id": "g-sentence-map",
+       "ref": "g-sentence-map",
+       "kind": "grammar",
+       "title": "The sentence map — where every word goes",
+       "titleYo": "Àwòrán gbólóhùn",
+       "level": "A2"
+      },
+      {
        "id": "w-weather-1",
        "kind": "words",
        "topic": "weather",
@@ -4017,6 +4025,14 @@
       "Talk about how you and others feel."
      ],
      "lessons": [
+      {
+       "id": "g-aspect-map",
+       "ref": "g-aspect-map",
+       "kind": "grammar",
+       "title": "Time and aspect at a glance — with their negatives",
+       "titleYo": "Ìgbà àti àsìkò ní ṣókí",
+       "level": "B1"
+      },
       {
        "id": "g-focus",
        "kind": "grammar",
@@ -8197,7 +8213,7 @@
  "stats": {
   "levels": 6,
   "units": 43,
-  "lessons": 608,
+  "lessons": 610,
   "pending": 0,
   "words": 2417,
   "notInCourse": 0

@@ -1,0 +1,484 @@
+{
+ "kind": "grammar",
+ "points": [
+  {
+   "id": "g-sentence-map",
+   "level": "A2",
+   "section": "grammar",
+   "order": 30,
+   "title": "The sentence map — where every word goes",
+   "titleYo": "Àwòrán gbólóhùn",
+   "summary": "Every Yoruba sentence fills the same slots in the same order: front · subject · negative · time and pre-verbs · verb · object · more verbs · place and time · particle. Learn the map once and every new sentence fits on it.",
+   "after": [
+    "g-svo",
+    "g-negation-2",
+    "g-preverbs",
+    "g-serial"
+   ],
+   "related": [
+    "g-focus",
+    "g-aspect-map",
+    "g-questions-1",
+    "g-particles"
+   ],
+   "blocks": [
+    {
+     "yo": "Ọ̀rọ̀-ìṣe Yorùbá kì í yí padà. Ibi tí a gbé ọ̀rọ̀ kéékèèké sí ló ń sọ ìtumọ̀ gbólóhùn.",
+     "en": "Yoruba verbs never change their form: no -s, no -ed, no -ing. Instead, meaning comes from small words placed in fixed slots around the verb. If you know the slots, you can build, understand and change any sentence."
+    },
+    {
+     "table": {
+      "head": [
+       "Slot",
+       "What goes there",
+       "Example"
+      ],
+      "rows": [
+       [
+        "1 · Front",
+        "{ṣé} for a yes/no question, or a word you focus with {ni}",
+        "{Ṣé Adé ti dé?} · {Ìwé ni Adé rà.}"
+       ],
+       [
+        "2 · Subject",
+        "a name, a noun phrase or a subject pronoun",
+        "{Adé} · {Mo} · {Àwọn ọmọ náà}"
+       ],
+       [
+        "3 · Negative",
+        "{kò} or {ò}; it always comes first in the verb group",
+        "{Adé kò …}"
+       ],
+       [
+        "4 · Time and pre-verbs",
+        "{ti} (has), {ń} (is …ing), {máa} (will), {máa ń} (usually), and {tún}, {ṣì}, {kàn}, {tètè}",
+        "{Adé ti …} · {Adé ṣì ń …}"
+       ],
+       [
+        "5 · Verb",
+        "the action or state, always in the same form",
+        "{ra} (buy)"
+       ],
+       [
+        "6 · Object",
+        "what the action is done to; straight after its verb",
+        "{ìwé}"
+       ],
+       [
+        "7 · More verbs",
+        "serial verbs that carry the action on",
+        "{wá} (here) · {fún mi} (for me)"
+       ],
+       [
+        "8 · Place, time, manner",
+        "{ní} / {sí} + place, then time words and adverbs",
+        "{lọ́jà} · {lánàá} · {dáadáa}"
+       ],
+       [
+        "9 · Particle",
+        "a small word for tone of voice",
+        "{o} · {ńkọ́} · {ṣá}"
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "Ẹ wo bí gbólóhùn kan ṣe ń dàgbà: {Adé ra ìwé.} → {Adé ti ra ìwé.} → {Adé kò tíì ra ìwé.} → {Ṣé Adé ti ra ìwé fún ọ?}",
+     "en": "Watch one sentence grow, slot by slot: Adé ra ìwé (Adé bought a book) → Adé ti ra ìwé (has bought) → Adé kò tíì ra ìwé (hasn't bought yet) → Ṣé Adé ti ra ìwé fún ọ? (has Adé bought you a book?). The core, subject + verb + object, never moves; the extra words click into their slots."
+    },
+    {
+     "yo": "Òfin méjì: ọ̀rọ̀-ìṣe kì í yí padà, àbọ̀ ọ̀rọ̀-ìṣe sì máa ń tẹ̀lé e lẹ́sẹ̀kẹsẹ̀: {Mo jẹ ẹ̀bà nílé.}",
+     "en": "Two rules never bend. First, the verb never changes form: “I bought”, “I'm buying” and “I'll buy” all use ra. Second, the object comes straight after its verb, before any place or time: Mo jẹ ẹ̀bà nílé (I ate ẹ̀bà at home), never Mo jẹ nílé ẹ̀bà."
+    },
+    {
+     "yo": "Tí a bá gbé ọ̀rọ̀ kan síwájú pẹ̀lú {ni}, ibi tí ó ti kúrò máa ń ṣófo: {Adé ra ìwé} → {Ìwé ni Adé rà.}",
+     "en": "To focus a word, move it to the front and add ni. Its old slot is left empty: Adé ra ìwé → Ìwé ni Adé rà (it was a book that Adé bought). Notice ra becomes rà once no noun follows it: a low-tone verb only drops to mid when a noun object comes straight after it."
+    }
+   ],
+   "formula": [
+    "(front) · Subject · (negative) · (time / pre-verbs) · Verb · Object · (more verbs) · (place, time) · (particle)",
+    "{Ṣé} + {Adé} + {ti} + {ra} + {ìwé} + {fún ọ}?",
+    "focus: word + {ni} + the rest, with a gap where the word was: {Ìwé ni Adé rà.}"
+   ],
+   "examples": [
+    {
+     "yo": "Adé ra ìwé.",
+     "gloss": "Adé buy book",
+     "en": "Adé bought a book.",
+     "id": "g-sentence-map-ex1"
+    },
+    {
+     "yo": "Adé ti ra ìwé.",
+     "gloss": "Adé PERF buy book",
+     "en": "Adé has bought a book.",
+     "id": "g-sentence-map-ex2"
+    },
+    {
+     "yo": "Adé kò tíì ra ìwé.",
+     "gloss": "Adé NEG yet buy book",
+     "en": "Adé hasn't bought a book yet.",
+     "id": "g-sentence-map-ex3"
+    },
+    {
+     "yo": "Adé máa ra ìwé fún mi.",
+     "gloss": "Adé FUT buy book give me",
+     "en": "Adé will buy a book for me.",
+     "id": "g-sentence-map-ex4"
+    },
+    {
+     "yo": "Adé tún ra ìwé fún mi lọ́jà lánàá.",
+     "gloss": "Adé again buy book give me at.market yesterday",
+     "en": "Adé bought me another book at the market yesterday.",
+     "id": "g-sentence-map-ex5"
+    },
+    {
+     "yo": "Ṣé Adé ti ra ìwé fún ọ?",
+     "gloss": "Q Adé PERF buy book give you",
+     "en": "Has Adé bought you a book?",
+     "id": "g-sentence-map-ex6"
+    },
+    {
+     "yo": "Ìwé ni Adé rà fún mi.",
+     "gloss": "book FOC Adé buy give me",
+     "en": "It was a book that Adé bought me.",
+     "id": "g-sentence-map-ex7"
+    },
+    {
+     "yo": "Àwọn ọmọ náà ṣì ń sùn.",
+     "gloss": "PL child the still PROG sleep",
+     "en": "The children are still asleep.",
+     "id": "g-sentence-map-ex8"
+    },
+    {
+     "yo": "Adé kò ní ra ìwé o.",
+     "gloss": "Adé NEG FUT buy book PART",
+     "en": "Adé won't buy a book, I'm telling you.",
+     "id": "g-sentence-map-ex9"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo jẹ nílé ẹ̀bà.",
+     "right": "Mo jẹ ẹ̀bà nílé.",
+     "why": "The object goes straight after its verb; place and time come after the object."
+    },
+    {
+     "wrong": "Adé ti kò lọ.",
+     "right": "Adé kò tíì lọ.",
+     "why": "The negative always comes first in the verb group, and “not yet” is kò tíì."
+    },
+    {
+     "wrong": "Adé ìwé ra.",
+     "right": "Adé ra ìwé.",
+     "why": "Like English, the order is subject, verb, object."
+    }
+   ],
+   "drills": [
+    {
+     "t": "tiles",
+     "en": "Adé hasn't bought a book yet.",
+     "a": "Adé kò tíì ra ìwé.",
+     "d": [
+      "ti"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Make it negative: “Adé ń sùn.”",
+     "o": [
+      "Adé kò ń sùn.",
+      "Adé ń kò sùn.",
+      "Adé sùn kò."
+     ],
+     "a": "Adé kò ń sùn."
+    },
+    {
+     "t": "choice",
+     "q": "Make it a yes/no question: “Ó ti dé.”",
+     "o": [
+      "Ṣé ó ti dé?",
+      "Ó ti dé ṣé?",
+      "Ó ṣé ti dé?"
+     ],
+     "a": "Ṣé ó ti dé?"
+    },
+    {
+     "t": "choice",
+     "q": "Focus the object: “Adé ra ìwé.” → “It was a book that Adé bought.”",
+     "o": [
+      "Ìwé ni Adé rà.",
+      "Adé ni ìwé rà.",
+      "Adé ra ìwé ni."
+     ],
+     "a": "Ìwé ni Adé rà."
+    },
+    {
+     "t": "tiles",
+     "en": "The children are still asleep.",
+     "a": "Àwọn ọmọ náà ṣì ń sùn.",
+     "d": [
+      "ti"
+     ]
+    },
+    {
+     "t": "cloze",
+     "q": "Mo jẹ ___ nílé.",
+     "en": "I ate ẹ̀bà at home.",
+     "o": [
+      "ẹ̀bà",
+      "lánàá",
+      "ni"
+     ],
+     "a": "ẹ̀bà"
+    },
+    {
+     "t": "tiles",
+     "en": "Adé will buy a book for me.",
+     "a": "Adé máa ra ìwé fún mi.",
+     "d": [
+      "ń"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "Which order is right?",
+     "o": [
+      "Mo tún ra ìwé lánàá.",
+      "Mo ra lánàá tún ìwé.",
+      "Lánàá tún mo ra ìwé."
+     ],
+     "a": "Mo tún ra ìwé lánàá."
+    }
+   ]
+  },
+  {
+   "id": "g-aspect-map",
+   "level": "B1",
+   "section": "grammar",
+   "order": 31,
+   "title": "Time and aspect at a glance — with their negatives",
+   "titleYo": "Ìgbà àti àsìkò ní ṣókí",
+   "summary": "Yoruba shows when and how an action happens with small words before the verb, never with endings. Here they all are side by side, each with its negative, because the negatives are different words.",
+   "after": [
+    "g-aspect-1",
+    "g-future",
+    "g-habitual",
+    "g-negation-2"
+   ],
+   "related": [
+    "g-sentence-map",
+    "g-time",
+    "g-conditional"
+   ],
+   "blocks": [
+    {
+     "yo": "Ọ̀rọ̀ kéékèèké tí ó wà ṣáájú ọ̀rọ̀-ìṣe ló ń fi ìgbà hàn. Ẹ kíyè sí i pé àwọn tí ó jẹ́ òdì yàtọ̀.",
+     "en": "You have met these one by one. Seen together, the system is small and regular: one slot before the verb, a handful of markers, and a matching negative for each. The negatives are the part to learn carefully, because they are not just kò + the positive."
+    },
+    {
+     "table": {
+      "head": [
+       "Meaning",
+       "Positive",
+       "Negative"
+      ],
+      "rows": [
+       [
+        "done (past)",
+        "{Mo lọ.} I went.",
+        "{Mi ò lọ.} I didn't go."
+       ],
+       [
+        "in progress",
+        "{Mo ń lọ.} I'm going.",
+        "{Mi ò ń lọ.} I'm not going."
+       ],
+       [
+        "has happened",
+        "{Mo ti lọ.} I've gone.",
+        "{Mi ò tíì lọ.} I haven't gone yet."
+       ],
+       [
+        "future",
+        "{Mo máa lọ.} / {Màá lọ.} I'll go.",
+        "{Mi ò ní lọ.} I won't go."
+       ],
+       [
+        "habit",
+        "{Mo máa ń lọ.} I usually go.",
+        "{Mi kì í lọ.} I never go."
+       ]
+      ]
+     }
+    },
+    {
+     "yo": "{Mo} máa ń di {mi} ṣáájú {ò}: {Mi ò lọ.} {Ó} sì máa ń pòórá ṣáájú {kò}: {Kò lọ.}",
+     "en": "Two pronoun changes come with the negatives. Mo (I) becomes mi before ò: Mi ò lọ (or the fuller N kò lọ). And ó (he, she, it) disappears before kò: Ó lọ → Kò lọ (he didn't go). Wọ́n (they) becomes wọn: Wọn kò lọ."
+    },
+    {
+     "yo": "Ọ̀rọ̀-ìṣe bíi {mọ̀}, {fẹ́}, {ní} àti {wà} ń sọ nípa ipò, kì í ṣe ìṣe: {Mo mọ̀} túmọ̀ sí “I know”.",
+     "en": "State verbs such as mọ̀ (know), fẹ́ (want, love), ní (have) and wà (be somewhere) describe a state, not an event. So Mo mọ̀ means “I know”, right now, not “I knew”. They rarely take ń."
+    },
+    {
+     "yo": "Fún “had already”, lo {ti} pẹ̀lú {kí … tó}: {Wọ́n ti lọ kí a tó dé.}",
+     "en": "For “had already”, Yoruba simply uses ti and lets a time clause set the order: Wọ́n ti lọ kí a tó dé (they had gone before we arrived)."
+    }
+   ],
+   "formula": [
+    "Subject + ({kò}/{ò}) + marker + Verb",
+    "{ti} → {kò tíì} · {máa} → {kò ní} · {máa ń} → {kì í}",
+    "{Mo} → {Mi ò …} · {Ó} → {Kò …} · {Wọ́n} → {Wọn kò …}"
+   ],
+   "examples": [
+    {
+     "yo": "Mo ti jẹun.",
+     "gloss": "I PERF eat.food",
+     "en": "I've eaten.",
+     "id": "g-aspect-map-ex1"
+    },
+    {
+     "yo": "Mi ò tíì jẹun.",
+     "gloss": "I NEG yet eat.food",
+     "en": "I haven't eaten yet.",
+     "id": "g-aspect-map-ex2"
+    },
+    {
+     "yo": "Kò ń sùn, ó ń ka ìwé.",
+     "gloss": "NEG PROG sleep 3SG PROG read book",
+     "en": "She isn't sleeping, she's reading.",
+     "id": "g-aspect-map-ex3"
+    },
+    {
+     "yo": "A máa ń lọ sí ṣọ́ọ̀ṣì lọ́jọ́ Àìkú.",
+     "gloss": "we HAB PROG go to church on.day Sunday",
+     "en": "We usually go to church on Sundays.",
+     "id": "g-aspect-map-ex4"
+    },
+    {
+     "yo": "Wọn kì í jẹ ẹran.",
+     "gloss": "they NEG.HAB eat meat",
+     "en": "They never eat meat.",
+     "id": "g-aspect-map-ex5"
+    },
+    {
+     "yo": "Màá pè ọ́ lọ́la.",
+     "gloss": "I.FUT call you tomorrow",
+     "en": "I'll call you tomorrow.",
+     "id": "g-aspect-map-ex6"
+    },
+    {
+     "yo": "Kò ní wá lónìí.",
+     "gloss": "NEG FUT come today",
+     "en": "He won't come today.",
+     "id": "g-aspect-map-ex7"
+    },
+    {
+     "yo": "Mo ti ń dúró dè ọ́ láti aago mẹ́ta.",
+     "gloss": "I PERF PROG stand wait you since clock three",
+     "en": "I've been waiting for you since three o'clock.",
+     "id": "g-aspect-map-ex8"
+    },
+    {
+     "yo": "Wọ́n ti lọ kí a tó dé.",
+     "gloss": "they PERF go that we before arrive",
+     "en": "They had left before we arrived.",
+     "id": "g-aspect-map-ex9"
+    }
+   ],
+   "mistakes": [
+    {
+     "wrong": "Mo kò lọ.",
+     "right": "Mi ò lọ.",
+     "why": "Mo can't stand before kò. Say Mi ò lọ, or N kò lọ."
+    },
+    {
+     "wrong": "Ó kò lọ.",
+     "right": "Kò lọ.",
+     "why": "Ó (he, she) disappears before kò."
+    },
+    {
+     "wrong": "Mi ò ti jẹun.",
+     "right": "Mi ò tíì jẹun.",
+     "why": "“Not yet” uses tíì, not ti."
+    },
+    {
+     "wrong": "Kò máa wá.",
+     "right": "Kò ní wá.",
+     "why": "The negative of the future máa is kò ní."
+    }
+   ],
+   "drills": [
+    {
+     "t": "choice",
+     "q": "Make it negative: “Mo ti jẹun.”",
+     "o": [
+      "Mi ò tíì jẹun.",
+      "Mi ò ti jẹun.",
+      "Mo ti kò jẹun."
+     ],
+     "a": "Mi ò tíì jẹun."
+    },
+    {
+     "t": "choice",
+     "q": "Make it negative: “Ó máa wá.”",
+     "o": [
+      "Kò ní wá.",
+      "Ó kò máa wá.",
+      "Kò máa wá."
+     ],
+     "a": "Kò ní wá."
+    },
+    {
+     "t": "choice",
+     "q": "Make it negative: “Wọ́n máa ń jẹ ẹran.”",
+     "o": [
+      "Wọn kì í jẹ ẹran.",
+      "Wọ́n kì í ń jẹ ẹran.",
+      "Wọn kò máa ń jẹ ẹran."
+     ],
+     "a": "Wọn kì í jẹ ẹran."
+    },
+    {
+     "t": "cloze",
+     "q": "Mo ___ ń dúró dè ọ́ láti àárọ̀.",
+     "en": "I've been waiting for you since the morning.",
+     "o": [
+      "ti",
+      "máa",
+      "kò"
+     ],
+     "a": "ti"
+    },
+    {
+     "t": "cloze",
+     "q": "A ___ ń lọ síbẹ̀ lọ́jọ́ Àìkú.",
+     "en": "We usually go there on Sundays.",
+     "o": [
+      "máa",
+      "ti",
+      "tíì"
+     ],
+     "a": "máa"
+    },
+    {
+     "t": "tiles",
+     "en": "She isn't sleeping, she's reading.",
+     "a": "Kò ń sùn, ó ń ka ìwé.",
+     "d": [
+      "ti"
+     ]
+    },
+    {
+     "t": "choice",
+     "q": "“Mi ò tíì jẹun” means…",
+     "o": [
+      "I haven't eaten yet.",
+      "I didn't eat.",
+      "I won't eat."
+     ],
+     "a": "I haven't eaten yet."
+    }
+   ]
+  }
+ ]
+}

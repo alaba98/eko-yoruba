@@ -336,6 +336,10 @@
     } else if (ex.t === 'flash') {
       var f = $('#flash');
       var flip = function (e) { if (e && e.target.closest('button')) return; if (R.answered) return; R.answered = true; f.outerHTML = flashHTML(ex.item, true); E.afterRender($('#main'));
+        if (ex.srs === null) {   // a study card inside a test session: look, then move on, nothing graded
+          $('#ex-actions').innerHTML = '<button class="btn primary" id="ex-next">Next</button>';
+          $('#ex-next').onclick = function () { record(ex, true, 'correct'); next(); }; $('#ex-next').focus(); return;
+        }
         $('#ex-actions').innerHTML = '<div class="grade-row" style="width:100%">' + [[1, 'Again', 'didn\'t know'], [3, 'Hard', 'got it slowly'], [4, 'Good', 'knew it'], [5, 'Easy', 'too easy']].map(function (g) {
           return '<button class="btn" data-q="' + g[0] + '">' + g[1] + '<small>' + g[2] + '</small></button>'; }).join('') + '</div>';
         $$('#ex-actions [data-q]').forEach(function (b) { b.onclick = function () { var q = +b.dataset.q; E.grade(ex.item.id, q); record(ex, q >= 3, q >= 3 ? 'correct' : 'wrong'); next(); }; });
@@ -470,12 +474,15 @@
     if (R.i >= R.list.length) finish(); else { draw(); window.scrollTo(0, 0); }
   }
   function finish(early) {
-    var n = R.results.length, ok = R.results.filter(function (r) { return r.ok; }).length;
+    var scored = R.results.filter(function (r) { return r.ex.t !== 'flash'; });   // study cards don't count towards the score
+    if (!scored.length) scored = R.results;
+    var n = scored.length, ok = scored.filter(function (r) { return r.ok; }).length;
     var pct = n ? Math.round(100 * ok / n) : 0;
     if (R.opts.lessonId && n) {
       var d = E.state().drills; var prev = d[R.opts.lessonId];
       d[R.opts.lessonId] = { best: Math.max(pct, prev ? prev.best : 0), at: Date.now() }; E.save({ quiet: true });
     }
+    if (R.opts.onDone) { try { R.opts.onDone(R.results, pct, !!early); } catch (e) { } }
     var missed = R.results.filter(function (r) { return !r.ok; });
     var flashOnly = R.results.every(function (r) { return r.ex.t === 'flash'; });
     var main = $('#main');
@@ -585,6 +592,7 @@
     { id: 'tone', title: 'Tone identification', desc: 'A word with its tone marks hidden: pick its pattern. Or read the marks.' },
     { id: 'minimal', title: 'Minimal-pair tone drills', desc: 'Words that differ only in tone: ọkọ, ọkọ̀, ọkọ́.' },
     { id: 'type', title: 'Type the Yoruba', desc: 'Full tones and underdots. Strict marking.' },
+    { id: 'grammar', title: 'Grammar workout', desc: 'Mixed drills from the grammar points you have finished, the ones you practised longest ago first.' },
     { id: 'tiles', title: 'Build a sentence', desc: 'Put word tiles in order.' },
     { id: 'translate', title: 'Translate both ways', desc: 'Yoruba to English and English to Yoruba.' },
     { id: 'cloze', title: 'Fill the gap', desc: 'Choose the missing word; the wrong options are often tone look-alikes.' },
@@ -619,6 +627,7 @@
       return poolOf(function (it) { return E.lvlIndex(it.level) <= maxL && fn(it); });
     };
     var N = 12, list = [];
+    if (type === 'grammar') { if (E.actions['grammar-workout']) E.actions['grammar-workout'](el); return; }
     if (type === 'hear') list = shuffle(base(function (it) { return it.kind === 'word' && E.audio.can(it); })).slice(0, N).map(G.listen);
     else if (type === 'tone') list = shuffle(base(function (it) { return it.kind === 'word' && toneable(it); })).slice(0, N).map(function (it, i) { var g = i % 3 === 2 ? G.toneRead(it) : G.toneRecall(it); if (!cards[it.id]) g.srs = null; return g; });
     else if (type === 'minimal') list = shuffle(poolOf(function (it) { return it.minset; })).slice(0, N).map(function (it) { var g = E.audio.can(it) && Math.random() < 0.5 ? G.minimalListen(it) : G.minimal(it); if (!cards[it.id]) g.srs = null; return g; });

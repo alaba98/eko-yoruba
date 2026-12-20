@@ -275,3 +275,10 @@ body.focus main { max-width: none; padding: 0 !important; }
 .lsn-line summary { min-height: 40px; display: flex; align-items: center; cursor: pointer; color: var(--accent); }
 .lsn-line .yo { font-size: 1.2rem; margin: 4px 0; }
 .lsn-line .en { color: var(--muted); }
+
+/* today's plan (reinforce.js) */
+.today-plan .panel { margin: 0; }
+.tp-row { align-items: center; gap: 12px; }
+.tp-mark { flex: none; width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--line, #ccd); display: grid; place-items: center; font-weight: 700; font-size: 14px; }
+.tp-done .tp-mark { background: var(--good-soft); border-color: var(--good); color: var(--good); }
+.tp-done strong { color: var(--muted, #667); font-weight: 600; }

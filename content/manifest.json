@@ -1,5 +1,5 @@
 {
- "version": "2026-12-19",
+ "version": "2026-12-20",
  "files": [
   "content/meta.json",
   "content/foundations.json",
@@ -127,6 +127,7 @@
   "content/vocab/faith3.json",
   "content/vocab/society3.json",
   "content/dialogues-6.json",
-  "content/readings-e.json"
+  "content/readings-e.json",
+  "content/grammar-structure.json"
  ]
 }

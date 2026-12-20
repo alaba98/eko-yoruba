@@ -207,7 +207,7 @@
     var gap = last ? Math.round((new Date(dayKey()) - new Date(last)) / DAY) : 0;
     if (hasProgress && !today && gap >= 2) out.push('<div class="banner calm"><strong>Welcome back.</strong> It has been ' + gap + ' days. Start with a short review to wake up what you know' + (due ? ' — ' + plural(due, 'item is', 'items are') + ' waiting.' : '.') + '</div>');
     if (due >= 40) out.push('<a class="banner warn" href="#review"><span><strong>' + due + ' reviews are piling up.</strong> A 5-minute review now keeps words from slipping away. New lessons can wait.</span><span class="btn small primary">Review</span></a>');
-    else if (due) out.push('<a class="banner" href="#review"><span><strong>' + plural(due, 'review') + ' due.</strong> ' + (due <= 10 ? 'A couple of minutes clears them.' : 'Do these before new lessons: it is the most effective study there is.') + '</span><span class="btn small primary">Review now</span></a>');
+    else if (due && !E.todayHTML) out.push('<a class="banner" href="#review"><span><strong>' + plural(due, 'review') + ' due.</strong> ' + (due <= 10 ? 'A couple of minutes clears them.' : 'Do these before new lessons: it is the most effective study there is.') + '</span><span class="btn small primary">Review now</span></a>');
     if (st > 0 && !today && new Date().getHours() >= 17) out.push('<div class="banner calm">Keep your ' + st + '-day streak going: one short lesson or review today is enough.</div>');
     return out.join('');
   }
@@ -224,6 +224,7 @@
     h += '<section class="learn-head"><div class="hello"><span class="yo" lang="yo">' + esc(g[0]) + '</span><span class="muted">' + esc(g[1]) + '.</span></div>' +
       '<div class="today">' + goalHTML() + '<a class="streak" href="#progress" aria-label="' + E.streak() + ' day streak">' + svg('flame') + '<b class="tnum">' + E.streak() + '</b><span>day' + (E.streak() === 1 ? '' : 's') + '</span></a></div></section>';
     h += reminders();
+    h += E.todayHTML ? E.todayHTML() : '';
     h += continueCard(inprog, nx);
     h += '<div class="lv-tabs" role="tablist" aria-label="Course levels">' + m.levels.map(function (L) {
       var s = levelStats(L), passed = levelPassed(L.id);
@@ -1108,7 +1109,7 @@
     }
     var g = CS().goal || 10, m = minutesToday();
     h += '<section class="sum-sec sum-next"><div class="row">' + ringSVG(m / g, 40) + '<span><strong>' + Math.min(m, 999) + ' of ' + g + ' minutes today</strong>' + (m >= g ? ' — daily goal reached.' : '') + '<br><span class="small muted">' + E.streak() + '-day streak</span></span></div>' +
-      (P.newWords ? '<p>' + plural(P.newWords, 'item') + ' added to your review.</p>' : '') +
+      (P.newWords ? '<p>' + plural(P.newWords, 'item') + ' added to your review.' + (P.kind === 'lesson' && E.todayHTML ? ' Later today, <a href="#learn">lock them in</a> with a 2-minute check.' : '') + '</p>' : '') +
       '<p>' + (dueNow ? plural(dueNow, 'review is', 'reviews are') + ' due now. ' : '') + (dueT ? 'Come back tomorrow for ' + plural(dueT, 'review') + ' — that is when they will stick.' : 'Come back tomorrow to keep the words fresh.') + '</p></section>';
     return h + '</div>';
   }
