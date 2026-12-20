@@ -196,7 +196,20 @@
   E.exerciseFor = exerciseFor;
 
   /* Authored lesson drills → runnable exercises */
+  // The Yoruba sentence a hand-written drill's answer stands for, so it can be heard once answered.
+  function drillYo(d) {
+    var a = d.a; if (typeof a === 'number' && d.o) a = d.o[a]; if (Array.isArray(a)) a = a[0];
+    if (typeof a !== 'string') return null;
+    if (d.t === 'cloze') return typeof d.q === 'string' && d.q.indexOf('___') >= 0 ? d.q.replace(/_{3,}/, a) : null;
+    if (d.t === 'choice' && !(d.o || []).some(function (x) { return /[\u0300\u0301\u0323]/.test(String(x).normalize('NFD')); })) return null;
+    return a;
+  }
   function fromDrill(d) {
+    var ex = fromDrill0(d);
+    if (ex && !ex.item) { var y = drillYo(d); if (y && E.audio.hasClip(y)) ex.sayYo = y; }
+    return ex;
+  }
+  function fromDrill0(d) {
     var o = d.o ? d.o.slice() : null, a = d.a;
     if (typeof a === 'number' && o) a = o[a];
     if (d.t === 'choice') return { t: 'choice', label: d.label || 'Choose', q: d.q, qyo: d.qyo, noContour: d.noContour, o: shuffle(o), a: a, x: d.x };
@@ -367,10 +380,12 @@
     R.answered = true;
   }
   function showFeedback(cls, html) {
-    $('#fb').innerHTML = '<div class="feedback ' + cls + '">' + html + '</div>';
     var ex = R.list[R.i];
+    if (ex && !ex.item && ex.sayYo) html += '<div class="fb-say row">' + (ex.label === 'Fill the gap' ? '<span class="yo" lang="yo">' + esc(ex.sayYo) + '</span>' : '<span class="small muted">Hear it</span>') + ' ' + E.playBtn(ex.sayYo) + '</div>';
+    $('#fb').innerHTML = '<div class="feedback ' + cls + '">' + html + '</div>';
     // After an English or gap prompt, let the learner hear the answer.
     if (ex && ex.item && !ex._au && !ex.tone && autoplayOn() && E.audio.can(ex.item)) E.audio.play(ex.item.yo, { audio: ex.item.audio });
+    else if (ex && !ex.item && ex.sayYo && autoplayOn()) E.audio.play(ex.sayYo, {});
     $('#ex-actions').innerHTML = '<button class="btn primary" id="ex-next">' + (R.i + 1 < R.list.length ? 'Next' : 'Finish') + '</button>';
     $('#ex-next').onclick = next; $('#ex-next').focus();
   }

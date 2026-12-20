@@ -440,9 +440,9 @@
    ],
    "examples": [
     {
-     "yo": "Wọ́n kọ́ ilé yìí ní ọdún 1960.",
-     "gloss": "3PL build house this in year 1960",
-     "en": "This house was built in 1960.",
+     "yo": "Wọ́n kọ́ ilé yìí ní ọdún tó kọjá.",
+     "gloss": "3PL build house this in year REL pass",
+     "en": "This house was built last year.",
      "id": "g-impersonal-ex1"
     },
     {
@@ -490,8 +490,8 @@
    ],
    "mistakes": [
     {
-     "wrong": "Ilé yìí kọ́ ní 1960.",
-     "right": "Wọ́n kọ́ ilé yìí ní 1960.",
+     "wrong": "Ilé yìí kọ́ ní ọdún tó kọjá.",
+     "right": "Wọ́n kọ́ ilé yìí ní ọdún tó kọjá.",
      "why": "The object can't simply become the subject."
     },
     {
@@ -547,9 +547,11 @@
     },
     {
      "t": "type",
-     "q": "Translate: This house was built in 1960.",
+     "q": "Translate: This house was built last year.",
      "a": [
-      "Wọ́n kọ́ ilé yìí ní ọdún 1960."
+      "Wọ́n kọ́ ilé yìí ní ọdún tó kọjá.",
+      "Wọ́n kọ́ ilé yìí lọ́dún tó kọjá.",
+      "Wọ́n kọ́ ilé yìí ní ọdún tí ó kọjá."
      ]
     },
     {
